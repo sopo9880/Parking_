@@ -33,3 +33,6 @@ G021 공간 대응 장면과 G026·G027 점유 검토 장면에서 단일 CCTV �
 | [실제 큐 대기와 프레임 처리](cdi_queue_latency.png) | 같은 원본에서 따로 측정한 기준·최적화 통합 실행의 PTS별 밀리초 |
 | [G027 출차 근거](cdi_g027_departure.png) | 이동량, 잡음 보정 시간과 참조 영역 마스크 비율 |
 | [검출 API와 점유 결과](cdi_detector_vs_occupancy.png) | 2,460프레임 검출 API p95 및 직접 개발 점유 19개 |
+| [G027 배경 기준과 출차](dib_g027_calibration_and_departure.png) | 등록된 잡음 노출 시간, 검출 마스크 중첩 및 원본 PTS별 EMPTY 출력 |
+| [G027 힌트 이전 안정성](dib_g027_prehint_stability.png) | 힌트 직전 승인 영상 비교. 기존 지지 영역의 밝기 MAE |
+| [기존 최적화 엔진 반복 소크](dib_endurance_memory.png) | 새 프로세스 3회에서 원본 PTS별 RSS 및 Private Bytes |
