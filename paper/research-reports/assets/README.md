@@ -36,3 +36,7 @@ G021 공간 대응 장면과 G026·G027 점유 검토 장면에서 단일 CCTV �
 | [G027 배경 기준과 출차](dib_g027_calibration_and_departure.png) | 등록된 잡음 노출 시간, 검출 마스크 중첩 및 원본 PTS별 EMPTY 출력 |
 | [G027 힌트 이전 안정성](dib_g027_prehint_stability.png) | 힌트 직전 승인 영상 비교. 기존 지지 영역의 밝기 MAE |
 | [기존 최적화 엔진 반복 소크](dib_endurance_memory.png) | 새 프로세스 3회에서 원본 PTS별 RSS 및 Private Bytes |
+| [동일 프로세스 내구성 메모리](sce_single_process_memory.png) | 동일 영상 6회 재생의 RSS, Private Bytes, CUDA 예약 |
+| [Local CPU·GPU 확장성](sce_slot_scaling_cpu_gpu.png) | 캐시에서 상태 처리 p95와 실제 3 ROI 검출·분류 계측 |
+| [실제 큐·신선도](sce_queue_freshness.png) | 격리 연구 계산이 포함된 2fps 게시와 8면 신선도 |
+| [Local 지원 감사](sce_support_categories.png) | 설정 32개에서 지원·개발·가시성과 소유 위험 분류 |
