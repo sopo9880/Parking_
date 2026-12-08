@@ -1,0 +1,95 @@
+{
+  "base": "f87bca2",
+  "capture_fps": 2,
+  "dev": [
+    [
+      0,
+      295
+    ],
+    [
+      300,
+      590
+    ]
+  ],
+  "validation": [
+    [
+      650,
+      915
+    ],
+    [
+      940,
+      1229
+    ]
+  ],
+  "historical_role": "Repeated same-video development reference; open after all policies frozen and inference complete",
+  "policy": {
+    "A": 0,
+    "B": "Study 80 exact frozen causal replay",
+    "C": [
+      2,
+      5,
+      8,
+      15
+    ],
+    "D": {
+      "moving": 1.5,
+      "parked": 7,
+      "uncertain": 1
+    },
+    "E": {
+      "stationary_occluded": 12,
+      "moving_occluded": 3,
+      "no_evidence_parked": 2,
+      "no_evidence_moving": 1
+    },
+    "F": {
+      "stationary_occluded": 15,
+      "moving_occluded": 3,
+      "no_evidence_parked": 2,
+      "no_evidence_moving": 1,
+      "graph_dwell_support": 2,
+      "identity_memory": 16,
+      "initial_raw_seed_confidence": 0.45
+    }
+  },
+  "motion": {
+    "lowpass_alpha": 0.55,
+    "parked_speed_px_s": 3.5,
+    "moving_speed_px_s": 7,
+    "parked_streak": 6,
+    "edge_margin_px": 13,
+    "min_outward_px_s": 7,
+    "min_edge_streak": 2,
+    "exit_confirm_wait_s": 1.5
+  },
+  "occlusion": {
+    "cover_fraction": 0.19,
+    "structure_fraction": 0.14,
+    "glare_fraction": 0.18
+  },
+  "stress_mask_seconds": [
+    0.5,
+    1,
+    2,
+    3,
+    5,
+    8,
+    15,
+    30
+  ],
+  "success": {
+    "historical_mae_improved_on_at_least_two_cameras": true,
+    "max_historical_mae_degradation": 0.15,
+    "min_recovery_without_more_false_holds_than_R80": true,
+    "max_exit_ghost_s": 1,
+    "max_false_exit_in_synthetic": 0,
+    "require_no_increase_in_wrong_id_merges": true,
+    "require_independent_site_for_generalization": true
+  },
+  "counting": {
+    "confirmed": "Unique current observed detector packets in camera panel",
+    "estimated": "Additional causal unobserved vehicles kept briefly with evidence; separately exposed",
+    "unknown": "Unresolved live state in bounded memory, never added to confirmed",
+    "scope": "Each panel; no cross-camera/physical exits."
+  }
+}
