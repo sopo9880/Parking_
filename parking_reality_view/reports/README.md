@@ -12,3 +12,4 @@
 - [연구 82](study82/README.md)
 - [연구 83](study83/README.md)
 - [연구 84](study84/README.md)
+- [연구 85](study85/README.md)

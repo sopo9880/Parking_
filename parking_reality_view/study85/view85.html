@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parking Reality View · 85</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11161b;color:#e7edf2;font:15px system-ui,sans-serif}main{max-width:1540px;margin:auto;padding:24px}header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #293643}h1{font-size:27px;margin:0 0 10px}h2{font-size:16px;margin:0 0 8px}p{margin:8px 0}.muted{color:#a8b8c7}.grid{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}.card{background:#192129;border:1px solid #2b3845;border-radius:12px;padding:12px}.camera{position:relative;background:#111b25;min-height:64px;display:grid;place-items:center;border-radius:8px;overflow:hidden;color:#a8b8c7}.camera video,.camera canvas{width:100%;display:block}.camera canvas{position:absolute;inset:0;height:100%;object-fit:contain;pointer-events:none}.space{width:100%;display:block;border-radius:8px;margin-top:8px;touch-action:none}.status,.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}.status span{background:#21313e;padding:8px 11px;border-radius:7px}.status b{color:#e8f7ff}button,select,a{color:#e5f3ff;background:#253748;border:0;border-radius:6px;padding:8px;cursor:pointer}button:hover{background:#37536b}input[type=range]{flex:1;min-width:145px;accent-color:#6dd4cf}.queue{margin-top:12px}mark{background:none;color:#ffc878}.evidence{color:#d6e4ef;overflow-wrap:anywhere}.kv{font-variant-numeric:tabular-nums}.review{display:none}.review.active{display:block}small{display:block;color:#a8b8c7;margin-top:8px}@media(max-width:740px){.grid{grid-template-columns:1fr}main{padding:12px}}
+</style>
+<main>
+<header><h1>Parking Reality View · 연구 85</h1><span class="muted">다중 CCTV 차량 연결 검증</span></header>
+<p class="muted">기능적 3D 지도 · 카메라별 독립 좌표 · 센서 간 시차 UNKNOWN</p>
+<div class="controls"><button id="play">재생</button><button id="top">수직 탑뷰</button><button id="orbit">자유 시점</button><label>비교 방식 <select id="method"></select></label><label for="tick">영상 시각</label><input id="tick" type="range"><output id="clock" class="kv"></output></div>
+<div class="status" id="stats"></div><div class="grid" id="cameras"></div>
+<div class="card queue"><h2>카메라 간 대응 근거</h2><p class="muted">주황색은 검수 중인 후보입니다. 사람 검수 전에는 동일 차량 여부가 UNKNOWN입니다.</p>
+<div class="controls"><select id="pairs" aria-label="검수 후보"></select><span id="evidence" class="evidence"></span></div>
+<div id="review" class="review controls"><button data-verdict="same">같은 차량</button><button data-verdict="different">다른 차량</button><button data-verdict="uncertain">판단 불가</button><button id="export">평가 기록 저장</button><a href="./review/index.html">기존 차량 검수</a></div></div>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent);
+const $=id=>document.getElementById(id), index=new Map(D.frames.map((r,i)=>[r[0],i]));
+const keys=Object.keys(D.frames[0][1].methods);
+const names=['단순 합계','외형','외형·시간','추적 이력','이동 관계','보수적 운영'];
+keys.forEach((k,i)=>$('method').add(new Option(names[i],k)));
+$('method').value=keys[5];
+let i=0, angle=.12, elev=.57, scale=.75, running=false, selection=-1, timer, review={};
+const cards=D.maps.map((map,c)=>{
+ const card=document.createElement('article');card.className='card';
+ card.innerHTML='<h2>'+['좌상','좌하','우하'][c]+' CCTV</h2><div class="camera"></div><canvas class="space" width="480" height="270" aria-label="카메라별 기능적 3D 공간"></canvas><small></small>';
+ $('cameras').append(card); const area=card.querySelector('.camera'), space=card.querySelector('.space');
+ let video=null, overlay=null;
+ if(D.private){video=document.createElement('video');video.src=D.videos[c];video.muted=true;video.playsInline=true;video.preload='auto';area.append(video);
+ overlay=document.createElement('canvas');overlay.width=480;overlay.height=270;area.append(overlay);}
+ else area.textContent='CCTV 원본은 로컬에 보관';
+ space.onwheel=e=>{e.preventDefault();scale=Math.min(1.35,Math.max(.34,scale-e.deltaY/2600));draw();};
+ space.onpointerdown=e=>space.setPointerCapture(e.pointerId);
+ space.onpointermove=e=>{if(e.buttons===1){angle+=e.movementX*.012;elev=Math.min(1,Math.max(.25,elev+e.movementY*.006));draw();}};
+ return {space,video,overlay,info:card.querySelector('small')};
+});
+function ground(x,y,h=0){const x0=x-240,y0=y-135,a=Math.cos(angle),b=Math.sin(angle);return [240+scale*(a*x0-b*y0),136+scale*elev*(b*x0+a*y0)-h*(1.18-elev*.42)];}
+function draw(){
+ const [t,counts,cams]=D.frames[i], chosen=D.candidates[selection];
+ const marked=chosen&&Math.abs(chosen.frame-t)<=2?chosen.locals:[];
+ $('clock').value=(t/2).toFixed(1)+' s';
+ $('stats').innerHTML='<span>관측 합계 <b>'+counts.methods[keys[0]]+'</b></span><span>방식별 고유 관측 추정 <b>'+counts.methods[$('method').value]+'</b></span><span>후보 연결 <b>'+counts.candidate_links+'</b></span><span>연결 메타데이터 UNKNOWN <b>'+counts.unknown+'</b></span>';
+ cards.forEach(({space,video,overlay,info},cam)=>{
+ const m=D.maps[cam],ctx=space.getContext('2d');
+ function shape(pts,color,fill=true,h=0){
+  ctx.beginPath();pts.forEach((p,j)=>{const q=ground(p[0],p[1],h);j?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.closePath();ctx.strokeStyle=color;ctx.fillStyle=color;fill?ctx.fill():ctx.stroke();
+ }
+ ctx.fillStyle='#131e29';ctx.fillRect(0,0,480,270);ctx.lineWidth=.5;
+ [['unknown','#293a46',false],['floor','#314956',true],['road','#3b727a',true]].forEach(([k,color,f])=>m[k].forEach(([x,y,u,v])=>shape([[x,y],[u,y],[u,v],[x,v]],color,f)));
+ m.parking.forEach(p=>shape(p.polygon,'#90b6be',false,1));
+ m.lines.forEach(o=>{const [x,y,u,v]=o.points;shape([[x,y],[u,v]],'#c7c69e',false,1)});
+ const view=overlay&&overlay.getContext('2d');if(view)view.clearRect(0,0,480,270);
+ for(const v of cams[cam]){
+  const [id,x,y,w,h,dx,dy,state,gid,carClass,conf,rgb]=v, hi=marked.some(([c,n])=>cam===c&&n===id);
+  const direction=state==='observed'&&Math.hypot(dx,dy)>=5?Math.atan2(dy,dx):0;
+  const p=(u,v)=>[x+Math.cos(direction)*u-Math.sin(direction)*v,y+Math.sin(direction)*u+Math.cos(direction)*v];
+  const l=Math.min(23,Math.max(7,h*.23)),r=Math.min(14,Math.max(4,w*.16));
+  const corners=[p(-l,-r),p(l,-r),p(l,r),p(-l,r)], roof=[p(-l*.6,-r*.72),p(l*.45,-r*.72),p(l*.45,r*.72),p(-l*.6,r*.72)];
+  const body=hi?'#ffc265':state==='observed'?'#81d7d2':state==='estimated'?'#e6a35e':'#9c9ebc';
+  shape(corners,body,state==='observed',4);
+  if(hi||state==='observed'){const roofTone=rgb&&conf>=.5?'rgb('+rgb.map(b=>Math.round(b*.46+70)).join(',')+')':'#cad7e1';shape(roof,roofTone,true,carClass===5&&conf>=.65?13:10);}
+  ctx.font='10px system-ui';ctx.fillStyle=body;const [u,z]=ground(x,y,15);ctx.fillText('#'+id+(gid.startsWith('G')?' '+gid:''),u+2,z);
+  if(view&&D.private&&state==='observed'){const box=v[12];view.strokeStyle=body;view.strokeRect(box[0],box[1],w,h);view.fillStyle=body;view.fillText('#'+id,box[0],box[1]+9);}
+ }
+ info.textContent='직접 '+counts.local_direct[cam]+' · 관측 추적 '+counts.local_confirmed[cam]+' · 추정 '+counts.local_estimated[cam];
+ });
+ document.documentElement.dataset.rendered='yes';
+}
+function jump(j){i=Math.max(0,Math.min(D.frames.length-1,j));$('tick').value=i;const t=D.frames[i][0]/2;cards.forEach(c=>{if(c.video&&Math.abs(c.video.currentTime-t)>.05)c.video.currentTime=t});draw();}
+$('tick').max=D.frames.length-1;$('tick').min=0;$('tick').oninput=e=>jump(+e.target.value);
+$('method').onchange=draw;
+$('top').onclick=()=>{angle=0;elev=1;draw()};$('orbit').onclick=()=>{angle=.12;elev=.57;draw()};
+$('play').onclick=()=>{running=!running;$('play').textContent=running?'일시 정지':'재생';if(running){timer=setInterval(()=>{if(i+1<D.frames.length)jump(i+1);else $('play').click();},500);}else clearInterval(timer)};
+$('pairs').add(new Option('후보 선택','-1'));
+D.candidates.forEach((r,j)=>$('pairs').add(new Option((r.frame/2).toFixed(1)+' s · '+['좌상','좌하','우하'][r.locals[0][0]]+' / '+['좌상','좌하','우하'][r.locals[1][0]],j)));
+$('pairs').onchange=()=>{
+ selection=+$('pairs').value;const r=D.candidates[selection];
+ $('evidence').textContent=r?'UNKNOWN · OSNet '+r.scores.appearance.toFixed(3)+' · ResNet '+r.scores.generic.toFixed(3)+' · 색상·윤곽 '+r.scores.handmade.toFixed(3)+' · 검수 '+(review[selection]||'대기'):'미선택';
+ if(r&&index.has(r.frame))jump(index.get(r.frame));else draw();
+};
+if(D.private){$('review').classList.add('active');document.querySelectorAll('[data-verdict]').forEach(btn=>btn.onclick=()=>{if(selection>=0){review[selection]=btn.dataset.verdict;$('pairs').onchange()}});$('export').onclick=()=>{const data=Object.entries(review).map(([j,v])=>({frame:D.candidates[j].frame,locals:D.candidates[j].locals,verdict:v}));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='private-reid-evaluation.json';a.click();};}
+jump(0);if(D.candidates.length){$('pairs').value=0;$('pairs').onchange();}
+</script></html>

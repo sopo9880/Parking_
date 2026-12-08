@@ -1,0 +1,961 @@
+{
+  "field": {
+    "aggregate": {
+      "csv_sha256": "3f9a9be4798dfeb4c6766f0b357bdb1d2a9d3e47d9db643a1a3443888241cab9",
+      "matches_frozen_r81_hash": true,
+      "raw_rows": 124,
+      "aligned_samples": 56,
+      "span_seconds": [
+        650.0,
+        1220.0
+      ],
+      "strict_blackout_holdout_samples": 56,
+      "panel_annotations_agree_with_R81": true,
+      "scoped_unique_equals_occupied_rows": 42,
+      "annotation_overlap_rows": 56,
+      "reference_panel_sum_minus_unique": {
+        "11": 48,
+        "12": 6,
+        "13": 2
+      },
+      "manual_panel_sum_vs_historical_unique": {
+        "n": 56,
+        "mae": 11.178571428571429,
+        "rmse": 11.188322994469342,
+        "exact": 0.0,
+        "under": 0.0,
+        "over": 1.0
+      },
+      "panel_direct": {
+        "top_left": {
+          "n": 56,
+          "mae": 1.6607142857142858,
+          "rmse": 1.807721533549109,
+          "exact": 0.05357142857142857,
+          "under": 0.9464285714285714,
+          "over": 0.0
+        },
+        "bottom_left": {
+          "n": 56,
+          "mae": 0.8571428571428571,
+          "rmse": 1.14953406710222,
+          "exact": 0.3392857142857143,
+          "under": 0.48214285714285715,
+          "over": 0.17857142857142858
+        },
+        "bottom_right": {
+          "n": 56,
+          "mae": 1.5714285714285714,
+          "rmse": 1.7928429140015905,
+          "exact": 0.03571428571428571,
+          "under": 0.4107142857142857,
+          "over": 0.5535714285714286
+        }
+      },
+      "direct_sum_vs_historical_unique": {
+        "n": 56,
+        "mae": 9.375,
+        "rmse": 9.585144756340407,
+        "exact": 0.0,
+        "under": 0.0,
+        "over": 1.0
+      },
+      "observed_plus_local_estimate_sum_vs_historical_unique": {
+        "n": 56,
+        "mae": 12.464285714285714,
+        "rmse": 12.786711852544421,
+        "exact": 0.0,
+        "under": 0.0,
+        "over": 1.0
+      },
+      "method_vs_historical_unique": {
+        "A_sum": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "B_appearance": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "C_time": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "D_history": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "E_relation": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "F_conservative": {
+          "n": 56,
+          "mae": 8.625,
+          "rmse": 8.800365252160194,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        }
+      },
+      "review_envelope_contains_historical_unique": 0,
+      "R76_scope": "Legacy supported-space occupancy and configured ROIs; global identity counting metric not comparable",
+      "R76_offline_replay_artifact_available": true,
+      "reference_scope_uncertainty": "History includes aggregate unique, panel and occupied counts but no cross-camera vehicle identity labels, sensor timestamp offsets, verified lot coverage, or attribution of missed detections. Count-only comparison cannot verify matches."
+    },
+    "appearance": {
+      "pairs": 1394,
+      "label_scope": "Same-camera tracker pseudo-identities and co-occurring alternative IDs; not independent truth.",
+      "models": {
+        "handmade": {
+          "all": {
+            "n": 1394,
+            "median_single_multi_negative": [
+              0.9983642101287842,
+              0.9977905452251434,
+              0.9693992435932159
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9569583931133429,
+            "fraction_positive_beats_hard_negative_multi": 0.9505021520803444
+          },
+          "small_box": {
+            "n": 399,
+            "median_single_multi_negative": [
+              0.9970059990882874,
+              0.9960274696350098,
+              0.9757708311080933
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9022556390977443,
+            "fraction_positive_beats_hard_negative_multi": 0.9122807017543859
+          },
+          "bright_proxy": {
+            "n": 811,
+            "median_single_multi_negative": [
+              0.9986507296562195,
+              0.9981113076210022,
+              0.9746769070625305
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9593094944512947,
+            "fraction_positive_beats_hard_negative_multi": 0.9568434032059187
+          }
+        },
+        "osnet": {
+          "all": {
+            "n": 1394,
+            "median_single_multi_negative": [
+              0.884321540594101,
+              0.9168436527252197,
+              0.5572037100791931
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9892395982783357,
+            "fraction_positive_beats_hard_negative_multi": 0.9921090387374462
+          },
+          "small_box": {
+            "n": 399,
+            "median_single_multi_negative": [
+              0.8894903659820557,
+              0.9214363098144531,
+              0.6982524394989014
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9849624060150376,
+            "fraction_positive_beats_hard_negative_multi": 0.9949874686716792
+          },
+          "bright_proxy": {
+            "n": 811,
+            "median_single_multi_negative": [
+              0.8843264579772949,
+              0.916618824005127,
+              0.5781031847000122
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9926017262638718,
+            "fraction_positive_beats_hard_negative_multi": 0.9938347718865598
+          }
+        },
+        "resnet": {
+          "all": {
+            "n": 1394,
+            "median_single_multi_negative": [
+              0.95180544257164,
+              0.9647731781005859,
+              0.6525501906871796
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9677187948350072,
+            "fraction_positive_beats_hard_negative_multi": 0.9863701578192252
+          },
+          "small_box": {
+            "n": 399,
+            "median_single_multi_negative": [
+              0.9779056310653687,
+              0.983563244342804,
+              0.8387942314147949
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9523809523809523,
+            "fraction_positive_beats_hard_negative_multi": 0.9849624060150376
+          },
+          "bright_proxy": {
+            "n": 811,
+            "median_single_multi_negative": [
+              0.9454311728477478,
+              0.9610358476638794,
+              0.678682267665863
+            ],
+            "fraction_positive_beats_hard_negative_single": 0.9716399506781751,
+            "fraction_positive_beats_hard_negative_multi": 0.9889025893958077
+          }
+        }
+      }
+    },
+    "identity_controls": {
+      "disjoint_no_chains": true,
+      "same_camera_rejected": true,
+      "rollback_preserves_local_identity": true,
+      "near_threshold_competitor_prevents_merge": true,
+      "limitations": "Unit conditions. Prior 38 sequence scenarios and visibility trials replay separately."
+    },
+    "id_precision": null,
+    "id_recall": null,
+    "idf1": null
+  },
+  "field_model_run": {
+    "samples": 9594,
+    "elapsed_seconds": 251.1834313001018,
+    "cuda_peak_allocated_MiB": 343.56787109375,
+    "cuda_peak_reserved_MiB": 428.0,
+    "max_sampled_RSS_MiB": 1829.140625,
+    "GPU_samples": [
+      [
+        1,
+        5141
+      ],
+      [
+        1,
+        5012
+      ],
+      [
+        1,
+        5120
+      ],
+      [
+        3,
+        5120
+      ],
+      [
+        1,
+        5120
+      ],
+      [
+        1,
+        5120
+      ],
+      [
+        1,
+        5122
+      ],
+      [
+        1,
+        5089
+      ],
+      [
+        1,
+        5043
+      ],
+      [
+        1,
+        5043
+      ],
+      [
+        1,
+        5043
+      ],
+      [
+        1,
+        5117
+      ],
+      [
+        24,
+        5106
+      ],
+      [
+        1,
+        5106
+      ],
+      [
+        1,
+        5092
+      ],
+      [
+        3,
+        5092
+      ],
+      [
+        1,
+        5092
+      ],
+      [
+        1,
+        5105
+      ],
+      [
+        1,
+        5105
+      ]
+    ],
+    "latencies_per_crop_ms_amortized_p50_p95_p99": {
+      "osnet": [
+        20.80615625163773,
+        25.774376460079402,
+        35.535207083206224
+      ],
+      "resnet": [
+        3.0762770838919096,
+        3.574834374012425,
+        3.915198541120237
+      ],
+      "handcrafted": [
+        0.21423749907019857,
+        0.2662747916474473,
+        0.34344912521191867
+      ]
+    },
+    "weights": {
+      "osnet": "4aaad3e5db648618b0df3d2ff21c61323985ff9e50194c3d2edd4fb87c92d91f",
+      "resnet": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+    },
+    "onnx_input": "['batch_size', 'channels', 'height', 'width']",
+    "runtime": {
+      "osnet": "onnxruntime CPU",
+      "resnet": "torch CUDA",
+      "handcrafted": "OpenCV CPU",
+      "ort": "1.24.4",
+      "torch": "2.11.0+cu128",
+      "opencv": "5.0.0"
+    },
+    "pixels": "local rectified 480x270 CCTV; detector boxes from frozen native stream projected to corresponding panel; no OCR"
+  },
+  "association": {
+    "elapsed_seconds": 7.714834299986251,
+    "latency_ms_p50_p95_p99": [
+      3.01059999037534,
+      4.101300030015409,
+      4.681119997985664
+    ],
+    "state_rows": {
+      "UNKNOWN": 33580,
+      "LOCAL_ONLY": 31750
+    },
+    "count_adjustments_object_rows": {
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0
+    },
+    "frame_count": 2461,
+    "development_directed_pairs": {},
+    "qualified_development_handoff_directions": {},
+    "diagnostic_pair_frame_rows": 1233,
+    "diagnostic_top_pair_cosine_p50_p95_max": [
+      0.6947345733642578,
+      0.7714717864990234,
+      0.8327372074127197
+    ],
+    "full_handoff_candidates": 0,
+    "temporal_rollbacks": 0,
+    "simultaneous_rollbacks": 0,
+    "same_camera_component_conflicts": 0,
+    "association_types": "simultaneous candidates and temporal handoffs recorded separately",
+    "F_gate": "Verified shared field and validated capture offset unavailable. No operational merge."
+  },
+  "capture_sync": {
+    "windows": 6,
+    "seconds_per_window": 4,
+    "physical_camera_capture_offset_seconds": null,
+    "independent_sensor_timestamps": false,
+    "camera_proxy": {
+      "top_left": {
+        "sampled_native_transitions": 714,
+        "diff_mae_quantiles": [
+          0.24691558331251143,
+          0.4820346236228943,
+          1.3706818461418186
+        ],
+        "near_repeat_fraction": 0.33473389355742295,
+        "near_repeat_floor_intensity_levels": 0.4
+      },
+      "bottom_left": {
+        "sampled_native_transitions": 714,
+        "diff_mae_quantiles": [
+          0.4285822570323944,
+          0.737554132938385,
+          1.2042532682418825
+        ],
+        "near_repeat_fraction": 0.06442577030812324,
+        "near_repeat_floor_intensity_levels": 0.4
+      },
+      "bottom_right": {
+        "sampled_native_transitions": 714,
+        "diff_mae_quantiles": [
+          0.4357467532157898,
+          0.6776514947414398,
+          0.9768289923667908
+        ],
+        "near_repeat_fraction": 0.06022408963585434,
+        "near_repeat_floor_intensity_levels": 0.4
+      }
+    },
+    "unmatched_scene_motion_correlation": {
+      "top_left|bottom_left": [
+        {
+          "webcam_frame_lag": 32,
+          "correlation": 0.316593772103266
+        },
+        {
+          "webcam_frame_lag": -36,
+          "correlation": 0.30846119722684107
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.5106747181637832
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.7321905645220598
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.4074788034604371
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.6398128370152527
+        }
+      ],
+      "top_left|bottom_right": [
+        {
+          "webcam_frame_lag": -12,
+          "correlation": 0.1808975846685145
+        },
+        {
+          "webcam_frame_lag": -36,
+          "correlation": 0.24069789969400116
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.6591778166166603
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.6167875834431231
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.6402563989026753
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.6472815270572102
+        }
+      ],
+      "bottom_left|bottom_right": [
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.8046570093093994
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.8769330176905513
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.7044739380262923
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.8231562996718907
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.48198007193707926
+        },
+        {
+          "webcam_frame_lag": 0,
+          "correlation": 0.8623442788704382
+        }
+      ]
+    },
+    "meaning": "Image-change and near-repeat proxies on the shared monitor clock. Similar changes can arise from the webcam, reflections, or compression; they do not establish camera capture offsets."
+  },
+  "detector_batch_precision": {
+    "fixed_source_tick": 1940,
+    "candidate_gate_diagnostic_only": 0.18,
+    "settings": {
+      "weights_sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+      "imgsz": 960,
+      "quantize": 16,
+      "confidence": 0.25,
+      "nms_iou": 0.6,
+      "batch": 12,
+      "classes": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "path": "native direct projective rectification"
+    },
+    "runs": {
+      "fp32_b3_conf0.25": {
+        "actual_fp16": false,
+        "counts": [
+          5,
+          12,
+          11
+        ],
+        "target_score": 0.25443658232688904,
+        "timed_including_setup_ms": 1751.9825999625027,
+        "cuda_peak_allocated_mib": 513.0146484375
+      },
+      "fp32_b3_conf0.18": {
+        "actual_fp16": false,
+        "counts": [
+          6,
+          16,
+          11
+        ],
+        "target_score": 0.25443658232688904,
+        "timed_including_setup_ms": 74.57880000583827,
+        "cuda_peak_allocated_mib": 513.01611328125
+      },
+      "fp32_b12_conf0.25": {
+        "actual_fp16": false,
+        "counts": [
+          5,
+          12,
+          11
+        ],
+        "target_score": 0.25438180565834045,
+        "timed_including_setup_ms": 288.25800004415214,
+        "cuda_peak_allocated_mib": 1746.95361328125
+      },
+      "fp32_b12_conf0.18": {
+        "actual_fp16": false,
+        "counts": [
+          6,
+          16,
+          11
+        ],
+        "target_score": 0.25438180565834045,
+        "timed_including_setup_ms": 265.07379999384284,
+        "cuda_peak_allocated_mib": 1746.9580078125
+      },
+      "fp16_b3_conf0.25": {
+        "actual_fp16": true,
+        "counts": [
+          5,
+          12,
+          10
+        ],
+        "target_score": null,
+        "timed_including_setup_ms": 834.8700000206009,
+        "cuda_peak_allocated_mib": 258.189453125
+      },
+      "fp16_b3_conf0.18": {
+        "actual_fp16": true,
+        "counts": [
+          6,
+          16,
+          11
+        ],
+        "target_score": 0.2493896484375,
+        "timed_including_setup_ms": 39.22969999257475,
+        "cuda_peak_allocated_mib": 258.18505859375
+      },
+      "fp16_b12_conf0.25": {
+        "actual_fp16": true,
+        "counts": [
+          5,
+          12,
+          11
+        ],
+        "target_score": 0.2509765625,
+        "timed_including_setup_ms": 170.0322999386117,
+        "cuda_peak_allocated_mib": 874.92724609375
+      },
+      "fp16_b12_conf0.18": {
+        "actual_fp16": true,
+        "counts": [
+          6,
+          16,
+          11
+        ],
+        "target_score": 0.2509765625,
+        "timed_including_setup_ms": 157.3277999414131,
+        "cuda_peak_allocated_mib": 874.931640625
+      }
+    }
+  },
+  "software_versions": {
+    "ultralytics": "8.4.191",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "onnxruntime": "1.24.4",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "detector_count_lifecycle_parity": {
+    "top_left": {
+      "matched_panel_frames": 2461,
+      "mismatches": {
+        "r82_direct": 0,
+        "r84_E_direct": 0,
+        "r84_E_lifecycle": 0,
+        "r82_lifecycle": 0
+      }
+    },
+    "bottom_left": {
+      "matched_panel_frames": 2461,
+      "mismatches": {
+        "r82_direct": 0,
+        "r84_E_direct": 0,
+        "r84_E_lifecycle": 0,
+        "r82_lifecycle": 0
+      }
+    },
+    "bottom_right": {
+      "matched_panel_frames": 2461,
+      "mismatches": {
+        "r82_direct": 0,
+        "r84_E_direct": 0,
+        "r84_E_lifecycle": 0,
+        "r82_lifecycle": 0
+      }
+    }
+  },
+  "mesh_provenance": {
+    "top_left": {
+      "prior_header": "# Parking Reality View 83",
+      "prior_sha256": "b4491619df567c58f984ed9df0cc6a4b17f86be8e6ea71594a370105ef242149",
+      "faces_per_group": {
+        "floor": 60,
+        "wall": 0,
+        "column": 0,
+        "road": 17,
+        "CANDIDATE_86": 1,
+        "CANDIDATE_87": 1,
+        "CANDIDATE_126": 1,
+        "CANDIDATE_266": 1
+      },
+      "r85_faces": 81
+    },
+    "bottom_left": {
+      "prior_header": "# Parking Reality View 83",
+      "prior_sha256": "d61648d6c487d36ced5794722987e3c7ac53ca7718c9c17b3bce67a681751ca9",
+      "faces_per_group": {
+        "floor": 56,
+        "wall": 0,
+        "column": 0,
+        "road": 44,
+        "SUPPORTED_106": 1,
+        "STABLE_107": 1,
+        "STABLE_108": 1,
+        "SUPPORTED_109": 1,
+        "STABLE_110": 1,
+        "STABLE_111": 1,
+        "CANDIDATE_195": 1,
+        "CONFLICTED_213": 1,
+        "STABLE_354": 1,
+        "CANDIDATE_361": 1,
+        "CONFLICTED_458": 1,
+        "CONFLICTED_497": 1
+      },
+      "r85_faces": 112
+    },
+    "bottom_right": {
+      "prior_header": "# Parking Reality View 83",
+      "prior_sha256": "d1b137fd85d47c810e27f427d74005ce37bb7cc25526023ff9f9686df5726272",
+      "faces_per_group": {
+        "floor": 56,
+        "wall": 0,
+        "column": 0,
+        "road": 26,
+        "SUPPORTED_108": 1,
+        "STABLE_109": 1,
+        "SUPPORTED_110": 1,
+        "CANDIDATE_111": 1,
+        "STABLE_112": 1,
+        "SUPPORTED_119": 1,
+        "SUPPORTED_122": 1,
+        "STABLE_277": 1
+      },
+      "r85_faces": 90
+    }
+  },
+  "public_kitti_stereo": {
+    "source": "KITTI Tracking stereo subset, sequences 0000/0001/0005, fixed frame sample",
+    "stereo_frames": 34,
+    "descriptor_crops": 345,
+    "conditions": {
+      "native/stereo_same_frame": {
+        "features": {
+          "handmade": {
+            "pair_ap": 0.9698044654189083,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.991304347826087
+          },
+          "osnet": {
+            "pair_ap": 0.988638275763432,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 1.0
+          },
+          "resnet": {
+            "pair_ap": 0.9173959901443101,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 1.0
+          },
+          "osnet_multi": {
+            "pair_ap": 0.9595225256561627,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 1.0
+          },
+          "joint": {
+            "pair_ap": 0.9908267289088035,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 1.0
+          }
+        },
+        "assignment": {
+          "true_matches": 65,
+          "false_matches": 0,
+          "missed_matches": 50
+        },
+        "precision": 1.0,
+        "recall": 0.5652173913043478,
+        "count_sum": {
+          "n": 34,
+          "mae": 3.3823529411764706,
+          "rmse": 3.761257611960315,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "count_adjusted": {
+          "n": 34,
+          "mae": 1.4705882352941178,
+          "rmse": 1.7320508075688772,
+          "exact": 0.11764705882352941,
+          "under": 0.0,
+          "over": 0.8823529411764706
+        }
+      },
+      "native/stereo_later_probe": {
+        "features": {
+          "handmade": {
+            "pair_ap": 0.5838478854659283,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.7419354838709677
+          },
+          "osnet": {
+            "pair_ap": 0.6949512235556105,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.9032258064516129
+          },
+          "resnet": {
+            "pair_ap": 0.3041190154640002,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.532258064516129
+          },
+          "osnet_multi": {
+            "pair_ap": 0.5444745473754428,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.7903225806451613
+          },
+          "joint": {
+            "pair_ap": 0.6648899133244593,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.8548387096774194
+          }
+        },
+        "assignment": {
+          "true_matches": 1,
+          "false_matches": 0,
+          "missed_matches": 61
+        },
+        "precision": 1.0,
+        "recall": 0.016129032258064516,
+        "count_sum": null,
+        "count_adjusted": null
+      },
+      "degraded/stereo_same_frame": {
+        "features": {
+          "handmade": {
+            "pair_ap": 0.5535288533557758,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.7130434782608696
+          },
+          "osnet": {
+            "pair_ap": 0.6342709933880205,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.7043478260869566
+          },
+          "resnet": {
+            "pair_ap": 0.4806869399427063,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.591304347826087
+          },
+          "osnet_multi": {
+            "pair_ap": 0.6672399157043964,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.7304347826086957
+          },
+          "joint": {
+            "pair_ap": 0.6422454251473575,
+            "pair_comparisons": 481,
+            "true_pairs": 115,
+            "rank1": 0.7478260869565218
+          }
+        },
+        "assignment": {
+          "true_matches": 0,
+          "false_matches": 0,
+          "missed_matches": 115
+        },
+        "precision": null,
+        "recall": 0.0,
+        "count_sum": {
+          "n": 34,
+          "mae": 3.3823529411764706,
+          "rmse": 3.761257611960315,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        },
+        "count_adjusted": {
+          "n": 34,
+          "mae": 3.3823529411764706,
+          "rmse": 3.761257611960315,
+          "exact": 0.0,
+          "under": 0.0,
+          "over": 1.0
+        }
+      },
+      "degraded/stereo_later_probe": {
+        "features": {
+          "handmade": {
+            "pair_ap": 0.25214713714297765,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.5483870967741935
+          },
+          "osnet": {
+            "pair_ap": 0.4966734012507945,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.7258064516129032
+          },
+          "resnet": {
+            "pair_ap": 0.20705678518932058,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.45161290322580644
+          },
+          "osnet_multi": {
+            "pair_ap": 0.3322873839581539,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.6451612903225806
+          },
+          "joint": {
+            "pair_ap": 0.49828325162911935,
+            "pair_comparisons": 623,
+            "true_pairs": 62,
+            "rank1": 0.7580645161290323
+          }
+        },
+        "assignment": {
+          "true_matches": 0,
+          "false_matches": 0,
+          "missed_matches": 62
+        },
+        "precision": null,
+        "recall": 0.0,
+        "count_sum": null,
+        "count_adjusted": null
+      }
+    },
+    "scope": "Ground-truth 3D annotation used only to crop external validation images and score identity. Small stereo baseline with registered capture, not independent parking cameras or detector recall.",
+    "degradation": "Right crop downsample 3x, resample, projective warp, blur, localized synthetic reflection, JPEG35."
+  },
+  "local_regressions": {
+    "R81_cases": 38,
+    "R81_audited_differences": 0,
+    "R84_appearance_visibility_cases": 38,
+    "visibility_clearance_case_ghost_seconds": {
+      "parked_departure_unobserved_2s": {
+        "baseline": 2.0,
+        "visibility": 0.5
+      },
+      "parked_departure_unobserved_8s": {
+        "baseline": 2.0,
+        "visibility": 0.5
+      }
+    }
+  },
+  "viewer": {
+    "checked_cameras": 3,
+    "public_contains_video_elements": 0,
+    "local_video_elements": 3,
+    "local_demo_at_shared_monitor_clock_s": [
+      987,
+      987,
+      987
+    ],
+    "top_and_free_view_verified": true,
+    "public_media": {
+      "width": 1440,
+      "height": 300,
+      "fps": 8.0,
+      "frames": 144
+    },
+    "render_fps_redraw_only": 60.810437283127776,
+    "mean_draw_ms": 0.5581818136301908
+  },
+  "confirmed_field_operational_cross_camera_links": 0,
+  "field_global_count_validation": null,
+  "field_detected_identity_link_failure_cases": "No accepted association; diagnostic candidates remained unadjudicated.",
+  "generalization_to_new_parking_site": null
+}
