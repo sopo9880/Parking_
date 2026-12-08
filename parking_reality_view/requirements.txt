@@ -1,0 +1,5 @@
+numpy==2.4.6
+opencv-python==4.13.0.92
+scipy==1.17.1
+transformers==4.57.6
+onnxruntime==1.26.0
