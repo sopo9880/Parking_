@@ -1,0 +1,10 @@
+{
+  "base": "bb30358",
+  "physical_geometry": "frozen, no metric scale or cross-camera merge",
+  "detector": {"model":"yolov8m","sha256":"5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5","imgsz":960,"confidence":0.25,"iou":0.60,"quantize":16,"classes":[1,2,3,5,7],"preprocess":"native one-warp R82","class_agnostic_nms":false,"max_det":150,"fps":2},
+  "tracking": {"engine":"R81 F_RAW with R82 audited 0.55","compare_only_change":"graph", "seed_baseline":"R82 full-v8m"},
+  "timeline": {"all":[0,2461],"initial_only":[0,600],"later_a":[1300,1830],"later_b":[1880,2458],"all_temporal_ranges_in_sample_ticks":true},
+  "space": {"minimum_dwell_seconds":10,"sustained_dwell_seconds":35,"minimum_moving_track_span_px":28,"min_independent_route_tracks":2,"floor_mask_temporal_evidence":"own range only, plus R78 dev1 for matching initial range","dbscan_eps_vehicle_scales":0.46,"registration_center_match_vehicle_scales":0.48},
+  "acceptance": {"same_detector_count_replay_exact_ge":0.998,"minimum_cameras_with_witnessed_dwell_and_route":1,"minimum_independent_repeated_routes":1,"minimum_dwell_nodes":2,"max_new_ghost_duration_s":0,"max_additional_id_wrong_merges":0,"maximum_graph_count_MAE_change_vehicles":0.15,"landmark_truth_required_for_accuracy":true},
+  "review": "Evaluation-only object review; no labels in inference, fitting, or route selection"
+}
