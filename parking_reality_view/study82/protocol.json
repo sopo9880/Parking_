@@ -1,0 +1,16 @@
+{
+  "base": "d7e51a8",
+  "geometry": {"status": "frozen_without_new_independent_verified_evidence", "height_p95_limit": 0.30},
+  "lifecycle_audit": {"archived_alpha": 0.50, "registered_alpha": 0.55, "change_only": "current observation weight; previous weight = 1 - alpha"},
+  "sampling": {
+    "analysis": "2 Hz original decoded timeline",
+    "screen_DEV_seconds": [15,45,75,105,135,165,195,225,255,285,315,345,375,405,435,465,495,525,555,585],
+    "holdout_seconds": [650,1230],
+    "heldout_cases": "previously used on-site historical aggregate counts; no object boxes",
+    "selection": "No historical count CSV before freezing the audit and candidate slate. Compare all preregistered arms on historical samples and report them. No deployment winner by count alone."
+  },
+  "detection": {"classes": [1,2,3,5,7], "motor_only_sensitivity_classes": [2,3,5,7], "primary_conf": 0.25, "exploratory_conf": [0.15,0.35,0.50], "iou": 0.60, "iou_sweep": [0.45,0.75], "restore_only": "candidate unless source RGB detector agrees (IoU >= 0.5) or later audited with object truth"},
+  "success_gates": {"direct_mae_relative_reduction": 0.20,"per_camera_mae_allowed_increase_vehicles": 0.15,"object_recall_minimum_absolute_increase": 0.05,"object_precision_allowed_absolute_decrease": 0.02,"duplicates_allowed_increase_per_image": 0.05,"ghost_dwell_allowed_increase_seconds": 0,"ID_wrong_merges_allowed_increase": 0,"object_truth_required": true},
+  "public_evaluation": "Object labels and clean images are evaluation-only unless another disjoint dataset is registered as adaptation. Report synthetic degradation separately from field performance.",
+  "study_version": 1
+}
