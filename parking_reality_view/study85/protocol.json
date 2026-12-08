@@ -1,0 +1,10 @@
+{
+ "base":"3385b7b",
+ "detector":{"weights_sha256":"5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5","imgsz":960,"quantize":16,"confidence":0.25,"nms_iou":0.60,"batch":12,"classes":[1,2,3,5,7],"path":"native direct projective rectification"},
+ "scene":{"physical_alignment":"UNKNOWN","scope":"three independent panel-coordinate maps","operation":"R84 E, unchanged local counting"},
+ "timeline":{"fps":2,"development_ticks":[0,1180],"holdout":[[1300,1830],[1880,2458]],"sync_uncertainty_seconds":null},
+ "features":{"every_ticks":6,"seed_score_floor":0.35,"min_augmented_samples":3,"recent_observation_seconds":30,"min_box_height":19},
+ "association":{"appearance_gate":0.87,"joint_gate":0.84,"track_gate":0.85,"graph_gate":0.85,"min_margin":0.045,"conservative_margin":0.075,"conservative_score":0.90,"simultaneous_persistence_ticks":12,"temporal_min_gap_s":1,"temporal_max_gap_s":75,"min_develop_distinct_handoffs":3},
+ "count_acceptance":{"direct_counts_exact":1.0,"required_independent_field_identity_labels":true,"allowed_ghost_s":1,"unknown_offsets_not_assumed_synchronized":true,"do_not_remove_temporal_only_from_simultaneous_counts":true},
+ "handling":"Frozen thresholds before field scoring. Aggregate unique reference is never a match label or calibration input. No OCR or external media."
+}
