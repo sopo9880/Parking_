@@ -1,0 +1,54 @@
+{
+  "windows": [
+    [
+      "dev1",
+      0,
+      295
+    ],
+    [
+      "dev2",
+      300,
+      590
+    ],
+    [
+      "val1",
+      650,
+      915
+    ],
+    [
+      "val2",
+      940,
+      1229
+    ]
+  ],
+  "sample_fps": 2,
+  "track": {
+    "confidence": 0.25,
+    "straight_min_positions": 7,
+    "straight_min_displacement_px": 18,
+    "straight_max_p90_residual_px": 2.7,
+    "straight_max_reversal_fraction": 0.1,
+    "straight_max_gap_s": 0.51,
+    "support_min_unique_tracks": 4,
+    "vp_train_min_unique_tracks": 3,
+    "vp_holdout_min_unique_tracks": 2,
+    "vp_inlier_deg": 4,
+    "vp_min_direction_sep_deg": 28
+  },
+  "gate": {
+    "max_focal_fraction_range": 0.2,
+    "max_gravity_spread_deg": 5,
+    "max_cross_window_transfer_relative_height": 0.3,
+    "max_depth_normal_deg": 12,
+    "max_structural_vertical_normal_deg": 12,
+    "max_vp_to_horizon_deg": 5,
+    "require_motion_families": 2,
+    "require_same_floor_supported_pixels": true,
+    "min_ray_down_margin": 0.06
+  },
+  "synthetic": {
+    "relative_height_error_max": 0.00001,
+    "pixel_error_max": 0.0001
+  },
+  "scope": "All real footage is one camera installation. Calibrated model and ground geometry are hypotheses. A verified relative floor requires temporally stable AI and two distinct motion directions supported on independent track IDs, plus non-AI vertical evidence and depth compatibility."
+}
