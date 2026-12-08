@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parking Reality View · 연구 80</title>
+<style>
+:root{color-scheme:dark;background:#10171b;color:#e6f1f1;font:16px/1.55 system-ui}
+*{box-sizing:border-box}body{max-width:1500px;margin:auto;padding:clamp(14px,4vw,52px)}
+h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.15;margin:0 0 6px;letter-spacing:-.045em}p{color:#b0c2c8;margin:4px 0 14px}
+header{border-bottom:1px solid #33454c;padding-bottom:12px}
+.controls,nav{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+label{display:grid;gap:5px;color:#bad0d8;font-size:.85rem;min-width:min(210px,100%)}
+select,button{background:#1c2c34;color:#eaf6f5;border:1px solid #43616b;border-radius:8px;padding:8px 12px;font:inherit}
+button{align-self:end}.status{border-left:3px solid #66bfab;background:#17302e;color:#c9f2e4;padding:10px 15px;min-height:45px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(435px,100%),1fr));gap:14px;margin-top:16px}
+section{border:1px solid #31434f;background:#18242b;border-radius:12px;overflow:hidden}
+h2,section p{padding:8px 12px;margin:0;font-size:.96rem}h2{font-size:1.1rem}
+.media{position:relative}video,canvas{display:block;width:100%;background:#111a21}video{aspect-ratio:16/9}
+#overlay{position:absolute;top:0;left:0;background:transparent;pointer-events:none}#plot{touch-action:none;cursor:grab;aspect-ratio:16/9}
+small{color:#a2b9c4}a{color:#8de1e4}
+</style>
+<header><h1>Parking Reality View</h1><p>연구 80 · 카메라별 물리 지면 가설과 기능적 공간 그래프</p></header>
+<div class="controls">
+<label>CCTV<select id="camera"><option value="top_left">1 · 좌상</option><option value="bottom_left">2 · 좌하</option><option value="bottom_right">3 · 우하</option></select></label>
+<label>공간<select id="mode"><option value="functional">Functional · 영상 관계</option><option value="physical">Physical · 검증 상태</option><option value="candidate">Physical · 실험 가설</option></select></label>
+<button id="clip">동시 재생 예시로 이동</button>
+</div>
+<div class="status" role="status" id="status"></div>
+<main>
+<section><h2>CCTV <small id="time"></small></h2><div class="media"><video id="video" controls muted preload="metadata"></video>
+<canvas id="overlay" width="480" height="270" aria-label="실제 CCTV 관측 경계 상자"></canvas></div>
+<p id="totals"></p></section>
+<section><h2 id="space">공간 표시</h2><canvas id="plot" width="844" height="475" tabindex="0" aria-label="시점 회전과 확대를 지원하는 공간 표시"></canvas>
+<p id="hint"></p></section>
+</main>
+<nav>
+<a id="graph">기능 그래프 이미지</a><a id="heat">투영 차이 히트맵</a><a id="shape">차량 형상 후보</a><a id="plane">실험 지면 이미지</a><a id="movie">동시 재생 MP4</a>
+</nav>
+<script type="application/json" id="data">/*PAYLOAD*/</script>
+<script>
+const all=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+const video=$('video'), canvas=$('plot'), ctx=canvas.getContext('2d'), cam=$('camera'),mode=$('mode'),ov=$('overlay').getContext('2d');
+let data,angle=.06,pitch=.74,zoom=1,drag=null,timer=0,last=-1;
+const mint='#81dfb3', amber='#ffbb71';
+function text(id,v){$(id).textContent=v}
+function project(x,y,z){
+  const c=Math.cos(angle),s=Math.sin(angle),rx=x*c-z*s,rz=x*s+z*c;
+  return [422+rx*zoom,238+(rz*Math.sin(pitch)-y*Math.cos(pitch))*zoom];
+}
+function vertex([x,y]){return project((x-240)*1.35,0,(y-135)*1.6)}
+function outline(pts,color,fill){
+  ctx.beginPath(); pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
+  if(fill){ctx.closePath();ctx.fillStyle=color;ctx.fill();}else{ctx.strokeStyle=color;ctx.lineWidth=1.2;ctx.stroke();}
+}
+function dot([x,y],r,color,hollow=false){
+  ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=color;ctx.strokeStyle=color;hollow?ctx.stroke():ctx.fill();
+}
+function block(x,z,w,l,h,color,ident){
+  const p=[[-w,-l],[w,-l],[w,l],[-w,l]];
+  const upper=p.map(([u,v])=>project(x+u,h,z+v));
+  outline([project(x-w,0,z+l),project(x+w,0,z+l),upper[2],upper[3]],'#49606a',true);
+  outline(upper,color,true);
+  ctx.font='13px system-ui';ctx.fillStyle='#edf9f8';ctx.fillText(ident,upper[2][0]+4,upper[2][1]);
+}
+function path(index,id,isPhysical){
+  const p=[];
+  for(let i=index;i>=Math.max(0,index-16);i--){
+    const r=data.frames[i]?.find(x=>x[0]===id&&!x[3]);
+    const xy=r?.[isPhysical?5:2];
+    if(!xy)break;
+    p.push(isPhysical?project(xy[0]*58,0,(xy[1]-4)*60):vertex(xy));
+  }
+  if(p.length>1)outline(p,'#f1deb7',false);
+}
+function render(){
+ const f=Math.min(data.frames.length-1,Math.floor(video.currentTime*2+.001)), rows=data.frames[f]||[];
+ const inferred=rows.filter(r=>r[3]).length;
+ text('time','· '+(f/2).toFixed(1)+'초');
+ text('totals','실제 검출 '+(rows.length-inferred)+' · 기능 공간 추정 '+inferred+' · 2fps 표본');
+ ov.clearRect(0,0,480,270);
+ for(const [id,box] of rows.filter(r=>!r[3])){
+   const [x,y,x2,y2]=box;ov.strokeStyle=mint;ov.fillStyle=mint;ov.font='11px system-ui';
+   ov.strokeRect(x,y,x2-x,y2-y);ov.fillText(id,x,Math.max(10,y-3));
+ }
+ ctx.fillStyle='#131d25';ctx.fillRect(0,0,844,475);
+ if(mode.value==='physical'){
+   ctx.fillStyle=amber;ctx.font='32px system-ui';ctx.fillText('UNKNOWN',323,215);
+   ctx.fillStyle='#b6ccd4';ctx.font='18px system-ui';ctx.fillText('물리 공간 검증 조건을 충족하지 못했습니다.',252,259);return;
+ }
+ if(mode.value==='candidate'){
+   for(const [x,z] of data.floor)dot(project(x*58,0,(z-4)*60),1.25,'#4c7d88');
+   for(const row of rows){
+      const [id,,,,,xy]=row;
+      if(!xy)continue;
+      path(f,id,true);block(xy[0]*58,(xy[1]-4)*60,9,15,9,amber,id);
+   }
+   ctx.fillStyle=amber;ctx.font='15px system-ui';ctx.fillText('미검증 가설 · 높이를 1로 정규화',16,23);return;
+ }
+ for(const p of data.unknown)dot(vertex(p),2.1,'#41424c');
+ const lanes=new Map(data.graph.lane_nodes.map(x=>[x.id,x.center]));
+ for(const e of data.graph.directed_lane_edges){const a=vertex(lanes.get(e.from)),b=vertex(lanes.get(e.to));outline([a,b],'#5ca9bb',false);dot(b,3,'#78c8de');}
+ for(const link of data.graph.slot_neighbors)outline(link.map(i=>vertex(data.graph.slots[i].center)),'#598e77',false);
+ for(const slot of data.graph.slots){const v=vertex(slot.center);dot(v,8,'#73b091',true);
+   ctx.fillStyle='#a6d0bc';ctx.font='12px system-ui';ctx.fillText('S'+slot.id,v[0]+8,v[1]);}
+ for(const [id,box,uv,estimated] of rows){
+   const x=(uv[0]-240)*1.35,z=(uv[1]-135)*1.6,col=estimated?amber:mint;
+   if(!estimated)path(f,id,false);
+   block(x,z,Math.min(17,(box[2]-box[0])*.22),9,8,col,id);
+ }
+ ctx.fillStyle='#b3e8cc';ctx.font='15px system-ui';ctx.fillText('영상 좌표 · 기능적 관계',16,23);
+}
+function describe(){
+ const m=mode.value;
+ text('space',m==='functional'?'기능 공간 · 후보 관계':m==='physical'?'물리 공간 · 검증 상태':'물리 공간 · 실험 가설');
+ text('status',m==='functional'?'주차처럼 정차한 위치 후보 '+data.graph.slots.length+'개 · 반복 통행 방향 '+data.graph.directed_lane_edges.length+'개':
+                 m==='physical'?'검증 좌표 UNKNOWN · 카메라별 실험 가설은 별도로 확인할 수 있습니다.':'미검증 지면 가설 · 차량 투영의 미터 척도와 정확도 미확정');
+ text('hint',m==='functional'?'초록은 실제 관측, 주황은 정차 상태 추정, 회색 점은 관측 부족 영역입니다. 드래그로 회전합니다.':
+               m==='candidate'?'표시 점은 모델로 투영한 상대 지면 후보입니다. 차체 도형은 위치 표시용입니다.':
+               '이 모드에서는 검증을 통과한 결과만 표시합니다.');
+ render();
+}
+function change(){
+ const id=cam.value;data=all[id];video.src=id+'/sampled-cctv.mp4';last=-1;
+ for(const [key,f] of Object.entries({graph:'functional-graph.png',heat:'validation-transfer.png',shape:'vehicle-hypothesis.png',plane:'physical-candidate.png',movie:'simultaneous.mp4'}))$(key).href=id+'/'+f;
+ describe();
+}
+function loop(){const f=Math.floor(video.currentTime*2); if(f!==last){last=f;render();} if(!video.paused)timer=requestAnimationFrame(loop);}
+video.addEventListener('play',()=>{cancelAnimationFrame(timer);loop();});
+for(const name of ['loadeddata','seeked','pause'])video.addEventListener(name,render);
+cam.addEventListener('change',change);mode.addEventListener('change',describe);
+$('clip').addEventListener('click',()=>{video.currentTime=data.start;video.play().catch(()=>render());});
+canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
+canvas.addEventListener('pointermove',e=>{if(!drag)return;angle+=(e.clientX-drag[0])*.012;pitch=Math.max(.14,Math.min(1.5,pitch+(e.clientY-drag[1])*.012));drag=[e.clientX,e.clientY];render();});
+for(const name of ['pointerup','pointercancel'])canvas.addEventListener(name,()=>drag=null);
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.35,Math.min(4,zoom*Math.exp(-e.deltaY*.001)));render();},{passive:false});
+canvas.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft','+','-'].includes(e.key))return;e.preventDefault();if(e.key==='+')zoom=Math.min(4,zoom*1.1);if(e.key==='-')zoom=Math.max(.35,zoom/1.1);if(e.key==='ArrowLeft')angle-=.12;if(e.key==='ArrowRight')angle+=.12;render();});
+change();
+</script>
+</html>
