@@ -186,7 +186,21 @@ def annual(args,n,target):
                                "first_usable_tick","max_stable_center_drift_px","issued_clearances",
                                "map_update_ms_p50_p95_p99","sample_process_ms_p50_p95_p99","wall_seconds")}
            for t,q in m["views"].items()}
-        save(target/"metrics.json",v)
+        full=load(args.root/"metrics.json")
+        audit=full["detector_reproducibility"]["views"]
+        stress=full["appearance_synthetic"]
+        clean={"camera_results":v,
+            "reproducibility":{k:{key:x for key,x in row.items() if key!="non_matching_count_samples"}
+                               for k,row in audit.items()},
+            "batch_only_control":full["batch_only_control"],
+            "synthetic":{"cases":stress["cases"],"prior_audited_score_differences":stress["prior_audited_score_differences"],
+                         "appearance_enabled":{k:x["scores"] for k,x in stress["appearance_enabled"].items()}},
+            "post_hoc":{k:{key:x for key,x in row.items() if key!="R82_vs_R83_case_reasons"}
+                        for k,row in full["post_hoc_and_visual_audit"].items()},
+            "direct_detection_dropout":{k:{n:row[n] for n in ("cases","aggregate")}
+                         for k,row in full.get("field_dropout",{}).get("views",{}).items()},
+            "browser":full.get("browser"),"field_detection_and_identity_ground_truth":None}
+        save(target/"metrics.json",clean)
         for file in ("count-errors.png","viewer-screen-public.png","initialization.png","audit.pdf"):
             if (args.root/file).is_file():
                 shutil.copyfile(args.root/file,target/file)
