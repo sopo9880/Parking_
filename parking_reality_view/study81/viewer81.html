@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parking Reality View · 연구 81</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101822;color:#f0f5fa;font:15px system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:24px}header{margin-bottom:22px}h1{font-size:clamp(23px,4vw,36px);margin:0 0 6px}p{color:#b8c6d3;margin:6px 0 14px}.controls,.counts{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:15px}label{font-size:12px;color:#bdcbd8;display:grid;gap:5px}select,button,a.button{font:inherit;color:#eef5fa;background:#223246;border:1px solid #455970;padding:7px 11px;border-radius:5px;text-decoration:none}button,a.button{cursor:pointer}.count{border:1px solid #364659;background:#152232;padding:9px 13px;display:grid;gap:3px;min-width:110px}.count strong{font-size:22px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel{border:1px solid #364659;background:#132031;min-width:0;border-radius:8px;overflow:hidden}.panel h2{font-size:14px;margin:12px}.screen{position:relative;aspect-ratio:16/9;background:#0a1019}video,canvas{display:block;width:100%;height:100%}.screen canvas{position:absolute;inset:0;pointer-events:none}#space{aspect-ratio:16/9;height:auto;touch-action:none}#bar{width:100%;accent-color:#61d0c9}#reason{display:flex;gap:8px;flex-wrap:wrap;min-height:25px;color:#bacbd8}#reason span{border:1px solid #3a5064;padding:4px 7px;border-radius:4px;font-size:12px}.notes{margin-top:18px;color:#bccbd7;font-size:13px}.obs{color:#6aded3}.guess{color:#ffc273}.unknown{color:#abbacc}.edge{color:#ff8a9c}@media(max-width:780px){.grid{grid-template-columns:1fr}main{padding:12px}}:focus-visible{outline:2px solid #69dbcf}
+</style>
+<main>
+<header><h1>Parking Reality View</h1><p>연구 81 · CCTV별 기능적 공간. 영상 좌표에 기반한 가상 높이를 사용합니다.</p></header>
+<div class="controls">
+<label>카메라<select id="camera"><option value="top_left">좌상</option><option value="bottom_left">좌하</option><option value="bottom_right">우하</option></select></label>
+<label>추적 방식<select id="mode"><option value="F">연구 81 F · 동일 검출 입력</option><option value="F_RAW">연구 81 F RAW · 초기 직접 검출 추가</option></select></label>
+<button id="toggle">재생</button><button id="scene">시연 위치</button>
+<label>재생 속도<select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+<button id="top">탑뷰</button><button id="reset">시점 초기화</button>
+<a class="button" id="demo" href="#">동시 재생 MP4</a>
+</div>
+<div id="counts" class="counts" aria-live="off"></div>
+<div class="grid">
+<section class="panel"><h2>실제 CCTV · 검출 표시</h2><div class="screen"><video id="video" preload="metadata" muted playsinline></video><canvas id="overlay" width="480" height="270"></canvas></div></section>
+<section class="panel"><h2>기능적 공간 · 드래그로 회전, 휠로 확대</h2><canvas id="space" width="640" height="360" tabindex="0" aria-label="기능적 공간 3D 뷰"></canvas></section>
+</div>
+<label for="bar"><output id="clock"></output></label><input id="bar" type="range" step=".5" min="0" value="0">
+<p><strong class="obs">관측</strong> · <strong class="guess">추정 유지</strong> · <strong class="unknown">UNKNOWN</strong> · <strong class="edge">영상 경계 이탈 후보</strong></p>
+<div id="reason"></div>
+<p class="notes">청회색 원은 정차 위치 후보, 청색 선은 반복 경로, 음영은 고정 가림 후보입니다. 주차면과 실제 출입구는 미검증입니다. 연구 76 보관 검출 수와 검증 지원 슬롯 점유 수는 집계 범위가 다릅니다. CCTV는 2 FPS 표본을 재생하며 위치 보간을 적용하지 않습니다.</p>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const payload=JSON.parse(document.querySelector("#data").textContent);
+const el=id=>document.getElementById(id);
+const video=el("video"), overlay=el("overlay").getContext("2d"), space=el("space"), cv=space.getContext("2d");
+const colors=["#6aded3","#ffc273","#9aa9bc","#ff8a9c"];
+const reasonLabels={DETECTOR_OBSERVATION:"직접 검출",IN_IMAGE_EXIT:"영상 경계 이탈"};
+let yaw=-.30,pitch=.58,zoom=1,drag=null,chosen="";
+const selection=()=>payload[el("camera").value];
+const mode=()=>el("mode").value;
+function project([x,y],h=0){
+  const a=x-240,b=y-135;
+  return [320+(Math.cos(yaw)*a-Math.sin(yaw)*b)*zoom,
+    184+((Math.sin(yaw)*a+Math.cos(yaw)*b)*pitch-h*(1-pitch*.4))*zoom];
+}
+function line(points,color,width=1,close=false){
+  cv.beginPath();points.forEach(([x,y],i)=>i?cv.lineTo(x,y):cv.moveTo(x,y));
+  if(close)cv.closePath();
+  cv.strokeStyle=color;cv.lineWidth=width;cv.stroke();
+}
+function mark(x,y,r,color){
+  cv.beginPath();cv.arc(x,y,r,0,2*Math.PI);cv.strokeStyle=color;cv.stroke();
+}
+function card(label,value,color=""){
+  return '<div class="count"><span>'+label+'</span><strong class="'+color+'">'+value+'</strong></div>';
+}
+function draw(){
+  const data=selection(), sequence=data.v[mode()];
+  const tick=Math.max(0,Math.min(sequence.length-1,Math.floor(video.currentTime*2+.0001)));
+  const groups=sequence[tick], graph=data.graph, b=data.b80[tick];
+  el("clock").textContent=(tick/2).toFixed(1)+"초";
+  el("bar").value=tick/2;
+  const legacy=data.legacySlots[tick];
+  el("counts").innerHTML=card("확인",groups[0].length,"obs")+card("추정 유지",groups[1].length,"guess")+
+    card("UNKNOWN",groups[2].length,"unknown")+card("이탈 후보",groups[3].length,"edge")+
+    card("연구 80 관측 · 추정",b[0]+" · "+b[1])+card("연구 76 보관 검출",data.legacy[tick]??"—")+
+    card("연구 76 지원 슬롯 점유",legacy?.[0]??"—")+card("역사 표본 수",data.historical[tick]??"—");
+  overlay.clearRect(0,0,480,270);
+  cv.clearRect(0,0,640,360);
+  cv.fillStyle="#0d1926";cv.fillRect(0,0,640,360);
+  data.occlusion.forEach((row,y)=>row.forEach((seen,x)=>{
+    if(!seen)return;
+    const corners=[[x*20,y*270/14],[(x+1)*20,y*270/14],[(x+1)*20,(y+1)*270/14],[x*20,(y+1)*270/14]];
+    cv.beginPath();corners.map(p=>project(p)).forEach(([a,b],i)=>i?cv.lineTo(a,b):cv.moveTo(a,b));
+    cv.closePath();cv.fillStyle="#222941";cv.fill();
+  }));
+  for(let x=0;x<=480;x+=40)line([project([x,0]),project([x,270])],"#273b50");
+  for(let y=0;y<=270;y+=30)line([project([0,y]),project([480,y])],"#273b50");
+  const nodes=Object.fromEntries(graph.lane_nodes.map(p=>[p.id,p.center]));
+  const slots=Object.fromEntries(graph.slots.map(p=>[p.id,p.center]));
+  for(const e of graph.directed_lane_edges)line([project(nodes[e.from]),project(nodes[e.to])],"#4a8cb4",2);
+  for(const e of graph.slot_lane_links){
+    if(slots[e[0]]&&nodes[e[1]])line([project(slots[e[0]]),project(nodes[e[1]])],"#46627d");
+  }
+  for(const [a,b] of graph.slot_neighbors)if(slots[a]&&slots[b])line([project(slots[a]),project(slots[b])],"#515b76");
+  for(const c of Object.values(slots))mark(...project(c),7,"#7893b2");
+  for(const c of Object.values(nodes))mark(...project(c),2,"#4a8cb4");
+  for(let g=groups.length-1;g>=0;g--)for(const item of groups[g]){
+    const [id,state,box,pt,,last,vel]=item;
+    const color=colors[g];
+    const [x1,y1,x2,y2]=box;
+    if(g===0){
+      overlay.strokeStyle=color;overlay.lineWidth=1.4;
+      overlay.strokeRect(x1,y1,x2-x1,y2-y1);
+      overlay.font="bold 10px system-ui";overlay.fillStyle=color;overlay.fillText("#"+id,x1,Math.max(10,y1-4));
+      let prev=null;
+      for(let t=Math.max(0,tick-14);t<=tick;t++){
+        const row=sequence[t][0].find(v=>v[0]===id);
+        if(row&&prev)line([project(prev),project(row[3])],color,1.3);
+        prev=row?.[3]??null;
+      }
+      if(state==="MOVING")line([project(pt,2),project([pt[0]+vel[0]*.4,pt[1]+vel[1]*.4],2)],color,2);
+    }
+    const [x,y]=pt, dx=Math.max(5,Math.min(21,(x2-x1)*.17)),dy=Math.max(4,Math.min(13,(y2-y1)*.2));
+    const corners=[[x-dx,y-dy],[x+dx,y-dy],[x+dx,y+dy],[x-dx,y+dy]];
+    const roof=corners.map(p=>project(p,12)), base=corners.map(p=>project(p));
+    cv.setLineDash(g?[4,3]:[]);
+    line(roof,color,1.4,true);
+    if(g<2)for(let i=0;i<4;i++)line([base[i],roof[i]],color,1);
+    cv.setLineDash([]);
+    const [a,b]=project(pt,17);
+    cv.font="11px system-ui";cv.fillStyle=color;cv.fillText("#"+id+" "+state,a-11,b);
+  }
+  const output=el("reason");
+  output.replaceChildren();
+  const report=(id,state,why,at)=>{
+    const s=document.createElement("span");
+    s.textContent="#"+id+" "+state+" · "+(reasonLabels[why]||why)+" · "+(at/2).toFixed(1)+"초";
+    output.append(s);
+  };
+  for(const group of groups.slice(1))for(const [id,state,,,why,at] of group.slice(0,8))report(id,state,why,at);
+  for(const e of data.events[mode()].filter(e=>e.frame<=tick&&e.frame>=tick-8&&e.to==="EXITED"))report(e.id,e.to,e.reason,e.frame);
+  document.documentElement.dataset.rendered="yes";
+}
+function setCamera(){
+  const key=el("camera").value;
+  if(key===chosen)return;
+  chosen=key;
+  video.src=key+"/cctv.mp4";
+  el("demo").href=key+"/synchronized.mp4";
+  el("bar").max=(selection().v[mode()].length-1)/2;
+  draw();
+}
+el("camera").onchange=setCamera;
+el("mode").onchange=draw;
+el("speed").onchange=()=>{video.playbackRate=Number(el("speed").value);};
+el("toggle").onclick=()=>video.paused?video.play().catch(()=>{}):video.pause();
+video.onplay=()=>{el("toggle").textContent="일시 정지";};
+video.onpause=()=>{el("toggle").textContent="재생";};
+el("bar").oninput=e=>{video.currentTime=Number(e.target.value);draw();};
+el("scene").onclick=()=>{video.currentTime=selection().demo/2;draw();};
+el("reset").onclick=()=>{yaw=-.30;pitch=.58;zoom=1;draw();};
+el("top").onclick=()=>{yaw=0;pitch=1;draw();};
+space.onpointerdown=e=>{drag=[e.clientX,e.clientY];space.setPointerCapture(e.pointerId);};
+space.onpointerup=space.onpointercancel=()=>{drag=null;};
+space.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.008;pitch=Math.max(.25,Math.min(1.05,pitch+(e.clientY-drag[1])*.004));drag=[e.clientX,e.clientY];draw();};
+space.onkeydown=e=>{if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();if(e.key==="ArrowUp"||e.key==="ArrowDown")zoom=Math.max(.45,Math.min(2.4,zoom*(e.key==="ArrowUp"?1.12:.89)));else yaw+=(e.key==="ArrowLeft"?-.13:.13);draw();};
+space.addEventListener("wheel",e=>{e.preventDefault();zoom=Math.max(.45,Math.min(2.4,zoom*Math.exp(-e.deltaY*.001)));draw();},{passive:false});
+let last=-1;
+function animate(){const tick=Math.floor(video.currentTime*2);if(tick!==last){last=tick;draw();}requestAnimationFrame(animate);}
+setCamera();requestAnimationFrame(animate);
+</script>
