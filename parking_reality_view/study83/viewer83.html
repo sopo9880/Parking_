@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parking Reality View · 연구 83</title>
+<style>
+:root{color-scheme:dark;--ink:#eef3fa;--sub:#a8b8ca;--stroke:#2a3a4c;--signal:#8fe3c8}
+*{box-sizing:border-box}body{margin:0;background:#101720;color:var(--ink);font:14px system-ui,sans-serif}main{max-width:1300px;padding:24px;margin:auto}
+header{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;margin-bottom:19px}h1{font-size:clamp(24px,3vw,40px);letter-spacing:-.035em;margin:0 0 3px}small,p,output{color:var(--sub)}p{margin:5px 0;line-height:1.6}
+button,select,a.button{padding:7px 11px;border:1px solid var(--stroke);border-radius:6px;background:#1b2938;color:var(--ink);font:inherit;text-decoration:none}
+button:focus-visible,select:focus-visible,canvas:focus-visible,a:focus-visible{outline:2px solid var(--signal)}button,a{cursor:pointer}a{color:#94c7ea}
+.toolbar,.legend,.stats,.links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.toolbar{margin-bottom:14px;align-items:end}
+.toolbar label{display:grid;gap:5px;color:var(--sub);font-size:12px}.toolbar select{font-size:14px}
+.stats{margin:0 0 12px}.stat{display:grid;border:1px solid var(--stroke);background:#152331;border-radius:7px;padding:7px 11px;min-width:100px}.stat strong{font-size:22px}.stat span{font-size:12px;color:#acbfce}
+.view{display:grid;grid-template-columns:1fr 1.1fr;gap:13px}.panel{min-width:0;background:#131d28;border:1px solid var(--stroke);border-radius:9px;overflow:hidden}
+.panel h2{padding:0 12px;margin:12px 0;font-size:14px}.surface{position:relative;aspect-ratio:16/9;background:#080c12}.surface video,.surface canvas{position:absolute;display:block;width:100%;height:100%;inset:0}.surface canvas{pointer-events:none}
+#space{display:block;width:100%;aspect-ratio:16/9;background:#0d1723;touch-action:none}
+.timeline{margin:12px 0;display:flex;gap:12px;align-items:center}.timeline input{flex:1;accent-color:#83d8ca}
+.detail{min-height:50px;margin:12px 0;border:1px solid var(--stroke);border-radius:7px;background:#142030;padding:9px 12px}
+.legend{margin-top:11px;font-size:12px;color:var(--sub)}.legend b{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+.links{margin-top:18px}
+@media(max-width:850px){main{padding:13px}.view{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style>
+<main>
+<header><div><h1>Parking Reality View</h1><p>연구 83 · 자동 구축된 CCTV별 기능적 공간</p></div><a href="review/index.html" class="button">차량 검수</a></header>
+<div class="toolbar">
+<label>CCTV<select id="camera"><option value="top_left">좌상</option><option value="bottom_left">좌하</option><option value="bottom_right">우하</option></select></label>
+<label>지도<select id="map"><option value="initial">운영 실험 · 첫 5분 초기화</option><option value="offline">오프라인 · 전체 영상</option></select></label>
+<label>추적<select id="engine"><option value="D">연구 83 · 새 그래프</option><option value="C">연구 82 · 기존 그래프</option></select></label>
+<button id="play">재생</button><button id="demo">시연 위치</button><button id="top">탑뷰</button><button id="reset">시점 초기화</button>
+<label>속도<select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+</div>
+<div id="stats" class="stats"></div>
+<div class="view">
+<section class="panel"><h2>실제 CCTV</h2><div class="surface"><video id="video" preload="metadata" muted playsinline></video><canvas id="overlay" width="480" height="270"></canvas></div></section>
+<section class="panel"><h2>기능적 공간 · 드래그로 회전, 휠로 확대</h2><canvas id="space" width="760" height="428" tabindex="0" aria-label="기능적 공간 3D"></canvas></section>
+</div>
+<div class="timeline"><output id="time">00:00.0</output><input type="range" id="timeline" min="0" max="1230" step=".5" value="0" aria-label="영상 시각"></div>
+<div id="detail" class="detail">차량을 선택해 CCTV 상자와 검출 근거를 확인할 수 있습니다.</div>
+<div class="legend"><span><b style="background:#90e7c4"></b>관측 차량</span><span><b style="background:#ffbb7d"></b>추정 유지</span><span><b style="background:#9ca4ba"></b>UNKNOWN</span><span><b style="background:#78b7e7"></b>반복 통행 후보</span><span><b style="background:#efca79"></b>영상 선분 후보</span><span><b style="background:#829ca4"></b>관측 바닥 후보</span></div>
+<p>가상 높이와 영상 좌표를 사용합니다. 빗금 영역은 UNKNOWN이며, 미검출 주차면을 빈 주차면으로 집계하지 않습니다. CCTV의 2 FPS 관측을 사용하며 위치 보간은 적용하지 않습니다.</p>
+<div class="links"><a id="sync" class="button">동시 재생 MP4</a><a id="orbit" class="button">회전 시연 MP4</a><a id="model" class="button">기능적 OBJ</a><a id="parking" class="button">자동 주차 후보</a><a id="dwell" class="button">정차 히트맵</a><a id="path" class="button">이동 히트맵</a></div>
+</main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.querySelector("#payload").textContent);
+const el=id=>document.getElementById(id);
+const video=el("video"), canvas=el("space"), c=canvas.getContext("2d"), oc=el("overlay").getContext("2d");
+const stateColors=["#90e7c4","#ffbb7d","#adb5c9","#ef8391"];
+const vehicleKinds={1:"자전거",2:"승용 차량",3:"오토바이",5:"버스",7:"화물 차량"};
+const current=()=>data[el("camera").value];
+let yaw=-.28,pitch=.63,zoom=1,drag=null,selected=null,hot=[];
+function project([x,z],height=0){
+ const a=x-240,b=z-135;
+ return [380+(Math.cos(yaw)*a-Math.sin(yaw)*b)*zoom*1.18,
+         214+((Math.sin(yaw)*a+Math.cos(yaw)*b)*Math.sin(pitch)-height*Math.cos(pitch))*zoom*1.18];
+}
+function depth([x,z]){return (Math.sin(yaw)*(x-240)+Math.cos(yaw)*(z-135));}
+function polygon(points,stroke,fill=null,width=1){
+ c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();
+ if(fill){c.fillStyle=fill;c.fill();}
+ if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.stroke();}
+}
+function rectCell([x,y,u,v]){return [[x,y],[u,y],[u,v],[x,v]];}
+function segment(a,b,stroke,width=1){
+ c.beginPath();c.moveTo(...a);c.lineTo(...b);c.strokeStyle=stroke;c.lineWidth=width;c.stroke();
+}
+function column(points,h,col){
+ const bottom=points.map(q=>project(q)), top=points.map(q=>project(q,h));
+ [0,1,2,3].sort((a,b)=>depth(points[a])-depth(points[b])).forEach(i=>{
+  const j=(i+1)%4;polygon([bottom[i],bottom[j],top[j],top[i]],"#46576a",col);
+ });
+ polygon(top,"#647989","#6a7986");
+}
+function stat(label,value,color="inherit"){
+ return '<div class="stat"><span>'+label+'</span><strong style="color:'+color+'">'+value+'</strong></div>';
+}
+function carSize(box,cls){
+ return [Math.max(7,Math.min(cls===5||cls===7?53:38,(box[2]-box[0])*.53)),Math.max(6,Math.min(29,(box[3]-box[1])*.49)),cls===5||cls===7?17:11];
+}
+function vehicle(ctx,item,index,active){
+ const [id,st,box,point,cls,rgb,confidence,last,velocity]=item;
+ const [width,length,height]=carSize(box,cls);
+ const move=Math.hypot(...velocity)>4;
+ const theta=move?Math.atan2(velocity[1],velocity[0]):0;
+ const s=Math.sin(theta),co=Math.cos(theta);
+ const p=[[-width/2,-length/2],[width/2,-length/2],[width/2,length/2],[-width/2,length/2]].map(
+  ([a,b])=>[point[0]+a*co-b*s,point[1]+a*s+b*co]);
+ const base=p.map(q=>project(q)), roof=p.map(q=>project(q,height));
+ const tint=stateColors[index], col=rgb&&index===0?"rgb("+rgb.map(x=>Math.round(42+x*.71)).join(",")+")":tint;
+ c.setLineDash(index?[4,3]:[]);
+ for(let i=0;i<4;i++){const j=(i+1)%4;polygon([base[i],base[j],roof[j],roof[i]],tint,index===0?"#486675":null,active?2:1);}
+ polygon(roof,tint,index===0?col:null,active?2.7:1.2);
+ c.setLineDash([]);
+ const [x,y]=project(point,height+5);
+ c.font=active?"bold 13px system-ui":"11px system-ui";c.fillStyle=tint;c.fillText("#"+id,x-8,y);
+ if(move&&index===0)segment(project(point,2),project([point[0]+.31*velocity[0],point[1]+.31*velocity[1]],2),tint,1.7);
+ hot.push({id,x,y:y+7,span:Math.max(14,width*.70*zoom),item,index});
+}
+function draw(){
+ const tile=el("camera").value, model=current().assets[el("map").value], clock=Math.max(0,Math.min(current().frame.length-1,Math.floor(video.currentTime*2+.0001)));
+ const selectedMap=el("map").value, engine=el("engine").value;
+ const row=current().frame[clock], groups=row[engine];
+ const visible=selectedMap==="offline"||clock>=model.window[1];
+ el("model").href=tile+"/"+selectedMap+".obj";
+ el("time").textContent=new Date(clock*500).toISOString().slice(14,22);
+ el("timeline").value=clock/2;
+ el("stats").innerHTML=stat("직접 검출",row.direct)+stat("현재 관측",groups[0].length,stateColors[0])+
+  stat("추정 유지",groups[1].length,stateColors[1])+stat("판단 불가 차량",groups[2].length)+stat("지도 후보",visible?model.parking.length:"초기화 중")+
+  stat("지도 UNKNOWN",visible?Math.round(model.unknown_fraction*100)+"%":"—");
+ c.fillStyle="#0d1824";c.fillRect(0,0,760,428);oc.clearRect(0,0,480,270);
+ hot=[];
+ if(visible){
+  for(const cell of model.unknown)polygon(rectCell(cell).map(q=>project(q)),"#2a3446","#192130",.55);
+  for(const cell of model.floor)polygon(rectCell(cell).map(q=>project(q)),"#385366","#294252",.8);
+  for(const cell of model.road)polygon(rectCell(cell).map(q=>project(q,1)),"#477aa6","#263e58",.7);
+  const byLane=Object.fromEntries(model.lanes.map(n=>[n.id,n]));
+  for(const e of model.edges)segment(project(byLane[e.from].center,2),project(byLane[e.to].center,2),"#67a6d9",1.3);
+  const occupancy=Object.fromEntries(row.occupancy[selectedMap][engine].map(x=>[x[0],x[1]]));
+  const places=Object.fromEntries(model.parking.map(s=>[s.id,s.center]));
+  for(const [slot,lane] of model.connections)if(places[slot]&&byLane[lane])segment(project(places[slot],2),project(byLane[lane].center,2),"#5b8ca8");
+  for(const s of model.parking){
+   const marked=occupancy[s.id];
+   const color=marked==="OBSERVED_OCCUPIED"?"#7cddb7":marked==="ESTIMATED_OCCUPIED"?"#d8a478":s.marking?"#c0a066":"#95a2c1";
+   c.setLineDash(marked==="OBSERVED_OCCUPIED"?[]:[3,3]);polygon(s.polygon.map(q=>project(q,2)),color,null,1.2);c.setLineDash([]);
+   const [x,y]=project(s.center,2);c.fillStyle=color;c.font="9px system-ui";c.fillText("P"+(s.id+1)+" · "+Math.round(s.confidence*100)+"%",x-8,y+5);
+  }
+  for(const q of model.lines){
+   const [x,y,u,v]=q.points;segment(project([x,y],2),project([u,v],2),"#efca79",1);
+  }
+  const posts=[...model.wall.map(g=>[g,9]),...model.column.map(g=>[g,15])];
+  posts.sort((a,b)=>depth(a[0])-depth(b[0])).forEach(([cell,h])=>column(rectCell(cell),h,h===15?"#597080":"#405669"));
+ }
+ for(const item of groups[0]){
+  const [id,,[x,y,u,v]]=item;oc.strokeStyle=id===selected?"#f7de83":"#8ce2cf";oc.lineWidth=id===selected?2.3:1;
+  oc.strokeRect(x,y,u-x,v-y);oc.font="10px system-ui";oc.fillStyle=oc.strokeStyle;oc.fillText("#"+id,x,Math.max(10,y-3));
+ }
+ const drawables=groups.flatMap((items,index)=>items.map(item=>({index,item})));
+ drawables.sort((a,b)=>depth(a.item[3])-depth(b.item[3]));
+ for(const {index,item} of drawables)vehicle(c,item,index,item[0]===selected);
+ const focus=hot.find(x=>x.id===selected);
+ let message=selected===null?"차량을 선택해 CCTV 상자와 검출 근거를 확인할 수 있습니다.":"선택한 차량의 현재 위치가 미관측입니다.";
+ if(focus){
+  const [id,state,box,_,cls,,conf,last,,evidence,park]=focus.item;
+  message="#" +id+" · "+(vehicleKinds[cls]||"차량")+" · "+state+" · 마지막 직접 관측 "+(last/2).toFixed(1)+"초 · 신뢰도 "+Math.round(conf*100)+"% · 상자 "+box.map(Math.round).join(", ")+"px · 정차 "+park.toFixed(1)+"초 · "+evidence;
+ }
+ el("detail").textContent=message;
+ document.documentElement.dataset.rendered="yes";
+}
+function change(){
+ const tile=el("camera").value;selected=null;
+ video.src=tile+"/cctv.mp4";
+ for(const [k,path] of Object.entries({sync:"synchronized.mp4",orbit:"orbit.mp4",parking:"parking-candidates.png",dwell:"dwell.png",path:"movement.png"}))el(k).href=tile+"/"+path;
+ draw();
+}
+el("camera").onchange=change;el("map").onchange=draw;el("engine").onchange=()=>{selected=null;draw();};
+el("play").onclick=()=>video.paused?video.play().catch(()=>{}):video.pause();
+video.onplaying=()=>{el("play").textContent="일시 정지";};video.onpause=()=>{el("play").textContent="재생";};
+el("speed").onchange=()=>{video.playbackRate=Number(el("speed").value);};
+el("timeline").oninput=e=>{video.currentTime=Number(e.target.value);draw();};
+el("demo").onclick=()=>{video.currentTime=current().demo/2;draw();};
+el("top").onclick=()=>{yaw=0;pitch=Math.PI/2;draw();};
+el("reset").onclick=()=>{yaw=-.28;pitch=.63;zoom=1;draw();};
+canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,dx:0};canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove=e=>{
+ if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ drag.dx+=Math.abs(dx)+Math.abs(dy);yaw+=dx*.008;pitch=Math.max(.25,Math.min(Math.PI/2,pitch+dy*.006));drag.x=e.clientX;drag.y=e.clientY;draw();
+};
+canvas.onpointerup=e=>{
+ if(!drag)return;
+ if(drag.dx<4){
+  const r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*760/r.width,y=(e.clientY-r.top)*428/r.height;
+  const hit=[...hot].reverse().find(n=>Math.hypot(n.x-x,n.y-y)<=n.span);selected=hit?.id??null;
+ }
+ drag=null;draw();
+};
+canvas.onpointercancel=()=>{drag=null;};
+canvas.addEventListener("wheel",e=>{e.preventDefault();zoom=Math.max(.5,Math.min(2.5,zoom*Math.exp(-e.deltaY*.001)));draw();},{passive:false});
+canvas.onkeydown=e=>{
+ if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight")yaw+=(e.key==="ArrowLeft"?.12:-.12);
+ else zoom=Math.max(.5,Math.min(2.5,zoom*(e.key==="ArrowUp"?1.1:.91)));draw();
+};
+let last=-1;
+function advance(){const t=Math.floor(video.currentTime*2);if(t!==last){last=t;draw();}requestAnimationFrame(advance);}
+change();requestAnimationFrame(advance);
+</script>
+</html>

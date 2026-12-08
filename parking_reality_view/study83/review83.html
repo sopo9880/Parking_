@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>연구 83 · 차량 검수</title>
+<style>
+body{background:#101822;color:#e7f0fa;font:15px system-ui;max-width:930px;padding:22px;margin:auto}a{color:#9cd8f7}p{color:#a9bacc;line-height:1.5}
+button,select{background:#233246;color:#eef5fb;border:1px solid #3e5368;border-radius:5px;padding:7px;cursor:pointer;font:inherit}
+canvas{width:100%;max-width:760px;display:block;background:#080e17;border:1px solid #3b4c5f;touch-action:none}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:9px 0}label{display:inline-flex;gap:4px}#history{white-space:pre-wrap;color:#bad2e4}.meta{margin-bottom:6px}
+</style>
+<a href="../index.html">기능적 공간</a>
+<h1>차량 단위 검수</h1>
+<p>먼저 CCTV 영상에서 실제 차량에 상자를 그리고 필요하면 접지점과 오류 유형을 기록합니다. 예측·윤곽 표시는 기본으로 숨깁니다. 검수는 로컬 JSON으로 내보내며 자동 추론에 연결되지 않습니다.</p>
+<div class="controls"><button id="prev">이전</button><select id="image" aria-label="검수 프레임"></select><button id="next">다음</button><label><input id="pred" type="checkbox">예측 표시</label><button id="export">로컬 JSON 내보내기</button></div>
+<div class="meta" id="meta"></div><canvas id="frame" width="480" height="270"></canvas>
+<div class="controls">
+<select id="tool" aria-label="도구"><option value="box">차량 상자 그리기</option><option value="contact">선택 차량의 접지점 지정</option><option value="issue">클릭한 위치에 오류 기록</option></select>
+<select id="category" aria-label="차종"><option>car</option><option>truck</option><option>bus</option><option>motorcycle</option><option>bicycle</option><option>uncertain</option></select>
+<select id="issue" aria-label="오류 유형"><option value="miss">미검출</option><option value="duplicate">중복</option><option value="false_positive">오검출</option><option value="misclassification">오분류</option><option value="partial_occlusion">부분 가림</option><option value="contact_error">접지 위치 오류</option></select>
+<button id="undo">최근 기록 삭제</button><button id="complete">이 프레임 검수 완료</button></div>
+<div id="history"></div>
+<script id="manifest" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const queue=JSON.parse(document.querySelector("#manifest").textContent), el=id=>document.getElementById(id);
+const canvas=el("frame"), c=canvas.getContext("2d"), photo=new Image();
+let frame=0, start=null, mark=null, chosen=null;
+const labels={};
+for(let i=0;i<queue.length;i++){const q=queue[i], o=document.createElement("option");o.value=i;o.textContent=q.camera+" · "+q.time.toFixed(1)+"초";el("image").append(o);}
+const rec=()=>labels[queue[frame].key]??={boxes:[],issues:[],complete:false};
+function box([x,y,u,v],label,stroke,weight=1){
+ c.strokeStyle=stroke;c.lineWidth=weight;c.strokeRect(x,y,u-x,v-y);c.fillStyle=stroke;c.font="10px system-ui";c.fillText(label,x,Math.max(10,y-4));
+}
+function draw(){
+ const r=rec();c.clearRect(0,0,480,270);if(photo.complete&&photo.naturalWidth)c.drawImage(photo,0,0);
+ if(el("pred").checked)for(const p of queue[frame].predictions){
+  box(p.box,Math.round(100*p.score)+"%","#39d4eb");
+  if(p.outline_candidate){
+   c.beginPath();for(const [i,pt] of p.outline_candidate.entries())i?c.lineTo(...pt):c.moveTo(...pt);
+   c.closePath();c.strokeStyle="#9de4df";c.stroke();
+  }
+ }
+ for(let i=0;i<r.boxes.length;i++){const b=r.boxes[i];box(b.box,String(i+1)+" "+b.class,"#b9f27d",chosen===i?2:1);if(b.contact){c.fillStyle="#e9b859";c.fillRect(b.contact[0]-2,b.contact[1]-2,5,5);}}
+ for(const z of r.issues){c.fillStyle="#ff6c95";c.fillRect(z.at[0]-2,z.at[1]-2,5,5);c.fillText(z.kind,z.at[0]+5,z.at[1]);}
+ if(start&&mark)box([start[0],start[1],mark[0],mark[1]],"","#f4dc77");
+ el("meta").textContent=queue[frame].sampling_evidence+" · "+(r.complete?"검수 완료":"미검수");
+ el("history").textContent="차량 "+r.boxes.length+"개 · 오류 "+r.issues.length+"건"+(chosen===null?"":" · 차량 "+(chosen+1)+" 선택");
+ document.documentElement.dataset.reviewReady="yes";
+}
+function change(i){
+ frame=(i+queue.length)%queue.length;chosen=null;
+ el("image").value=frame;photo.src=queue[frame].image;draw();
+}
+function pointer(e){const g=canvas.getBoundingClientRect();return [Math.round((e.clientX-g.left)*480/g.width),Math.round((e.clientY-g.top)*270/g.height)];}
+canvas.onpointerdown=e=>{start=pointer(e);mark=start;canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove=e=>{if(start){mark=pointer(e);draw();}};
+canvas.onpointerup=e=>{
+ if(!start)return;const end=pointer(e), r=rec(), tool=el("tool").value;
+ if(tool==="box"){
+  if(Math.hypot(end[0]-start[0],end[1]-start[1])>5){
+   r.boxes.push({box:[Math.min(end[0],start[0]),Math.min(end[1],start[1]),Math.max(end[0],start[0]),Math.max(end[1],start[1])],class:el("category").value,contact:null});
+   chosen=r.boxes.length-1;
+  }else{
+   const index=r.boxes.findIndex(x=>end[0]>=x.box[0]&&end[0]<=x.box[2]&&end[1]>=x.box[1]&&end[1]<=x.box[3]);
+   chosen=index>=0?index:null;
+  }
+ }else if(tool==="contact"&&chosen!==null){r.boxes[chosen].contact=end;}
+ else if(tool==="issue")r.issues.push({kind:el("issue").value,at:end});
+ start=null;mark=null;draw();
+};
+el("prev").onclick=()=>change(frame-1);el("next").onclick=()=>change(frame+1);
+el("image").onchange=()=>change(Number(el("image").value));
+el("pred").onchange=draw;photo.onload=draw;
+el("complete").onclick=()=>{rec().complete=true;draw();};
+el("undo").onclick=()=>{const r=rec();if(r.issues.length)r.issues.pop();else r.boxes.pop();chosen=null;draw();};
+el("export").onclick=()=>{
+ const link=document.createElement("a");
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({stage:"R83 evaluation only",annotations:labels},null,2)],{type:"application/json"}));
+ link.download="study83-local-review.json";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+change(0);
+</script></html>
