@@ -1,0 +1,10 @@
+{
+  "base": "d65aee1",
+  "cadence_hz": 2,
+  "evaluation_ticks":[[1300,1830],[1880,2458]],
+  "thresholds":{"legacy_preserved":true,"reid_osnet":0.87,"fixed_memory_ticks":16,"parked_memory_ticks":12,"moving_memory_ticks":4,"occluded_memory_ticks":24,"occlusion_iou":0.20,"empty_consecutive_frames":2,"max_synthetic_ghost_seconds":1.0},
+  "criteria":{"zero_direct_count_changes":true,"operational_replacement_without_instance_truth":false,"required_wrong_deletion_improvement":true,"needed_non_degrading_ghost_and_event_error":true},
+  "occupancy":{"required_position_support_events":2,"max_normalized_detection_offset":0.65,"negative_frames":3,"configured_reference_is_eval_only":true},
+  "batch":{"imgsz":960,"conf":0.25,"iou":0.60,"classes":[1,2,3,5,7],"panel_sizes":[3,12],"precision":[16,32],"weight_sha256":"5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"},
+  "scope":"No metric coordinates, camera alignment or adjudicated cross-camera association. No identity association from coincident motion. Field history is aggregate post-evaluation only."
+}
