@@ -1,0 +1,32 @@
+{
+  "top_left": {
+    "demo_start_seconds": 42.0,
+    "demo_available": true,
+    "projected_contact_observations": 5065,
+    "moving_stationary_proxy_unknown_counts": {
+      "moving": 2602,
+      "stationary": 2440,
+      "unknown": 196
+    }
+  },
+  "bottom_left": {
+    "demo_start_seconds": 943.0,
+    "demo_available": true,
+    "projected_contact_observations": 3392,
+    "moving_stationary_proxy_unknown_counts": {
+      "moving": 1037,
+      "stationary": 2220,
+      "unknown": 6997
+    }
+  },
+  "bottom_right": {
+    "demo_start_seconds": 214.0,
+    "demo_available": true,
+    "projected_contact_observations": 1922,
+    "moving_stationary_proxy_unknown_counts": {
+      "moving": 772,
+      "stationary": 1115,
+      "unknown": 13041
+    }
+  }
+}

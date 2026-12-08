@@ -1,0 +1,17 @@
+{
+  "top_left": {
+    "slot_candidates": 3,
+    "lane_nodes": 7,
+    "directed_edges": 1
+  },
+  "bottom_left": {
+    "slot_candidates": 7,
+    "lane_nodes": 2,
+    "directed_edges": 1
+  },
+  "bottom_right": {
+    "slot_candidates": 9,
+    "lane_nodes": 0,
+    "directed_edges": 0
+  }
+}

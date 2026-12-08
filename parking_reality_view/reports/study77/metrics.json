@@ -1,0 +1,14 @@
+{
+  "study": 77,
+  "coordinate_system": "rectified_camera_pixels",
+  "global_geometry": "UNKNOWN",
+  "confirmed_slots": null,
+  "opencv": "4.13.0",
+  "elapsed_seconds": 11.445000799954869,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "decoded_sample_count": 61,
+  "requested_samples": 61
+}
