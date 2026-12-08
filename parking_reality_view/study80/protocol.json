@@ -1,0 +1,104 @@
+{
+  "base": "b885879",
+  "dev": [
+    [
+      0,
+      295
+    ],
+    [
+      300,
+      590
+    ]
+  ],
+  "validation": [
+    [
+      650,
+      915
+    ],
+    [
+      940,
+      1229
+    ]
+  ],
+  "physical_gate": {
+    "max_transfer_p95_camera_heights": 0.3,
+    "require_independent_field_geometric_truth_or_verified_motion_and_structure": true,
+    "require_identifiability": true
+  },
+  "sensitivity": {
+    "focal_fraction": 0.1,
+    "principal_px": 12,
+    "pitch_deg": 2,
+    "roll_deg": 2,
+    "gravity_combined_deg_per_axis": 2,
+    "k1_delta": 0.15,
+    "monitor_corner_px": 2,
+    "crop_left_fraction": 0.12,
+    "zoom_fraction": 0.1,
+    "aspect_x_fraction": 0.15,
+    "contact_y_px": 3
+  },
+  "functional": {
+    "min_dwell_sec": 10,
+    "dwell_radius_px": 6,
+    "min_distinct_ids_for_lane": 2,
+    "grid_px": 24,
+    "max_inferred_gap_s": 5,
+    "dwell_observed_min_s": 3,
+    "masked_gap_lengths_s": [
+      2,
+      4,
+      8
+    ]
+  },
+  "vehicle": {
+    "contact_confidence": 0.35,
+    "landmark_confidence": 0.35,
+    "leave_wheels_out_of_box_fit": true,
+    "range_m": {
+      "car": [
+        [
+          3.4,
+          5.6
+        ],
+        [
+          1.45,
+          2.2
+        ],
+        [
+          1.15,
+          2.05
+        ]
+      ],
+      "truck": [
+        [
+          4.7,
+          10
+        ],
+        [
+          1.7,
+          2.6
+        ],
+        [
+          1.5,
+          3.7
+        ]
+      ],
+      "bus": [
+        [
+          6.5,
+          13.5
+        ],
+        [
+          2.1,
+          2.65
+        ],
+        [
+          2.3,
+          4
+        ]
+      ]
+    },
+    "selection": "Dev only. Evaluation uses heldout observations. Model-predicted landmarks and boxes are proxy observations; only synthetic truth tests physical error."
+  }
+}
