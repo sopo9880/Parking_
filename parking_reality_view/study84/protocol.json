@@ -1,0 +1,13 @@
+{
+  "base":"a8442ed",
+  "detector":"Archived immutable R83 YOLOv8m observations; gate requires 7383 exact input counts",
+  "physical_geometry":"FROZEN",
+  "fps":2,
+  "initial_prefix_ticks":{"A_frame":1,"B_30s":60,"C_60s":120,"D_180s":360,"E_300s":600,"F_600s":1200,"G_offline":2461},
+  "checkpoints_ticks":[0,60,120,360,600,1200,1800,2460],
+  "common_evaluation_windows_ticks":[[1300,1830],[1880,2458]],
+  "learning":{"integrate_every_ticks":30,"parking_min_observation_ticks":40,"park_stable_visit_ticks":70,"route_grid_px":24,"min_distinct_tracks":2,"min_stable_tracks":3,"structural_min_reference_frames":3,"state_persistence":"absence never deletes STABLE structural elements; weak unresolved candidates expire after 360 s"},
+  "appearance_clear":{"use_current_frame_only":true,"min_consecutive_clear_ticks":2,"max_clip_ghost_seconds":1.0,"occlusion_veto":true,"insufficient_reference":"UNKNOWN or baseline"},
+  "gates":{"baseline_direct_count_parity":1.0,"minimum_independently_supported_new_elements":1,"max_stable_center_drift_px":4.0,"max_count_MAE_increase_vs_R82":0.0,"max_ghost_seconds":1.0,"additional_wrong_ID_merges":0,"field_truth_required":true},
+  "evaluation_labels":"Opened only after observation replay and map snapshots are sealed. Historical on-site data are repeated development data."
+}
