@@ -1,0 +1,11 @@
+{
+  "base":"1fa975f",
+  "calibration":{"input_seed":18,"sensor_cadence_known":false,"registered_physical_gate_count":0,"initial_window_seconds":30},
+  "video":{"native_nominal_hz":30,"analysis_hz":10,"comparison_hz":2,"normalized_size":[240,135],"interval_seconds":10,"last_tick_10hz":12300},
+  "motion":{"diff_gray":18,"diff_fraction":0.025,"background_fraction":0.06,"flow_pixels_per_half_second":2.0,"flow_fraction":0.045,"light_shift":10,"jitter_pixels":1.4,"neutral_bright_fraction":0.045,"repeat_mae":0.40,"active_fraction_threshold_per_bin":0.12},
+  "masks":{"cadence_hz":2,"width":640,"confidence":0.25,"iou":0.60,"component_pixels":80,"endpoint_frames":3,"direction_gain_ratio":1.8,"background_min_absent_frames":8,"background_gray_tolerance":15,"evidence_keep_fraction":0.58,"vehicle_classes":[2,3,5,7]},
+  "fusion":{"minimum_same_direction_camera":2,"motion_presence_required":true,"scene_connectivity":"unknown","max_candidate_change_per_interval":1},
+  "review":{"truth_changed_intervals":14,"matched_no_change_minimum":14,"selection":"Use time and image-motion distance after sealed inference, match one-to-one. Remove labels and scores from all review payloads."},
+  "acceptance":{"aggregation_at_10s_is_not_event_truth":true,"no_operation_without_verified_evidence":true,"stable_interval_incorrect_change_matters":true},
+  "scope":"No long identity, no previous slot coordinates, no 3D. No later human totals enter inference."
+}
