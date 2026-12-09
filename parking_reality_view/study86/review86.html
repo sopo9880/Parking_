@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연구 86 · 블라인드 평가</title>
+<style>
+body{margin:0;background:#101820;color:#e7edf3;font:15px system-ui}main{max-width:1250px;margin:auto;padding:28px}h1{font-size:27px}button,select,a{font:inherit;color:#fff;background:#294252;border:0;border-radius:6px;padding:9px;cursor:pointer}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tile{position:relative;border:1px solid #304656;border-radius:10px;padding:7px}video{width:100%;display:block}.target{background:#fafafa;width:8px;height:8px;position:absolute;border-radius:50%;pointer-events:none;box-shadow:0 0 0 3px #0009}.note{color:#a5b8ca}output{padding:7px}@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+<main><h1>연구 86 · 블라인드 사건 평가</h1><p class="note">작은 표시는 판정할 차량의 위치를 찾는 데 쓰입니다. 전후 장면을 재생해 동일 차량인지, 또는 가림과 이탈을 구분할 수 있는지 판단하세요.</p>
+<div class="tools"><select id="case" aria-label="평가 사건"></select><button id="seek">기준 전후 보기</button><button id="center">기준 위치</button><a href="./review/index.html">기존 36프레임 검수</a></div>
+<div class="grid" id="grid"></div>
+<div class="tools" id="labels"></div><div class="tools"><button id="export">평가 JSON 저장</button><output id="note"></output></div></main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),el=id=>document.getElementById(id); const answers={};
+D.forEach((v,i)=>el('case').add(new Option(v.case+' · '+(v.type==='pair'?'차량 대응':'가림·이탈'),i)));
+const vids=[];
+for(let i=0;i<2;i++){const card=document.createElement('div');card.className='tile';card.innerHTML='<video controls playsinline muted></video><i class="target"></i>';el('grid').append(card);vids.push(card.firstElementChild);}
+function current(){return D[+el('case').value]}
+function show(){const q=current();vids.forEach((v,i)=>{
+ const x=q.views[i],root=v.parentElement;root.hidden=!x;if(!x)return;
+ v.src=x.file;v.onloadedmetadata=()=>v.currentTime=q.tick/2;
+ const dot=root.lastElementChild;dot.style.left=(x.mark[0]/480*100)+'%';dot.style.top=(x.mark[1]/270*100)+'%';
+ v.ontimeupdate=()=>dot.hidden=Math.abs(v.currentTime-q.tick/2)>.35;
+ });
+el('labels').replaceChildren();const choices=q.type==='pair'?[['same','동일 차량'],['different','다른 차량']]:[['occluded','가림'],['departed','해당 영역 이탈']];
+for(const [key,label] of [...choices,['unknown','판단 불가']]){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{answers[q.case]=key;status()};el('labels').append(b);}status();}
+function status(){el('note').value=(answers[current().case]?'판정 저장됨':'미주석')+' · '+Object.keys(answers).length+' / '+D.length;}
+el('case').onchange=show;el('center').onclick=()=>vids.forEach(v=>{if(!v.parentElement.hidden){v.pause();v.currentTime=current().tick/2;}});
+el('seek').onclick=()=>vids.forEach(v=>{if(!v.parentElement.hidden){v.currentTime=Math.max(0,current().tick/2-4);v.play()}});
+el('export').onclick=()=>{const a=document.createElement('a');a.download='private-study86-evaluation.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(answers,null,2)],{type:'application/json'}));a.click();};show();
+</script></html>
