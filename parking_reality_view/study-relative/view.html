@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>초기 수량 기반 상대적 차량 카운팅</title>
+<style>
+*{box-sizing:border-box}body{background:#eef2f4;color:#19313e;margin:0;font:15px system-ui,sans-serif}main{max-width:1480px;margin:auto;padding:23px}h1{font-size:30px;margin:0 0 8px}h2{font-size:16px;margin:0 0 8px}.muted{color:#4e6573}.header{border-bottom:1px solid #c9d6db;padding-bottom:12px}.tools,.counts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0}.counts div{flex:1;min-width:120px;background:white;border:1px solid #cfdae0;border-radius:8px;padding:10px}.counts strong{display:block;font-size:23px;margin-top:3px;color:#075f64}.tools input[type=range]{min-width:180px;flex:1;accent-color:#078079}button,select,a{border:0;border-radius:6px;background:#086b68;color:#fff;padding:7px 10px;font:inherit;cursor:pointer}select{background:#28546a}.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.triptych article,.card{background:white;border:1px solid #cfdae0;border-radius:8px;padding:11px}.triptych video,.triptych p{display:block;width:100%}.triptych p{background:#e6edf1;text-align:center;padding:17px 10px;margin:0}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(320px,1fr);gap:12px;margin-top:12px}canvas{display:block;width:100%}table{width:100%;font-size:14px;border-collapse:collapse}td,th{border-bottom:1px solid #dde6eb;text-align:left;padding:6px 4px}.strong{font-weight:700;color:#086b68}.warning{border-left:4px solid #d49a49;padding-left:10px;margin-top:5px}@media(max-width:850px){.layout{grid-template-columns:1fr}}@media(max-width:650px){.triptych{grid-template-columns:1fr}main{padding:12px}}
+</style>
+<main>
+<header class="header"><h1>초기 수량 기반 상대적 차량 카운팅</h1><div class="muted">번외 연구 2 · 전체 영상 추론 후 10초 간격 역사 표본으로 비교</div></header>
+<div class="tools"><button id="play">재생</button><label>비교 방식 <select id="method"></select></label><input id="slider" type="range" aria-label="모니터 시각"><output id="clock"></output></div>
+<div id="private" class="tools" hidden style="display:none"><select id="review" aria-label="검수 시각"></select><a href="../edge-cases/index.html">기존 화면 경계 9건</a></div>
+<div class="counts" id="counts"></div><div id="panels" class="triptych"></div>
+<div class="layout"><section class="card"><h2>역사 고유 수와 상대 집계</h2><canvas id="chart" width="740" height="235"></canvas><p class="muted warning">표시된 방향 일치는 10초 표본 비교입니다. 실제 차량의 출입차는 미검증입니다.</p></section>
+<section class="card"><h2>같은 123시각 · 기준선 비교</h2><table><thead><tr><th>방식</th><th>MAE</th><th>방향 일치</th><th>무변화 오변경</th></tr></thead><tbody id="table"></tbody></table></section></div>
+</main><script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),$=id=>document.getElementById(id);
+const labels=['A · 18대 고정','B · 이전 증감','C · 직접 관측 차이','D · 중앙값 차이','E · 움직임 결합','F · 중복 가설','G · 증거 결합'];
+const videos=[], rawNotes=[];let i=0,timer=null;
+labels.forEach((x,j)=>$('method').add(new Option(x,j)));$('method').value='3';
+['좌상','좌하','우하'].forEach((label,k)=>{const a=document.createElement('article'),h=document.createElement('h2');h.textContent=label+' CCTV';a.append(h);
+ if(D.private){const v=document.createElement('video');v.src=D.videos[k];v.muted=true;v.playsInline=true;v.preload='metadata';a.append(v);videos.push(v);}
+ else {const holder=document.createElement('p');holder.textContent='원본 영상은 로컬에 보관';a.append(holder);}
+ const note=document.createElement('small');a.append(note);rawNotes.push(note);$('panels').append(a);
+});
+function time(t){return new Date(t*500).toISOString().slice(14,19)+(t%2?'.5':'.0')}
+function reviewed(t){return D.review[Math.floor(t/20)]}
+function plot(t,mode){
+ const c=$('chart').getContext('2d'),x=s=>49+s/2460*673,y=v=>213-(v-10)*9.1;
+ c.clearRect(0,0,740,235);c.font='11px system-ui';
+ for(let u=10;u<=30;u+=5){c.strokeStyle='#dbe5e9';c.beginPath();c.moveTo(49,y(u));c.lineTo(722,y(u));c.stroke();c.fillStyle='#415b68';c.fillText(u,20,y(u)+4);}
+ const lines=[['#a57939',r=>r[1]],['#086b68',r=>r[2][mode]],['#768b99',()=>18]];
+ for(const [color,pos] of lines){c.strokeStyle=color;c.lineWidth=color==='#086b68'?2.3:1.25;c.beginPath();D.review.forEach((r,j)=>j?c.lineTo(x(r[0]),y(pos(r))):c.moveTo(x(r[0]),y(pos(r))));c.stroke();}
+ c.strokeStyle='#263b45';c.setLineDash([3,4]);c.beginPath();c.moveTo(x(t),20);c.lineTo(x(t),217);c.stroke();c.setLineDash([]);
+ c.fillStyle='#a57939';c.fillText('역사 고유 수',58,231);c.fillStyle='#086b68';c.fillText(labels[mode],137,231);c.fillStyle='#768b99';c.fillText('18대 기준선',279,231);
+}
+function compare(mode){
+ $('table').replaceChildren();D.stats.forEach((r,k)=>{const tr=document.createElement('tr');if(k===mode)tr.className='strong';for(const value of [labels[k],r[0].toFixed(3),r[1]+'/14',String(r[2])]){const td=document.createElement('td');td.textContent=value;tr.append(td);}$('table').append(tr);});
+}
+window.jump=function(t){i=Math.max(0,Math.min(D.frames.length-1,t));const mode=+$('method').value, [current,raw,amb]=D.frames[i], h=reviewed(i);
+ $('slider').value=i;$('clock').value=time(i);
+ videos.forEach(v=>{if(v.readyState&&Math.abs(v.currentTime-i/2)>.05)v.currentTime=i/2});
+ rawNotes.forEach((n,k)=>n.textContent='직접 관측 '+raw[k]+' · 초기 '+D.anchor[k]);
+ $('counts').replaceChildren();
+ for(const [label,value] of [['최초 전체 수량',18],['선택 방식 추정',current[mode]],['최근 역사 표본',h[1]],['최근 표본 오차',i===0?'초기 참조':h[2][mode]-h[1]],['중복 관측 가설',amb?'미확정 동방향 변화':'—']]){
+  const box=document.createElement('div');box.textContent=label;const strong=document.createElement('strong');strong.textContent=value;box.append(strong);$('counts').append(box);
+ }
+ compare(mode);plot(i,mode);document.documentElement.dataset.rendered='yes';
+}
+if(D.private){$('private').style.display='flex';$('review').add(new Option('역사 변화 구간 14건','0')); D.review.filter(r=>r[3]).forEach(r=>$('review').add(new Option(time(r[0])+' · 집계 변화 확인',r[0])));
+ $('review').onchange=()=>jump(Number($('review').value));}
+$('method').onchange=()=>jump(i);$('slider').min=0;$('slider').max=D.frames.length-1;$('slider').oninput=e=>jump(+e.target.value);
+$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='재생';return;}
+ $('play').textContent='일시 정지';timer=setInterval(()=>{if(i>=D.frames.length-1){$('play').click();return;}jump(i+1);},500);};
+jump(0);
+</script></html>
