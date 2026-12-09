@@ -81,6 +81,7 @@ class Tracker:
     refs: deque = field(default_factory=deque)
     variant: str = "assisted"
     allocated: int = 0
+    association_guard: object = None
 
     def close(self, episode, t, reason):
         if episode.seen_aisle or self.lookup is None:
@@ -103,6 +104,8 @@ class Tracker:
                 self.close(track, t, "TIMEOUT")
         tracks = list(self.active.values())
         claims = match([track.box for track in tracks], boxes, min(.75, .33 + 1 / ratio))
+        if self.association_guard is not None:
+            claims = self.association_guard.filter(t, tracks, boxes, claims)
         used = set(claims.values())
         for i, j in claims.items():
             track, row = tracks[i], boxes[j]
@@ -119,6 +122,8 @@ class Tracker:
         if self.refs and t - self.refs[0][0] >= .49:
             self.spawn(t, boxes, gray, used, tracks)
         self.refs.append((t, boxes, gray))
+        if self.association_guard is not None:
+            self.association_guard.observe(t, boxes)
 
     def spawn(self, t, boxes, gray, used, tracks):
         past, previous, then = self.refs[0]

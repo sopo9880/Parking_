@@ -1,0 +1,3766 @@
+{
+  "seals": {
+    "field_sha256": "dbc6278269073e46e8a05401fa0b4f821ed4e423108cd0388868c04978ad5231",
+    "synthetic_sha256": "1266ad2df4c16ee5bfb94a7bdae3a751ddb3f715c5b1cfd313c1961fa4823a39",
+    "input": {
+      "capture.json": "2f7111dedb30b430cceed21d42ff9b481dde282335d6191362ac23f848c7cd06",
+      "detections.jsonl": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+      "gray.npy": "b7b67c43f71dbe3ef33290c16bb4a4cef642c213754bd6448bd8b8ea3ef7d2a7",
+      "replay-sealed.json": "9605def4e58d03f7d11a3000cca6afb2fbf2e476deb76624773206a5abf71b12",
+      "zones-top_left.npy": "d3ca6bafd122aa0e6b1e523b8459ec6143492cde19cfe81d8c4b663c7c8458f0",
+      "zones-bottom_left.npy": "49f60c790ec4de7782c3cf189a91b55a2ba88427b33ca1d6f114ac5e84b514f8",
+      "zones-bottom_right.npy": "8d5f3b03b102f5260b77b264e49daf598a63a1759e24fd69143ccab0fc7c862c"
+    }
+  },
+  "initial_count": 18,
+  "historical_samples": 124,
+  "detector": {
+    "frames": 7381,
+    "samples_2_fps": 2461,
+    "samples_5_fps": 6151,
+    "max_original_pts_age_s": 0.03333300000008421,
+    "detector_p50_p95_p99_ms": [
+      23.612700000740006,
+      26.060700000016368,
+      30.56626000070536
+    ],
+    "wall_s": 252.07262300000002,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "torch_peak_allocated_mib": 167.21240234375,
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191",
+    "weights_sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+    "imgsz": 960,
+    "batch": 3,
+    "quantize": 16,
+    "confidence": 0.25,
+    "nms_iou": 0.6,
+    "camera_keys": [
+      "top_left",
+      "bottom_left",
+      "bottom_right"
+    ]
+  },
+  "calibration_seconds": 360,
+  "anonymous_memory_s": 4.0,
+  "scores": {
+    "unique": {
+      "2fps_fixed_map_retrospective_base": {
+        "n": 123,
+        "mae": 1.7886178861788617,
+        "rmse": 2.2378851805445277,
+        "exact_count_n": 14,
+        "exact_count_fraction": 0.11382113821138211,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 5,
+        "cumulative_signed_error": 192,
+        "cumulative_absolute_error": 220,
+        "maximum_absolute_error": 4,
+        "last_count_error": 3
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "n": 123,
+        "mae": 1.7886178861788617,
+        "rmse": 1.8956518496177903,
+        "exact_count_n": 3,
+        "exact_count_fraction": 0.024390243902439025,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 3,
+        "cumulative_signed_error": -220,
+        "cumulative_absolute_error": 220,
+        "maximum_absolute_error": 3,
+        "last_count_error": -2
+      },
+      "2fps_causal_base": {
+        "n": 123,
+        "mae": 1.1300813008130082,
+        "rmse": 1.2783373347686495,
+        "exact_count_n": 15,
+        "exact_count_fraction": 0.12195121951219512,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -13,
+        "cumulative_absolute_error": 139,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "2fps_causal_guard": {
+        "n": 123,
+        "mae": 0.7967479674796748,
+        "rmse": 0.979463931697301,
+        "exact_count_n": 35,
+        "exact_count_fraction": 0.2845528455284553,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -98,
+        "cumulative_absolute_error": 98,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "5fps_fixed_map_retrospective_base": {
+        "n": 123,
+        "mae": 0.6991869918699187,
+        "rmse": 1.0820035616009187,
+        "exact_count_n": 66,
+        "exact_count_fraction": 0.5365853658536586,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 4,
+        "cumulative_signed_error": 42,
+        "cumulative_absolute_error": 86,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "5fps_fixed_map_retrospective_guard": {
+        "n": 123,
+        "mae": 0.8617886178861789,
+        "rmse": 1.0668698993381625,
+        "exact_count_n": 34,
+        "exact_count_fraction": 0.2764227642276423,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 2,
+        "cumulative_signed_error": -106,
+        "cumulative_absolute_error": 106,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "5fps_causal_base": {
+        "n": 123,
+        "mae": 0.9349593495934959,
+        "rmse": 1.0476454436543674,
+        "exact_count_n": 18,
+        "exact_count_fraction": 0.14634146341463414,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -67,
+        "cumulative_absolute_error": 115,
+        "maximum_absolute_error": 2,
+        "last_count_error": 0
+      },
+      "5fps_causal_guard": {
+        "n": 123,
+        "mae": 0.7967479674796748,
+        "rmse": 0.979463931697301,
+        "exact_count_n": 35,
+        "exact_count_fraction": 0.2845528455284553,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -98,
+        "cumulative_absolute_error": 98,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "fixed_18": {
+        "n": 123,
+        "mae": 0.7967479674796748,
+        "rmse": 0.979463931697301,
+        "exact_count_n": 35,
+        "exact_count_fraction": 0.2845528455284553,
+        "change_n": 14,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 109,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -98,
+        "cumulative_absolute_error": 98,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      }
+    },
+    "occupied": {
+      "2fps_fixed_map_retrospective_base": {
+        "n": 123,
+        "mae": 1.8943089430894309,
+        "rmse": 2.4643803950906844,
+        "exact_count_n": 18,
+        "exact_count_fraction": 0.14634146341463414,
+        "change_n": 6,
+        "correct_changed_direction": 1,
+        "correct_changed_delta": 1,
+        "correct_positive_delta": 1,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 6,
+        "cumulative_signed_error": 233,
+        "cumulative_absolute_error": 233,
+        "maximum_absolute_error": 5,
+        "last_count_error": 4
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "n": 123,
+        "mae": 1.4552845528455285,
+        "rmse": 1.6104334618230427,
+        "exact_count_n": 14,
+        "exact_count_fraction": 0.11382113821138211,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 3,
+        "cumulative_signed_error": -179,
+        "cumulative_absolute_error": 179,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "2fps_causal_base": {
+        "n": 123,
+        "mae": 1.1056910569105691,
+        "rmse": 1.367449706273321,
+        "exact_count_n": 28,
+        "exact_count_fraction": 0.22764227642276422,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 2,
+        "cumulative_signed_error": 28,
+        "cumulative_absolute_error": 136,
+        "maximum_absolute_error": 3,
+        "last_count_error": 2
+      },
+      "2fps_causal_guard": {
+        "n": 123,
+        "mae": 0.5609756097560976,
+        "rmse": 0.7489830503797116,
+        "exact_count_n": 54,
+        "exact_count_fraction": 0.43902439024390244,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -57,
+        "cumulative_absolute_error": 69,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "5fps_fixed_map_retrospective_base": {
+        "n": 123,
+        "mae": 0.6747967479674797,
+        "rmse": 1.1790860453923726,
+        "exact_count_n": 78,
+        "exact_count_fraction": 0.6341463414634146,
+        "change_n": 6,
+        "correct_changed_direction": 1,
+        "correct_changed_delta": 1,
+        "correct_positive_delta": 1,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 4,
+        "cumulative_signed_error": 83,
+        "cumulative_absolute_error": 83,
+        "maximum_absolute_error": 3,
+        "last_count_error": 2
+      },
+      "5fps_fixed_map_retrospective_guard": {
+        "n": 123,
+        "mae": 0.6260162601626016,
+        "rmse": 0.7912118933399583,
+        "exact_count_n": 46,
+        "exact_count_fraction": 0.37398373983739835,
+        "change_n": 6,
+        "correct_changed_direction": 1,
+        "correct_changed_delta": 1,
+        "correct_positive_delta": 1,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -65,
+        "cumulative_absolute_error": 77,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "5fps_causal_base": {
+        "n": 123,
+        "mae": 0.8130081300813008,
+        "rmse": 0.9542374472273958,
+        "exact_count_n": 29,
+        "exact_count_fraction": 0.23577235772357724,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -26,
+        "cumulative_absolute_error": 100,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "5fps_causal_guard": {
+        "n": 123,
+        "mae": 0.5609756097560976,
+        "rmse": 0.7489830503797116,
+        "exact_count_n": 54,
+        "exact_count_fraction": 0.43902439024390244,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -57,
+        "cumulative_absolute_error": 69,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "fixed_18": {
+        "n": 123,
+        "mae": 0.5609756097560976,
+        "rmse": 0.7489830503797116,
+        "exact_count_n": 54,
+        "exact_count_fraction": 0.43902439024390244,
+        "change_n": 6,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 117,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -57,
+        "cumulative_absolute_error": 69,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      }
+    }
+  },
+  "scores_after_calibration": {
+    "unique": {
+      "2fps_fixed_map_retrospective_base": {
+        "n": 87,
+        "mae": 2.206896551724138,
+        "rmse": 2.5775333481682714,
+        "exact_count_n": 1,
+        "exact_count_fraction": 0.011494252873563218,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 1,
+        "cumulative_signed_error": 192,
+        "cumulative_absolute_error": 192,
+        "maximum_absolute_error": 4,
+        "last_count_error": 3
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "n": 87,
+        "mae": 1.7701149425287357,
+        "rmse": 1.844532149509656,
+        "exact_count_n": 0,
+        "exact_count_fraction": 0.0,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -154,
+        "cumulative_absolute_error": 154,
+        "maximum_absolute_error": 3,
+        "last_count_error": -2
+      },
+      "2fps_causal_base": {
+        "n": 87,
+        "mae": 1.2413793103448276,
+        "rmse": 1.3476245597431757,
+        "exact_count_n": 4,
+        "exact_count_fraction": 0.04597701149425287,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 1,
+        "cumulative_signed_error": 18,
+        "cumulative_absolute_error": 108,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "2fps_causal_guard": {
+        "n": 87,
+        "mae": 0.7701149425287356,
+        "rmse": 0.9284766908852593,
+        "exact_count_n": 24,
+        "exact_count_fraction": 0.27586206896551724,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -67,
+        "cumulative_absolute_error": 67,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "5fps_fixed_map_retrospective_base": {
+        "n": 87,
+        "mae": 0.6781609195402298,
+        "rmse": 1.109001829336302,
+        "exact_count_n": 52,
+        "exact_count_fraction": 0.5977011494252874,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 1,
+        "cumulative_signed_error": 51,
+        "cumulative_absolute_error": 59,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "5fps_fixed_map_retrospective_guard": {
+        "n": 87,
+        "mae": 0.7701149425287356,
+        "rmse": 0.9284766908852593,
+        "exact_count_n": 24,
+        "exact_count_fraction": 0.27586206896551724,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -67,
+        "cumulative_absolute_error": 67,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "5fps_causal_base": {
+        "n": 87,
+        "mae": 0.9655172413793104,
+        "rmse": 1.0283342182227606,
+        "exact_count_n": 7,
+        "exact_count_fraction": 0.08045977011494253,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -36,
+        "cumulative_absolute_error": 84,
+        "maximum_absolute_error": 2,
+        "last_count_error": 0
+      },
+      "5fps_causal_guard": {
+        "n": 87,
+        "mae": 0.7701149425287356,
+        "rmse": 0.9284766908852593,
+        "exact_count_n": 24,
+        "exact_count_fraction": 0.27586206896551724,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -67,
+        "cumulative_absolute_error": 67,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "fixed_18": {
+        "n": 87,
+        "mae": 0.7701149425287356,
+        "rmse": 0.9284766908852593,
+        "exact_count_n": 24,
+        "exact_count_fraction": 0.27586206896551724,
+        "change_n": 8,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 79,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -67,
+        "cumulative_absolute_error": 67,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      }
+    },
+    "occupied": {
+      "2fps_fixed_map_retrospective_base": {
+        "n": 87,
+        "mae": 2.4482758620689653,
+        "rmse": 2.8827668701416362,
+        "exact_count_n": 0,
+        "exact_count_fraction": 0.0,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 2,
+        "cumulative_signed_error": 213,
+        "cumulative_absolute_error": 213,
+        "maximum_absolute_error": 5,
+        "last_count_error": 4
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "n": 87,
+        "mae": 1.528735632183908,
+        "rmse": 1.6504962681068027,
+        "exact_count_n": 6,
+        "exact_count_fraction": 0.06896551724137931,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -133,
+        "cumulative_absolute_error": 133,
+        "maximum_absolute_error": 2,
+        "last_count_error": -1
+      },
+      "2fps_causal_base": {
+        "n": 87,
+        "mae": 1.4367816091954022,
+        "rmse": 1.5865816648727367,
+        "exact_count_n": 3,
+        "exact_count_fraction": 0.034482758620689655,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 2,
+        "cumulative_signed_error": 39,
+        "cumulative_absolute_error": 125,
+        "maximum_absolute_error": 3,
+        "last_count_error": 2
+      },
+      "2fps_causal_guard": {
+        "n": 87,
+        "mae": 0.6666666666666666,
+        "rmse": 0.816496580927726,
+        "exact_count_n": 29,
+        "exact_count_fraction": 0.3333333333333333,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -46,
+        "cumulative_absolute_error": 58,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "5fps_fixed_map_retrospective_base": {
+        "n": 87,
+        "mae": 0.8275862068965517,
+        "rmse": 1.3476245597431757,
+        "exact_count_n": 52,
+        "exact_count_fraction": 0.5977011494252874,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 1,
+        "cumulative_signed_error": 72,
+        "cumulative_absolute_error": 72,
+        "maximum_absolute_error": 3,
+        "last_count_error": 2
+      },
+      "5fps_fixed_map_retrospective_guard": {
+        "n": 87,
+        "mae": 0.6666666666666666,
+        "rmse": 0.816496580927726,
+        "exact_count_n": 29,
+        "exact_count_fraction": 0.3333333333333333,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -46,
+        "cumulative_absolute_error": 58,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "5fps_causal_base": {
+        "n": 87,
+        "mae": 1.0229885057471264,
+        "rmse": 1.0774597626964475,
+        "exact_count_n": 4,
+        "exact_count_fraction": 0.04597701149425287,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 1,
+        "cumulative_signed_error": -15,
+        "cumulative_absolute_error": 89,
+        "maximum_absolute_error": 2,
+        "last_count_error": 1
+      },
+      "5fps_causal_guard": {
+        "n": 87,
+        "mae": 0.6666666666666666,
+        "rmse": 0.816496580927726,
+        "exact_count_n": 29,
+        "exact_count_fraction": 0.3333333333333333,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -46,
+        "cumulative_absolute_error": 58,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      },
+      "fixed_18": {
+        "n": 87,
+        "mae": 0.6666666666666666,
+        "rmse": 0.816496580927726,
+        "exact_count_n": 29,
+        "exact_count_fraction": 0.3333333333333333,
+        "change_n": 5,
+        "correct_changed_direction": 0,
+        "correct_changed_delta": 0,
+        "correct_positive_delta": 0,
+        "correct_negative_delta": 0,
+        "steady_n": 82,
+        "steady_false_change": 0,
+        "cumulative_signed_error": -46,
+        "cumulative_absolute_error": 58,
+        "maximum_absolute_error": 1,
+        "last_count_error": 0
+      }
+    }
+  },
+  "field_regressions": {
+    "replay_bright_1": {
+      "2fps_fixed_map_retrospective_base": {
+        "normal_matched_frames": 6,
+        "normal_labeled_frames": 6,
+        "wrongly_linked_labeled_frames": 12,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "normal_matched_frames": 6,
+        "normal_labeled_frames": 6,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      },
+      "2fps_causal_base": {
+        "normal_matched_frames": 6,
+        "normal_labeled_frames": 6,
+        "wrongly_linked_labeled_frames": 12,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "2fps_causal_guard": {
+        "normal_matched_frames": 6,
+        "normal_labeled_frames": 6,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      }
+    },
+    "replay_bright_2": {
+      "2fps_fixed_map_retrospective_base": {
+        "normal_matched_frames": 4,
+        "normal_labeled_frames": 4,
+        "wrongly_linked_labeled_frames": 13,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "2fps_fixed_map_retrospective_guard": {
+        "normal_matched_frames": 4,
+        "normal_labeled_frames": 4,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      },
+      "2fps_causal_base": {
+        "normal_matched_frames": 4,
+        "normal_labeled_frames": 4,
+        "wrongly_linked_labeled_frames": 13,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "2fps_causal_guard": {
+        "normal_matched_frames": 4,
+        "normal_labeled_frames": 4,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      }
+    },
+    "replay_distant": {
+      "5fps_fixed_map_retrospective_base": {
+        "normal_matched_frames": 24,
+        "normal_labeled_frames": 24,
+        "wrongly_linked_labeled_frames": 28,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "5fps_fixed_map_retrospective_guard": {
+        "normal_matched_frames": 24,
+        "normal_labeled_frames": 24,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      },
+      "5fps_causal_base": {
+        "normal_matched_frames": 24,
+        "normal_labeled_frames": 24,
+        "wrongly_linked_labeled_frames": 28,
+        "matched_episodes": 1,
+        "case_window_plus": 1,
+        "same_track_lineage_plus": 1
+      },
+      "5fps_causal_guard": {
+        "normal_matched_frames": 24,
+        "normal_labeled_frames": 24,
+        "wrongly_linked_labeled_frames": 0,
+        "matched_episodes": 1,
+        "case_window_plus": 0,
+        "same_track_lineage_plus": 0
+      }
+    }
+  },
+  "runs": {
+    "2fps_fixed_map_retrospective_base": {
+      "positions_tested": 2461,
+      "allocated": {
+        "top_left": 24,
+        "bottom_left": 104,
+        "bottom_right": 37
+      },
+      "aisle_tracks": {
+        "top_left": 19,
+        "bottom_left": 77,
+        "bottom_right": 24
+      },
+      "outcomes": {
+        "LOST": 28,
+        "STILL": 83,
+        "RECORDING_END": 6,
+        "TIMEOUT": 3
+      },
+      "routes": {
+        "EAE": 4,
+        "PAE": 4,
+        "EAP": 8,
+        "UAP": 20,
+        "UAU": 39,
+        "EAU": 5,
+        "UAE": 3,
+        "PAU": 11,
+        "PAP": 26
+      },
+      "gap_resumes_proxy": 32,
+      "inc_dec": {
+        "plus": 8,
+        "minus": 4
+      },
+      "wall_s": 1.807782199999565,
+      "tick_p50_p95_p99_ms": [
+        0.5938000003880006,
+        1.7026000004989328,
+        2.643400000124531
+      ],
+      "memory_mib": {
+        "initial_rss": 145.66015625,
+        "final_rss": 219.3515625,
+        "process_peak_rss": 219.3515625
+      },
+      "exact_71a472b_baseline": true,
+      "stationary_vetoes": 0
+    },
+    "2fps_fixed_map_retrospective_guard": {
+      "positions_tested": 2461,
+      "allocated": {
+        "top_left": 26,
+        "bottom_left": 106,
+        "bottom_right": 41
+      },
+      "aisle_tracks": {
+        "top_left": 19,
+        "bottom_left": 75,
+        "bottom_right": 27
+      },
+      "outcomes": {
+        "LOST": 55,
+        "STILL": 59,
+        "RECORDING_END": 4,
+        "TIMEOUT": 3
+      },
+      "routes": {
+        "PAU": 15,
+        "EAE": 7,
+        "UAU": 53,
+        "PAE": 3,
+        "UAP": 10,
+        "EAU": 6,
+        "UAE": 3,
+        "PAP": 23,
+        "EAP": 1
+      },
+      "gap_resumes_proxy": 85,
+      "inc_dec": {
+        "plus": 1,
+        "minus": 2
+      },
+      "wall_s": 3.742042100000617,
+      "tick_p50_p95_p99_ms": [
+        0.9624000003896072,
+        3.950000000259024,
+        5.355080000117596
+      ],
+      "memory_mib": {
+        "initial_rss": 145.28125,
+        "final_rss": 221.2109375,
+        "process_peak_rss": 221.2109375
+      },
+      "exact_71a472b_baseline": null,
+      "stationary_vetoes": 483
+    },
+    "2fps_causal_base": {
+      "positions_tested": 1741,
+      "allocated": {
+        "top_left": 12,
+        "bottom_left": 61,
+        "bottom_right": 29
+      },
+      "aisle_tracks": {
+        "top_left": 10,
+        "bottom_left": 44,
+        "bottom_right": 18
+      },
+      "outcomes": {
+        "LOST": 16,
+        "STILL": 49,
+        "RECORDING_END": 6,
+        "TIMEOUT": 1
+      },
+      "routes": {
+        "EAE": 2,
+        "UAU": 27,
+        "EAU": 3,
+        "UAE": 1,
+        "PAU": 10,
+        "PAP": 16,
+        "EAP": 2,
+        "UAP": 11
+      },
+      "gap_resumes_proxy": 9,
+      "inc_dec": {
+        "plus": 2,
+        "minus": 0
+      },
+      "wall_s": 1.2310281000000032,
+      "tick_p50_p95_p99_ms": [
+        0.5799000000479282,
+        1.5616000000591157,
+        2.503520000209391
+      ],
+      "memory_mib": {
+        "initial_rss": 145.3671875,
+        "final_rss": 199.64453125,
+        "process_peak_rss": 199.64453125
+      },
+      "exact_71a472b_baseline": true,
+      "stationary_vetoes": 0
+    },
+    "2fps_causal_guard": {
+      "positions_tested": 1741,
+      "allocated": {
+        "top_left": 14,
+        "bottom_left": 65,
+        "bottom_right": 32
+      },
+      "aisle_tracks": {
+        "top_left": 11,
+        "bottom_left": 44,
+        "bottom_right": 20
+      },
+      "outcomes": {
+        "LOST": 32,
+        "STILL": 38,
+        "RECORDING_END": 4,
+        "TIMEOUT": 1
+      },
+      "routes": {
+        "UAU": 39,
+        "EAE": 3,
+        "EAU": 4,
+        "UAE": 1,
+        "PAU": 9,
+        "PAP": 13,
+        "UAP": 5,
+        "PAE": 1
+      },
+      "gap_resumes_proxy": 48,
+      "inc_dec": {
+        "plus": 0,
+        "minus": 0
+      },
+      "wall_s": 2.312500299999556,
+      "tick_p50_p95_p99_ms": [
+        0.9084000002985704,
+        3.630700000030629,
+        4.716100000223372
+      ],
+      "memory_mib": {
+        "initial_rss": 145.453125,
+        "final_rss": 200.80859375,
+        "process_peak_rss": 200.80859375
+      },
+      "exact_71a472b_baseline": null,
+      "stationary_vetoes": 339
+    },
+    "5fps_fixed_map_retrospective_base": {
+      "positions_tested": 6151,
+      "allocated": {
+        "top_left": 33,
+        "bottom_left": 117,
+        "bottom_right": 37
+      },
+      "aisle_tracks": {
+        "top_left": 26,
+        "bottom_left": 84,
+        "bottom_right": 24
+      },
+      "outcomes": {
+        "LOST": 36,
+        "STILL": 83,
+        "RECORDING_END": 8,
+        "TIMEOUT": 7
+      },
+      "routes": {
+        "UAU": 54,
+        "PAP": 21,
+        "EAE": 4,
+        "PAE": 3,
+        "EAP": 5,
+        "UAE": 2,
+        "UAP": 26,
+        "EAU": 4,
+        "PAU": 15
+      },
+      "gap_resumes_proxy": 190,
+      "inc_dec": {
+        "plus": 5,
+        "minus": 3
+      },
+      "wall_s": 4.60047029999987,
+      "tick_p50_p95_p99_ms": [
+        0.6109999994805548,
+        1.6997000002447749,
+        2.567000000453845
+      ],
+      "memory_mib": {
+        "initial_rss": 145.56640625,
+        "final_rss": 300.23046875,
+        "process_peak_rss": 300.23046875
+      },
+      "exact_71a472b_baseline": true,
+      "stationary_vetoes": 0
+    },
+    "5fps_fixed_map_retrospective_guard": {
+      "positions_tested": 6151,
+      "allocated": {
+        "top_left": 45,
+        "bottom_left": 158,
+        "bottom_right": 54
+      },
+      "aisle_tracks": {
+        "top_left": 31,
+        "bottom_left": 108,
+        "bottom_right": 35
+      },
+      "outcomes": {
+        "LOST": 115,
+        "STILL": 50,
+        "RECORDING_END": 6,
+        "TIMEOUT": 3
+      },
+      "routes": {
+        "PAU": 15,
+        "UAU": 105,
+        "EAE": 7,
+        "PAP": 20,
+        "UAE": 7,
+        "EAU": 5,
+        "UAP": 13,
+        "PAE": 1,
+        "EAP": 1
+      },
+      "gap_resumes_proxy": 287,
+      "inc_dec": {
+        "plus": 1,
+        "minus": 1
+      },
+      "wall_s": 17.68314680000003,
+      "tick_p50_p95_p99_ms": [
+        1.8484000001990353,
+        8.323249999648397,
+        12.076250000063737
+      ],
+      "memory_mib": {
+        "initial_rss": 145.3046875,
+        "final_rss": 327.3828125,
+        "process_peak_rss": 327.3828125
+      },
+      "exact_71a472b_baseline": null,
+      "stationary_vetoes": 1907
+    },
+    "5fps_causal_base": {
+      "positions_tested": 4351,
+      "allocated": {
+        "top_left": 18,
+        "bottom_left": 75,
+        "bottom_right": 30
+      },
+      "aisle_tracks": {
+        "top_left": 12,
+        "bottom_left": 50,
+        "bottom_right": 18
+      },
+      "outcomes": {
+        "LOST": 17,
+        "STILL": 51,
+        "RECORDING_END": 8,
+        "TIMEOUT": 4
+      },
+      "routes": {
+        "EAE": 2,
+        "UAU": 37,
+        "EAP": 1,
+        "UAP": 15,
+        "EAU": 2,
+        "PAU": 12,
+        "PAP": 11
+      },
+      "gap_resumes_proxy": 103,
+      "inc_dec": {
+        "plus": 1,
+        "minus": 0
+      },
+      "wall_s": 3.126819500000238,
+      "tick_p50_p95_p99_ms": [
+        0.6088000000090688,
+        1.6279999999824213,
+        2.529149999645597
+      ],
+      "memory_mib": {
+        "initial_rss": 145.12109375,
+        "final_rss": 259.18359375,
+        "process_peak_rss": 259.18359375
+      },
+      "exact_71a472b_baseline": true,
+      "stationary_vetoes": 0
+    },
+    "5fps_causal_guard": {
+      "positions_tested": 4351,
+      "allocated": {
+        "top_left": 23,
+        "bottom_left": 101,
+        "bottom_right": 45
+      },
+      "aisle_tracks": {
+        "top_left": 16,
+        "bottom_left": 63,
+        "bottom_right": 28
+      },
+      "outcomes": {
+        "LOST": 70,
+        "STILL": 30,
+        "RECORDING_END": 6,
+        "TIMEOUT": 1
+      },
+      "routes": {
+        "UAU": 71,
+        "EAE": 4,
+        "UAP": 8,
+        "UAE": 2,
+        "EAU": 1,
+        "PAP": 10,
+        "PAU": 11
+      },
+      "gap_resumes_proxy": 163,
+      "inc_dec": {
+        "plus": 0,
+        "minus": 0
+      },
+      "wall_s": 11.496406599999318,
+      "tick_p50_p95_p99_ms": [
+        1.6509999995832914,
+        8.09454999944137,
+        11.094249999587191
+      ],
+      "memory_mib": {
+        "initial_rss": 145.24609375,
+        "final_rss": 274.1640625,
+        "process_peak_rss": 274.1640625
+      },
+      "exact_71a472b_baseline": null,
+      "stationary_vetoes": 1255
+    }
+  },
+  "synthetic": {
+    "seeded": {
+      "base": {
+        "correct": 1268,
+        "wrong": 0,
+        "missed": 96,
+        "right_hold": 148,
+        "opportunities": 1364,
+        "identity_errors": 0,
+        "recoveries": 0,
+        "recovery_opportunities": 8
+      },
+      "guard": {
+        "correct": 1264,
+        "wrong": 0,
+        "missed": 100,
+        "right_hold": 148,
+        "opportunities": 1364,
+        "identity_errors": 0,
+        "recoveries": 0,
+        "recovery_opportunities": 8
+      }
+    },
+    "automatic": {
+      "base": {
+        "cases": 64,
+        "discoveries": 64,
+        "allocated_tracks": 93,
+        "ended_tracks": 93,
+        "target_opportunities": 1492,
+        "correct_target_frames": 1407,
+        "best_single_id_frames": 1343,
+        "untracked_between_observations": 85,
+        "target_id_fragments_beyond_first": 8,
+        "duplicate_target_frames": 0,
+        "known_rival_or_unknown_attachment_frames": 0,
+        "known_stationary_attachment_frames": 0,
+        "occlusion_tests": 8,
+        "same_id_recovered_within_1s": 0
+      },
+      "guard": {
+        "cases": 64,
+        "discoveries": 64,
+        "allocated_tracks": 120,
+        "ended_tracks": 120,
+        "target_opportunities": 1492,
+        "correct_target_frames": 1407,
+        "best_single_id_frames": 1319,
+        "untracked_between_observations": 85,
+        "target_id_fragments_beyond_first": 12,
+        "duplicate_target_frames": 4,
+        "known_rival_or_unknown_attachment_frames": 0,
+        "known_stationary_attachment_frames": 0,
+        "occlusion_tests": 8,
+        "same_id_recovered_within_1s": 0
+      }
+    },
+    "details": [
+      {
+        "scene": "parallel_pass",
+        "fps": 2,
+        "clip": "parallel_pass-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 2,
+        "clip": "parallel_pass-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 2,
+        "clip": "parallel_pass-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 2,
+        "clip": "parallel_pass-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 5,
+        "clip": "parallel_pass-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 5,
+        "clip": "parallel_pass-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 5,
+        "clip": "parallel_pass-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "parallel_pass",
+        "fps": 5,
+        "clip": "parallel_pass-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 2,
+        "clip": "crossing-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 2,
+        "clip": "crossing-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 2,
+        "clip": "crossing-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 2,
+        "clip": "crossing-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 5,
+        "clip": "crossing-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 3,
+            "ended_tracks": 3,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 28,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 1,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 5,
+        "clip": "crossing-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 3,
+            "ended_tracks": 3,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 28,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 1,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 5,
+        "clip": "crossing-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 3,
+            "ended_tracks": 3,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 28,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 1,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "crossing",
+        "fps": 5,
+        "clip": "crossing-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 3,
+            "ended_tracks": 3,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 28,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 1,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 2,
+        "clip": "occlusion_return-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 2,
+        "clip": "occlusion_return-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 2,
+        "clip": "occlusion_return-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 2,
+        "clip": "occlusion_return-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 12,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 6,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 5,
+        "clip": "occlusion_return-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 5,
+        "clip": "occlusion_return-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 5,
+        "clip": "occlusion_return-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "occlusion_return",
+        "fps": 5,
+        "clip": "occlusion_return-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 30,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 13,
+            "untracked_between_observations": 6,
+            "target_id_fragments_beyond_first": 1,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 1,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 2,
+        "clip": "slow-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 2,
+        "clip": "slow-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 2,
+        "clip": "slow-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 14,
+            "best_single_id_frames": 14,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 14,
+            "best_single_id_frames": 14,
+            "untracked_between_observations": 1,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 2,
+        "clip": "slow-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 5,
+        "clip": "slow-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 5,
+        "clip": "slow-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 5,
+        "clip": "slow-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "slow",
+        "fps": 5,
+        "clip": "slow-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 38,
+            "correct_target_frames": 36,
+            "best_single_id_frames": 36,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 2,
+        "clip": "stop_restart-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 2,
+        "clip": "stop_restart-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 2,
+        "clip": "stop_restart-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 2,
+        "clip": "stop_restart-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 5,
+            "ended_tracks": 5,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 5,
+        "clip": "stop_restart-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 5,
+        "clip": "stop_restart-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 5,
+        "clip": "stop_restart-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "stop_restart",
+        "fps": 5,
+        "clip": "stop_restart-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 2,
+        "clip": "reversal-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 5,
+            "ended_tracks": 5,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 2,
+        "clip": "reversal-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 5,
+            "ended_tracks": 5,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 2,
+        "clip": "reversal-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 2,
+        "clip": "reversal-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 5,
+        "clip": "reversal-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 5,
+        "clip": "reversal-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 9,
+            "ended_tracks": 9,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 5,
+        "clip": "reversal-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 9,
+            "ended_tracks": 9,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "reversal",
+        "fps": 5,
+        "clip": "reversal-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 2,
+        "clip": "park_near_neighbor-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 2,
+        "clip": "park_near_neighbor-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 2,
+        "clip": "park_near_neighbor-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 2,
+        "clip": "park_near_neighbor-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 15,
+            "correct_target_frames": 15,
+            "best_single_id_frames": 15,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 5,
+        "clip": "park_near_neighbor-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 5,
+        "clip": "park_near_neighbor-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 5,
+        "clip": "park_near_neighbor-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "park_near_neighbor",
+        "fps": 5,
+        "clip": "park_near_neighbor-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 1,
+            "ended_tracks": 1,
+            "target_opportunities": 36,
+            "correct_target_frames": 34,
+            "best_single_id_frames": 34,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 2,
+        "clip": "camera_shift-2-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 2,
+        "clip": "camera_shift-2-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 2,
+        "clip": "camera_shift-2-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 2,
+        "clip": "camera_shift-2-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 11,
+            "correct_target_frames": 11,
+            "best_single_id_frames": 11,
+            "untracked_between_observations": 0,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 5,
+        "clip": "camera_shift-5-2021",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 5,
+        "clip": "camera_shift-5-2027",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 5,
+        "clip": "camera_shift-5-2041",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      },
+      {
+        "scene": "camera_shift",
+        "fps": 5,
+        "clip": "camera_shift-5-2053",
+        "arms": {
+          "base": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          },
+          "guard": {
+            "cases": 1,
+            "discoveries": 1,
+            "allocated_tracks": 2,
+            "ended_tracks": 2,
+            "target_opportunities": 26,
+            "correct_target_frames": 24,
+            "best_single_id_frames": 24,
+            "untracked_between_observations": 2,
+            "target_id_fragments_beyond_first": 0,
+            "duplicate_target_frames": 0,
+            "known_rival_or_unknown_attachment_frames": 0,
+            "known_stationary_attachment_frames": 0,
+            "occlusion_tests": 0,
+            "same_id_recovered_within_1s": 0
+          }
+        }
+      }
+    ],
+    "exact_0ce0608_synthetic_regression": true
+  },
+  "normal_parking_reference": {
+    "baseline_route": "EAP",
+    "guard_overlapping_tracks": [
+      {
+        "overlapping_observations": 17,
+        "route": "EAU",
+        "termination": "LOST"
+      },
+      {
+        "overlapping_observations": 309,
+        "route": "UAP",
+        "termination": "STILL"
+      }
+    ],
+    "guard_count_same_maneuver_confirmed": false,
+    "basis": "Work visual parking maneuver and matched cached detector boxes, post-replay only"
+  },
+  "field_full_sequence_identity_ground_truth": null,
+  "physical_entry_exit_verification": null
+}
