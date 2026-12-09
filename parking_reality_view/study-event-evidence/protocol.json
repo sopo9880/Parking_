@@ -1,0 +1,12 @@
+{
+ "base":"cbebfa3",
+ "seed":18,
+ "scope":{"verified_field_gates":[],"sensor_offsets_verified":false},
+ "window":{"seconds":12,"edge_candidates":9,"quiet_comparators":6},
+ "cadence":{"base":2,"alternatives":[5,10],"native_visual":30,"hybrid_extra_interval_ticks_30hz":3},
+ "evidence":{"match_max_gap_s":1.5,"max_track_history_s":12,"park_dwell_s":2.5,"approach_dwell_s":0.75,"motion_min_px":13,"max_park_motion_px":8,"departure_displacement_px":22,"empty_checks":2,"cover_iou":0.16,"edge_margin_px":17,"fov_min_travel_px":17,"fov_max_gap_s":1.4,"background_min_s":0.7,"background_match_mae":13,"background_prior_contrast_mae":20},
+ "engine_size":[480,270],
+ "seg_sha256":"a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c",
+ "blind":{"deduplicate_same_camera_and_time_seconds":8,"negative_clips_minimum":6},
+ "policy":"No historical counts are inputs besides initial 18. Physical boundary events are disabled unless independent evidence exists. Clip selection is offline and label-free; per-frame inference and dynamic triggers are causal inside each clip."
+}
