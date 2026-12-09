@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>입출차 판단 근거 비교</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f4;color:#19333f;font:15px system-ui}main{max-width:1460px;margin:auto;padding:22px}h1{font-size:30px;margin:0 0 8px}h2{font-size:16px;margin:0 0 9px}.muted{color:#516873}.status,.grid{display:grid;gap:11px;margin:13px 0}.status{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1.2fr 1fr}.card{background:#fff;border:1px solid #cddce1;border-radius:8px;padding:12px}.stat b{display:block;margin-top:5px;font-size:23px;color:#086860}.notice{padding-left:11px;border-left:4px solid #c48a3e}button,select{padding:8px;border:0;border-radius:6px;background:#236b69;color:white;font:inherit}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:7px;border-bottom:1px solid #e2eaec}canvas{display:block;width:100%}.check{background:#eef4f5;border-radius:6px;padding:8px;margin:7px 0;color:#34505f}.strong{font-weight:700;color:#086860}@media(max-width:800px){.grid{grid-template-columns:1fr}.status{grid-template-columns:repeat(2,1fr)}}
+</style>
+<main><h1>입출차 판단 근거 비교</h1><p class="notice muted">주차 위치 이탈 · CCTV 관측 이탈 · 검증된 집계 범위 통과를 따로 기록합니다.</p>
+<div class="status" id="status"></div>
+<div class="grid"><div class="card"><h2>현장 화면 경계 후보 9건</h2><select id="scenario"></select><p id="basis" class="muted"></p><div id="events"></div></div>
+<div class="card"><h2>합성 정답에서의 사건 비교</h2><table><thead><tr><th>방식</th><th>위치 이탈 적중</th><th>잘못된 위치 이탈</th><th>화면 이탈 적중</th></tr></thead><tbody id="synth"></tbody></table></div></div>
+<section class="card"><h2>현장 검증 경계 증감과 역사 집계</h2><canvas id="chart" width="1100" height="210"></canvas><p class="muted">현장 접근과 이탈 후보는 증감에 반영하지 않았습니다. 원본 영상은 로컬에 보관합니다.</p></section>
+</main><script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),el=x=>document.getElementById(x);
+const label={'2Hz':'2 FPS','5Hz':'5 FPS','10Hz':'10 FPS','2Hz_plus_motion':'2 FPS + 정밀 분석',R86_2:'연구 86 · 2 FPS',new_2:'신규 · 2 FPS',new_5:'신규 · 5 FPS',new_10:'신규 · 10 FPS',new_hybrid:'신규 · 2 FPS + 정밀 분석'};
+for(const [k,v] of [['최초 전체 수량',18],['현장 범위 진입',0],['현장 범위 이탈',0],['블라인드 검수 준비',D.blind]]){
+ const box=document.createElement('div');box.className='card stat';box.textContent=k;const b=document.createElement('b');b.textContent=v;box.append(b);el('status').append(box);}
+for(const [k,r] of Object.entries(D.synthetic)){
+ const a=r.POSITION_LEFT,b=r.FOV_EXIT,row=document.createElement('tr');
+ for(const x of [label[k],a.tp+'/'+(a.tp+a.fn),a.fp,b.tp+'/'+(b.tp+b.fn)]){const td=document.createElement('td');td.textContent=x;row.append(td);}el('synth').append(row);}
+D.cases.forEach((r,i)=>el('scenario').add(new Option('이전 화면 경계 후보 '+r.case,i)));
+window.selectCase=i=>{const r=D.cases[i];el('scenario').value=i;
+ el('basis').textContent='이전 화면 '+(r.direction==='IN'?'등장':'이탈')+' 후보 · 실제 집계 경계 UNKNOWN';
+ el('events').replaceChildren();for(const [k,v] of Object.entries(r.local_states_near_prior_box)){
+ const line=document.createElement('p');line.className='check';line.textContent=label[k]+' · '+(v.join(' / ')||'대응 상태 근거 없음');el('events').append(line);}
+ document.documentElement.dataset.rendered='yes';};
+el('scenario').onchange=e=>selectCase(Number(e.target.value));selectCase(4);
+const ctx=el('chart').getContext('2d'),x=t=>45+t/1230*1025,y=n=>170-(n-17)*38;
+ctx.font='13px system-ui';
+for(let n=17;n<=21;n++){ctx.strokeStyle='#d9e3e8';ctx.beginPath();ctx.moveTo(x(0),y(n));ctx.lineTo(x(1230),y(n));ctx.stroke();ctx.fillStyle='#435d6b';ctx.fillText(n,15,y(n)+4);}
+for(const [k,color] of [[1,'#a77537'],[2,'#087976']]){ctx.strokeStyle=color;ctx.lineWidth=2.2;ctx.beginPath();D.trace.forEach((r,i)=>i?ctx.lineTo(x(r[0]),y(r[k])):ctx.moveTo(x(r[0]),y(r[k])));ctx.stroke();}
+ctx.fillStyle='#a77537';ctx.fillText('역사 고유 수',60,194);ctx.fillStyle='#087976';ctx.fillText('확인 경계 증감 · 18대',178,194);
+</script></html>

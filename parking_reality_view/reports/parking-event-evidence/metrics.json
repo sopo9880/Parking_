@@ -1,0 +1,4795 @@
+{
+  "sealed_input": {
+    "sealed_clips_sha256": "bd630f882a2047a8e9c176c12eb1e9b7d410947235470b462e074b482336991e",
+    "sealed_metrics_sha256": "16aefc8e01b8d41d3e1eadbeeebaca2b25aecf8faed88bfa96836b574aa7151b",
+    "historical_truth_read": false
+  },
+  "field": {
+    "field_clip_modes": {
+      "2Hz": {
+        "emitted": {
+          "FIRST_SEEN": 440,
+          "PARKING_CANDIDATE": 348,
+          "UNKNOWN": 185,
+          "PARKED": 268,
+          "OCCLUDED": 119,
+          "MOVING": 30,
+          "DEPARTURE_CANDIDATE": 22,
+          "APPROACHING": 1
+        },
+        "state_rows": {
+          "FIRST_SEEN": 767,
+          "PARKING_CANDIDATE": 941,
+          "UNKNOWN": 700,
+          "PARKED": 3834,
+          "OCCLUDED": 458,
+          "MOVING": 115,
+          "DEPARTURE_CANDIDATE": 144,
+          "APPROACHING": 2
+        },
+        "processed_camera_samples": 1080,
+        "elapsed_s": 0.8552618999965489,
+        "unknown_and_occlusion_sample_fraction": 0.16635540870564575
+      },
+      "5Hz": {
+        "emitted": {
+          "FIRST_SEEN": 469,
+          "UNKNOWN": 293,
+          "PARKING_CANDIDATE": 443,
+          "PARKED": 289,
+          "OCCLUDED": 230,
+          "MOVING": 40,
+          "DEPARTURE_CANDIDATE": 38,
+          "APPROACHING": 3,
+          "FOV_EXIT": 1,
+          "POSITION_LEFT": 1
+        },
+        "state_rows": {
+          "FIRST_SEEN": 1388,
+          "UNKNOWN": 2223,
+          "PARKING_CANDIDATE": 2766,
+          "PARKED": 9195,
+          "OCCLUDED": 1684,
+          "MOVING": 322,
+          "DEPARTURE_CANDIDATE": 431,
+          "APPROACHING": 7,
+          "FOV_EXIT": 7,
+          "POSITION_LEFT": 1
+        },
+        "processed_camera_samples": 2700,
+        "elapsed_s": 2.060288800043054,
+        "unknown_and_occlusion_sample_fraction": 0.21676653351087438
+      },
+      "10Hz": {
+        "emitted": {
+          "FIRST_SEEN": 483,
+          "UNKNOWN": 390,
+          "PARKING_CANDIDATE": 557,
+          "PARKED": 291,
+          "OCCLUDED": 335,
+          "MOVING": 60,
+          "DEPARTURE_CANDIDATE": 42,
+          "APPROACHING": 3,
+          "FOV_EXIT": 1
+        },
+        "state_rows": {
+          "FIRST_SEEN": 2480,
+          "UNKNOWN": 5921,
+          "PARKING_CANDIDATE": 5253,
+          "PARKED": 17983,
+          "OCCLUDED": 4155,
+          "MOVING": 696,
+          "DEPARTURE_CANDIDATE": 690,
+          "APPROACHING": 14,
+          "FOV_EXIT": 14
+        },
+        "processed_camera_samples": 5400,
+        "elapsed_s": 4.203186799888499,
+        "unknown_and_occlusion_sample_fraction": 0.2708165349674784
+      },
+      "2Hz_plus_motion": {
+        "emitted": {
+          "FIRST_SEEN": 455,
+          "PARKING_CANDIDATE": 370,
+          "UNKNOWN": 223,
+          "PARKED": 270,
+          "OCCLUDED": 149,
+          "MOVING": 42,
+          "DEPARTURE_CANDIDATE": 29,
+          "APPROACHING": 2
+        },
+        "state_rows": {
+          "FIRST_SEEN": 942,
+          "PARKING_CANDIDATE": 1265,
+          "UNKNOWN": 1337,
+          "PARKED": 4812,
+          "OCCLUDED": 791,
+          "MOVING": 296,
+          "DEPARTURE_CANDIDATE": 213,
+          "APPROACHING": 12
+        },
+        "processed_camera_samples": 1366,
+        "elapsed_s": 1.111453199875541,
+        "unknown_and_occlusion_sample_fraction": 0.2201075713694663
+      }
+    },
+    "native_visual_only": {
+      "windows": 15,
+      "motion_episodes": 20,
+      "proxy_nuisance_camera_ticks": 0,
+      "physical_behaviors_can_be_inferred_from_pixel_motion_only": false
+    },
+    "field_edge_case_audit": [
+      {
+        "case": 1,
+        "edge": "right",
+        "direction": "OUT",
+        "camera": "bottom_left",
+        "local_states_near_prior_box": {
+          "2Hz": [],
+          "5Hz": [],
+          "10Hz": [],
+          "2Hz_plus_motion": []
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 2,
+        "edge": "right",
+        "direction": "IN",
+        "camera": "bottom_left",
+        "local_states_near_prior_box": {
+          "2Hz": [],
+          "5Hz": [],
+          "10Hz": [],
+          "2Hz_plus_motion": []
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 3,
+        "edge": "bottom",
+        "direction": "IN",
+        "camera": "bottom_left",
+        "local_states_near_prior_box": {
+          "2Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "5Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED"
+          ],
+          "10Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 4,
+        "edge": "bottom",
+        "direction": "OUT",
+        "camera": "bottom_left",
+        "local_states_near_prior_box": {
+          "2Hz": [
+            "APPROACHING",
+            "MOVING"
+          ],
+          "5Hz": [
+            "APPROACHING",
+            "MOVING",
+            "UNKNOWN"
+          ],
+          "10Hz": [
+            "APPROACHING",
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "APPROACHING",
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 5,
+        "edge": "right",
+        "direction": "OUT",
+        "camera": "top_left",
+        "local_states_near_prior_box": {
+          "2Hz": [],
+          "5Hz": [
+            "APPROACHING",
+            "FOV_EXIT",
+            "MOVING",
+            "UNKNOWN"
+          ],
+          "10Hz": [
+            "APPROACHING",
+            "FOV_EXIT",
+            "MOVING",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "MOVING",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 6,
+        "edge": "right",
+        "direction": "OUT",
+        "camera": "bottom_right",
+        "local_states_near_prior_box": {
+          "2Hz": [],
+          "5Hz": [],
+          "10Hz": [],
+          "2Hz_plus_motion": []
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 7,
+        "edge": "bottom",
+        "direction": "IN",
+        "camera": "bottom_right",
+        "local_states_near_prior_box": {
+          "2Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "5Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "10Hz": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "FIRST_SEEN",
+            "MOVING",
+            "OCCLUDED",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 8,
+        "edge": "right",
+        "direction": "IN",
+        "camera": "bottom_left",
+        "local_states_near_prior_box": {
+          "2Hz": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "5Hz": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "10Hz": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      },
+      {
+        "case": 9,
+        "edge": "left",
+        "direction": "OUT",
+        "camera": "bottom_right",
+        "local_states_near_prior_box": {
+          "2Hz": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "5Hz": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "10Hz": [
+            "FIRST_SEEN",
+            "OCCLUDED",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ],
+          "2Hz_plus_motion": [
+            "FIRST_SEEN",
+            "PARKING_CANDIDATE",
+            "UNKNOWN"
+          ]
+        },
+        "actual_scope_crossing": "UNVERIFIED"
+      }
+    ],
+    "cross_camera_research": {
+      "proxy_pair_rows": 153,
+      "deduplicated_physical_events": 0,
+      "clock_offset_and_connection": null
+    },
+    "field_windows": 15,
+    "verified_scope_entries": 0,
+    "verified_scope_exits": 0,
+    "field_unverified_scope_count_unchanged": 18,
+    "archived_R86_mode_proxy_counts_over_windows": {
+      "REAPPEARED": 435,
+      "MOTION_STARTED": 85,
+      "PARK_POSITION_LEFT": 34,
+      "REPLACEMENT_CANDIDATE": 11,
+      "OCCLUSION_CANDIDATE": 405,
+      "LONG_STATIONARY": 11,
+      "PARK_START_CANDIDATE": 31,
+      "PARK_COMPLETE_CANDIDATE": 24,
+      "FIRST_SEEN": 40,
+      "FOV_EXIT_CANDIDATE": 2,
+      "VISIBLE_VACANCY": 2
+    },
+    "note": "Window replays are reset/cold-start and overlap in a few prior candidate clips. Archived R86 uses full-video track history and different detector; archived metrics are descriptive, not controlled cadence."
+  },
+  "historical_shadow_total": {
+    "historic_count_reference_samples": 123,
+    "verified_field_scope_events": 0,
+    "mae": 0.7967479674796748,
+    "rmse": 0.979463931697301,
+    "final_error": -1,
+    "signed_cumulative_vehicle_samples": -98,
+    "equals_fixed_18": true,
+    "scope": "Historical aggregate only; facility-wide extent and physical crossings unverified. Count output evaluated as seed carry-forward, no field accuracy claim."
+  },
+  "blinded_review": {
+    "R86_input_cases": 33,
+    "observability_input_cases": 37,
+    "prior_combined_before_merge": 70,
+    "merged_prior_clip_groups": 49,
+    "overlap_removed": 21,
+    "additional_no_queued_candidate_clips": 6,
+    "total_blind_groups": 55,
+    "reviewer_labels_available": 0,
+    "caveat": "Same camera overlap and 8-second proximity are clip grouping, not proof of identical physical events. Public metrics do not contain case sources or identifiers."
+  },
+  "synthetic": {
+    "scenarios": 16,
+    "metrics": {
+      "new_2": {
+        "PARKED": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.8
+        },
+        "POSITION_LEFT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.25,
+          "median_matched_delay_s": 0.65
+        },
+        "FOV_EXIT": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.35
+        },
+        "SCOPE_ENTRY": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.63
+        },
+        "SCOPE_EXIT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.67
+        }
+      },
+      "new_5": {
+        "PARKED": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.9
+        },
+        "POSITION_LEFT": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "median_matched_delay_s": 0.275
+        },
+        "FOV_EXIT": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.32
+        },
+        "SCOPE_ENTRY": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.33
+        },
+        "SCOPE_EXIT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.47
+        }
+      },
+      "new_10": {
+        "PARKED": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.7
+        },
+        "POSITION_LEFT": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "median_matched_delay_s": 0.125
+        },
+        "FOV_EXIT": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.35
+        },
+        "SCOPE_ENTRY": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.23
+        },
+        "SCOPE_EXIT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.27
+        }
+      },
+      "new_hybrid": {
+        "PARKED": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.8
+        },
+        "POSITION_LEFT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.25,
+          "median_matched_delay_s": 0.15
+        },
+        "FOV_EXIT": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.35
+        },
+        "SCOPE_ENTRY": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.23
+        },
+        "SCOPE_EXIT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.27
+        }
+      },
+      "R86_2": {
+        "PARKED": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "median_matched_delay_s": 0.3
+        },
+        "POSITION_LEFT": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "median_matched_delay_s": null
+        },
+        "FOV_EXIT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "median_matched_delay_s": 0.95
+        },
+        "SCOPE_ENTRY": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "median_matched_delay_s": null
+        },
+        "SCOPE_EXIT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "median_matched_delay_s": null
+        }
+      }
+    },
+    "cases": {
+      "observed_position_departure": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.65
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "DEPARTURE_CANDIDATE": 1,
+            "POSITION_LEFT": 1,
+            "MOVING": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 2,
+            "DEPARTURE_CANDIDATE": 2,
+            "POSITION_LEFT": 1,
+            "MOVING": 6,
+            "UNKNOWN": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "DEPARTURE_CANDIDATE": 1,
+            "POSITION_LEFT": 1,
+            "MOVING": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 9,
+            "PARKED": 5,
+            "DEPARTURE_CANDIDATE": 3,
+            "POSITION_LEFT": 1,
+            "MOVING": 18,
+            "UNKNOWN": 8
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.15
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "DEPARTURE_CANDIDATE": 1,
+            "POSITION_LEFT": 1,
+            "MOVING": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 17,
+            "PARKED": 10,
+            "DEPARTURE_CANDIDATE": 5,
+            "POSITION_LEFT": 1,
+            "MOVING": 39,
+            "UNKNOWN": 17
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.15
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "DEPARTURE_CANDIDATE": 1,
+            "POSITION_LEFT": 1,
+            "MOVING": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 4,
+            "DEPARTURE_CANDIDATE": 5,
+            "POSITION_LEFT": 1,
+            "MOVING": 39,
+            "UNKNOWN": 4
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 16,
+            "UNKNOWN": 1,
+            "DEPARTED": 6
+          }
+        }
+      },
+      "clean_background_after_unseen_departure": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 3,
+            "UNKNOWN": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.2
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1,
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 9,
+            "PARKED": 7,
+            "UNKNOWN": 1,
+            "POSITION_LEFT": 7
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.1
+              ]
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1,
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 17,
+            "PARKED": 15,
+            "UNKNOWN": 1,
+            "POSITION_LEFT": 16
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 3,
+            "UNKNOWN": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 8,
+            "UNKNOWN": 7,
+            "DEPARTED": 6
+          }
+        }
+      },
+      "parked_vehicle_occluded": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 3,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 2,
+            "OCCLUDED": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 6,
+            "PARKING_CANDIDATE": 8,
+            "PARKED": 9,
+            "OCCLUDED": 6
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 3,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 2,
+            "OCCLUDED": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 12,
+            "PARKING_CANDIDATE": 24,
+            "PARKED": 22,
+            "OCCLUDED": 16
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 3,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 2,
+            "OCCLUDED": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 24,
+            "PARKING_CANDIDATE": 46,
+            "PARKED": 45,
+            "OCCLUDED": 34
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 3,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 2,
+            "OCCLUDED": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 6,
+            "PARKING_CANDIDATE": 8,
+            "PARKED": 9,
+            "OCCLUDED": 6
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 23,
+            "OCCLUDED": 15
+          }
+        }
+      },
+      "passing_vehicle_in_front": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "MOVING": 1,
+            "OCCLUDED": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 5,
+            "MOVING": 3,
+            "OCCLUDED": 16
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "MOVING": 1,
+            "OCCLUDED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 6,
+            "PARKING_CANDIDATE": 9,
+            "PARKED": 11,
+            "MOVING": 8,
+            "OCCLUDED": 34,
+            "UNKNOWN": 8
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "MOVING": 1,
+            "OCCLUDED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 11,
+            "PARKING_CANDIDATE": 17,
+            "PARKED": 23,
+            "MOVING": 17,
+            "OCCLUDED": 67,
+            "UNKNOWN": 17
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "MOVING": 1,
+            "OCCLUDED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 5,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 11,
+            "MOVING": 17,
+            "OCCLUDED": 23,
+            "UNKNOWN": 4
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 26,
+            "OCCLUDED": 1,
+            "UNKNOWN": 11
+          }
+        }
+      },
+      "replacement_without_visible_gap": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 6,
+            "PARKED": 13,
+            "OCCLUDED": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 18,
+            "PARKED": 32,
+            "OCCLUDED": 8
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 16,
+            "PARKING_CANDIDATE": 34,
+            "PARKED": 65,
+            "OCCLUDED": 17
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 6,
+            "PARKED": 13,
+            "OCCLUDED": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 23,
+            "OCCLUDED": 13
+          }
+        }
+      },
+      "detector_rekey": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 5,
+            "UNKNOWN": 13
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 9,
+            "PARKED": 12,
+            "UNKNOWN": 33
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 17,
+            "PARKED": 25,
+            "UNKNOWN": 65
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 5,
+            "UNKNOWN": 13
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 22,
+            "ESTIMATED_PRESENT": 1,
+            "OCCLUDED": 12
+          }
+        }
+      },
+      "brief_stop": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 20,
+            "APPROACHING": 2
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 50,
+            "APPROACHING": 6
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 99,
+            "APPROACHING": 12
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 92,
+            "APPROACHING": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 23
+          }
+        }
+      },
+      "parking_maneuver": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.8
+              ]
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 7,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 12
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.9
+              ]
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 17,
+            "PARKING_CANDIDATE": 9,
+            "PARKED": 30
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.7
+              ]
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 34,
+            "PARKING_CANDIDATE": 17,
+            "PARKED": 61
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.8
+              ]
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "PARKING_CANDIDATE": 1,
+            "PARKED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 24,
+            "PARKING_CANDIDATE": 3,
+            "PARKED": 12
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.3
+              ]
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "PARKED": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 23
+          }
+        }
+      },
+      "moving_fov_exit": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.45
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 8,
+            "FOV_EXIT": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 17,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 7
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 34,
+            "APPROACHING": 4,
+            "UNKNOWN": 3,
+            "FOV_EXIT": 14
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.45
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 34,
+            "APPROACHING": 3,
+            "FOV_EXIT": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.95
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FOV_EXIT": 1,
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 9,
+            "UNKNOWN": 2,
+            "DEPARTED": 12
+          }
+        }
+      },
+      "verified_scope_entry": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.22
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.63
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 8,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.32
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.33
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 22,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 7
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.32
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.23
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 45,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 4,
+            "UNKNOWN": 3,
+            "FOV_EXIT": 14
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.22
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.23
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 45,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 2,
+            "FOV_EXIT": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 11,
+            "UNKNOWN": 1,
+            "DEPARTED": 11
+          }
+        }
+      },
+      "verified_scope_exit": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.5
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.67
+              ]
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_EXIT": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 17,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 19,
+            "SCOPE_EXIT": 1,
+            "FOV_EXIT": 2
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.4
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.47
+              ]
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 17,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 46,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 6
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.4
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.27
+              ]
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 17,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 92,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 4,
+            "UNKNOWN": 3,
+            "FOV_EXIT": 11
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.5
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.27
+              ]
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 17,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 92,
+            "SCOPE_EXIT": 1,
+            "APPROACHING": 3,
+            "FOV_EXIT": 2
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 21,
+            "UNKNOWN": 1,
+            "DEPARTED": 1
+          }
+        }
+      },
+      "interior_handoff": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.18
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 9,
+            "APPROACHING": 1,
+            "FOV_EXIT": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.28
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 23,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 7
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.28
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 45,
+            "APPROACHING": 4,
+            "UNKNOWN": 3,
+            "FOV_EXIT": 14
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.18
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 31,
+            "APPROACHING": 2,
+            "FOV_EXIT": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 11,
+            "UNKNOWN": 1,
+            "DEPARTED": 11
+          }
+        }
+      },
+      "lost_detection_no_visual_change": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 6,
+            "PARKED": 8,
+            "UNKNOWN": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 18,
+            "PARKED": 20,
+            "UNKNOWN": 8
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 16,
+            "PARKING_CANDIDATE": 34,
+            "PARKED": 41,
+            "UNKNOWN": 17
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "UNKNOWN": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 6,
+            "PARKED": 8,
+            "UNKNOWN": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 18,
+            "ESTIMATED_PRESENT": 5
+          }
+        }
+      },
+      "obscured_bay_after_departure": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 11,
+            "PARKED": 8,
+            "OCCLUDED": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 8,
+            "PARKING_CANDIDATE": 30,
+            "PARKED": 20,
+            "OCCLUDED": 8
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 16,
+            "PARKING_CANDIDATE": 59,
+            "PARKED": 40,
+            "OCCLUDED": 17
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "PARKING_CANDIDATE": 2,
+            "PARKED": 2,
+            "OCCLUDED": 1
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "PARKING_CANDIDATE": 11,
+            "PARKED": 8,
+            "OCCLUDED": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {},
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 23,
+            "OCCLUDED": 15
+          }
+        }
+      },
+      "simultaneous_movement": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35,
+                0.48
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "MOVING": 2,
+            "APPROACHING": 1,
+            "FOV_EXIT": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 23,
+            "APPROACHING": 1,
+            "FOV_EXIT": 6
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35,
+                0.28
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "MOVING": 2,
+            "APPROACHING": 2,
+            "UNKNOWN": 2,
+            "FOV_EXIT": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 4,
+            "MOVING": 54,
+            "APPROACHING": 4,
+            "UNKNOWN": 2,
+            "FOV_EXIT": 14
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35,
+                0.38
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "MOVING": 2,
+            "APPROACHING": 2,
+            "UNKNOWN": 2,
+            "FOV_EXIT": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 7,
+            "MOVING": 107,
+            "APPROACHING": 9,
+            "UNKNOWN": 6,
+            "FOV_EXIT": 28
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.35,
+                0.48
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 2,
+            "MOVING": 2,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 2
+          },
+          "confirmed_scope_count_end": 18,
+          "state_observation_rows": {
+            "FIRST_SEEN": 7,
+            "MOVING": 98,
+            "APPROACHING": 5,
+            "UNKNOWN": 2,
+            "FOV_EXIT": 12
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 2
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 26,
+            "UNKNOWN": 2,
+            "DEPARTED": 18
+          }
+        }
+      },
+      "duplicate_packet": {
+        "new_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.22
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.63
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 1,
+            "MOVING": 8,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 3
+          }
+        },
+        "new_5": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.32
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.33
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 2,
+            "MOVING": 22,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 2,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 7
+          }
+        },
+        "new_10": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.32
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.23
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "UNKNOWN": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 45,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 4,
+            "UNKNOWN": 3,
+            "FOV_EXIT": 14
+          }
+        },
+        "new_hybrid": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.22
+              ]
+            },
+            "SCOPE_ENTRY": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": [
+                0.23
+              ]
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "FIRST_SEEN": 1,
+            "MOVING": 2,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 1,
+            "FOV_EXIT": 1
+          },
+          "confirmed_scope_count_end": 19,
+          "state_observation_rows": {
+            "FIRST_SEEN": 3,
+            "MOVING": 45,
+            "SCOPE_ENTRY": 1,
+            "APPROACHING": 2,
+            "FOV_EXIT": 3
+          }
+        },
+        "R86_2": {
+          "scores": {
+            "PARKED": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            },
+            "POSITION_LEFT": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "delays_s": []
+            },
+            "FOV_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_ENTRY": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1,
+              "delays_s": []
+            },
+            "SCOPE_EXIT": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "delays_s": []
+            }
+          },
+          "emitted": {
+            "POSITION_LEFT": 1
+          },
+          "confirmed_scope_count_end": null,
+          "state_observation_rows": {
+            "CONFIRMED_PRESENT": 11,
+            "UNKNOWN": 1,
+            "DEPARTED": 11
+          }
+        }
+      }
+    },
+    "negative_controls": {
+      "new_2": {
+        "protected_cases": 4,
+        "erroneous_position_left_in_protected_cases": 0,
+        "occlusion_proxy_detected_cases": 2
+      },
+      "new_5": {
+        "protected_cases": 4,
+        "erroneous_position_left_in_protected_cases": 0,
+        "occlusion_proxy_detected_cases": 2
+      },
+      "new_10": {
+        "protected_cases": 4,
+        "erroneous_position_left_in_protected_cases": 0,
+        "occlusion_proxy_detected_cases": 2
+      },
+      "new_hybrid": {
+        "protected_cases": 4,
+        "erroneous_position_left_in_protected_cases": 0,
+        "occlusion_proxy_detected_cases": 2
+      },
+      "R86_2": {
+        "protected_cases": 4,
+        "erroneous_position_left_in_protected_cases": 0,
+        "occlusion_proxy_detected_cases": null
+      }
+    },
+    "identical_transport_retry_test": {
+      "attempts_after_first": 1,
+      "rejected_repeats": 1,
+      "extra_count": 0
+    },
+    "designated_gate_camera_duplicate_control": true,
+    "scope": "Synthetic event matching with fixed tolerance [-0.65 s,+2.0 s]. Archived R86 class mapping uses pixel vacancy and camera exit hypotheses as comparison proxies. No legacy scope events."
+  },
+  "model_and_resources": {
+    "finite_clips": 15,
+    "total_native_ticks": 5400,
+    "total_mask_panel_calls": 5400,
+    "cuda_peak_mib": 228.56103515625,
+    "weight_sha256": "a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c",
+    "clip_metrics_without_timestamps": [
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.455350026953965,
+          8.109424985013904,
+          8.834940926171843
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          103.49055001279339,
+          216.08701003133316,
+          6122.948007034145
+        ],
+        "process_rss_mib": 1767.984375
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.275350053329021,
+          7.360540039371699,
+          8.624274062458431
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          90.96479997970164,
+          125.13998998911116,
+          182.1026099857409
+        ],
+        "process_rss_mib": 1770.35546875
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.316200015135109,
+          7.019990013213828,
+          7.350102019263431
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          90.5776999425143,
+          194.8838299664203,
+          206.13316500093788
+        ],
+        "process_rss_mib": 1771.66015625
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.231300008948892,
+          7.137954991776496,
+          7.540122015634554
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          89.5130000426434,
+          154.66237998334663,
+          208.29762798850425
+        ],
+        "process_rss_mib": 1770.6171875
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.185449950862676,
+          6.922325084451586,
+          7.180371001595633
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          89.57045001443475,
+          156.5039150300433,
+          206.56784904538654
+        ],
+        "process_rss_mib": 1772.98828125
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.233199965208769,
+          7.103355060098693,
+          7.632766001624988
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          92.8659500204958,
+          190.29334997758266,
+          210.59268101002093
+        ],
+        "process_rss_mib": 1770.8515625
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          6.251849990803748,
+          7.097270013764501,
+          7.57094202330336
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          95.52609996171668,
+          168.29946496873131,
+          221.20923699927516
+        ],
+        "process_rss_mib": 1773.23046875
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.548449989873916,
+          6.196440028725192,
+          6.665021035587417
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          78.87695002136752,
+          137.16412001522235,
+          189.63880799128677
+        ],
+        "process_rss_mib": 1774.82421875
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.480849999003112,
+          6.08723001787439,
+          6.430881025735289
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          80.0669000018388,
+          134.9057899904435,
+          185.26420599315318
+        ],
+        "process_rss_mib": 1774.15625
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.417099979240447,
+          6.017635058378801,
+          6.5918539860285845
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          78.06234998861328,
+          177.4893150140997,
+          194.5796920184512
+        ],
+        "process_rss_mib": 1773.30859375
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.423949973192066,
+          6.072975019924343,
+          6.344075015513227
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          77.32159999432042,
+          137.8370449994688,
+          183.05367301916704
+        ],
+        "process_rss_mib": 1773.8359375
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.485599976964295,
+          6.1180150136351585,
+          6.558542012935507
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          79.2327499948442,
+          134.09282500506356,
+          177.35257798573002
+        ],
+        "process_rss_mib": 1774.23046875
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.467050010338426,
+          6.323990045348183,
+          7.0440050319302845
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          78.50085000973195,
+          168.13191502587864,
+          183.71428896323778
+        ],
+        "process_rss_mib": 1774.06640625
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.701699992641807,
+          6.676854967372492,
+          7.204669984057553
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          87.26579998619854,
+          153.89420492574544,
+          216.35701698833148
+        ],
+        "process_rss_mib": 1773.2578125
+      },
+      {
+        "native_ticks": 360,
+        "mask_panel_calls": 360,
+        "visual_ms_p50_p95_p99": [
+          5.661400035023689,
+          6.604715093271808,
+          7.246218968648464
+        ],
+        "segmentation_ms_p50_p95_p99_per_batch": [
+          80.91994997812435,
+          148.4849799657238,
+          200.77515698736534
+        ],
+        "process_rss_mib": 1774.0234375
+      }
+    ],
+    "native": "1920x1080 monitor source, 30 Hz resampled. Individual CCTV FPS and physical offsets unverified.",
+    "scope": "Same 10 Hz segmentation records are decimated for cadence parity. 30 Hz motion-only flow is measured independently. Clip selection is offline; no future within a clip to validate the event."
+  },
+  "field_certified_event_metrics": {
+    "parking_position_precision_recall": null,
+    "FOV_precision_recall": null,
+    "physical_scope_precision_recall": null,
+    "physical_delay_s": null,
+    "wrong_delete_rate": null,
+    "reason": "No independent field instant, local vehicle identity, or physical gate labels."
+  },
+  "prior_regression": {
+    "R81_replayed": 38,
+    "score_differences": 0,
+    "R84_visibility_cases": 38,
+    "clearance_ghost_seconds": {
+      "parked_departure_unobserved_2s": [
+        2.0,
+        0.5
+      ],
+      "parked_departure_unobserved_8s": [
+        2.0,
+        0.5
+      ]
+    }
+  },
+  "browser_verification": {
+    "review_cases": 55,
+    "raw_videos": 3,
+    "same_monitor_seek": true,
+    "temporary_test_vote_saved": true,
+    "field_person_labels_available": 0,
+    "public_raw_video_elements": 0
+  }
+}

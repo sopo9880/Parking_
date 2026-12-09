@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>로컬 차량 사건 근거</title>
+<style>body{background:#12202c;color:#e6eff4;font:15px system-ui;margin:20px}select,button,a{border:0;border-radius:6px;background:#226762;color:#fff;padding:8px 12px}video{width:100%}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.card{background:#203340;border-radius:7px;padding:8px}li{margin:.3em 0}input{width:min(600px,80vw)}</style>
+<h1>로컬 행동 근거 · 모니터 시각</h1><p>짧은 궤적과 판정 근거를 확인합니다. 이 화면은 AI 출력을 포함합니다. <a href="blind.html">블라인드 검수</a></p>
+<select id="clip"></select> <select id="mode"></select> <button id="play">구간 재생 또는 정지</button> <input id="seek" type="range" min="0" max="119" value="0"><output id="time"></output>
+<div class="grid" id="views"></div><div id="details"></div>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),q=id=>document.getElementById(id),vid=[];
+D.clips.forEach((x,i)=>q('clip').add(new Option('현장 표본 '+(i+1),i))); Object.keys(D.clips[0].branches).forEach(k=>q('mode').add(new Option(k,k)));q('mode').value='10Hz';
+D.videos.forEach((n,i)=>{const c=document.createElement('div');c.className='card';const v=document.createElement('video');v.src=n;v.preload='metadata';v.muted=true;v.playsInline=true;c.append(v);q('views').append(c);vid.push(v);});
+function item(){return D.clips[+q('clip').value]}
+function show(t){q('time').value=t.toFixed(1)+' s';const entries=item().branches[q('mode').value].filter(r=>Math.abs(r.time-t)<=.7);q('details').replaceChildren();for(const r of entries.slice(0,24)){const x=document.createElement('p');x.textContent=r.camera+' · '+r.time.toFixed(2)+' · '+r.state+' · '+r.basis;q('details').append(x);}}
+function seek(t){vid.forEach(v=>{if(v.readyState>=1)v.currentTime=item().record.start+t});show(t);}
+q('seek').oninput=e=>seek(+e.target.value/10);q('clip').onchange=()=>{q('seek').value='0';seek(0);};q('mode').onchange=()=>show(+q('seek').value/10);
+q('play').onclick=()=>{if(vid.some(v=>!v.paused))vid.forEach(v=>v.pause());else{seek(0);vid.forEach(v=>v.play());}};
+vid[0].ontimeupdate=()=>{const t=vid[0].currentTime-item().record.start;if(t>=12)vid.forEach(v=>v.pause());q('seek').value=Math.floor(t*10);show(Math.max(0,t));};seek(0);
+</script></html>
