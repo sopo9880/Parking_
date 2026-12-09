@@ -1,0 +1,35 @@
+{
+  "status": "AWAITING_BLIND_HUMAN_REVIEW",
+  "frozen_engine_commit": "5bb5f3e35cebfe66c6484cc5e70ea9f395cbe379",
+  "engine_or_threshold_changes": false,
+  "retained_blind_cases": 55,
+  "completed_human_case_reviews": 0,
+  "blind_form_browser_check": {
+    "monitored_cameras": 3,
+    "same_monitor_clock_seek": true,
+    "multiple_annotated_events_in_one_clip_supported": true,
+    "test_input_excluded_from_human_labels": true
+  },
+  "historical_initial_label": {
+    "unique_count_field": 18,
+    "occupied_space_count_field": 18,
+    "parked_only": null,
+    "includes_moving_vehicles": null,
+    "physical_extent": null
+  },
+  "comparison_plan": {
+    "prepared_cadences_fps": [2, 5, 10],
+    "cases_with_full_30s_preroll": 54,
+    "cases_with_shorter_preroll": 1,
+    "scoring_window_seconds": 12,
+    "field_comparisons_executed": false
+  },
+  "field_metrics": {
+    "event_precision": null,
+    "event_recall_within_reviewed_clips": null,
+    "person_unknown_rate": null,
+    "timing_error_seconds": null,
+    "certified_failure_categories": null,
+    "whole_video_recall": null
+  }
+}
