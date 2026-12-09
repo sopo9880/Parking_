@@ -1,0 +1,17 @@
+{
+  "parent": "9e2317e",
+  "field_windows": "exact archived 180 seconds and previously fixed cohort seeds",
+  "field_holdout_period": 3,
+  "synthetic": "reuse exact 8 scenarios, 2/5 FPS and 3 seeds; native synthetic tick union; no extra missing mask beyond original scene",
+  "same_inputs": "all four arms update with the same frame, same available detections and same seed; every third field anchor withheld from every arm; prior unfair results kept separately",
+  "pixel_bridge_s": 0.8,
+  "pixel_retry_s": 0.35,
+  "detector_lifetime_s": 2.5,
+  "detector_recovery_window_s": 2.5,
+  "detector_recovery_max_prediction_s": 1.8,
+  "appearance_min_similarity": 0.55,
+  "appearance_max_age_s": 2.5,
+  "competition_margin": 0.12,
+  "recovery_criteria": "At least two correct anchor observations after 1.65 s, use identical prior synthetic challenge cases",
+  "gate": "Recovery strictly higher and wrong-merge clips strictly lower than A on identical labelled scenarios; report field support separately; no rerun to tune."
+}
