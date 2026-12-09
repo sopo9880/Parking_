@@ -1,0 +1,440 @@
+{
+  "recipe_sha256": "55fd3dbbe31905b07f56136a9d4bf992ed89d7e4c1035cdcf282d470326d7042",
+  "protocol_sha256": "0bffa6148e3aa007ff1ee4079677f1532e62172c9b34f1e9709daf4fee0f2d3c",
+  "opencv": "5.0.0",
+  "numpy": "2.5.2",
+  "clips": [
+    {
+      "profile": "vertical_turn",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "27eb93e0734abb4ac4aa6bac9193e1211ce66b52b984478da3e77e318a63c07d",
+      "detections": "f5d69c89b07b4c4c86b83e4769e014169a07ec516c2d0f09a0e6f0e7b125e68d",
+      "truth": "9e4fa1324b64c3c904bc6be5b170cc7425a478ebd50be2722818f7514bb79df6"
+    },
+    {
+      "profile": "vertical_turn",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "3577762a84739c42f46ac239bea570deb1fa0595efe2e88f44337e509d37311f",
+      "detections": "f5d69c89b07b4c4c86b83e4769e014169a07ec516c2d0f09a0e6f0e7b125e68d",
+      "truth": "9e4fa1324b64c3c904bc6be5b170cc7425a478ebd50be2722818f7514bb79df6"
+    },
+    {
+      "profile": "vertical_turn",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "393351ca4c26729a5559e21e21a35c5ecec7fac6c58991d31f0dc80294de2900",
+      "detections": "f5d69c89b07b4c4c86b83e4769e014169a07ec516c2d0f09a0e6f0e7b125e68d",
+      "truth": "9e4fa1324b64c3c904bc6be5b170cc7425a478ebd50be2722818f7514bb79df6"
+    },
+    {
+      "profile": "vertical_turn",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "b4faa405e2e750bd4ed1a2bdd423ab9d4f4ae8464c9d9e28f51f750f01101298",
+      "detections": "79ac9e64672670341320ad8278aa7288f235c6594788d241d7a2e74eb14f8286",
+      "truth": "1de3fef14a253e8237b42579308b0156eaeb14ae0e6dfd376ae6c0fe8522198a"
+    },
+    {
+      "profile": "vertical_turn",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "2b68ab2e46baf1971ddfab4f6701a3eb96ea84d1c9a8d69a111f332807e92603",
+      "detections": "79ac9e64672670341320ad8278aa7288f235c6594788d241d7a2e74eb14f8286",
+      "truth": "1de3fef14a253e8237b42579308b0156eaeb14ae0e6dfd376ae6c0fe8522198a"
+    },
+    {
+      "profile": "vertical_turn",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "86ac0b866b4328d9f59e20852602912559bb38260d435e8abe3de77cf1950227",
+      "detections": "79ac9e64672670341320ad8278aa7288f235c6594788d241d7a2e74eb14f8286",
+      "truth": "1de3fef14a253e8237b42579308b0156eaeb14ae0e6dfd376ae6c0fe8522198a"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "49bd230dedaf5be21c5115736fa601c6b7dc0927098c5022665425f3b5ac1e0a",
+      "detections": "f0651cbeb71b2f5adce69dc4f5134d56c4f2ef7bddd6decbb73d5ca54d4200ef",
+      "truth": "56e404acd1067c9753e57b4fd44e1139f95b409007797fc30062931d75a23df2"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "16f816c4ac6a6d4268005a573ed6966b3762529cd84353be574f6453fd4da094",
+      "detections": "f0651cbeb71b2f5adce69dc4f5134d56c4f2ef7bddd6decbb73d5ca54d4200ef",
+      "truth": "56e404acd1067c9753e57b4fd44e1139f95b409007797fc30062931d75a23df2"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "37596fe94b0ae16bf17ea778702efb35fba6b1f64c5965df6d78a72452ccbc5f",
+      "detections": "f0651cbeb71b2f5adce69dc4f5134d56c4f2ef7bddd6decbb73d5ca54d4200ef",
+      "truth": "56e404acd1067c9753e57b4fd44e1139f95b409007797fc30062931d75a23df2"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "f1040006f6ee7ea49394f765f4ea0255639c44cc781b6ed59036abfc169e63e3",
+      "detections": "460b44e24fd25f19f132edb578039775aabc0b56ad726324cb7ae147f6bb6aca",
+      "truth": "580cb170520cf3820e2350c91f215a6552159923a3f44d2f9432af6f24463e9d"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "82ea3c9fa29bfc4a0026abe75c019fe0b117ab23ceb9d4ad6fbf5d525489d620",
+      "detections": "460b44e24fd25f19f132edb578039775aabc0b56ad726324cb7ae147f6bb6aca",
+      "truth": "580cb170520cf3820e2350c91f215a6552159923a3f44d2f9432af6f24463e9d"
+    },
+    {
+      "profile": "long_oblique_turn",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "accf62d87efebe10faf7374f0a5ec9adbb7eab354983a6bedb83d7526580d50a",
+      "detections": "460b44e24fd25f19f132edb578039775aabc0b56ad726324cb7ae147f6bb6aca",
+      "truth": "580cb170520cf3820e2350c91f215a6552159923a3f44d2f9432af6f24463e9d"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "644d892f0a3af033f7313a6df7bffe18a6108e7aedf45308b3d0aab3d90d2947",
+      "detections": "f4e605e328e66a282ccf93344e7c763debc95794de91e22b8c95e01d21cd01d7",
+      "truth": "28ce6def1368679ae47936c7b9069aa41422fac775c8a88651e794991c994012"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "058d2113de36e42a4257d545b569484c727624b80211bf2fc0e5c836eec8dec8",
+      "detections": "f4e605e328e66a282ccf93344e7c763debc95794de91e22b8c95e01d21cd01d7",
+      "truth": "28ce6def1368679ae47936c7b9069aa41422fac775c8a88651e794991c994012"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "7f49b9e001f429cea0c497c2fd682ce2ac2348391b352785552ef2ad31b090a2",
+      "detections": "f4e605e328e66a282ccf93344e7c763debc95794de91e22b8c95e01d21cd01d7",
+      "truth": "28ce6def1368679ae47936c7b9069aa41422fac775c8a88651e794991c994012"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "0403dce71c2aeeff42a60ee050da28e3e3f7928140110ec35a62deb3a4c8c62e",
+      "detections": "3b11ba5446dc6839f8f7a90edaad8b2b78d437d94e059c3d86a12c680bb5f0f9",
+      "truth": "c5f2a5ef466142f3f57919f092b987547b84d9313f9c0b90b991d9912ff5fdea"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "77be027e511c08b4205da9398338f6d5151bcaacdff6f089dc52608298138267",
+      "detections": "3b11ba5446dc6839f8f7a90edaad8b2b78d437d94e059c3d86a12c680bb5f0f9",
+      "truth": "c5f2a5ef466142f3f57919f092b987547b84d9313f9c0b90b991d9912ff5fdea"
+    },
+    {
+      "profile": "long_vertical",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "91f724a529bd2ae78dcc200af7eb27a4834f4e70380d47804db9b440f4e7a708",
+      "detections": "3b11ba5446dc6839f8f7a90edaad8b2b78d437d94e059c3d86a12c680bb5f0f9",
+      "truth": "c5f2a5ef466142f3f57919f092b987547b84d9313f9c0b90b991d9912ff5fdea"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "1c669a018d276fd8cf2dab4a8f03b409f3bfc5a136f5e8bf3e9ddac26b32a7a1",
+      "detections": "57965a1e74cee61d9d0bc4e5b8256d189afa9773e821a28f072adff72b2233a0",
+      "truth": "632b043bbfe42d82f666bb6f3abaed1965a6810dcbabca3924f6ccb7188c0ccc"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "12e4986785bd6366c2434a86920d2965717db0dba90707be94ffae31d75213ca",
+      "detections": "57965a1e74cee61d9d0bc4e5b8256d189afa9773e821a28f072adff72b2233a0",
+      "truth": "632b043bbfe42d82f666bb6f3abaed1965a6810dcbabca3924f6ccb7188c0ccc"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "759f84d4c4a61a1096533cbac020702c65b8682061ded3ba7c04c1d43ee7454a",
+      "detections": "57965a1e74cee61d9d0bc4e5b8256d189afa9773e821a28f072adff72b2233a0",
+      "truth": "632b043bbfe42d82f666bb6f3abaed1965a6810dcbabca3924f6ccb7188c0ccc"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "61a8c22ca32e4d90787651b5a1a517ec4e121bed416a84f728acc96ea2537b32",
+      "detections": "0aac471760ac6d1b02c41d91786d461743851723d74fdf108176dd3c06ca49f0",
+      "truth": "fde6ce9c2b79a12cfb7a80efe0adbcea2e3bd87cf6e15a0d0dca3a19216fc051"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "9c9b5f3c7bb1cf7b476a86f1fe4adb7bcc3047e625d5ee933c533048cae6326e",
+      "detections": "0aac471760ac6d1b02c41d91786d461743851723d74fdf108176dd3c06ca49f0",
+      "truth": "fde6ce9c2b79a12cfb7a80efe0adbcea2e3bd87cf6e15a0d0dca3a19216fc051"
+    },
+    {
+      "profile": "slow_fast",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "1d0f9cdf4b26377dc3bb7a4f7f7a1c1fec896492993b78e24bbc0a53b92a3066",
+      "detections": "0aac471760ac6d1b02c41d91786d461743851723d74fdf108176dd3c06ca49f0",
+      "truth": "fde6ce9c2b79a12cfb7a80efe0adbcea2e3bd87cf6e15a0d0dca3a19216fc051"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "07fbc884e3d8c2fa55f5e790817071ef74e7345d9513044adf1ae77f847e92f6",
+      "detections": "c0276ce06900598b3641aec6be58fee80db8f0bc3f32c0e32ccd240066ced5ea",
+      "truth": "0759864dc8301bab94115bade0704cece2d64131e9753884221acccabb70069f"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "069cada419b14549b2038ebf82845d25b8748ae4dc2d3e0ad8f0e40be033a9df",
+      "detections": "c0276ce06900598b3641aec6be58fee80db8f0bc3f32c0e32ccd240066ced5ea",
+      "truth": "0759864dc8301bab94115bade0704cece2d64131e9753884221acccabb70069f"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "5e266f8e4c722454c3ae0c546864ce8d03e56794a13a8cee54e0bda39b908328",
+      "detections": "c0276ce06900598b3641aec6be58fee80db8f0bc3f32c0e32ccd240066ced5ea",
+      "truth": "0759864dc8301bab94115bade0704cece2d64131e9753884221acccabb70069f"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "594cd51e11e5f52e672c8f286d26594a6d543ddcb97d62e865248d21e4f2ff9c",
+      "detections": "109b0faa92e372be01a706cf31982a47fb4c61a692e615671bd5d1ef867b22ab",
+      "truth": "b731203bab02c446a7e377efed1f3e09b1c7ba415d34cc3636f71f5e3b3820cf"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "5ddf8e0399da80d51e90d92960b25f881ea4acfd6afa83796f1d709bbf67ff44",
+      "detections": "109b0faa92e372be01a706cf31982a47fb4c61a692e615671bd5d1ef867b22ab",
+      "truth": "b731203bab02c446a7e377efed1f3e09b1c7ba415d34cc3636f71f5e3b3820cf"
+    },
+    {
+      "profile": "same_heading_overtake",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "4e3cebadaf4d918b6b039e1d3c6634445b08fa7760505d5b16a674de71128698",
+      "detections": "109b0faa92e372be01a706cf31982a47fb4c61a692e615671bd5d1ef867b22ab",
+      "truth": "b731203bab02c446a7e377efed1f3e09b1c7ba415d34cc3636f71f5e3b3820cf"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "3d6b777d3ad8d1cab54cabbbb580001a83e28d545b31192b50962e8fcf527a46",
+      "detections": "d9a1d056764615fb16d2aa4188c6cb30a6975dc01055966deaab939d0d08383f",
+      "truth": "4072e7c0c4011d18e70acf60d9efcd5ab7c4364b4761aa84f10e0ea70d0a7f9a"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "f82ae5350fd6e4b3e9dea36e75721f4a90ea1f91608061ca6a035f138c01af6e",
+      "detections": "d9a1d056764615fb16d2aa4188c6cb30a6975dc01055966deaab939d0d08383f",
+      "truth": "4072e7c0c4011d18e70acf60d9efcd5ab7c4364b4761aa84f10e0ea70d0a7f9a"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "b9018f747d8502a666d88c6728e6e57c968438f0d675a25acc2a5567b2962935",
+      "detections": "d9a1d056764615fb16d2aa4188c6cb30a6975dc01055966deaab939d0d08383f",
+      "truth": "4072e7c0c4011d18e70acf60d9efcd5ab7c4364b4761aa84f10e0ea70d0a7f9a"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "e60b5e5379225d421782149bd0202b9d042420bb5d3205cfb3c7f7940a458c24",
+      "detections": "1afadc2b571ce07d999135d97280c88aef19df6299161b03cf80c3677f455b4a",
+      "truth": "c3696ecef0fd6a459042a42a19a1799abf476facea92151486d406b4f3bcf5c7"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "10f6ac2d8981b3f00d5edc36e49631a6fe2f5029d1bad57dcb69fc69b5a6e95f",
+      "detections": "1afadc2b571ce07d999135d97280c88aef19df6299161b03cf80c3677f455b4a",
+      "truth": "c3696ecef0fd6a459042a42a19a1799abf476facea92151486d406b4f3bcf5c7"
+    },
+    {
+      "profile": "stationary_obstruction",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "c7c6e446a78f87dd79fa62be4d3b1b135384f809e1bb96100c1442d78e0575b6",
+      "detections": "1afadc2b571ce07d999135d97280c88aef19df6299161b03cf80c3677f455b4a",
+      "truth": "c3696ecef0fd6a459042a42a19a1799abf476facea92151486d406b4f3bcf5c7"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "b328341f157d013948359d2958854b50d267c5942c658183060b9c7e43333788",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "1d1dbb2425eb6931db9d5f7aaf609970822ab9735d838e26e519b1f0484acc03"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "69a3efd4e0f32b8fbf5667eda33e975415c85426763e8550c6bf922d0b4fe605",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "1d1dbb2425eb6931db9d5f7aaf609970822ab9735d838e26e519b1f0484acc03"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "f50869e984b0983bbc397fb5a6391cfba1556345dd1ce006dbe54761a3238281",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "1d1dbb2425eb6931db9d5f7aaf609970822ab9735d838e26e519b1f0484acc03"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "d403effabb1214429b715775b7f9990c33c56c0e34f105ff7c32f52bcf572ee7",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "a279713cb1c70fe5bcb0324fbdef3499d427bd6fda119b688d9008578abfbce2"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "a97171e2e903b77c0b46e89159e6565522e0c435b0c167b6750b9b65ef74043f",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "a279713cb1c70fe5bcb0324fbdef3499d427bd6fda119b688d9008578abfbce2"
+    },
+    {
+      "profile": "identical_pass",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "5a791e22f37e89f777ff86fd779461d7b23ff90a3da6019cafe55d174bef7f30",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "a279713cb1c70fe5bcb0324fbdef3499d427bd6fda119b688d9008578abfbce2"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 2,
+      "seed": 593117,
+      "frames": 87,
+      "pixels": "fc2dab6f9095cff9fd73db8108d2e48ab60a15d062713a996c8e9c968901f051",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "648949a2ccd40c896dd2f122ac4a295c51e1da0420c7d46d69b48f6442d805da"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 2,
+      "seed": 718631,
+      "frames": 87,
+      "pixels": "5324be0f31c2adb189ba04b82c7d162786b16c1561c98479ba4c9b8f5c61cdd9",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "648949a2ccd40c896dd2f122ac4a295c51e1da0420c7d46d69b48f6442d805da"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 2,
+      "seed": 820049,
+      "frames": 87,
+      "pixels": "97e0df2053e48d3ee68fe1135537f1eb54393ca80b48aef22d9b0d28b46736de",
+      "detections": "84a849a8d7b1a9bd7fd471b08ca32cd73f1d595f23ab663a391c015f21355a2f",
+      "truth": "648949a2ccd40c896dd2f122ac4a295c51e1da0420c7d46d69b48f6442d805da"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 5,
+      "seed": 593117,
+      "frames": 82,
+      "pixels": "526f1a8d546c647b5497b013f4797db4f9133269cc28c1890c0ce70c25a83796",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "0a0c1d59ec75efef04dd81986ddb5c63e56367f6028cd6d22ea30ea80f5796a6"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 5,
+      "seed": 718631,
+      "frames": 82,
+      "pixels": "7d8177dcb244d0c6886505a4c83746ddd9a092261a05ec9acfe9bde23a2c61e3",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "0a0c1d59ec75efef04dd81986ddb5c63e56367f6028cd6d22ea30ea80f5796a6"
+    },
+    {
+      "profile": "identical_reverse",
+      "fps": 5,
+      "seed": 820049,
+      "frames": 82,
+      "pixels": "e7b58da3aa1de8e3df9fd80011a413056fa4cfc913cb8f7f550fa1e8a4667b42",
+      "detections": "87ee73f858afdd179c07336182963437220eaac6f242b1c25598dc1c45f7e3c5",
+      "truth": "0a0c1d59ec75efef04dd81986ddb5c63e56367f6028cd6d22ea30ea80f5796a6"
+    }
+  ]
+}

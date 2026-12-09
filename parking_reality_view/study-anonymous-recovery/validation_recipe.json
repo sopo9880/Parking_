@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "fps": [
+    2,
+    5
+  ],
+  "seeds": [
+    593117,
+    718631,
+    820049
+  ],
+  "meeting_s": 2.7,
+  "end_s": 5.4,
+  "post_score_s": 3.65,
+  "profiles": [
+    {
+      "name": "vertical_turn",
+      "a": 78,
+      "b": 253,
+      "sa": 40,
+      "sb": 33,
+      "turnA": -41,
+      "turnB": 25,
+      "scale": 0.85,
+      "blind": 0.35,
+      "blend": 0.18,
+      "dual": false
+    },
+    {
+      "name": "long_oblique_turn",
+      "a": 28,
+      "b": 205,
+      "sa": 33,
+      "sb": 38,
+      "turnA": 27,
+      "turnB": -18,
+      "scale": 1.04,
+      "blind": 1.1,
+      "blend": 0.22,
+      "dual": true
+    },
+    {
+      "name": "long_vertical",
+      "a": 92,
+      "b": 274,
+      "sa": 35,
+      "sb": 45,
+      "turnA": -35,
+      "turnB": 29,
+      "scale": 0.83,
+      "blind": 1.2,
+      "blend": 0.3,
+      "dual": false
+    },
+    {
+      "name": "slow_fast",
+      "a": 9,
+      "b": 191,
+      "sa": 26,
+      "sb": 43,
+      "turnA": -18,
+      "turnB": 11,
+      "scale": 1.18,
+      "blind": 0.4,
+      "blend": 0.35,
+      "dual": true
+    },
+    {
+      "name": "same_heading_overtake",
+      "a": 8,
+      "b": 18,
+      "sa": 40,
+      "sb": 19,
+      "turnA": 12,
+      "turnB": -11,
+      "scale": 0.88,
+      "blind": 0.28,
+      "blend": 0.23,
+      "dual": true
+    },
+    {
+      "name": "stationary_obstruction",
+      "a": 67,
+      "b": 0,
+      "sa": 33,
+      "sb": 0,
+      "turnA": -17,
+      "turnB": 0,
+      "scale": 1.1,
+      "blind": 0.52,
+      "blend": 0.12,
+      "dual": false
+    },
+    {
+      "name": "identical_pass",
+      "a": 12,
+      "b": 192,
+      "sa": 33,
+      "sb": 33,
+      "turnA": 0,
+      "turnB": 0,
+      "scale": 1,
+      "blind": 0.82,
+      "blend": 1,
+      "dual": true,
+      "ambiguous": true,
+      "bounce": false
+    },
+    {
+      "name": "identical_reverse",
+      "a": 12,
+      "b": 192,
+      "sa": 33,
+      "sb": 33,
+      "turnA": 0,
+      "turnB": 0,
+      "scale": 1,
+      "blind": 0.82,
+      "blend": 1,
+      "dual": true,
+      "ambiguous": true,
+      "bounce": true
+    }
+  ]
+}
