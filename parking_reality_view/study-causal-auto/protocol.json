@@ -1,0 +1,15 @@
+{
+  "initial_count": 18,
+  "first_fps": 2,
+  "accepted_wait_seconds": 20,
+  "frozen_map_calibration_seconds": 360,
+  "baseline": "71a472b full replay with frozen original map",
+  "gate_for_5_fps": {
+    "min_unique_mae_absolute_improvement_vs_each_baseline": 0.05,
+    "no_unique_rmse_regression_vs_either": true,
+    "min_direction_improvement_vs_B": 1,
+    "require_stationary_synthetic": true
+  },
+  "field_replays": 1,
+  "histories_used_for": "post-seal scoring only"
+}
