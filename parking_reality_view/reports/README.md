@@ -26,3 +26,4 @@
 - [이동 차량 전용 추적 및 실제 입출차 카운팅](parking-moving-count/README.md)
 - [정황 기반 주차 차량 증감 추정](parking-circumstantial-count/README.md)
 - [중앙 통행로 기반 차량 증감 연구](parking-aisle-count/README.md)
+- [이동 차량 ID의 정차 차량 오연결 연구](parking-motion-association/README.md)
