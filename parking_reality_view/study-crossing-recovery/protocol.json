@@ -1,0 +1,20 @@
+{
+  "baseline": "c35b32a",
+  "existing_recovery_min": 21,
+  "existing_wrong_merge_max": 5,
+  "independent_seed": 47020,
+  "independent_identifiable_recovery_fraction_min": 0.75,
+  "independent_ambiguous_wrong_merge_max": 0,
+  "field_max_missing_increase_pp": 3,
+  "field_min_detection_fraction": 0.95,
+  "history_window_s": 2.5,
+  "crossing_lookahead_s": 0.6,
+  "crossing_contact_width": 0.62,
+  "crossing_neighbor_width": 1.75,
+  "relative_min_speed_width_s": 0.2,
+  "group_position_error_width": 0.62,
+  "group_position_margin_width": 0.16,
+  "group_descriptor_min": 0.5,
+  "group_cost_margin": 0.12,
+  "definition": "Same prior 48 simulations and recovery measurement. Field runs only after F reaches 21/30, below 6/48, and passes additional identifiable and ambiguous crossover recovery checks. Field gates applied separately to each sampling rate."
+}

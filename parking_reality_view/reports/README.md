@@ -39,3 +39,4 @@
 - [세 CCTV 연속 행동 및 상대 관계 기반 차량 연결](parking-continuous-behavior/README.md)
 - [원본 영상 기반 이동 차량 추적 복구](parking-pixel-recovery/README.md)
 - [검출·픽셀 하이브리드 이동 차량 추적](parking-hybrid-recovery/README.md)
+- [하이브리드 추적 개선 · 정상 연결 보존 및 차량 교차 복구](parking-crossing-recovery/README.md)

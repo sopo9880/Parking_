@@ -1,0 +1,1631 @@
+{
+  "frozen_clips": 48,
+  "frozen_challenge_clips": 30,
+  "standard": {
+    "A_center": {
+      "recovered": 21,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 297,
+      "unknown_steps": 180,
+      "post_unknown_steps": 90,
+      "post_observable_steps": 216
+    },
+    "C_hybrid": {
+      "recovered": 21,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 328,
+      "unknown_steps": 140,
+      "post_unknown_steps": 90,
+      "post_observable_steps": 216
+    },
+    "D_recovery": {
+      "recovered": 34,
+      "wrong_clip": 6,
+      "wrong_steps": 24,
+      "correct_steps": 382,
+      "unknown_steps": 89,
+      "post_unknown_steps": 33,
+      "post_observable_steps": 216
+    },
+    "E_selective": {
+      "recovered": 36,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 394,
+      "unknown_steps": 74,
+      "post_unknown_steps": 24,
+      "post_observable_steps": 216
+    },
+    "F_crossing": {
+      "recovered": 36,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 379,
+      "unknown_steps": 116,
+      "post_unknown_steps": 51,
+      "post_observable_steps": 216
+    }
+  },
+  "challenge": {
+    "A_center": {
+      "recovered": 6,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 126,
+      "unknown_steps": 162,
+      "post_unknown_steps": 90,
+      "post_observable_steps": 144
+    },
+    "C_hybrid": {
+      "recovered": 6,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 156,
+      "unknown_steps": 131,
+      "post_unknown_steps": 90,
+      "post_observable_steps": 144
+    },
+    "D_recovery": {
+      "recovered": 21,
+      "wrong_clip": 6,
+      "wrong_steps": 24,
+      "correct_steps": 222,
+      "unknown_steps": 68,
+      "post_unknown_steps": 27,
+      "post_observable_steps": 144
+    },
+    "E_selective": {
+      "recovered": 21,
+      "wrong_clip": 6,
+      "wrong_steps": 27,
+      "correct_steps": 222,
+      "unknown_steps": 65,
+      "post_unknown_steps": 24,
+      "post_observable_steps": 144
+    },
+    "F_crossing": {
+      "recovered": 21,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 207,
+      "unknown_steps": 107,
+      "post_unknown_steps": 51,
+      "post_observable_steps": 144
+    }
+  },
+  "cases": {
+    "clear": {
+      "A_center": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      }
+    },
+    "short_missing_detection": {
+      "A_center": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 15,
+        "unknown_steps": 48,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 30,
+        "unknown_steps": 33,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 60,
+        "unknown_steps": 3,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 60,
+        "unknown_steps": 3,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 60,
+        "unknown_steps": 3,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      }
+    },
+    "long_missing_detection": {
+      "A_center": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 12,
+        "unknown_steps": 51,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 27,
+        "unknown_steps": 36,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 48,
+        "unknown_steps": 15,
+        "post_unknown_steps": 9,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 48,
+        "unknown_steps": 15,
+        "post_unknown_steps": 9,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 48,
+        "unknown_steps": 15,
+        "post_unknown_steps": 9,
+        "post_observable_steps": 30
+      }
+    },
+    "occluder": {
+      "A_center": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 57,
+        "unknown_steps": 6,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 57,
+        "unknown_steps": 6,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 57,
+        "unknown_steps": 6,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 57,
+        "unknown_steps": 6,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 57,
+        "unknown_steps": 6,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      }
+    },
+    "stationary_decoy": {
+      "A_center": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 6,
+        "unknown_steps": 57,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 6,
+        "unknown_steps": 56,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 21,
+        "unknown_steps": 41,
+        "post_unknown_steps": 15,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 21,
+        "unknown_steps": 41,
+        "post_unknown_steps": 15,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 0,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 3,
+        "unknown_steps": 59,
+        "post_unknown_steps": 30,
+        "post_observable_steps": 30
+      }
+    },
+    "crossing": {
+      "A_center": {
+        "recovered": 0,
+        "wrong_clip": 6,
+        "wrong_steps": 27,
+        "correct_steps": 36,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 24
+      },
+      "C_hybrid": {
+        "recovered": 0,
+        "wrong_clip": 6,
+        "wrong_steps": 27,
+        "correct_steps": 36,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 24
+      },
+      "D_recovery": {
+        "recovered": 0,
+        "wrong_clip": 6,
+        "wrong_steps": 24,
+        "correct_steps": 36,
+        "unknown_steps": 3,
+        "post_unknown_steps": 3,
+        "post_observable_steps": 24
+      },
+      "E_selective": {
+        "recovered": 0,
+        "wrong_clip": 6,
+        "wrong_steps": 27,
+        "correct_steps": 36,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 24
+      },
+      "F_crossing": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 39,
+        "unknown_steps": 24,
+        "post_unknown_steps": 12,
+        "post_observable_steps": 24
+      }
+    },
+    "clipped": {
+      "A_center": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 45,
+        "unknown_steps": 18,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 12
+      },
+      "C_hybrid": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 46,
+        "unknown_steps": 9,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 12
+      },
+      "D_recovery": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 46,
+        "unknown_steps": 9,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 12
+      },
+      "E_selective": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 46,
+        "unknown_steps": 9,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 12
+      },
+      "F_crossing": {
+        "recovered": 3,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 46,
+        "unknown_steps": 9,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 12
+      }
+    },
+    "jitter": {
+      "A_center": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "C_hybrid": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "D_recovery": {
+        "recovered": 4,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 51,
+        "unknown_steps": 12,
+        "post_unknown_steps": 6,
+        "post_observable_steps": 30
+      },
+      "E_selective": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      },
+      "F_crossing": {
+        "recovered": 6,
+        "wrong_clip": 0,
+        "wrong_steps": 0,
+        "correct_steps": 63,
+        "unknown_steps": 0,
+        "post_unknown_steps": 0,
+        "post_observable_steps": 30
+      }
+    }
+  },
+  "diagnostics": {
+    "D_recovery": {
+      "normal:existing_stationary_veto": 6,
+      "during_recovery:existing_stationary_veto": 36,
+      "normal:motion_or_flow_residual": 5,
+      "during_recovery:motion_or_flow_residual": 2
+    },
+    "E_selective": {
+      "normal_offered": 375,
+      "normal_retained": 375,
+      "fallback_connected": 15
+    },
+    "F_crossing": {
+      "normal_offered": 360,
+      "normal_retained": 327,
+      "fallback_connected": 12,
+      "group_created": 12,
+      "anonymous_competitor": 12,
+      "crossing_unknown": 231,
+      "group_resolved": 9,
+      "group_unresolved": 3
+    }
+  },
+  "non_crossing_controls": {
+    "A_center": {
+      "recovered": 15,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 171,
+      "unknown_steps": 18,
+      "post_unknown_steps": 0,
+      "post_observable_steps": 72
+    },
+    "C_hybrid": {
+      "recovered": 15,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 172,
+      "unknown_steps": 9,
+      "post_unknown_steps": 0,
+      "post_observable_steps": 72
+    },
+    "D_recovery": {
+      "recovered": 13,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 160,
+      "unknown_steps": 21,
+      "post_unknown_steps": 6,
+      "post_observable_steps": 72
+    },
+    "E_selective": {
+      "recovered": 15,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 172,
+      "unknown_steps": 9,
+      "post_unknown_steps": 0,
+      "post_observable_steps": 72
+    },
+    "F_crossing": {
+      "recovered": 15,
+      "wrong_clip": 0,
+      "wrong_steps": 0,
+      "correct_steps": 172,
+      "unknown_steps": 9,
+      "post_unknown_steps": 0,
+      "post_observable_steps": 72
+    }
+  },
+  "expanded": {
+    "identifiable": {
+      "clips": 36,
+      "tracked_targets": 54,
+      "metrics": {
+        "A_center": {
+          "recovered": 0,
+          "wrong_clip": 54,
+          "wrong_steps": 426,
+          "correct_steps": 384,
+          "unknown_steps": 81,
+          "post_unknown_steps": 0,
+          "post_observable_steps": 324
+        },
+        "C_hybrid": {
+          "recovered": 0,
+          "wrong_clip": 54,
+          "wrong_steps": 426,
+          "correct_steps": 384,
+          "unknown_steps": 81,
+          "post_unknown_steps": 0,
+          "post_observable_steps": 324
+        },
+        "D_recovery": {
+          "recovered": 42,
+          "wrong_clip": 9,
+          "wrong_steps": 57,
+          "correct_steps": 659,
+          "unknown_steps": 175,
+          "post_unknown_steps": 69,
+          "post_observable_steps": 324
+        },
+        "E_selective": {
+          "recovered": 0,
+          "wrong_clip": 54,
+          "wrong_steps": 426,
+          "correct_steps": 384,
+          "unknown_steps": 81,
+          "post_unknown_steps": 0,
+          "post_observable_steps": 324
+        },
+        "F_crossing": {
+          "recovered": 32,
+          "wrong_clip": 0,
+          "wrong_steps": 0,
+          "correct_steps": 462,
+          "unknown_steps": 429,
+          "post_unknown_steps": 135,
+          "post_observable_steps": 324
+        }
+      }
+    },
+    "ambiguous": {
+      "clips": 12,
+      "tracked_targets": 18,
+      "metrics": {
+        "A_center": {
+          "recovered": 3,
+          "wrong_clip": 15,
+          "wrong_steps": 102,
+          "correct_steps": 138,
+          "unknown_steps": 57,
+          "post_unknown_steps": 27,
+          "post_observable_steps": 108
+        },
+        "C_hybrid": {
+          "recovered": 3,
+          "wrong_clip": 15,
+          "wrong_steps": 114,
+          "correct_steps": 138,
+          "unknown_steps": 45,
+          "post_unknown_steps": 15,
+          "post_observable_steps": 108
+        },
+        "D_recovery": {
+          "recovered": 12,
+          "wrong_clip": 6,
+          "wrong_steps": 39,
+          "correct_steps": 198,
+          "unknown_steps": 60,
+          "post_unknown_steps": 27,
+          "post_observable_steps": 108
+        },
+        "E_selective": {
+          "recovered": 3,
+          "wrong_clip": 15,
+          "wrong_steps": 120,
+          "correct_steps": 138,
+          "unknown_steps": 39,
+          "post_unknown_steps": 9,
+          "post_observable_steps": 108
+        },
+        "F_crossing": {
+          "recovered": 0,
+          "wrong_clip": 0,
+          "wrong_steps": 0,
+          "correct_steps": 72,
+          "unknown_steps": 225,
+          "post_unknown_steps": 108,
+          "post_observable_steps": 108
+        }
+      }
+    }
+  },
+  "expanded_clips": 48,
+  "expanded_profiles": {
+    "opposing_equal": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 15,
+            "correct_steps": 12,
+            "unknown_steps": 0,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 15,
+            "correct_steps": 12,
+            "unknown_steps": 0,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "D_recovery": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 15,
+            "correct_steps": 12,
+            "unknown_steps": 0,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 15,
+            "correct_steps": 12,
+            "unknown_steps": 0,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "F_crossing": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 18,
+            "unknown_steps": 9,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          }
+        },
+        "F_states": {
+          "normal_offered": 24,
+          "normal_retained": 15,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 72,
+          "group_resolved": 3
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "D_recovery": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "F_crossing": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 51,
+            "unknown_steps": 21,
+            "post_unknown_steps": 3,
+            "post_observable_steps": 27
+          }
+        },
+        "F_states": {
+          "normal_offered": 48,
+          "normal_retained": 30,
+          "group_created": 6,
+          "anonymous_competitor": 6,
+          "crossing_unknown": 54,
+          "group_resolved": 6,
+          "fallback_connected": 3
+        }
+      }
+    },
+    "oblique": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 48,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "F_crossing": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 36,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          }
+        },
+        "F_states": {
+          "normal_offered": 45,
+          "normal_retained": 30,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 144,
+          "group_resolved": 6
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 72,
+            "correct_steps": 66,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 72,
+            "correct_steps": 66,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 131,
+            "unknown_steps": 13,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 72,
+            "correct_steps": 66,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "F_crossing": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 105,
+            "unknown_steps": 39,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          }
+        },
+        "F_states": {
+          "normal_offered": 135,
+          "normal_retained": 90,
+          "group_created": 6,
+          "tracked_competitor": 6,
+          "crossing_unknown": 117,
+          "group_resolved": 12,
+          "fallback_connected": 3
+        }
+      }
+    },
+    "vertical_fast": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "D_recovery": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 24,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 6,
+            "unknown_steps": 21,
+            "post_unknown_steps": 9,
+            "post_observable_steps": 9
+          }
+        },
+        "F_states": {
+          "normal_offered": 21,
+          "normal_retained": 6,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 123,
+          "group_unresolved": 3
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "D_recovery": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 3,
+            "correct_steps": 30,
+            "unknown_steps": 39,
+            "post_unknown_steps": 27,
+            "post_observable_steps": 27
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 39,
+            "correct_steps": 30,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 18,
+            "unknown_steps": 54,
+            "post_unknown_steps": 27,
+            "post_observable_steps": 27
+          }
+        },
+        "F_states": {
+          "normal_offered": 45,
+          "normal_retained": 18,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 114,
+          "group_unresolved": 3
+        }
+      }
+    },
+    "unequal_fast": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 48,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "F_crossing": {
+            "recovered": 4,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 28,
+            "unknown_steps": 26,
+            "post_unknown_steps": 6,
+            "post_observable_steps": 18
+          }
+        },
+        "F_states": {
+          "normal_offered": 36,
+          "normal_retained": 24,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 178,
+          "group_unresolved": 2,
+          "group_resolved": 4
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 126,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "F_crossing": {
+            "recovered": 4,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 84,
+            "unknown_steps": 60,
+            "post_unknown_steps": 18,
+            "post_observable_steps": 54
+          }
+        },
+        "F_states": {
+          "normal_offered": 107,
+          "normal_retained": 76,
+          "group_created": 5,
+          "tracked_competitor": 5,
+          "crossing_unknown": 148,
+          "group_unresolved": 2,
+          "group_resolved": 8
+        }
+      }
+    },
+    "near_parallel": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "D_recovery": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 24,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "F_crossing": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 16,
+            "unknown_steps": 11,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          }
+        },
+        "F_states": {
+          "normal_offered": 21,
+          "normal_retained": 13,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 88,
+          "group_resolved": 3
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 33,
+            "correct_steps": 30,
+            "unknown_steps": 9,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 33,
+            "correct_steps": 30,
+            "unknown_steps": 9,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "D_recovery": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 60,
+            "unknown_steps": 12,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 33,
+            "correct_steps": 30,
+            "unknown_steps": 9,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          },
+          "F_crossing": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 52,
+            "unknown_steps": 20,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 27
+          }
+        },
+        "F_states": {
+          "normal_offered": 63,
+          "normal_retained": 46,
+          "group_created": 6,
+          "anonymous_competitor": 6,
+          "crossing_unknown": 60,
+          "group_resolved": 6
+        }
+      }
+    },
+    "long_block": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 48,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 12,
+            "unknown_steps": 42,
+            "post_unknown_steps": 18,
+            "post_observable_steps": 18
+          }
+        },
+        "F_states": {
+          "normal_offered": 42,
+          "normal_retained": 12,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 246,
+          "group_unresolved": 6
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "D_recovery": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 78,
+            "unknown_steps": 66,
+            "post_unknown_steps": 42,
+            "post_observable_steps": 54
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 66,
+            "correct_steps": 60,
+            "unknown_steps": 18,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 36,
+            "unknown_steps": 108,
+            "post_unknown_steps": 54,
+            "post_observable_steps": 54
+          }
+        },
+        "F_states": {
+          "normal_offered": 84,
+          "normal_retained": 36,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 228,
+          "group_unresolved": 6
+        }
+      }
+    },
+    "identical_bounce": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 24,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "C_hybrid": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 24,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "D_recovery": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 12,
+            "correct_steps": 12,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "E_selective": {
+            "recovered": 3,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 24,
+            "unknown_steps": 3,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 9
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 6,
+            "unknown_steps": 21,
+            "post_unknown_steps": 9,
+            "post_observable_steps": 9
+          }
+        },
+        "F_states": {
+          "normal_offered": 21,
+          "normal_retained": 6,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 123,
+          "group_unresolved": 3
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 3,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 9,
+            "correct_steps": 30,
+            "unknown_steps": 33,
+            "post_unknown_steps": 27,
+            "post_observable_steps": 27
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 21,
+            "correct_steps": 30,
+            "unknown_steps": 21,
+            "post_unknown_steps": 15,
+            "post_observable_steps": 27
+          },
+          "D_recovery": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 27,
+            "correct_steps": 30,
+            "unknown_steps": 15,
+            "post_unknown_steps": 9,
+            "post_observable_steps": 27
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 3,
+            "wrong_steps": 27,
+            "correct_steps": 30,
+            "unknown_steps": 15,
+            "post_unknown_steps": 9,
+            "post_observable_steps": 27
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 18,
+            "unknown_steps": 54,
+            "post_unknown_steps": 27,
+            "post_observable_steps": 27
+          }
+        },
+        "F_states": {
+          "normal_offered": 42,
+          "normal_retained": 18,
+          "group_created": 3,
+          "anonymous_competitor": 3,
+          "crossing_unknown": 114,
+          "group_unresolved": 3
+        }
+      }
+    },
+    "identical_pass": {
+      "2": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 48,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 24,
+            "correct_steps": 24,
+            "unknown_steps": 6,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 18
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 12,
+            "unknown_steps": 42,
+            "post_unknown_steps": 18,
+            "post_observable_steps": 18
+          }
+        },
+        "F_states": {
+          "normal_offered": 42,
+          "normal_retained": 12,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 246,
+          "group_unresolved": 6
+        }
+      },
+      "5": {
+        "clips": 3,
+        "tracked_targets": 6,
+        "metrics": {
+          "A_center": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 69,
+            "correct_steps": 60,
+            "unknown_steps": 15,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "C_hybrid": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 69,
+            "correct_steps": 60,
+            "unknown_steps": 15,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "D_recovery": {
+            "recovered": 6,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 108,
+            "unknown_steps": 36,
+            "post_unknown_steps": 18,
+            "post_observable_steps": 54
+          },
+          "E_selective": {
+            "recovered": 0,
+            "wrong_clip": 6,
+            "wrong_steps": 69,
+            "correct_steps": 60,
+            "unknown_steps": 15,
+            "post_unknown_steps": 0,
+            "post_observable_steps": 54
+          },
+          "F_crossing": {
+            "recovered": 0,
+            "wrong_clip": 0,
+            "wrong_steps": 0,
+            "correct_steps": 36,
+            "unknown_steps": 108,
+            "post_unknown_steps": 54,
+            "post_observable_steps": 54
+          }
+        },
+        "F_states": {
+          "normal_offered": 84,
+          "normal_retained": 36,
+          "group_created": 3,
+          "tracked_competitor": 3,
+          "crossing_unknown": 228,
+          "group_unresolved": 6
+        }
+      }
+    }
+  },
+  "gate": {
+    "frozen_recovery": true,
+    "frozen_wrong_merges": true,
+    "expanded_identifiable_recovery": false,
+    "expanded_ambiguous_wrong_merges": true
+  },
+  "field_eligible": false,
+  "field": {
+    "run": false,
+    "reason": "expanded_identifiable_recovery_below_preregistered_gate"
+  },
+  "whole_video_and_cross_camera": {
+    "run": false
+  }
+}
