@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>블라인드 영상 검수</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111922;color:#e6edf3;font:15px system-ui}main{max-width:1400px;margin:auto;padding:22px}.line{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0}.cams{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.camera,.box{background:#1a2937;border:1px solid #344653;border-radius:9px;padding:11px}video{width:100%;display:block}button,select{border:0;border-radius:4px;padding:8px 12px;background:#286666;color:white;font:inherit}label{display:inline-flex;align-items:center;gap:5px;margin:6px 10px 5px 0;color:#d3e0ec}h1{margin:0;font-size:28px}h2{font-size:16px;margin:0 0 10px}.note{color:#a9bfcc}@media(max-width:750px){.cams{grid-template-columns:1fr}}
+</style>
+<main><h1>차량 변화 블라인드 검수</h1><p class="note">세 화면을 함께 재생하고 관찰할 수 있는 변화와 실제 집계 범위의 순변화 근거를 기록하세요.</p>
+<div class="line"><select id="cases" aria-label="검수 사례"></select><button id="play">공통 구간 재생</button><button id="start">처음 위치</button><input id="offset" type="range" min="0" max="120" value="0" aria-label="구간 내 위치"><output id="clock"></output></div>
+<div class="cams" id="panels"></div>
+<section class="box" style="margin-top:12px"><h2>화면에서 확인한 현상</h2><div id="items"></div><div class="line">
+<label>실제 집계 범위의 차량 수 변화 <select id="result"><option value="">선택</option><option value="increase">증가 근거 있음</option><option value="decrease">감소 근거 있음</option><option value="unchanged">순변화 없음의 근거 있음</option><option value="unknown">영상만으로 판단 불가</option></select></label>
+<button id="save">판정 기록</button><button id="export">평가 파일 저장</button><output id="status"></output></div></section>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),q=id=>document.getElementById(id);
+const names=['새 차량 등장','차량 소멸','내부 이동','다른 차량에 의한 가림','카메라 간 중복 가능성','프레임은 보이나 원인 불명','영상 품질로 판단 불가'];
+const video=[],answers={};
+D.cases.forEach((x,i)=>q('cases').add(new Option(x.id,i)));
+names.forEach((name,k)=>{const id='flag-'+k, label=document.createElement('label'), input=document.createElement('input');
+  input.type='checkbox';input.id=id;label.append(input,name);q('items').append(label);});
+['좌상','좌하','우하'].forEach((x,i)=>{const node=document.createElement('article');node.className='camera';
+ const header=document.createElement('h2');header.textContent=x+' CCTV'; const v=document.createElement('video');v.preload='metadata';v.muted=true;v.playsInline=true;v.src=D.videos[i];
+ node.append(header,v);q('panels').append(node);video.push(v);
+});
+function item(){return D.cases[+q('cases').value]}
+function seek(local){const t=item().start+local;video.forEach(v=>{if(v.readyState>=1)v.currentTime=t});
+ q('offset').value=Math.round(local*10);q('clock').value=local.toFixed(1)+' s';}
+video[0].ontimeupdate=()=>{const t=video[0].currentTime-item().start;q('offset').value=Math.max(0,Math.round(t*10));
+ q('clock').value=Math.max(0,t).toFixed(1)+' s';if(t>=12)video.forEach(v=>v.pause());};
+function load(){video.forEach(v=>v.pause());seek(0);const old=answers[item().id];names.forEach((x,k)=>q('flag-'+k).checked=old?.evidence.includes(x)||false);
+ q('result').value=old?.verdict||'';q('status').value=Object.keys(answers).length+' / '+D.cases.length;}
+video.forEach(v=>v.addEventListener('loadedmetadata',()=>{v.currentTime=item().start;}));
+q('cases').onchange=load;q('start').onclick=()=>{video.forEach(v=>v.pause());seek(0)};
+q('offset').oninput=e=>{video.forEach(v=>v.pause());seek(+e.target.value/10)};
+q('play').onclick=()=>{if(video.some(v=>!v.paused))video.forEach(v=>v.pause());else{seek(0);video.forEach(v=>v.play())}};
+q('save').onclick=()=>{const verdict=q('result').value;if(!verdict){q('status').value='판정을 선택하세요';return;}
+ answers[item().id]={verdict,evidence:names.filter((x,k)=>q('flag-'+k).checked)};q('status').value=Object.keys(answers).length+' / '+D.cases.length;};
+q('export').onclick=()=>{const file=document.createElement('a');file.download='local-blind-observability-review.json';
+ file.href=URL.createObjectURL(new Blob([JSON.stringify(answers,null,2)],{type:'application/json'}));file.click();};
+load();document.documentElement.dataset.rendered='yes';
+</script></html>

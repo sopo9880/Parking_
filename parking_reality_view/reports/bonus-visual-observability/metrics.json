@@ -1,0 +1,663 @@
+{
+  "seal": {
+    "sha256": "089c78ffc8a0d3655e53b69442cb196ec5d4c2e8e43f2c79f136e0ce8006fa7b",
+    "motion_bins_sha256": "cf3b8bdaff0b97ddfe3bdd0a7d2c0b11634d6f2cd3cd251b96295c728b5ee272",
+    "mask_intervals_sha256": "c8985b1999aa26daca1a9334ac7780972a18b1e6e999ee63549aab7610b29731",
+    "input_seed": 18,
+    "operational_counting_authorized": false,
+    "scope": "A/B/C do not produce a sign. D/E/F sign is a visual occupancy-area proxy, not verified vehicle identity or crossing. Counts are illustrative integration of signed proposals, not operational."
+  },
+  "history": {
+    "samples": 123,
+    "changed": 14,
+    "unchanged": 109,
+    "scope": "Adjacent 10-second aggregate labels; do not establish physical events, identical vehicles or exact event times.",
+    "fixed_18": {
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact": 0.2845528455284553,
+      "max_error": 2,
+      "last_error": -1,
+      "signed_vehicle_sample_error": -98
+    },
+    "actual_physical_event_precision": null,
+    "actual_physical_event_recall": null
+  },
+  "algorithms": {
+    "A": {
+      "unsigned": {
+        "true_positive": 7,
+        "false_positive": 25,
+        "precision": 0.21875,
+        "recall": 0.5,
+        "stationary_interval_false_rate": 0.22935779816513763
+      },
+      "direction_correct": 0,
+      "direction_proposals": 0,
+      "direction_precision": null,
+      "direction_recall": null,
+      "change_magnitude_exact": 0,
+      "erroneous_signed_proposals_on_no_change": 0,
+      "direction_unknown_fraction": 1.0,
+      "experimental_count_histogram": null,
+      "experimental_trace": null,
+      "unsigned_decimated_2hz": {
+        "true_positive": 11,
+        "false_positive": 41,
+        "precision": 0.21153846153846154,
+        "recall": 0.7857142857142857,
+        "stationary_interval_false_rate": 0.3761467889908257
+      }
+    },
+    "B": {
+      "unsigned": {
+        "true_positive": 8,
+        "false_positive": 19,
+        "precision": 0.2962962962962963,
+        "recall": 0.5714285714285714,
+        "stationary_interval_false_rate": 0.1743119266055046
+      },
+      "direction_correct": 0,
+      "direction_proposals": 0,
+      "direction_precision": null,
+      "direction_recall": null,
+      "change_magnitude_exact": 0,
+      "erroneous_signed_proposals_on_no_change": 0,
+      "direction_unknown_fraction": 1.0,
+      "experimental_count_histogram": null,
+      "experimental_trace": null,
+      "unsigned_decimated_2hz": {
+        "true_positive": 8,
+        "false_positive": 20,
+        "precision": 0.2857142857142857,
+        "recall": 0.5714285714285714,
+        "stationary_interval_false_rate": 0.1834862385321101
+      }
+    },
+    "C": {
+      "unsigned": {
+        "true_positive": 14,
+        "false_positive": 109,
+        "precision": 0.11382113821138211,
+        "recall": 1.0,
+        "stationary_interval_false_rate": 1.0
+      },
+      "direction_correct": 0,
+      "direction_proposals": 0,
+      "direction_precision": null,
+      "direction_recall": null,
+      "change_magnitude_exact": 0,
+      "erroneous_signed_proposals_on_no_change": 0,
+      "direction_unknown_fraction": 1.0,
+      "experimental_count_histogram": null,
+      "experimental_trace": null,
+      "unsigned_decimated_2hz": {
+        "true_positive": 11,
+        "false_positive": 40,
+        "precision": 0.21568627450980393,
+        "recall": 0.7857142857142857,
+        "stationary_interval_false_rate": 0.3669724770642202
+      }
+    },
+    "D": {
+      "unsigned": {
+        "true_positive": 13,
+        "false_positive": 97,
+        "precision": 0.11818181818181818,
+        "recall": 0.9285714285714286,
+        "stationary_interval_false_rate": 0.8899082568807339
+      },
+      "direction_correct": 7,
+      "direction_proposals": 82,
+      "direction_precision": 0.08536585365853659,
+      "direction_recall": 0.5,
+      "change_magnitude_exact": 5,
+      "erroneous_signed_proposals_on_no_change": 72,
+      "direction_unknown_fraction": 0.33333333333333337,
+      "experimental_count_histogram": {
+        "18": 30,
+        "19": 29,
+        "20": 14,
+        "17": 14,
+        "16": 8,
+        "15": 1,
+        "21": 18,
+        "22": 9
+      },
+      "experimental_trace": {
+        "mae": 1.2195121951219512,
+        "rmse": 1.5824237866799167,
+        "exact": 0.2845528455284553,
+        "max_error": 4,
+        "last_error": -1,
+        "signed_vehicle_sample_error": 16
+      }
+    },
+    "E": {
+      "unsigned": {
+        "true_positive": 11,
+        "false_positive": 34,
+        "precision": 0.24444444444444444,
+        "recall": 0.7857142857142857,
+        "stationary_interval_false_rate": 0.3119266055045872
+      },
+      "direction_correct": 7,
+      "direction_proposals": 19,
+      "direction_precision": 0.3684210526315789,
+      "direction_recall": 0.5,
+      "change_magnitude_exact": 6,
+      "erroneous_signed_proposals_on_no_change": 11,
+      "direction_unknown_fraction": 0.8455284552845528,
+      "experimental_count_histogram": {
+        "18": 14,
+        "19": 69,
+        "20": 30,
+        "21": 10
+      },
+      "experimental_trace": {
+        "mae": 0.6422764227642277,
+        "rmse": 1.1225696422164713,
+        "exact": 0.6504065040650406,
+        "max_error": 3,
+        "last_error": 2,
+        "signed_vehicle_sample_error": 61
+      }
+    },
+    "F": {
+      "unsigned": {
+        "true_positive": 2,
+        "false_positive": 8,
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "stationary_interval_false_rate": 0.07339449541284404
+      },
+      "direction_correct": 0,
+      "direction_proposals": 1,
+      "direction_precision": 0.0,
+      "direction_recall": 0.0,
+      "change_magnitude_exact": 0,
+      "erroneous_signed_proposals_on_no_change": 1,
+      "direction_unknown_fraction": 0.991869918699187,
+      "experimental_count_histogram": {
+        "18": 22,
+        "19": 101
+      },
+      "experimental_trace": {
+        "mae": 0.36585365853658536,
+        "rmse": 0.6807456457050177,
+        "exact": 0.6829268292682927,
+        "max_error": 2,
+        "last_error": 0,
+        "signed_vehicle_sample_error": 3
+      }
+    }
+  },
+  "blind_matched": {
+    "changed": 14,
+    "no_change_matched": 14,
+    "median_time_distance_seconds": 20.0,
+    "count_by_algorithm": {
+      "A": {
+        "positive_active": 7,
+        "matched_no_change_active": 4
+      },
+      "B": {
+        "positive_active": 8,
+        "matched_no_change_active": 5
+      },
+      "C": {
+        "positive_active": 14,
+        "matched_no_change_active": 14
+      },
+      "D": {
+        "positive_active": 13,
+        "matched_no_change_active": 10
+      },
+      "E": {
+        "positive_active": 11,
+        "matched_no_change_active": 6
+      },
+      "F": {
+        "positive_active": 2,
+        "matched_no_change_active": 2
+      }
+    },
+    "person_reviews_completed": 0
+  },
+  "per_change_without_cctv_details": [
+    {
+      "anonymous_change_case": 1,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 2,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": 1,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 2,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": -1,
+        "E": -1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 3,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "C",
+        "D"
+      ],
+      "image_signs_DEF": {
+        "D": 1,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 4,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 2,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": null,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 5,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 2,
+      "active_methods": [
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": -1,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 6,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "image_signs_DEF": {
+        "D": 1,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 7,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "image_signs_DEF": {
+        "D": -1,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 8,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "C"
+      ],
+      "image_signs_DEF": {
+        "D": null,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 9,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": 1,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 10,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": -1,
+        "E": -1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 11,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "image_signs_DEF": {
+        "D": null,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 12,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": 1,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 13,
+      "direction_of_historical_change": "decrease",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": -1,
+        "E": null,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    },
+    {
+      "anonymous_change_case": 14,
+      "direction_of_historical_change": "increase",
+      "historical_change_magnitude": 1,
+      "active_methods": [
+        "C",
+        "D",
+        "E"
+      ],
+      "image_signs_DEF": {
+        "D": null,
+        "E": 1,
+        "F": null
+      },
+      "actual_vehicle_event": "UNVERIFIED"
+    }
+  ],
+  "initial_observation": {
+    "prefix_seconds": 30,
+    "last_sample_seconds": 29.5,
+    "samples": 60,
+    "per_camera": {
+      "top_left": {
+        "first": 4,
+        "min": 3,
+        "max": 6,
+        "median": 5.0
+      },
+      "bottom_left": {
+        "first": 15,
+        "min": 10,
+        "max": 16,
+        "median": 13.0
+      },
+      "bottom_right": {
+        "first": 9,
+        "min": 7,
+        "max": 11,
+        "median": 9.0
+      }
+    },
+    "initial_panel_sum": 28,
+    "min_sum": 22,
+    "max_sum": 32,
+    "median_sum": 27.0,
+    "q25_q75_sum": [
+      26.0,
+      28.0
+    ],
+    "initial_sum_frequency": 12,
+    "note": "Only detector-count audit; no initializer tuning. Actual count can change within the prefix or be incompletely observed."
+  },
+  "motion_stage": {
+    "original": {
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "886080/29539",
+      "duration": "1230.791667",
+      "side_data_list": [
+        {},
+        {}
+      ]
+    },
+    "native_decoded_monitor_ticks_10hz": 12301,
+    "decimated_comparison_ticks_2hz": 2461,
+    "elapsed_seconds_both_cadences": 177.73296809999738,
+    "sampled_peak_rss_mib": 513.4375,
+    "signal_tick_totals": {
+      "2": {
+        "top_left|A": 194,
+        "bottom_left|A": 371,
+        "bottom_right|A": 245,
+        "top_left|B": 102,
+        "bottom_left|B": 103,
+        "bottom_right|B": 77,
+        "top_left|C": 234,
+        "bottom_left|C": 370,
+        "bottom_right|C": 260,
+        "top_left|nuisance": 12,
+        "bottom_left|nuisance": 21,
+        "bottom_right|nuisance": 41,
+        "top_left|repeat": 0,
+        "bottom_left|repeat": 0,
+        "bottom_right|repeat": 0
+      },
+      "10": {
+        "top_left|A": 410,
+        "bottom_left|A": 938,
+        "bottom_right|A": 458,
+        "top_left|B": 513,
+        "bottom_left|B": 537,
+        "bottom_right|B": 410,
+        "top_left|C": 1213,
+        "bottom_left|C": 2829,
+        "bottom_right|C": 6255,
+        "top_left|nuisance": 80,
+        "bottom_left|nuisance": 65,
+        "bottom_right|nuisance": 53,
+        "top_left|repeat": 0,
+        "bottom_left|repeat": 0,
+        "bottom_right|repeat": 0
+      }
+    },
+    "sensor_channel_fps": null,
+    "scope": "Brightness-adjusted within-view diff, adaptive foreground, and lightweight Farneback. Repeat/phase/light are proxy signals on the monitor clock. CPU vision and CUDA video decode. No image IDs or slot positions used."
+  },
+  "mask_stage": {
+    "ticks": 2461,
+    "panels_inferred": 7383,
+    "elapsed_seconds": 114.4805623999564,
+    "latency_p50_p95_p99_ms_per_batch": [
+      110.21224997239187,
+      172.93465000693686,
+      215.07004502927913
+    ],
+    "weights_sha256": "a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c",
+    "max_cuda_allocated_mib": 357.0703125,
+    "max_sampled_rss_mib": 1759.38671875,
+    "detector": "YOLOv8n-seg vehicle silhouettes. No box count or identity is used by D/E.",
+    "scope": "Endpoints measured with current and prior pixels only; learned background is conditional evidence, not an independent truth."
+  },
+  "adaptive_segmentation": {
+    "windows": 6,
+    "weighted_total": {
+      "dense": 1080,
+      "sparse": 75,
+      "mask_shift_ticks": 728,
+      "missed_same_tick": 672,
+      "next_half_second": 185
+    },
+    "windows_without_timestamps": [
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 25,
+        "dense_yolo_wall_ms": 5859.580100048333,
+        "triggered_yolo_wall_ms": 493.94369998481125,
+        "candidate_mask_shift_ticks": 124,
+        "shift_ticks_without_on_tick_trigger": 102,
+        "skipped_shifts_with_trigger_in_next_half_second": 75,
+        "matched_sparse_vs_dense_mask_iou_median": 0.9094497329928024
+      },
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 3,
+        "dense_yolo_wall_ms": 1619.2091000266373,
+        "triggered_yolo_wall_ms": 22.083799936808646,
+        "candidate_mask_shift_ticks": 115,
+        "shift_ticks_without_on_tick_trigger": 115,
+        "skipped_shifts_with_trigger_in_next_half_second": 0,
+        "matched_sparse_vs_dense_mask_iou_median": 1.0
+      },
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 3,
+        "dense_yolo_wall_ms": 1599.369499948807,
+        "triggered_yolo_wall_ms": 21.054700016975403,
+        "candidate_mask_shift_ticks": 107,
+        "shift_ticks_without_on_tick_trigger": 107,
+        "skipped_shifts_with_trigger_in_next_half_second": 0,
+        "matched_sparse_vs_dense_mask_iou_median": 1.0
+      },
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 29,
+        "dense_yolo_wall_ms": 1542.5216000294313,
+        "triggered_yolo_wall_ms": 477.88329992908984,
+        "candidate_mask_shift_ticks": 130,
+        "shift_ticks_without_on_tick_trigger": 104,
+        "skipped_shifts_with_trigger_in_next_half_second": 83,
+        "matched_sparse_vs_dense_mask_iou_median": 0.9640149235768444
+      },
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 12,
+        "dense_yolo_wall_ms": 1618.2706999825314,
+        "triggered_yolo_wall_ms": 180.33000000286847,
+        "candidate_mask_shift_ticks": 132,
+        "shift_ticks_without_on_tick_trigger": 124,
+        "skipped_shifts_with_trigger_in_next_half_second": 27,
+        "matched_sparse_vs_dense_mask_iou_median": 0.9390392097573776
+      },
+      {
+        "dense_panel_inferences": 180,
+        "triggered_panel_inferences": 3,
+        "dense_yolo_wall_ms": 1680.7485000463203,
+        "triggered_yolo_wall_ms": 28.66589999757707,
+        "candidate_mask_shift_ticks": 120,
+        "shift_ticks_without_on_tick_trigger": 120,
+        "skipped_shifts_with_trigger_in_next_half_second": 0,
+        "matched_sparse_vs_dense_mask_iou_median": 1.0
+      }
+    ],
+    "peak_cuda_mib": 118.771484375,
+    "weight_sha256": "a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c",
+    "trigger_signal_sha256": "d676264f5dfadbf5f5028e42a5507c67f125de1b44a1b81cb313176d6a9f8a8f",
+    "scope": "Dense vs image-triggered actual 10 Hz re-inference on identical pixels. A substantial model mask change is a model proxy. Not validated vehicle-event recall. Detector calls only latency; excludes optical trigger cost."
+  },
+  "browser_verification": {
+    "blind_case_count": 37,
+    "local_videos": 3,
+    "video_seek_Same_monitor_clock": true,
+    "transient_test_vote_saved": true,
+    "person_reviews_completed": 0,
+    "public_cases": 14,
+    "public_raw_video_elements": 0,
+    "blind_payload_has_only_case_locator": true,
+    "demo_video": {
+      "codec_type": "video",
+      "width": 1440,
+      "height": 820,
+      "duration": "14.000000"
+    }
+  }
+}

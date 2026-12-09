@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><title>차량 변화 관측 가능성 감사</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f4;color:#153341;font:15px system-ui}main{max-width:1420px;margin:auto;padding:26px}h1{margin:0;font-size:31px}h2{margin:0 0 10px;font-size:16px}.plain{color:#4d6a77}.summary,.grid{display:grid;gap:12px;margin:13px 0}.summary{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1.45fr 1fr}.panel{background:white;border:1px solid #cfdde3;border-radius:9px;padding:12px}.panel b{display:block;margin-top:5px;color:#086f6b;font-size:23px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px 6px;border-bottom:1px solid #dce8eb}canvas{width:100%;display:block}select{background:#226c6e;color:#fff;padding:8px;border:0;border-radius:6px}.notice{border-left:4px solid #bc8841;padding-left:9px}@media(max-width:750px){.grid{grid-template-columns:1fr}.summary{grid-template-columns:repeat(2,1fr)}}
+</style>
+<main><h1>영상에서 차량 수 변화를 판단할 수 있는가</h1><p class="plain notice">번외 연구 3 · 과거 수량은 봉인 뒤 평가에 사용 · 실제 입출차는 미검증</p>
+<div class="summary" id="summary"></div>
+<div class="grid"><section class="panel"><h2>방법별 영상 변화 신호</h2><canvas id="chart" width="710" height="290"></canvas><p class="plain">정답 수량이 일정한 구간도 내부 이동 또는 상쇄 출입이 있을 수 있습니다.</p></section>
+<section class="panel"><h2>변화 신호와 수량 방향 비교</h2><table><thead><tr><th>방법</th><th>변화 신호</th><th>무변화 신호</th><th>방향 일치</th></tr></thead><tbody id="tbl"></tbody></table></section></div>
+<section class="panel"><h2>사후 변화 사례</h2><select id="cases"></select><p id="details"></p></section>
+</main><script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),q=id=>document.getElementById(id);
+const names=['프레임 차분','배경 차분','Optical Flow','차량 마스크','배경 노출 결합','시공간 결합'];const keys=['A','B','C','D','E','F'];
+for(const [label,value] of [['역사 변화',D.changed],['무변화',D.unchanged],['블라인드 준비',D.blind],['물리 사건 정답','미확보']]){
+ const p=document.createElement('div');p.className='panel';p.textContent=label;const b=document.createElement('b');b.textContent=value;p.append(b);q('summary').append(p);}
+keys.forEach((k,i)=>{const p=D.scores[k],r=document.createElement('tr');
+ for(const value of [k+' · '+names[i],p.unsigned.true_positive+'/'+D.changed,p.unsigned.false_positive+'/'+D.unchanged,k<'D'?'—':p.direction_correct+'/'+D.changed]){
+  const td=document.createElement('td');td.textContent=value;r.append(td);}
+ q('tbl').append(r);
+});
+const c=q('chart').getContext('2d');c.font='12px system-ui';
+for(let i=0;i<6;i++){
+ const a=D.scores[keys[i]].unsigned,x=54+106*i;
+ for(const [offset,value,color] of [[0,a.recall,'#237e83'],[27,a.stationary_interval_false_rate,'#b8794a']]){
+   c.fillStyle=color;c.fillRect(x+offset,222-182*value,23,182*value);c.fillText((value*100).toFixed(0)+'%',x+offset-2,215-182*value);}
+ c.fillStyle='#344d5c';c.fillText(keys[i],x+19,244);}
+c.fillStyle='#237e83';c.fillText('변화 구간 신호',57,271);c.fillStyle='#b8794a';c.fillText('무변화 구간 신호',210,271);
+D.cases.forEach((r,i)=>q('cases').add(new Option('익명 평가 사례 '+r.anonymous_change_case,i)));
+window.showCase=function(i){const r=D.cases[i];q('cases').value=i;
+ q('details').textContent='역사 순변화 '+(r.direction_of_historical_change==='increase'?'증가':'감소')+' '+r.historical_change_magnitude+'대 · 활동 신호 '+(r.active_methods.join(', ')||'없음')+' · 마스크 기반 방향 '+Object.entries(r.image_signs_DEF).map(([k,v])=>k+' '+(v==null?'UNKNOWN':v>0?'증가 후보':'감소 후보')).join(' / ');
+ document.documentElement.dataset.rendered='yes';};
+q('cases').onchange=e=>showCase(+e.target.value);showCase(0);
+</script></html>
