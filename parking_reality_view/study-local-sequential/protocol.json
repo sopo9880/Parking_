@@ -1,0 +1,28 @@
+{
+  "references": {
+    "full": "ed8941f",
+    "initial": "cbfb627"
+  },
+  "clock": {
+    "initial": [
+      0
+    ],
+    "packet_close_spacing_s": 5,
+    "offsets_s": [
+      -4,
+      -2,
+      0
+    ],
+    "last_s": 1230,
+    "source_cache_fps": 2
+  },
+  "initial_count": 18,
+  "local_link_max_gap_s": 4,
+  "local_gap_return_s": 15,
+  "active_loss_s": 5,
+  "parked_memory_s": 35,
+  "appearance_margin": 0.1,
+  "origin_evidence": "Observed dwell and motion, or inward direction near an edge with earlier absence. One-view termination is a provisional visibility hypothesis.",
+  "causality": "No Work artifacts, historical CSV, or retrospective trace input to local inference. Publish only at current packet close.",
+  "comparison": "Historic Work event records are opened after local input and output seals verify. Match sign and packet clocks one-to-one within 5 seconds. Evidence alignment has no known object identity."
+}
