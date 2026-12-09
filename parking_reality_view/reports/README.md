@@ -30,3 +30,4 @@
 - [중앙 통행로 정차 차량 차단 통합 검증](parking-aisle-integration/README.md)
 - [세 CCTV 동시 관측 가능성 조사](parking-simultaneous-review/README.md)
 - [세 CCTV 최초 등장·최종 관측 단절의 양방향 증감 분석](parking-observation-deltas/README.md)
+- [세 CCTV 통합 관측 · 잠정 증감과 후속 정정](parking-causal-provisional/README.md)
