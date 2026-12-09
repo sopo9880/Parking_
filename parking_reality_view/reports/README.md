@@ -19,3 +19,4 @@
 - [번외 연구 3 · 영상의 차량 변화 관측 가능성](bonus-visual-observability/README.md)
 - [독립 연구 · 입출차 판단 로직 고도화](parking-event-evidence/README.md)
 - [입출차 판단 엔진 현장 검증 준비](parking-event-field-validation/README.md)
+- [입출차 판단 엔진 · 역사 정답 기반 검증](parking-event-historical-validation/README.md)

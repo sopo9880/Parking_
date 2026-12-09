@@ -1,0 +1,2329 @@
+{
+  "human_aggregate": {
+    "total_rows": 124,
+    "assessment_rows": 123,
+    "initial_seed": 18,
+    "initial_occupied": 18,
+    "initial_panel_counts": [
+      6,
+      12,
+      10
+    ],
+    "changed_intervals": 14,
+    "increase_intervals": 7,
+    "decrease_intervals": 7,
+    "unique_equals_occupied_after_seed": 92,
+    "whole_vehicle_scope_verified": false,
+    "individual_simultaneous_events_can_exist_in_steady_intervals": true
+  },
+  "physical_gate_counter_against_historical_proxy": {
+    "fixed_18": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "10Hz-cold": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "10Hz-warm": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "2Hz-cold": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "2Hz-warm": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "5Hz-cold": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    },
+    "5Hz-warm": {
+      "scored_timestamps": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_count_fraction": 0.2845528455284553,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 14,
+      "steady_intervals": 109,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 7,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8861788617886179,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -98,
+      "final_error": -1
+    }
+  },
+  "same_120_intervals_full_warm_preroll": {
+    "fixed_18": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "10Hz-cold": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "10Hz-warm": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "2Hz-cold": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "2Hz-warm": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "5Hz-cold": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    },
+    "5Hz-warm": {
+      "scored_timestamps": 120,
+      "mae": 0.8,
+      "rmse": 0.9746794344808963,
+      "exact_count_fraction": 0.275,
+      "max_absolute_count_error": 2,
+      "changed_intervals": 13,
+      "steady_intervals": 107,
+      "direction_correct_on_changed": 0,
+      "direction_accuracy_on_changed": 0.0,
+      "direction_correct_increases": 0,
+      "increases": 6,
+      "direction_correct_decreases": 0,
+      "decreases": 7,
+      "exact_magnitude_and_direction_on_changed": 0,
+      "exact_delta_fraction_all": 0.8916666666666667,
+      "proposed_nonzero_intervals": 0,
+      "signed_precision_per_proposal": null,
+      "false_net_changes_on_steady": 0,
+      "false_change_rate_on_steady": 0.0,
+      "cumulative_signed_count_error": -96,
+      "final_error": -1
+    }
+  },
+  "camera_scope": {
+    "R84_direct": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 1.6991869918699187,
+        "rmse": 1.8190500513814607,
+        "exact_count_fraction": 0.032520325203252036,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5714285714285714,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 4,
+        "exact_delta_fraction_all": 0.5040650406504065,
+        "proposed_nonzero_intervals": 62,
+        "signed_precision_per_proposal": 0.12903225806451613,
+        "false_net_changes_on_steady": 51,
+        "false_change_rate_on_steady": 0.46788990825688076,
+        "cumulative_signed_count_error": -209,
+        "final_error": -1
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 0.9024390243902439,
+        "rmse": 1.1652139619982986,
+        "exact_count_fraction": 0.2845528455284553,
+        "max_absolute_count_error": 3,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5333333333333333,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 2,
+        "exact_delta_fraction_all": 0.37398373983739835,
+        "proposed_nonzero_intervals": 74,
+        "signed_precision_per_proposal": 0.10810810810810811,
+        "false_net_changes_on_steady": 64,
+        "false_change_rate_on_steady": 0.5925925925925926,
+        "cumulative_signed_count_error": -73,
+        "final_error": -3
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.4878048780487805,
+        "rmse": 1.6988757640830061,
+        "exact_count_fraction": 0.08943089430894309,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 1,
+        "exact_delta_fraction_all": 0.34959349593495936,
+        "proposed_nonzero_intervals": 81,
+        "signed_precision_per_proposal": 0.012345679012345678,
+        "false_net_changes_on_steady": 79,
+        "false_change_rate_on_steady": 0.6528925619834711,
+        "cumulative_signed_count_error": -65,
+        "final_error": 2
+      }
+    },
+    "R84_E_observed": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 1.853658536585366,
+        "rmse": 1.954773186684868,
+        "exact_count_fraction": 0.016260162601626018,
+        "max_absolute_count_error": 5,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5714285714285714,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 5,
+        "exact_delta_fraction_all": 0.6585365853658537,
+        "proposed_nonzero_intervals": 44,
+        "signed_precision_per_proposal": 0.18181818181818182,
+        "false_net_changes_on_steady": 33,
+        "false_change_rate_on_steady": 0.30275229357798167,
+        "cumulative_signed_count_error": -228,
+        "final_error": -1
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 1.032520325203252,
+        "rmse": 1.2783373347686495,
+        "exact_count_fraction": 0.2032520325203252,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5333333333333333,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 2,
+        "exact_delta_fraction_all": 0.43089430894308944,
+        "proposed_nonzero_intervals": 70,
+        "signed_precision_per_proposal": 0.11428571428571428,
+        "false_net_changes_on_steady": 57,
+        "false_change_rate_on_steady": 0.5277777777777778,
+        "cumulative_signed_count_error": -99,
+        "final_error": -3
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.4471544715447155,
+        "rmse": 1.6625966565214856,
+        "exact_count_fraction": 0.12195121951219512,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 1,
+        "exact_delta_fraction_all": 0.4146341463414634,
+        "proposed_nonzero_intervals": 73,
+        "signed_precision_per_proposal": 0.0136986301369863,
+        "false_net_changes_on_steady": 71,
+        "false_change_rate_on_steady": 0.5867768595041323,
+        "cumulative_signed_count_error": -90,
+        "final_error": 2
+      }
+    },
+    "R84_E_confirmed_plus_estimated": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 0.983739837398374,
+        "rmse": 1.24613222751652,
+        "exact_count_fraction": 0.3008130081300813,
+        "max_absolute_count_error": 2,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 14,
+        "direction_accuracy_on_changed": 1.0,
+        "direction_correct_increases": 8,
+        "increases": 8,
+        "direction_correct_decreases": 6,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 9,
+        "exact_delta_fraction_all": 0.6585365853658537,
+        "proposed_nonzero_intervals": 51,
+        "signed_precision_per_proposal": 0.27450980392156865,
+        "false_net_changes_on_steady": 37,
+        "false_change_rate_on_steady": 0.3394495412844037,
+        "cumulative_signed_count_error": -111,
+        "final_error": 0
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 1.3089430894308942,
+        "rmse": 1.684457887269296,
+        "exact_count_fraction": 0.13821138211382114,
+        "max_absolute_count_error": 7,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 13,
+        "direction_accuracy_on_changed": 0.8666666666666667,
+        "direction_correct_increases": 7,
+        "increases": 8,
+        "direction_correct_decreases": 6,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 3,
+        "exact_delta_fraction_all": 0.4796747967479675,
+        "proposed_nonzero_intervals": 66,
+        "signed_precision_per_proposal": 0.19696969696969696,
+        "false_net_changes_on_steady": 52,
+        "false_change_rate_on_steady": 0.48148148148148145,
+        "cumulative_signed_count_error": 87,
+        "final_error": 1
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.1788617886178863,
+        "rmse": 1.5643383494451306,
+        "exact_count_fraction": 0.2845528455284553,
+        "max_absolute_count_error": 5,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 0,
+        "exact_delta_fraction_all": 0.6016260162601627,
+        "proposed_nonzero_intervals": 49,
+        "signed_precision_per_proposal": 0.02040816326530612,
+        "false_net_changes_on_steady": 47,
+        "false_change_rate_on_steady": 0.3884297520661157,
+        "cumulative_signed_count_error": 51,
+        "final_error": 3
+      }
+    },
+    "R86_direct": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 1.6991869918699187,
+        "rmse": 1.8190500513814607,
+        "exact_count_fraction": 0.032520325203252036,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5714285714285714,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 4,
+        "exact_delta_fraction_all": 0.5040650406504065,
+        "proposed_nonzero_intervals": 62,
+        "signed_precision_per_proposal": 0.12903225806451613,
+        "false_net_changes_on_steady": 51,
+        "false_change_rate_on_steady": 0.46788990825688076,
+        "cumulative_signed_count_error": -209,
+        "final_error": -1
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 0.9024390243902439,
+        "rmse": 1.1652139619982986,
+        "exact_count_fraction": 0.2845528455284553,
+        "max_absolute_count_error": 3,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5333333333333333,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 2,
+        "exact_delta_fraction_all": 0.37398373983739835,
+        "proposed_nonzero_intervals": 74,
+        "signed_precision_per_proposal": 0.10810810810810811,
+        "false_net_changes_on_steady": 64,
+        "false_change_rate_on_steady": 0.5925925925925926,
+        "cumulative_signed_count_error": -73,
+        "final_error": -3
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.4878048780487805,
+        "rmse": 1.6988757640830061,
+        "exact_count_fraction": 0.08943089430894309,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 1,
+        "exact_delta_fraction_all": 0.34959349593495936,
+        "proposed_nonzero_intervals": 81,
+        "signed_precision_per_proposal": 0.012345679012345678,
+        "false_net_changes_on_steady": 79,
+        "false_change_rate_on_steady": 0.6528925619834711,
+        "cumulative_signed_count_error": -65,
+        "final_error": 2
+      }
+    },
+    "R86_event_observed": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 1.853658536585366,
+        "rmse": 1.954773186684868,
+        "exact_count_fraction": 0.016260162601626018,
+        "max_absolute_count_error": 5,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5714285714285714,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 5,
+        "exact_delta_fraction_all": 0.6585365853658537,
+        "proposed_nonzero_intervals": 44,
+        "signed_precision_per_proposal": 0.18181818181818182,
+        "false_net_changes_on_steady": 33,
+        "false_change_rate_on_steady": 0.30275229357798167,
+        "cumulative_signed_count_error": -228,
+        "final_error": -1
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 1.032520325203252,
+        "rmse": 1.2783373347686495,
+        "exact_count_fraction": 0.2032520325203252,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5333333333333333,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 2,
+        "exact_delta_fraction_all": 0.43089430894308944,
+        "proposed_nonzero_intervals": 70,
+        "signed_precision_per_proposal": 0.11428571428571428,
+        "false_net_changes_on_steady": 57,
+        "false_change_rate_on_steady": 0.5277777777777778,
+        "cumulative_signed_count_error": -99,
+        "final_error": -3
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.4471544715447155,
+        "rmse": 1.6625966565214856,
+        "exact_count_fraction": 0.12195121951219512,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 1,
+        "exact_delta_fraction_all": 0.4146341463414634,
+        "proposed_nonzero_intervals": 73,
+        "signed_precision_per_proposal": 0.0136986301369863,
+        "false_net_changes_on_steady": 71,
+        "false_change_rate_on_steady": 0.5867768595041323,
+        "cumulative_signed_count_error": -90,
+        "final_error": 2
+      }
+    },
+    "R86_event_confirmed_plus_estimated": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 1.4796747967479675,
+        "rmse": 1.672348040175751,
+        "exact_count_fraction": 0.11382113821138211,
+        "max_absolute_count_error": 5,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 7,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 4,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 5,
+        "exact_delta_fraction_all": 0.6504065040650406,
+        "proposed_nonzero_intervals": 43,
+        "signed_precision_per_proposal": 0.16279069767441862,
+        "false_net_changes_on_steady": 34,
+        "false_change_rate_on_steady": 0.3119266055045872,
+        "cumulative_signed_count_error": -182,
+        "final_error": 0
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 0.926829268292683,
+        "rmse": 1.147638083514009,
+        "exact_count_fraction": 0.23577235772357724,
+        "max_absolute_count_error": 3,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 8,
+        "direction_accuracy_on_changed": 0.5333333333333333,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 3,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 3,
+        "exact_delta_fraction_all": 0.43089430894308944,
+        "proposed_nonzero_intervals": 71,
+        "signed_precision_per_proposal": 0.11267605633802817,
+        "false_net_changes_on_steady": 58,
+        "false_change_rate_on_steady": 0.5370370370370371,
+        "cumulative_signed_count_error": -86,
+        "final_error": -3
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 1.3739837398373984,
+        "rmse": 1.5901117207771425,
+        "exact_count_fraction": 0.10569105691056911,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 1,
+        "direction_accuracy_on_changed": 0.5,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 0,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 0,
+        "exact_delta_fraction_all": 0.44715447154471544,
+        "proposed_nonzero_intervals": 68,
+        "signed_precision_per_proposal": 0.014705882352941176,
+        "false_net_changes_on_steady": 66,
+        "false_change_rate_on_steady": 0.5454545454545454,
+        "cumulative_signed_count_error": -65,
+        "final_error": 3
+      }
+    },
+    "new_shared_direct_detector": {
+      "top_left": {
+        "scored_timestamps": 123,
+        "mae": 3.6097560975609757,
+        "rmse": 3.667036197195866,
+        "exact_count_fraction": 0.0,
+        "max_absolute_count_error": 5,
+        "changed_intervals": 14,
+        "steady_intervals": 109,
+        "direction_correct_on_changed": 10,
+        "direction_accuracy_on_changed": 0.7142857142857143,
+        "direction_correct_increases": 5,
+        "increases": 8,
+        "direction_correct_decreases": 5,
+        "decreases": 6,
+        "exact_magnitude_and_direction_on_changed": 4,
+        "exact_delta_fraction_all": 0.6097560975609756,
+        "proposed_nonzero_intervals": 49,
+        "signed_precision_per_proposal": 0.20408163265306123,
+        "false_net_changes_on_steady": 38,
+        "false_change_rate_on_steady": 0.3486238532110092,
+        "cumulative_signed_count_error": -444,
+        "final_error": -3
+      },
+      "bottom_left": {
+        "scored_timestamps": 123,
+        "mae": 7.073170731707317,
+        "rmse": 7.22799435798233,
+        "exact_count_fraction": 0.0,
+        "max_absolute_count_error": 13,
+        "changed_intervals": 15,
+        "steady_intervals": 108,
+        "direction_correct_on_changed": 4,
+        "direction_accuracy_on_changed": 0.26666666666666666,
+        "direction_correct_increases": 3,
+        "increases": 8,
+        "direction_correct_decreases": 1,
+        "decreases": 7,
+        "exact_magnitude_and_direction_on_changed": 1,
+        "exact_delta_fraction_all": 0.37398373983739835,
+        "proposed_nonzero_intervals": 74,
+        "signed_precision_per_proposal": 0.05405405405405406,
+        "false_net_changes_on_steady": 63,
+        "false_change_rate_on_steady": 0.5833333333333334,
+        "cumulative_signed_count_error": -870,
+        "final_error": -6
+      },
+      "bottom_right": {
+        "scored_timestamps": 123,
+        "mae": 2.2439024390243905,
+        "rmse": 2.4428425399105747,
+        "exact_count_fraction": 0.04878048780487805,
+        "max_absolute_count_error": 4,
+        "changed_intervals": 2,
+        "steady_intervals": 121,
+        "direction_correct_on_changed": 2,
+        "direction_accuracy_on_changed": 1.0,
+        "direction_correct_increases": 1,
+        "increases": 1,
+        "direction_correct_decreases": 1,
+        "decreases": 1,
+        "exact_magnitude_and_direction_on_changed": 2,
+        "exact_delta_fraction_all": 0.4146341463414634,
+        "proposed_nonzero_intervals": 74,
+        "signed_precision_per_proposal": 0.02702702702702703,
+        "false_net_changes_on_steady": 72,
+        "false_change_rate_on_steady": 0.5950413223140496,
+        "cumulative_signed_count_error": -276,
+        "final_error": -1
+      }
+    }
+  },
+  "historical_scope_warnings": {
+    "R76": "Configured slot states only; full lot and camera panels have no comparable output.",
+    "R84_R86": "Same sampling and historical panel count units for direct/retained camera diagnostics. Exact legacy census boundary is undocumented. Summed counts are not shared physical totals.",
+    "new": "Endpoint masks count observed camera vehicles, not a new physical inventory. High cadence and preroll affect event support but not common endpoint pixels."
+  },
+  "shared_replay": {
+    "10Hz-cold": {
+      "hz": 10,
+      "initialization": "cold",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 44589,
+      "elapsed_s": 51.20347569999285,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 1565,
+        "PARKED": 2255,
+        "UNKNOWN": 2072,
+        "OCCLUDED": 2063,
+        "FIRST_SEEN": 2880,
+        "DEPARTURE_CANDIDATE": 265,
+        "MOVING": 286,
+        "POSITION_LEFT": 3,
+        "APPROACHING": 8,
+        "FOV_EXIT": 1
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 4671,
+        "UNKNOWN": 39266,
+        "OCCLUDED": 35240,
+        "PARKING_CANDIDATE": 15449,
+        "PARKED": 146260,
+        "DEPARTURE_CANDIDATE": 4539,
+        "APPROACHING": 72,
+        "MOVING": 3474,
+        "POSITION_LEFT": 12,
+        "FOV_EXIT": 14
+      },
+      "full_warm_scoring_windows": 0,
+      "unknown_or_occluded_fraction": 0.29922448864845763,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 3,
+        "DEPARTURE_CANDIDATE": 263,
+        "PARKED": 2206
+      }
+    },
+    "10Hz-warm": {
+      "hz": 10,
+      "initialization": "warm",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 146169,
+      "elapsed_s": 158.24048289994244,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 3511,
+        "PARKED": 2071,
+        "UNKNOWN": 2200,
+        "OCCLUDED": 2157,
+        "FIRST_SEEN": 3062,
+        "DEPARTURE_CANDIDATE": 243,
+        "MOVING": 361,
+        "APPROACHING": 9,
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 4
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 16651,
+        "UNKNOWN": 37676,
+        "OCCLUDED": 32974,
+        "PARKING_CANDIDATE": 36682,
+        "PARKED": 114848,
+        "DEPARTURE_CANDIDATE": 4765,
+        "MOVING": 3975,
+        "APPROACHING": 67,
+        "FOV_EXIT": 14,
+        "POSITION_LEFT": 38
+      },
+      "full_warm_scoring_windows": 120,
+      "unknown_or_occluded_fraction": 0.28523557672897576,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 4,
+        "DEPARTURE_CANDIDATE": 241,
+        "PARKED": 2023
+      }
+    },
+    "2Hz-cold": {
+      "hz": 2,
+      "initialization": "cold",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 9213,
+      "elapsed_s": 10.967987700016238,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 747,
+        "PARKED": 2101,
+        "UNKNOWN": 977,
+        "FIRST_SEEN": 2707,
+        "OCCLUDED": 805,
+        "DEPARTURE_CANDIDATE": 119,
+        "POSITION_LEFT": 2,
+        "MOVING": 101,
+        "APPROACHING": 6,
+        "FOV_EXIT": 2
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 3198,
+        "UNKNOWN": 4615,
+        "PARKING_CANDIDATE": 1860,
+        "PARKED": 31705,
+        "OCCLUDED": 3854,
+        "MOVING": 448,
+        "DEPARTURE_CANDIDATE": 790,
+        "POSITION_LEFT": 2,
+        "APPROACHING": 15,
+        "FOV_EXIT": 5
+      },
+      "full_warm_scoring_windows": 0,
+      "unknown_or_occluded_fraction": 0.18216037167684762,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 2,
+        "POSITION_LEFT": 1,
+        "DEPARTURE_CANDIDATE": 116,
+        "PARKED": 2052
+      }
+    },
+    "2Hz-warm": {
+      "hz": 2,
+      "initialization": "warm",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 29529,
+      "elapsed_s": 34.13892339996528,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 2346,
+        "PARKED": 1903,
+        "UNKNOWN": 991,
+        "FIRST_SEEN": 2793,
+        "OCCLUDED": 797,
+        "DEPARTURE_CANDIDATE": 115,
+        "POSITION_LEFT": 3,
+        "MOVING": 150,
+        "APPROACHING": 6,
+        "FOV_EXIT": 2
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 4936,
+        "UNKNOWN": 4583,
+        "PARKING_CANDIDATE": 6519,
+        "PARKED": 25235,
+        "OCCLUDED": 3652,
+        "DEPARTURE_CANDIDATE": 780,
+        "MOVING": 576,
+        "POSITION_LEFT": 3,
+        "APPROACHING": 14,
+        "FOV_EXIT": 5
+      },
+      "full_warm_scoring_windows": 120,
+      "unknown_or_occluded_fraction": 0.17785024728419324,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 2,
+        "POSITION_LEFT": 2,
+        "DEPARTURE_CANDIDATE": 113,
+        "PARKED": 1856
+      }
+    },
+    "5Hz-cold": {
+      "hz": 5,
+      "initialization": "cold",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 22479,
+      "elapsed_s": 26.449321900028735,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 1180,
+        "PARKED": 2204,
+        "UNKNOWN": 1657,
+        "OCCLUDED": 1500,
+        "FIRST_SEEN": 2886,
+        "MOVING": 211,
+        "DEPARTURE_CANDIDATE": 177,
+        "APPROACHING": 6,
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 1
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 3969,
+        "UNKNOWN": 16283,
+        "OCCLUDED": 13987,
+        "PARKING_CANDIDATE": 8222,
+        "PARKED": 75152,
+        "MOVING": 1633,
+        "DEPARTURE_CANDIDATE": 1854,
+        "APPROACHING": 33,
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 1
+      },
+      "full_warm_scoring_windows": 0,
+      "unknown_or_occluded_fraction": 0.2498864902794403,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 1,
+        "DEPARTURE_CANDIDATE": 177,
+        "PARKED": 2156
+      }
+    },
+    "5Hz-warm": {
+      "hz": 5,
+      "initialization": "warm",
+      "score_windows": 123,
+      "camera_steps_including_preroll": 73269,
+      "elapsed_s": 79.10291900008451,
+      "diagnostic_emits": {
+        "PARKING_CANDIDATE": 2957,
+        "PARKED": 2017,
+        "UNKNOWN": 1673,
+        "OCCLUDED": 1535,
+        "FIRST_SEEN": 3015,
+        "DEPARTURE_CANDIDATE": 185,
+        "MOVING": 270,
+        "POSITION_LEFT": 3,
+        "APPROACHING": 8,
+        "FOV_EXIT": 1
+      },
+      "sampled_states": {
+        "FIRST_SEEN": 9191,
+        "UNKNOWN": 15495,
+        "OCCLUDED": 12926,
+        "PARKING_CANDIDATE": 19365,
+        "PARKED": 59351,
+        "DEPARTURE_CANDIDATE": 2243,
+        "MOVING": 1910,
+        "POSITION_LEFT": 8,
+        "APPROACHING": 37,
+        "FOV_EXIT": 1
+      },
+      "full_warm_scoring_windows": 120,
+      "unknown_or_occluded_fraction": 0.2358060849436226,
+      "diagnostic_local_event_count_without_preroll_boundary": {
+        "FOV_EXIT": 1,
+        "POSITION_LEFT": 3,
+        "DEPARTURE_CANDIDATE": 184,
+        "PARKED": 1970
+      }
+    }
+  },
+  "detector": {
+    "monitor_ticks": 12301,
+    "panel_predictions": 36903,
+    "elapsed_seconds": 355.2318459999515,
+    "predict_and_post_ms_p50_p95_p99": [
+      26.11310000065714,
+      33.40439999010414,
+      46.4853000594303
+    ],
+    "maximum_sampled_rss_mib": 2859.02734375,
+    "cuda_peak_allocated_mib": 89.2509765625,
+    "detector": {
+      "sha256": "a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c",
+      "image_size": 640,
+      "confidence": 0.25,
+      "iou": 0.6,
+      "precision": 16,
+      "classes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "batch": "current three panels only"
+    },
+    "sealed_detection_sha256": "8142cc0ceafd6f7b4ffeb4b817e2b3717912fd9c4e534da2fb1f90f0f501af3a",
+    "notes": "Each model call contains only the three current panels. The same observations are downsampled for 2 and 5 Hz."
+  },
+  "sealed_trials": {
+    "detector_sha256": "8142cc0ceafd6f7b4ffeb4b817e2b3717912fd9c4e534da2fb1f90f0f501af3a",
+    "trials_sha256": {
+      "10Hz-cold.json": "94ea8db5484689bb61d8e12da431f30204752871c6ce6b747aa81a0c1a2ed20b",
+      "10Hz-warm.json": "e51eed76d4e9149f820c1493f510534185077520d70c69e25b2ba4e3e2989dde",
+      "2Hz-cold.json": "10c621c539daf6c905a194769c48dd8f90137d2f20734f9c3f960885b8b5fe84",
+      "2Hz-warm.json": "3d24d56a78b0cbc3c54e8940a1e0eab347969f670662a5ea1b466842de921362",
+      "5Hz-cold.json": "7fff666eafd58324a316dc1bd173e49b80b3797998de6020dd5320d2c30a8cfd",
+      "5Hz-warm.json": "ca2fec9b6cb6972359e99e0540a304122ff3213d89f7109e337202551902a71a"
+    },
+    "cases": 123,
+    "seed": 18,
+    "historical_answer_file_read": false
+  },
+  "historical_change_spans": [
+    {
+      "interval_end_elapsed_seconds": 30,
+      "historical_net_delta": 2,
+      "historical_per_camera_net_delta": [
+        1,
+        2,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          0,
+          3,
+          1
+        ],
+        "R84_E_observed": [
+          1,
+          1,
+          1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          1,
+          4,
+          1
+        ],
+        "R86_direct": [
+          0,
+          3,
+          1
+        ],
+        "R86_event_observed": [
+          1,
+          1,
+          1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          2,
+          2,
+          3
+        ],
+        "new_shared_direct_detector": [
+          1,
+          0,
+          -1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 70,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        -2,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          -2,
+          0,
+          -1
+        ],
+        "R84_E_observed": [
+          -2,
+          1,
+          -1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          -3,
+          -1,
+          0
+        ],
+        "R86_direct": [
+          -2,
+          0,
+          -1
+        ],
+        "R86_event_observed": [
+          -2,
+          1,
+          -1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          -2,
+          0,
+          -1
+        ],
+        "new_shared_direct_detector": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 2
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 3
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 80,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        0,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          -1,
+          0
+        ],
+        "R84_E_observed": [
+          1,
+          -1,
+          0
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          0,
+          -3,
+          0
+        ],
+        "R86_direct": [
+          1,
+          -1,
+          0
+        ],
+        "R86_event_observed": [
+          1,
+          -1,
+          0
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          -1,
+          0
+        ],
+        "new_shared_direct_detector": [
+          0,
+          0,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 140,
+      "historical_net_delta": 2,
+      "historical_per_camera_net_delta": [
+        1,
+        2,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          3,
+          0
+        ],
+        "R84_E_observed": [
+          1,
+          1,
+          0
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          1,
+          4,
+          -1
+        ],
+        "R86_direct": [
+          1,
+          3,
+          0
+        ],
+        "R86_event_observed": [
+          1,
+          1,
+          0
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          1,
+          1,
+          -1
+        ],
+        "new_shared_direct_detector": [
+          2,
+          -1,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 160,
+      "historical_net_delta": -2,
+      "historical_per_camera_net_delta": [
+        -2,
+        -2,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          -5,
+          -1
+        ],
+        "R84_E_observed": [
+          2,
+          -3,
+          -1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          -5,
+          -7,
+          0
+        ],
+        "R86_direct": [
+          1,
+          -5,
+          -1
+        ],
+        "R86_event_observed": [
+          2,
+          -3,
+          -1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          2,
+          -3,
+          -1
+        ],
+        "new_shared_direct_detector": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 2
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 190,
+      "historical_net_delta": 1,
+      "historical_per_camera_net_delta": [
+        1,
+        1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          -1,
+          2,
+          1
+        ],
+        "R84_E_observed": [
+          -1,
+          2,
+          1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          1,
+          4,
+          0
+        ],
+        "R86_direct": [
+          -1,
+          2,
+          1
+        ],
+        "R86_event_observed": [
+          -1,
+          2,
+          1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          2,
+          0
+        ],
+        "new_shared_direct_detector": [
+          1,
+          2,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 790,
+      "historical_net_delta": 1,
+      "historical_per_camera_net_delta": [
+        0,
+        1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          0,
+          0
+        ],
+        "R84_E_observed": [
+          1,
+          0,
+          0
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          0,
+          2,
+          0
+        ],
+        "R86_direct": [
+          1,
+          0,
+          0
+        ],
+        "R86_event_observed": [
+          1,
+          0,
+          0
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          0,
+          0
+        ],
+        "new_shared_direct_detector": [
+          0,
+          -2,
+          1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 800,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        0,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          0,
+          -1,
+          -1
+        ],
+        "R84_E_observed": [
+          0,
+          -1,
+          -1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          0,
+          -3,
+          0
+        ],
+        "R86_direct": [
+          0,
+          -1,
+          -1
+        ],
+        "R86_event_observed": [
+          0,
+          -1,
+          -1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          -1,
+          -1
+        ],
+        "new_shared_direct_detector": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 1,
+          "observed_park_arrivals": 2
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 1,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 810,
+      "historical_net_delta": 1,
+      "historical_per_camera_net_delta": [
+        1,
+        1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          0,
+          1
+        ],
+        "R84_E_observed": [
+          1,
+          -1,
+          1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          2,
+          3,
+          0
+        ],
+        "R86_direct": [
+          1,
+          0,
+          1
+        ],
+        "R86_event_observed": [
+          1,
+          -1,
+          1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          1,
+          -1,
+          1
+        ],
+        "new_shared_direct_detector": [
+          2,
+          1,
+          -1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 2
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 820,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        -1,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          -2,
+          1,
+          0
+        ],
+        "R84_E_observed": [
+          -2,
+          2,
+          0
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          -2,
+          0,
+          0
+        ],
+        "R86_direct": [
+          -2,
+          1,
+          0
+        ],
+        "R86_event_observed": [
+          -2,
+          2,
+          0
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          -2,
+          2,
+          0
+        ],
+        "new_shared_direct_detector": [
+          -1,
+          -2,
+          1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 900,
+      "historical_net_delta": 1,
+      "historical_per_camera_net_delta": [
+        1,
+        1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          2,
+          2,
+          1
+        ],
+        "R84_E_observed": [
+          2,
+          2,
+          1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          1,
+          2,
+          0
+        ],
+        "R86_direct": [
+          2,
+          2,
+          1
+        ],
+        "R86_event_observed": [
+          2,
+          2,
+          1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          1,
+          2,
+          0
+        ],
+        "new_shared_direct_detector": [
+          2,
+          6,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 3
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 4
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 4
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 3
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 920,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        0,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          0,
+          -1
+        ],
+        "R84_E_observed": [
+          1,
+          1,
+          -1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          -2,
+          -1,
+          -1
+        ],
+        "R86_direct": [
+          1,
+          0,
+          -1
+        ],
+        "R86_event_observed": [
+          1,
+          1,
+          -1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          1,
+          -1
+        ],
+        "new_shared_direct_detector": [
+          1,
+          1,
+          -1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "10Hz-warm": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 2
+        },
+        "5Hz-warm": {
+          "position_left": 1,
+          "screen_exit": 0,
+          "observed_park_arrivals": 2
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 970,
+      "historical_net_delta": -1,
+      "historical_per_camera_net_delta": [
+        0,
+        -1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          0,
+          -1
+        ],
+        "R84_E_observed": [
+          1,
+          0,
+          -1
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          0,
+          -1,
+          2
+        ],
+        "R86_direct": [
+          1,
+          0,
+          -1
+        ],
+        "R86_event_observed": [
+          1,
+          0,
+          -1
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          1,
+          0
+        ],
+        "new_shared_direct_detector": [
+          -1,
+          1,
+          0
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    },
+    {
+      "interval_end_elapsed_seconds": 1210,
+      "historical_net_delta": 1,
+      "historical_per_camera_net_delta": [
+        1,
+        1,
+        0
+      ],
+      "observed_per_camera_delta": {
+        "R84_direct": [
+          1,
+          3,
+          0
+        ],
+        "R84_E_observed": [
+          0,
+          2,
+          0
+        ],
+        "R84_E_confirmed_plus_estimated": [
+          1,
+          3,
+          0
+        ],
+        "R86_direct": [
+          1,
+          3,
+          0
+        ],
+        "R86_event_observed": [
+          0,
+          2,
+          0
+        ],
+        "R86_event_confirmed_plus_estimated": [
+          0,
+          2,
+          0
+        ],
+        "new_shared_direct_detector": [
+          0,
+          -3,
+          -1
+        ]
+      },
+      "physical_model_net_delta": 0,
+      "new_local_diagnostics": {
+        "10Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "10Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "2Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "2Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 1
+        },
+        "5Hz-cold": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        },
+        "5Hz-warm": {
+          "position_left": 0,
+          "screen_exit": 0,
+          "observed_park_arrivals": 0
+        }
+      }
+    }
+  ],
+  "human_slot_annotation_audit": {
+    "research55_direct_occupancy_rows": 35,
+    "research75_rows": 35,
+    "research75_same_local_frame_pts_as_55": 35,
+    "research55_occupancy_distribution": {
+      "OCCUPIED": 33,
+      "NOT_VISIBLE": 2
+    },
+    "late_direct_sources": {
+      "negative_human": {
+        "rows": 24,
+        "occupancy": 6,
+        "eligible_exact_occupancy_rows": 6,
+        "owner": 6,
+        "identity": 6,
+        "visibility": 6
+      },
+      "v2_human": {
+        "rows": 26,
+        "occupancy": 6,
+        "eligible_exact_occupancy_rows": 6,
+        "owner": 6,
+        "identity": 6,
+        "visibility": 6,
+        "departure_event": 1,
+        "arrival_event": 1
+      }
+    },
+    "historical_context_review_rows": 6,
+    "track7_context_review_present": true,
+    "direct_review_database_rows_by_table": {
+      "field_meta": 1,
+      "field_history": 217
+    },
+    "core_replay": {
+      "rows": 104,
+      "scope_provenance_counts": {
+        "DIRECT_DEVELOPMENT": 19,
+        "CORE_DEVELOPMENT": 80,
+        "AI_DRAFT_USER_APPROVED": 3,
+        "OUTPUT_FIRST_EMPTY": 2
+      },
+      "pooled_as_new_independent_truth": false
+    },
+    "legacy_reliability": {
+      "rows": 80,
+      "scope_provenance_counts": {
+        "EXACT_FRAME": 13,
+        "INTERVAL": 64,
+        "TIMESTAMP_SNAPSHOT": 2,
+        "NOMINAL_FIELD_TIME": 1
+      },
+      "pooled_as_new_independent_truth": false
+    },
+    "multi_policy_regression": {
+      "rows": 1106,
+      "scope_provenance_counts": {
+        "EXACT_FRAME": 182,
+        "INTERVAL": 896,
+        "TIMESTAMP_SNAPSHOT": 28
+      },
+      "pooled_as_new_independent_truth": false
+    },
+    "owner_simplification": {
+      "rows": 91,
+      "scope_provenance_counts": {
+        "PRIOR_SEVEN": 49,
+        "LATEST_SIX": 42
+      },
+      "pooled_as_new_independent_truth": false
+    },
+    "exact_occupancy_scope": {
+      "combined_unique_keys": 47,
+      "missing_exact_match": 0,
+      "conflicting_labels": 0,
+      "direct_55_matched": 35,
+      "direct_55_operationally_supported_in_archive": 0,
+      "operationally_supported_with_empty_occupied_truth": 12,
+      "correct_among_supported_binary_truth": 6,
+      "strict_fraction_including_abstentions": 0.5,
+      "confusion": {
+        "unsupported|OCCUPIED|UNKNOWN": 33,
+        "unsupported|NOT_VISIBLE|UNKNOWN": 2,
+        "supported|OCCUPIED|UNKNOWN": 6,
+        "supported|OCCUPIED|OCCUPIED": 6
+      },
+      "scope": "Registered legacy LOCAL slot predictions at exact original frame and PTS, only on verified ground truth key. No comparison to panel counts."
+    },
+    "certified_individual_crossing_events_for_historical_count_timeline": null
+  },
+  "site_event_precision": null,
+  "site_event_recall": null,
+  "site_event_delay": null,
+  "new_person_reviews_required": false
+}
