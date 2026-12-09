@@ -22,3 +22,4 @@
 - [입출차 판단 엔진 · 역사 정답 기반 검증](parking-event-historical-validation/README.md)
 - [AI 직접 영상 관찰 기반 입출차 행동 분석](parking-direct-observation/README.md)
 - [Work 직접 차량 계수와 이동 차량 분리](parking-direct-count/README.md)
+- [Work 차량 부분 인식과 상대 계수 자동화](parking-partial-count/README.md)
