@@ -24,3 +24,4 @@
 - [Work 직접 차량 계수와 이동 차량 분리](parking-direct-count/README.md)
 - [Work 차량 부분 인식과 상대 계수 자동화](parking-partial-count/README.md)
 - [이동 차량 전용 추적 및 실제 입출차 카운팅](parking-moving-count/README.md)
+- [정황 기반 주차 차량 증감 추정](parking-circumstantial-count/README.md)
