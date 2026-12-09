@@ -1,0 +1,16 @@
+{
+  "base": "cc356a6",
+  "field_cadence_hz": 2,
+  "causal_window_ticks": 9,
+  "sustained_ticks": 4,
+  "recent_motion_ticks": 8,
+  "min_active_pixel_fraction": 0.018,
+  "min_luma_difference": 16,
+  "max_signed_luma_shift": 12,
+  "max_neutral_bright_change": 0.045,
+  "duplicate_window_ticks": 4,
+  "verified_gate_ids": [],
+  "success": {"strictly_below_fixed_18_mae": true,"both_directional_event_recall_above_zero": true,"exact_event_timing_requires_independent_truth": true},
+  "fast_probe":{"windows":6,"seconds":6,"cadence_hz":10,"minimum_spacing_seconds":90},
+  "posthoc_only":"All later history labels, 19 fixed, and event/response scoring. No identity or long-term appearance history."
+}
