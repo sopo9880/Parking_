@@ -1,0 +1,17 @@
+{
+  "base": "c4c2ead8423143ab8208dec622d11b7315c168b2",
+  "sample_inputs_fps": [
+    2,
+    5
+  ],
+  "decision_every_s": 5,
+  "initial_count": 18,
+  "prepared_prior_52_used_as_evidence": true,
+  "dense_candidates": "Reuse causal temporal graphs only, and sum raw foreground evidence from all archived frames on each cadence.",
+  "same_camera_witnesses_min": 2,
+  "branch_policy": "Dense-only C/D publish directional tube proposals. E/F separately adjudicate originals and 5 FPS path candidates; Work events and history never enter the inference command.",
+  "parked_origin_requires_initial_causal_chain": true,
+  "ambiguity_wait_s": 10,
+  "local_return_s": 8,
+  "id_ground_truth": false
+}
