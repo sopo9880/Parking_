@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>초기 차량 수 기반 증감 카운팅</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#172b36;background:#eef3f4}*{box-sizing:border-box}body{margin:0}main{max-width:1460px;margin:auto;padding:24px}h1{font-size:30px;margin:0 0 8px}h2{font-size:17px;margin:0 0 9px}.muted{color:#536976;font-size:14px}.panel,.stat,.video{background:#fff;border:1px solid #d3dfe4;border-radius:11px;padding:12px}.wrap{display:flex;flex-wrap:wrap;gap:11px;align-items:center;margin:16px 0}.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin:12px 0}.stat b{display:block;margin-top:4px;font-size:24px;color:#005d5c;font-variant-numeric:tabular-nums}.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}.video video{width:100%;display:block;border-radius:6px}.blank{height:70px;display:grid;place-items:center;background:#eaf1f4;border-radius:5px;color:#415966}.charts{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:12px}button{background:#066762;color:white;border:0;border-radius:6px;padding:9px 13px;font-weight:600;cursor:pointer}button:disabled{opacity:.55}input,select{border:1px solid #9fb9c2;border-radius:5px;padding:7px}input[type=number]{width:80px}input[type=range]{min-width:160px;flex:1;accent-color:#087671}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 6px;text-align:left;border-bottom:1px solid #e6edf0}canvas{display:block;width:100%;height:auto}.notice{border-left:4px solid #ba7e2d;padding-left:10px}.scroll{max-height:135px;overflow:auto;font-size:13px}.time{font-variant-numeric:tabular-nums;color:#075b66}label{font-size:14px}@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}@media(max-width:620px){.videos{grid-template-columns:1fr}main{padding:12px}}
+</style>
+<main>
+<h1>초기 차량 수 기반 증감 카운팅</h1>
+<p class="muted notice">실제 집계 경계 UNKNOWN · 검증된 진입·이탈만 차량 수에 반영</p>
+<div class="wrap"><label>최초 차량 수 <input id="seed" type="number" min="0" step="1" required value="18"></label><button id="init">초기값 적용</button><button id="play">재생</button><label>배속 <select id="speed"><option>1</option><option>2</option><option>4</option><option>10</option></select></label><input type="range" id="position" aria-label="영상 시각"><output id="time" class="time"></output></div>
+<div class="stats" id="stats"></div>
+<div class="videos" id="videos"></div>
+<div class="charts"><section class="panel"><h2>시간대별 차량 수 오차</h2><canvas id="error" width="740" height="230"></canvas><p class="muted">기준선은 패널 단순 합계이며 검수 정답은 10초 간격입니다. 초기 표본은 평가에서 제외합니다.</p></section>
+<section class="panel"><h2>기존 엔진과 비교</h2><table><thead><tr><th>방식</th><th>MAE</th><th>최종 오차</th></tr></thead><tbody id="compare"></tbody></table><h2 style="margin-top:14px">입출차 사건 로그</h2><div class="scroll" id="events"></div></section></div>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent),$=id=>document.getElementById(id), fmt=t=>new Date(t*500).toISOString().slice(14,19)+(t%2?'.5':'.0');
+const labels=['A · YOLO 패널 합','B · 연구 84 E 패널 합','C · 연구 86 패널 합','D · 증감 카운터','E · 보정 게이트'];
+const colors=['#3573a4','#9d4261','#79613a','#007c66','#667986'];
+let seed=18,i=0,timer=null;
+const media=[];
+['좌상','좌하','우하'].forEach((name,c)=>{const card=document.createElement('article');card.className='video';card.innerHTML='<h2>'+name+' CCTV</h2>';
+ if(D.private){const v=document.createElement('video');v.src=D.videos[c];v.playsInline=true;v.muted=true;v.preload='metadata';card.append(v);media.push(v);}
+ else {const placeholder=document.createElement('div');placeholder.className='blank';placeholder.textContent='원본 영상은 로컬에 보관';card.append(placeholder);}
+ $('videos').append(card);
+});
+const cases=['좌상','좌하','우하']; const edgeLabels={left:'왼쪽',right:'오른쪽',top:'위',bottom:'아래'};
+function lastReviewed(t){for(let j=D.eval.length-1;j>=0;j--)if(D.eval[j][0]<=t)return D.eval[j];return null}
+function stats(t){
+ const r=D.frames[t],e=lastReviewed(t),current=seed+r[4]-r[5];
+ $('stats').innerHTML='';
+ for(const [k,v] of [['최초 입력',seed],['검증 진입',r[4]],['검증 이탈',r[5]],['현재 추정',current],['최근 평가 정답',e?e[1]:'—'],['최근 평가 오차',e?e[2][3]+seed-18:'—']]){
+  const c=document.createElement('div');c.className='stat';c.textContent=k;const b=document.createElement('b');b.textContent=v;c.append(b);$('stats').append(c);
+ }
+ const seen=D.events.filter(q=>q[0]<=t).slice(-4).reverse();
+ $('events').replaceChildren();
+ const note=document.createElement('p');note.textContent='검증 경계 사건 '+(r[4]+r[5])+'건 · 화면 경계 후보는 집계 제외';$('events').append(note);
+ for(const q of seen){const line=document.createElement('p');line.textContent=fmt(q[0])+' · '+cases[q[1]]+' '+edgeLabels[q[3]]+' · '+(q[2]==='IN'?'화면 안쪽 이동':'화면 바깥쪽 이동');$('events').append(line);}
+}
+function plot(t){
+ const c=$('error').getContext('2d'),w=740,h=230,x=n=>55+n/2460*(w-70),y=v=>183-v*7;
+ c.clearRect(0,0,w,h);c.font='11px system-ui';
+ for(const v of [-4,0,5,10,15,20]){c.strokeStyle='#d9e2e5';c.beginPath();c.moveTo(x(0),y(v));c.lineTo(x(2460),y(v));c.stroke();c.fillStyle='#485e69';c.fillText(String(v),22,y(v)+4);}
+ for(let j=0;j<=4;j++){const tick=j*600;c.fillText(Math.round(tick/120)+'분',x(tick)-4,210);}
+ for(const k of [0,1,2,3]){c.strokeStyle=colors[k];c.lineWidth=k===3?2.7:1.15;c.beginPath();D.eval.forEach(([n,_,values],j)=>{const v=values[k]+(k===3?seed-18:0);if(j)c.lineTo(x(n),y(v));else c.moveTo(x(n),y(v));});c.stroke();c.fillStyle=colors[k];c.fillText('ABCD'[k],x(0)+k*22,224);}
+ c.strokeStyle='#152e37';c.setLineDash([3,4]);c.beginPath();c.moveTo(x(t),12);c.lineTo(x(t),195);c.stroke();c.setLineDash([]);
+}
+function compare(){
+ const tbody=$('compare');tbody.replaceChildren();
+ labels.forEach((k,j)=>{
+   const row=document.createElement('tr');
+   const err=D.eval.map(y=>y[2][j]+(j>=3?seed-18:0));const mae=err.reduce((a,b)=>a+Math.abs(b),0)/err.length;
+   for(const val of [k,mae.toFixed(3),err.at(-1)]){const td=document.createElement('td');td.textContent=val;row.append(td);}tbody.append(row);
+ });
+}
+function jump(t){i=Math.max(0,Math.min(D.frames.length-1,t));$('position').value=i;$('time').value=fmt(i);
+ media.forEach(v=>{if(v.readyState&&Math.abs(v.currentTime-i/2)>.05)v.currentTime=i/2;});
+ stats(i);plot(i);document.documentElement.dataset.rendered='yes';}
+$('seed').oninput=()=>{$('init').disabled=!$('seed').checkValidity()};
+$('init').onclick=()=>{if(!$('seed').checkValidity())return;seed=Number($('seed').value);compare();jump(0);};
+$('position').max=D.frames.length-1;$('position').oninput=e=>jump(Number(e.target.value));
+$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='재생';return;}
+ $('play').textContent='일시 정지';timer=setInterval(()=>{if(i>=D.frames.length-1){$('play').click();return;}jump(i+Number($('speed').value));},500);};
+window.jump=jump;compare();jump(0);
+</script></html>

@@ -14,3 +14,4 @@
 - [연구 84](study84/README.md)
 - [연구 85](study85/README.md)
 - [연구 86](study86/README.md)
+- [번외 연구 · 초기 차량 수 기반 증감 카운팅](bonus-count-delta/README.md)
