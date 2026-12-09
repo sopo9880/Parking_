@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CCTV 차량 행동 분석</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171b;color:#e1e9eb;font:16px system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:36px 34px}header{border-bottom:1px solid #34454b;padding-bottom:18px}
+h1{margin:6px 0 12px;letter-spacing:-.07em;font-size:40px}h2{font-size:21px;margin:0 0 14px;letter-spacing:-.04em}
+p{margin:8px 0;line-height:1.55;color:#a6bdc1}.eyebrow{font-size:13px;color:#81dad1;font-weight:700}
+.stats,.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stat,.panel,section{border:1px solid #34454b;padding:14px 17px;background:#151f24;border-radius:9px}
+.stat strong{display:block;color:#a6eee7;font-size:24px;line-height:1.3}.stat span{font-size:13px;color:#a6bdc1}
+section{margin-top:20px}.panel h3{margin:0 0 8px;font-size:15px}.panel svg{width:100%;display:block;background:#102024;border-radius:4px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 11px}
+button{border:1px solid #58717a;background:#212e35;border-radius:6px;color:#edf5f5;padding:8px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#9ee8df;color:#0c2427;border-color:transparent}figure{margin:12px 0 0}
+figure img{width:100%;max-height:465px;object-fit:contain;object-position:left top}#evidence{display:none}a{color:#a6eee7}
+@media(max-width:700px){main{padding:20px}.stats,.panels{grid-template-columns:1fr}h1{font-size:30px}}
+</style>
+<main>
+<header><div class="eyebrow">PARKING REALITY VIEW</div><h1>CCTV 차량 행동 분석</h1><p>세 화면의 이동 관측과 역사 수량 비교</p></header>
+<div class="stats" id="stats"></div>
+<div class="panels" id="panels"></div>
+<section>
+<h2 id="caseHeading">관찰 사례</h2>
+<div class="controls" id="controls"></div>
+<div aria-live="polite"><strong id="kind"></strong><p id="description"></p></div>
+<figure id="evidence"><img alt="로컬 시간순 원본 프레임"></figure>
+</section>
+<p>격자 색은 2 FPS 영상 차분의 이동 신호와 YOLO 차체 하단 중앙점 이동을 합친 상대 강도입니다. 어두운 칸에는 관측 근거가 부족합니다.</p>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+function make(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n;}
+for(const [value,label] of data.stats){
+  const tile=make('div','',$('stats')); tile.className='stat';
+  make('strong',value,tile); make('span',label,tile);
+}
+for(const [label,rows] of data.panels){
+  const tile=make('div','',$('panels')); tile.className='panel'; make('h3',label,tile);
+  const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox','0 0 300 150'); svg.setAttribute('role','img');
+  svg.setAttribute('aria-label',label+' 이동 신호');tile.append(svg);
+  for(let y=0;y<rows.length;y++) for(let x=0;x<rows[y].length;x++){
+    const r=document.createElementNS(ns,'rect'), v=rows[y][x];
+    const w=300/rows[y].length,h=150/rows.length;
+    Object.entries({x:x*w,y:y*h,width:w-1,height:h-1,
+      fill:'rgb('+Math.round(15+99*v)+','+Math.round(31+192*v)+','+Math.round(35+170*v)+')'})
+      .forEach(([k,val])=>r.setAttribute(k,val));
+    svg.append(r);
+  }
+}
+const buttons=[];
+window.choose=function(index){
+  const item=data.cases[index];
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+  $('kind').textContent=item.title; $('description').textContent=item.text;
+  if (item.image) {
+    $('evidence').style.display='block'; $('evidence').querySelector('img').src=item.image;
+  } else $('evidence').style.display='none';
+};
+data.cases.forEach((item,i)=>{
+  const b=make('button',item.tab,$('controls'));buttons.push(b);b.addEventListener('click',()=>choose(i));
+});
+choose(0);
+document.documentElement.dataset.rendered='yes';
+</script>
+</html>
