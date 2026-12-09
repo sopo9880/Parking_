@@ -1,0 +1,36 @@
+{
+  "dataset": "KITTI Tracking left training images; official training identity labels",
+  "archive": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_tracking_image_2.zip",
+  "previously_used": [
+    "0000",
+    "0001",
+    "0005"
+  ],
+  "windows": [
+    [
+      "0002",
+      0,
+      88
+    ],
+    [
+      "0003",
+      50,
+      138
+    ],
+    [
+      "0004",
+      0,
+      88
+    ],
+    [
+      "0006",
+      60,
+      148
+    ]
+  ],
+  "frame_stride": 2,
+  "source_fps": 10,
+  "detector": "frozen YOLOv8m, 960, .25/.60, FP16, classes 2/3/5/7",
+  "sampling": "No label or outcome drives selected windows. Evaluation seeds are first two available consecutive labelled-detection pairs for a moving Car, only observations at seed time or earlier enter tracker. Separate single-ID episodes; other detected vehicles are anonymous competitors.",
+  "success": "On new real data require at least one fewer target with wrong vehicle linkage, no loss of recovered missed-detection episodes, and at least 95% of baseline correct observable anchor matches. Development requires 24/30, 0/48, 41/54, and fewer than 13 affected subjects on the old seal."
+}
