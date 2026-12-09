@@ -1,0 +1,87 @@
+{
+  "preparation": {
+    "selected_original_frames": 448,
+    "selected_panel_frames": 510,
+    "gray_mae_max": 0.0,
+    "source_size": [
+      1920,
+      1080
+    ],
+    "quality_by_role": {
+      "usable": 239,
+      "overlap_risk": 273,
+      "truncated": 201
+    },
+    "flow": {
+      "pairs": 84,
+      "with_reliable_points": 67,
+      "positive_box_agreement": 43
+    },
+    "prepare_s": 26.75859969999874,
+    "cache_id": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+    "audit_id": "6da3e943dfbf0ead91901d560e2ade3c3479975017fb43af9345e067822e93c8",
+    "baseline_id": "33129ff981ab06883bd9305e48e7b4deedc5bccea3ac2294401e7ebdc35b1328"
+  },
+  "work_sha256": "99474a7b842dac5cb37b4e6724d4cc39c2ad641e5b9d60c70fd2ea8e54b84a2a",
+  "comparisons": {
+    "overlap": {
+      "pairs": 457,
+      "appearance": {
+        "gray": {
+          "usable": 74,
+          "pass": 14
+        },
+        "color": {
+          "usable": 74,
+          "pass": 71
+        },
+        "shape": {
+          "usable": 74,
+          "pass": 42
+        }
+      },
+      "color_and_shape_pass": 40,
+      "speed_pass": 2,
+      "direction_pass": null,
+      "behavior_order_pass": 2,
+      "combined_candidates": 0
+    },
+    "sequential": {
+      "pairs": 50,
+      "appearance": {
+        "gray": {
+          "usable": 4,
+          "pass": 0
+        },
+        "color": {
+          "usable": 4,
+          "pass": 4
+        },
+        "shape": {
+          "usable": 4,
+          "pass": 1
+        }
+      },
+      "color_and_shape_pass": 1,
+      "speed_pass": null,
+      "direction_pass": 4,
+      "behavior_order_pass": null,
+      "combined_candidates": 0
+    }
+  },
+  "mutual_simultaneous_candidates": 0,
+  "sequential_verified_routes": 0,
+  "sequential_verified_links": 0,
+  "sequential_direction_only_camera_routes": {
+    "bottom_left→top_left": 1,
+    "top_left→bottom_left": 2,
+    "top_left→bottom_right": 1
+  },
+  "local_loss_state_counts": {
+    "LOCAL_LOST": 55,
+    "UNRESOLVED_LOST": 52
+  },
+  "work_regression_windows": 5,
+  "work_windows_with_mutual_candidate": 0,
+  "field_identity_accuracy": null
+}
