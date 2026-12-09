@@ -33,3 +33,4 @@
 - [세 CCTV 통합 관측 · 잠정 증감과 후속 정정](parking-causal-provisional/README.md)
 - [세 CCTV 잠정 증감 · 전체 영상 재검증](parking-causal-provisional-full/README.md)
 - [세 CCTV 통합 잠정 증감 자동화](parking-causal-auto/README.md)
+- [세 CCTV 이동 차량 연결 실패 감사](parking-causal-link-audit/README.md)

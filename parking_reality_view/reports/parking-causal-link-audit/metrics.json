@@ -1,0 +1,148 @@
+{
+  "coordinate_only_diagnostic": {
+    "detection_width_height": [
+      864,
+      486
+    ],
+    "gray_width_height": [
+      216,
+      122
+    ],
+    "pair_ticks": {
+      "available": 12780,
+      "eligible": 13317,
+      "pass": 2028,
+      "paired_speed_samples": 1156,
+      "speed_variation": 313,
+      "shared_motion": 19
+    },
+    "pairs": {
+      "available": 509,
+      "eligible": 520,
+      "pass": 162,
+      "shared_motion": 3,
+      "paired_speed_samples": 79,
+      "speed_variation": 34
+    },
+    "changed_engine_decisions": false
+  },
+  "original_replay_sha256": "33129ff981ab06883bd9305e48e7b4deedc5bccea3ac2294401e7ebdc35b1328",
+  "frozen_manager_output_exact_match": true,
+  "sampled_times": 2461,
+  "work_reference_sha256": "99474a7b842dac5cb37b4e6724d4cc39c2ad641e5b9d60c70fd2ea8e54b84a2a",
+  "proposal_counts": {
+    "1": 28,
+    "-1": 24
+  },
+  "proposal_geometry_counts": {
+    "-1|False|True": 13,
+    "-1|True|False": 5,
+    "-1|True|True": 6,
+    "1|False|True": 16,
+    "1|True|False": 8,
+    "1|True|True": 4
+  },
+  "proposal_origin_zone_by_sign": {
+    "1": {
+      "E": 18,
+      "A": 9,
+      "U": 1
+    },
+    "-1": {
+      "P": 7,
+      "E": 13,
+      "A": 4
+    }
+  },
+  "proposal_terminal_zone_by_sign": {
+    "1": {
+      "A": 24,
+      "E": 1,
+      "P": 3
+    },
+    "-1": {
+      "A": 9,
+      "E": 14,
+      "U": 1
+    }
+  },
+  "proposals_with_unlinked_current_other_view": {
+    "1": 24,
+    "-1": 22
+  },
+  "terminal_reasons": {
+    "LOST": 55,
+    "STILL": 59,
+    "UNKNOWN": 51,
+    "TIMEOUT": 3,
+    "None": 5
+  },
+  "max_group_size_at_proposal": 1,
+  "all_cross_view_lifetime_pairs": 8168,
+  "lifetime_overlapping_pairs": 459,
+  "current_witness_pair_funnel": {
+    "retained_pair": 748,
+    "within_time": 527,
+    "not_still": 520,
+    "current_witness": 520,
+    "class_match": 511,
+    "appearance_available": 12,
+    "appearance_pass": 2,
+    "paired_speed_samples": 1,
+    "speed_variation": 0,
+    "shared_motion": 0,
+    "speed_correlation": 0,
+    "mutual_winner": 0,
+    "linked": 0
+  },
+  "current_witness_pair_tick_funnel": {
+    "retained_pair": 31309,
+    "within_time": 14762,
+    "not_still": 14331,
+    "current_witness": 13317,
+    "class_match": 12830,
+    "appearance_available": 142,
+    "appearance_pass": 9,
+    "paired_speed_samples": 1,
+    "speed_variation": 0,
+    "shared_motion": 0,
+    "speed_correlation": 0,
+    "mutual_winner": 0,
+    "linked": 0
+  },
+  "orthogonal_blocker_pair_ticks_after_current_witness": {
+    "missing_appearance": 13133,
+    "insufficient_paired_speed": 5972,
+    "weak_speed_variation": 4909,
+    "low_speed_correlation": 221,
+    "weak_shared_motion": 2197,
+    "class": 487,
+    "appearance_distance": 133
+  },
+  "max_paired_speed_samples_after_appearance_gate": 9,
+  "best_eligible_corr_after_appearance_gate": null,
+  "sequential": {
+    "lost_to_first_within_8s": 50,
+    "appearance_pass": 0,
+    "outward_inward": 6,
+    "appearance_and_direction_and_aisle": 0,
+    "competing_at_strict_diagnostic_screen": 0,
+    "sources_with_multiple_targets": 9,
+    "targets_with_multiple_sources": 7
+  },
+  "known_work_windows": {
+    "cases": 5,
+    "continuation_window_with_any_track": 5,
+    "cross_view_window_with_both_tracks": 5,
+    "linked": 0,
+    "furthest_gate_counts": {
+      "class_match": 2,
+      "appearance_available": 3
+    }
+  },
+  "event_identity_ground_truth": null,
+  "unique_local_proposal_tracks": 36,
+  "loss_wait_seconds": [
+    3.0
+  ]
+}
