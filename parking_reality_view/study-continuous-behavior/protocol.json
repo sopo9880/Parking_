@@ -1,0 +1,20 @@
+{
+  "input_fps": 2,
+  "overlap_lag_s": 1,
+  "overlap_history_s": 16,
+  "handoff_window_s": 8,
+  "support_minimum_actions": 3,
+  "support_minimum_action_types": 2,
+  "required_action_types_any": [
+    "TURN",
+    "REVERSAL",
+    "STOP_RESUME"
+  ],
+  "relative_minimum_events": 2,
+  "competitor_margin": 0.12,
+  "confirmation_delay_s": 2,
+  "baseline": "fbeb352: source color and behavior frozen comparison",
+  "availability": "Frozen local track publication and observed prefixes only; late comparison is explicitly retrospective",
+  "field_success": "Independent vehicle identity evidence required before count integration",
+  "usage": "No history truth, Work only after sealed output, no new model"
+}

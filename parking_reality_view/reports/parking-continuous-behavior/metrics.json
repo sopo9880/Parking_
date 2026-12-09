@@ -1,0 +1,297 @@
+{
+  "field": {
+    "methods": {
+      "A_frozen": {
+        "evidence_pairs": 0,
+        "causal_candidates": null,
+        "retrospective_candidates": 0,
+        "competing_pairs": null
+      },
+      "B_flow": {
+        "evidence_pairs": 1,
+        "competing_pairs": 0,
+        "causal_candidates": 1,
+        "retrospective_candidates": 1,
+        "unresolved_overlap_fraction": 0.9977924944812362
+      },
+      "C_behavior": {
+        "evidence_pairs": 0,
+        "competing_pairs": 0,
+        "causal_candidates": 0,
+        "retrospective_candidates": 0,
+        "unresolved_overlap_fraction": 1.0
+      },
+      "D_relative": {
+        "evidence_pairs": 0,
+        "competing_pairs": 0,
+        "causal_candidates": 0,
+        "retrospective_candidates": 0,
+        "unresolved_overlap_fraction": 1.0
+      },
+      "E_hypotheses": {
+        "evidence_pairs": 0,
+        "competing_pairs": 0,
+        "causal_candidates": 0,
+        "retrospective_candidates": 0,
+        "unresolved_overlap_fraction": 1.0
+      }
+    },
+    "pair_scope": {
+      "overlap_pairs": 453,
+      "handoff_pairs": 53,
+      "handoff_pending_pairs": 0,
+      "verified_handoffs": 0,
+      "local_lost": 55
+    },
+    "regression": {
+      "work_windows": 5,
+      "work_windows_with_candidate": {
+        "B_flow": 0,
+        "C_behavior": 0,
+        "D_relative": 0,
+        "E_hypotheses": 0
+      },
+      "old_handoff_pairs": 50,
+      "old_handoff_reconsidered": 50,
+      "old_handoff_pending": 0
+    },
+    "local_motion": {
+      "tracks": 173,
+      "gray_panel_frames_read": 2719,
+      "flow_status": {
+        "forward_backward": 138,
+        "gap_without_flow": 263,
+        "supported": 3854,
+        "incoherent": 113,
+        "concentrated": 199,
+        "static_conflict": 121,
+        "texture": 1502,
+        "small": 162,
+        "unobserved_long_gap": 72,
+        "short_gap_with_flow": 57,
+        "box_conflict": 6
+      },
+      "fragment_witnesses": 0
+    },
+    "field_identity_precision_recall": null,
+    "field_false_merge_rate": null,
+    "seconds": 6.343,
+    "opencv": "5.0.0",
+    "cache_sha256": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+    "frozen_tracks_sha256": "7c151322faba8031c180e4666dd15338d76e0f02cd852a731ec90c3ed88c66c5",
+    "protocol_sha256": "2f61d1294227aa3a4af4234807bcd4366eb6850abca744ed868aa23a1ea398b1",
+    "evidence_seal": "e02b8814884224dcf5ec37c76cec1960302af0950e0c3b4fa9a2bbd5fca24968"
+  },
+  "synthetic": {
+    "scenario_count": 9,
+    "totals": {
+      "C_behavior": {
+        "true_links": 7,
+        "false_links": 1,
+        "true_pairs": 8,
+        "negative_pairs": 3,
+        "link_recall": 0.875,
+        "negative_pair_merge_rate": 0.3333333333333333
+      },
+      "D_relative": {
+        "true_links": 7,
+        "false_links": 1,
+        "true_pairs": 8,
+        "negative_pairs": 3,
+        "link_recall": 0.875,
+        "negative_pair_merge_rate": 0.3333333333333333
+      },
+      "E_hypotheses": {
+        "true_links": 6,
+        "false_links": 1,
+        "true_pairs": 8,
+        "negative_pairs": 3,
+        "link_recall": 0.75,
+        "negative_pair_merge_rate": 0.3333333333333333
+      }
+    },
+    "scenarios": {
+      "different_angles": {
+        "C_behavior": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        }
+      },
+      "turn_reverse": {
+        "C_behavior": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        }
+      },
+      "convoy": {
+        "C_behavior": {
+          "true_links": 2,
+          "false_links": 0,
+          "true_pairs": 2,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 2,
+          "false_links": 0,
+          "true_pairs": 2,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 2,
+          "false_links": 0,
+          "true_pairs": 2,
+          "negative_pairs": 0
+        }
+      },
+      "similar_crossing": {
+        "C_behavior": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 1
+        },
+        "D_relative": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 1
+        },
+        "E_hypotheses": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 1
+        }
+      },
+      "occlusion": {
+        "C_behavior": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        }
+      },
+      "fragment": {
+        "C_behavior": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        }
+      },
+      "refresh_delay": {
+        "C_behavior": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "D_relative": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        },
+        "E_hypotheses": {
+          "true_links": 1,
+          "false_links": 0,
+          "true_pairs": 1,
+          "negative_pairs": 0
+        }
+      },
+      "stationary_id_hop": {
+        "C_behavior": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        },
+        "D_relative": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        },
+        "E_hypotheses": {
+          "true_links": 0,
+          "false_links": 0,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        }
+      },
+      "unopposed_lookalike_behavior": {
+        "C_behavior": {
+          "true_links": 0,
+          "false_links": 1,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        },
+        "D_relative": {
+          "true_links": 0,
+          "false_links": 1,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        },
+        "E_hypotheses": {
+          "true_links": 0,
+          "false_links": 1,
+          "true_pairs": 0,
+          "negative_pairs": 1
+        }
+      }
+    },
+    "pixel_and_logic_tests_passed": 9
+  }
+}
