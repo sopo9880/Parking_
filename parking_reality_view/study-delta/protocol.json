@@ -1,0 +1,10 @@
+{
+  "base":"fade74d",
+  "cadence_hz":2,
+  "panel_pixels":[480,270],
+  "boundary_evidence":{"verified_gate_ids":[],"coverage":"UNKNOWN","field_decision":"No verified connection from any image boundary or internal lane to the counting-scope exterior in available evidence."},
+  "short_tracking":{"max_ticks":8,"max_missing_ticks":2,"min_tape_observations":3,"edge_pixels":22,"movement_pixels":20},
+  "correction":{"independent_reference_scope_match_required":true,"max_step_per_observation":1},
+  "gate":{"whole_lot_boundary_required":true,"stable_observations_each_side":2,"nonzero_wrong_event_disqualifies_perfect_count":true},
+  "scope":"Historical unique count at tick 0 is the sole inference input. Later historical rows are scored only after inference. Archived A-C sums cover panels and can overlap."
+}
