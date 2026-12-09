@@ -1,0 +1,28 @@
+{
+  "input": "sealed YOLOv8m 960 2/5 FPS",
+  "framewise_and_window_share_graph": true,
+  "max_gap_s": 1.5,
+  "commit_lag_s": 2.5,
+  "window_stride_s": 1,
+  "max_spatial_candidates": 4,
+  "motion_s": 0.8,
+  "appearance_inset": 0.13,
+  "causal_fill_age_s": 0.65,
+  "counts_sample_s": 10,
+  "calibration_s": 360,
+  "endpoint_followup_s": 4,
+  "policies": [
+    "fixed 18",
+    "archived automatic and Work",
+    "absolute raw and pixel-assisted panel sum as un-debiased observation",
+    "18 + change in observed panel sum",
+    "18 + graph-derived local route proposals"
+  ],
+  "variants": [
+    "geometry/appearance immediate",
+    "geometry/appearance window",
+    "motion/stationarity/pixel window",
+    "motion/stationarity/pixel offline"
+  ],
+  "field_claim": "No physical multi-CCTV alignment or labelled track identity available. Geographic count or verified duplicates cannot be asserted from an unlabeled path. Count candidates scored on historical development data only."
+}

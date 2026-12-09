@@ -42,3 +42,4 @@
 - [하이브리드 추적 개선 · 정상 연결 보존 및 차량 교차 복구](parking-crossing-recovery/README.md)
 - [교차 그룹 개선 · 익명 이동 경로 및 긴 가림 복구](parking-anonymous-recovery/README.md)
 - [공통 오합병 발생 경로 감사 및 연결 구조 개선](parking-common-merge-audit/README.md)
+- [현대 주차장 현장 중심 시간 구간 추적](parking-temporal-field/README.md)
