@@ -1,0 +1,15 @@
+{
+  "base_report":"d3c62e4",
+  "frozen_engine":"5bb5f3e35cebfe66c6484cc5e70ea9f395cbe379",
+  "seed":18,
+  "ticks_10hz_inclusive":12301,
+  "clock":"source monitor clock; physical gate coverage and channel offsets unverified",
+  "cadences":[2,5,10],
+  "detector":{"sha256":"a7cd8f929e1903d78a12a48efecab430209f18dc46cb96c3599a5980c63c423c","image_size":640,"confidence":0.25,"iou":0.6,"precision":16,"classes":[2,3,5,7],"batch":"current three panels only"},
+  "shared_evaluation_window_seconds":10,
+  "cold_input_seconds_through_endpoint":12,
+  "warm_preroll_before_evaluation_window_seconds":30,
+  "field_gate_registry":[],
+  "history":"Only initial integer enters inference. Historical labels opened after native detections and behavior outputs are sealed. Blind review artifacts retained; new review not required.",
+  "no_tuning":"Frozen engine. Per-camera archive diagnostic, historical unique total, and configured slot occupancy have distinct evaluation denominators. No deduction from panel sums."
+}
