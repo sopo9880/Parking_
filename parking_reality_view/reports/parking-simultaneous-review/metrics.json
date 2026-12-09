@@ -1,0 +1,62 @@
+{
+  "visual_seal_sha256": "99474a7b842dac5cb37b4e6724d4cc39c2ad641e5b9d60c70fd2ea8e54b84a2a",
+  "reviewed_movement_cases": 17,
+  "independent_vehicle_id_count_verified": false,
+  "same_recording_clock_only": true,
+  "source_panel_review_grid_hz": 2,
+  "camera_clock_offsets_s": null,
+  "window_level_cross_view_evidence": {
+    "likely": 4,
+    "strong": 10,
+    "unknown": 3
+  },
+  "continuity": {
+    "likely_extension": 4,
+    "extension": 5,
+    "partial_rescue": 3,
+    "overlap_only": 2,
+    "unknown": 3
+  },
+  "terminal_modes": {
+    "view_edge": 6,
+    "washout_corridor": 4,
+    "parking_visible": 5,
+    "occlusion": 2
+  },
+  "origin_modes": {
+    "unseen_approach": 9,
+    "known_parked": 4,
+    "ambiguous": 2,
+    "emerge_hidden": 1,
+    "possible_return": 1
+  },
+  "confirmed_external_entry": 0,
+  "confirmed_external_exit": 0,
+  "physical_count_boundary_verified": false,
+  "strong_extension_selected_witness_spans_s": [
+    1.0,
+    1,
+    2.5,
+    3,
+    8
+  ],
+  "history_rows": 124,
+  "historical_comparison": {
+    "unique": {
+      "changed_intervals": 14,
+      "unchanged_intervals": 109,
+      "movement_overlap_changed": 13,
+      "movement_overlap_unchanged": 32,
+      "unresolved_endpoint_overlap_changed": 6,
+      "unresolved_endpoint_overlap_unchanged": 3
+    },
+    "occupied": {
+      "changed_intervals": 6,
+      "unchanged_intervals": 117,
+      "movement_overlap_changed": 5,
+      "movement_overlap_unchanged": 40,
+      "unresolved_endpoint_overlap_changed": 0,
+      "unresolved_endpoint_overlap_unchanged": 9
+    }
+  }
+}

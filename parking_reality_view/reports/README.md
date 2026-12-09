@@ -28,3 +28,4 @@
 - [중앙 통행로 기반 차량 증감 연구](parking-aisle-count/README.md)
 - [이동 차량 ID의 정차 차량 오연결 연구](parking-motion-association/README.md)
 - [중앙 통행로 정차 차량 차단 통합 검증](parking-aisle-integration/README.md)
+- [세 CCTV 동시 관측 가능성 조사](parking-simultaneous-review/README.md)
