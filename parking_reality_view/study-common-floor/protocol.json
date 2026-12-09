@@ -1,0 +1,30 @@
+{
+  "sampling_seconds": {
+    "fit": [
+      5,
+      605,
+      10
+    ],
+    "holdout": [
+      615,
+      1225,
+      10
+    ]
+  },
+  "min_clean_samples": 6,
+  "sift_ratio": 0.72,
+  "fit_error_px": 4.5,
+  "holdout_error_px": 5,
+  "fit_min": 6,
+  "holdout_min": 4,
+  "fit_min_fraction": 0.5,
+  "holdout_min_fraction": 0.65,
+  "min_hull_px2": 1500,
+  "min_distinct_marking_anchors": {
+    "fit": 2,
+    "holdout": 1
+  },
+  "spatial_split": "Above/right checkerboard 96x72 fit cells, complement holdout cells by coordinate parity",
+  "floor_prior": "Frozen A/E travel footprint with 36px dilation, no physical plane claim",
+  "no_counting": true
+}
