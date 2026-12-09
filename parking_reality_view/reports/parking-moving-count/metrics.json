@@ -1,0 +1,316 @@
+{
+  "seals": {
+    "work": "3fa19b6ac569bf77f8bba4bc9a6230f5192a5032942be2a264f2ce28d7b43497",
+    "automatic": "d3007e810196df522961ce01ae9f4ef858aac993fa41baf8a7d897615a867d3c",
+    "flow": "1c3818d2149c1ccf1fad82a181f2f52af78e6319fcddf270a4f1af528de6c2df"
+  },
+  "historical_rows": 124,
+  "initial_count": 18,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "panel_size": [
+    864,
+    486
+  ],
+  "fps": 2,
+  "panel_frames": 7383,
+  "maximum_original_pts_age_s": 0.0316670000000272,
+  "work_visual_scope": "20분 30초 전체의 축소 장면과 반초별 픽셀 변화 시계열을 봤다. 움직임 및 가림 후보의 선택 구간에서 0.5초 연속 원본 유래 프레임과 0.2초 상세 컷을 봤다. 7,383장을 모두 개별로 판독하지 않았다.",
+  "work_movement_episodes": 17,
+  "work_state_counts": {
+    "AISLE_THROUGH_FOV": 8,
+    "PARKED": 2,
+    "RETURN_TO_ROW": 2,
+    "FAR_ROUTE_UNKNOWN": 2,
+    "FOV_EXIT_UNRESOLVED": 1,
+    "CROSS_CAMERA_FOV_EXIT": 1,
+    "RELOCATED_AND_PARKED": 1
+  },
+  "manual_visual_segments": 35,
+  "temporal_comparison": {
+    "at_least_one_timed_motion_track": 35,
+    "at_least_two_temporal_candidates": 29,
+    "single_track_coverage_at_least_half": 31,
+    "median_best_single_coverage": 0.8272727272727273,
+    "parking_segment_count": 12,
+    "parking_segment_best_candidate_parked": 9,
+    "vehicle_association_verified": false
+  },
+  "historical_interval_overlap": {
+    "changed_n": 14,
+    "changed_with_work_movement": 12,
+    "steady_n": 109,
+    "steady_with_work_movement": 32
+  },
+  "counter_scores": {
+    "A_fixed_18": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_n": 35,
+      "exact_fraction": 0.2845528455284553,
+      "max_abs_error": 2,
+      "bias": -0.7967479674796748,
+      "changed_n": 14,
+      "changed_direction_correct": 0,
+      "changed_exact_delta": 0,
+      "increase_direction_correct": 0,
+      "increase_n": 7,
+      "decrease_direction_correct": 0,
+      "decrease_n": 7,
+      "all_direction_exact_n": 109,
+      "all_delta_exact_n": 109,
+      "steady_n": 109,
+      "steady_false_changes": 0
+    },
+    "B_work_confirmed": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_n": 35,
+      "exact_fraction": 0.2845528455284553,
+      "max_abs_error": 2,
+      "bias": -0.7967479674796748,
+      "changed_n": 14,
+      "changed_direction_correct": 0,
+      "changed_exact_delta": 0,
+      "increase_direction_correct": 0,
+      "increase_n": 7,
+      "decrease_direction_correct": 0,
+      "decrease_n": 7,
+      "all_direction_exact_n": 109,
+      "all_delta_exact_n": 109,
+      "steady_n": 109,
+      "steady_false_changes": 0
+    },
+    "C_work_likely_included": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_n": 35,
+      "exact_fraction": 0.2845528455284553,
+      "max_abs_error": 2,
+      "bias": -0.7967479674796748,
+      "changed_n": 14,
+      "changed_direction_correct": 0,
+      "changed_exact_delta": 0,
+      "increase_direction_correct": 0,
+      "increase_n": 7,
+      "decrease_direction_correct": 0,
+      "decrease_n": 7,
+      "all_direction_exact_n": 109,
+      "all_delta_exact_n": 109,
+      "steady_n": 109,
+      "steady_false_changes": 0
+    },
+    "D_auto_verified": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_n": 35,
+      "exact_fraction": 0.2845528455284553,
+      "max_abs_error": 2,
+      "bias": -0.7967479674796748,
+      "changed_n": 14,
+      "changed_direction_correct": 0,
+      "changed_exact_delta": 0,
+      "increase_direction_correct": 0,
+      "increase_n": 7,
+      "decrease_direction_correct": 0,
+      "decrease_n": 7,
+      "all_direction_exact_n": 109,
+      "all_delta_exact_n": 109,
+      "steady_n": 109,
+      "steady_false_changes": 0
+    }
+  },
+  "previous_count_controls_from_00926d6": {
+    "work_offline_relative": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.3983739837398374,
+      "rmse": 0.7156780854205468,
+      "exact_n": 81,
+      "exact_fraction": 0.6585365853658537,
+      "max_abs_error": 2,
+      "bias": 0.34959349593495936,
+      "changed_n": 14,
+      "changed_direction_correct": 8,
+      "changed_exact_delta": 1,
+      "increase_direction_correct": 5,
+      "increase_n": 7,
+      "decrease_direction_correct": 3,
+      "decrease_n": 7,
+      "all_direction_exact_n": 107,
+      "all_delta_exact_n": 100,
+      "steady_n": 109,
+      "steady_false_changes": 10
+    },
+    "raw_yolo_relative": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 2.3658536585365852,
+      "rmse": 2.7922657408419553,
+      "exact_n": 11,
+      "exact_fraction": 0.08943089430894309,
+      "max_abs_error": 6,
+      "bias": -1.7804878048780488,
+      "changed_n": 14,
+      "changed_direction_correct": 11,
+      "changed_exact_delta": 2,
+      "increase_direction_correct": 7,
+      "increase_n": 7,
+      "decrease_direction_correct": 4,
+      "decrease_n": 7,
+      "all_direction_exact_n": 35,
+      "all_delta_exact_n": 26,
+      "steady_n": 109,
+      "steady_false_changes": 85
+    }
+  },
+  "scope_events_summary": {
+    "work_confirmed": {
+      "enter": 0,
+      "exit": 0
+    },
+    "work_likely_included": {
+      "enter": 0,
+      "exit": 0
+    },
+    "automatic": {
+      "enter": 0,
+      "exit": 0
+    }
+  },
+  "automatic_track_outcomes": {
+    "top_left": {
+      "FOV_EXIT_CANDIDATE": 9,
+      "LOST_UNKNOWN": 2,
+      "STOPPED_UNKNOWN": 3,
+      "PARKED_CANDIDATE": 7,
+      "EXPIRED_UNKNOWN": 1,
+      "CLIP_END_UNKNOWN": 2
+    },
+    "bottom_left": {
+      "PARKED_CANDIDATE": 56,
+      "LOST_UNKNOWN": 8,
+      "EXPIRED_UNKNOWN": 3,
+      "STOPPED_UNKNOWN": 6,
+      "CLIP_END_UNKNOWN": 4
+    },
+    "bottom_right": {
+      "PARKED_CANDIDATE": 21,
+      "STOPPED_UNKNOWN": 2,
+      "LOST_UNKNOWN": 3,
+      "FOV_EXIT_CANDIDATE": 1
+    }
+  },
+  "automatic_current_cross_camera_pairs": 6,
+  "automatic_cross_camera_multi_tick_pairs": 3,
+  "automatic_execution": {
+    "seconds": 57.888744099996984,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "torch_allocated_peak_mib": 99.84619140625,
+    "tick_p50_ms": 15.912799979560077,
+    "tick_p95_ms": 55.128099978901446,
+    "tick_p99_ms": 60.226239985786385,
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191"
+  },
+  "detector_calls": {
+    "top_left": 615,
+    "bottom_left": 1058,
+    "bottom_right": 726
+  },
+  "automatic_settings": {
+    "weights_sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+    "imgsz": 960,
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "confidence": 0.25,
+    "nms_iou": 0.6,
+    "native_panel_size": [
+      864,
+      486
+    ],
+    "quantize": 16,
+    "pixel_area_trigger_216x122": 120,
+    "cross_camera_shadow": true,
+    "no_geometric_scope_available": true
+  },
+  "independent_event_precision": null,
+  "independent_event_recall": null,
+  "flow_guard_trial": {
+    "scope_event_n": 0,
+    "counter_score": {
+      "level_n": 123,
+      "delta_n": 123,
+      "mae": 0.7967479674796748,
+      "rmse": 0.979463931697301,
+      "exact_n": 35,
+      "exact_fraction": 0.2845528455284553,
+      "max_abs_error": 2,
+      "bias": -0.7967479674796748,
+      "changed_n": 14,
+      "changed_direction_correct": 0,
+      "changed_exact_delta": 0,
+      "increase_direction_correct": 0,
+      "increase_n": 7,
+      "decrease_direction_correct": 0,
+      "decrease_n": 7,
+      "all_direction_exact_n": 109,
+      "all_delta_exact_n": 109,
+      "steady_n": 109,
+      "steady_false_changes": 0
+    },
+    "tracks_by_camera": {
+      "top_left": {
+        "FOV_EXIT_CANDIDATE": 4,
+        "LOST_UNKNOWN": 7,
+        "CLIP_END_UNKNOWN": 1
+      },
+      "bottom_left": {
+        "LOST_UNKNOWN": 3,
+        "PARKED_CANDIDATE": 2,
+        "STOPPED_UNKNOWN": 5,
+        "CLIP_END_UNKNOWN": 1
+      },
+      "bottom_right": {
+        "STOPPED_UNKNOWN": 5,
+        "LOST_UNKNOWN": 3
+      }
+    },
+    "matched_windows": 29,
+    "multiple_candidates": 11,
+    "single_track_half_coverage": 24,
+    "cross_camera_candidates": 0,
+    "cross_camera_multi_tick": 0,
+    "flash_window_starts_before": 11,
+    "flash_window_starts_after": 0,
+    "detector_calls": {
+      "top_left": 351,
+      "bottom_left": 654,
+      "bottom_right": 423
+    },
+    "runtime": {
+      "seconds": 42.2159066000022,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "torch_allocated_peak_mib": 99.84619140625,
+      "tick_p50_ms": 5.981299909763038,
+      "tick_p95_ms": 46.13449994940311,
+      "tick_p99_ms": 58.91865999437869,
+      "torch": "2.11.0+cu128",
+      "ultralytics": "8.4.191"
+    }
+  }
+}
