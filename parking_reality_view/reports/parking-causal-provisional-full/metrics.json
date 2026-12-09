@@ -1,0 +1,539 @@
+{
+  "base_commit": "cbfb627",
+  "historical_samples": 124,
+  "observation_seconds": 1230,
+  "view_packets": 247,
+  "sampled_video_times": 739,
+  "base_journal_sha256": "987f9a68dea9b68a93c210d6ac72e0a81c775beb1ff3b86e97066ad51beb788d",
+  "continuation_sha256": "142ee9de93c63171e2e9009dd63dbf441e7465ff86b4d2c5a3d651473059c998",
+  "counter_states_at_180": {
+    "fixed_18": 18,
+    "live_provisional": 18,
+    "existing_loss_wait": 18,
+    "symmetric_20s_accepted": 18
+  },
+  "proposals": {
+    "+": 10,
+    "-": 8
+  },
+  "direct_work_reversals": 0,
+  "facility_event_accuracy": null,
+  "cohorts": {
+    "all_123": {
+      "fixed_18": {
+        "timing": {
+          "displayed_n": 0,
+          "median_delay_s": null,
+          "min_delay_s": null,
+          "max_delay_s": null,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 0
+        },
+        "unique": {
+          "samples": 123,
+          "mae": 0.7967479674796748,
+          "rmse": 0.979463931697301,
+          "exact_count": 35,
+          "exact_fraction": 0.2845528455284553,
+          "max_absolute_error": 2,
+          "cumulative_abs_vehicle_samples": 98,
+          "cumulative_signed_vehicle_samples": -98,
+          "final_error": -1,
+          "longest_mismatch_run_samples": 78,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 109,
+          "unchanged_bins": 109,
+          "changed_in_unchanged_bins": 0,
+          "increase": {
+            "reference_bins": 7,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 7,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 0.5609756097560976,
+          "rmse": 0.7489830503797116,
+          "exact_count": 54,
+          "exact_fraction": 0.43902439024390244,
+          "max_absolute_error": 1,
+          "cumulative_abs_vehicle_samples": 69,
+          "cumulative_signed_vehicle_samples": -57,
+          "final_error": 0,
+          "longest_mismatch_run_samples": 63,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 117,
+          "unchanged_bins": 117,
+          "changed_in_unchanged_bins": 0,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "live_provisional": {
+        "timing": {
+          "displayed_n": 18,
+          "median_delay_s": 2.0,
+          "min_delay_s": 0,
+          "max_delay_s": 5,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 0
+        },
+        "unique": {
+          "samples": 123,
+          "mae": 0.5772357723577236,
+          "rmse": 1.0398561501516113,
+          "exact_count": 83,
+          "exact_fraction": 0.6747967479674797,
+          "max_absolute_error": 2,
+          "cumulative_abs_vehicle_samples": 71,
+          "cumulative_signed_vehicle_samples": 61,
+          "final_error": 1,
+          "longest_mismatch_run_samples": 33,
+          "exact_changed_delta": 6,
+          "exact_signed_delta_all": 110,
+          "unchanged_bins": 109,
+          "changed_in_unchanged_bins": 5,
+          "increase": {
+            "reference_bins": 7,
+            "direction_hits": 5,
+            "exact_delta_hits": 3
+          },
+          "decrease": {
+            "reference_bins": 7,
+            "direction_hits": 4,
+            "exact_delta_hits": 3
+          }
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 0.8292682926829268,
+          "rmse": 1.3910281627607315,
+          "exact_count": 73,
+          "exact_fraction": 0.5934959349593496,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 102,
+          "cumulative_signed_vehicle_samples": 102,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 36,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 103,
+          "unchanged_bins": 117,
+          "changed_in_unchanged_bins": 14,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "existing_loss_wait": {
+        "timing": {
+          "displayed_n": 17,
+          "median_delay_s": 4,
+          "min_delay_s": 2,
+          "max_delay_s": 22,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 1
+        },
+        "unique": {
+          "samples": 123,
+          "mae": 0.6666666666666666,
+          "rmse": 1.140531897024402,
+          "exact_count": 78,
+          "exact_fraction": 0.6341463414634146,
+          "max_absolute_error": 3,
+          "cumulative_abs_vehicle_samples": 82,
+          "cumulative_signed_vehicle_samples": 76,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 33,
+          "exact_changed_delta": 3,
+          "exact_signed_delta_all": 104,
+          "unchanged_bins": 109,
+          "changed_in_unchanged_bins": 8,
+          "increase": {
+            "reference_bins": 7,
+            "direction_hits": 5,
+            "exact_delta_hits": 3
+          },
+          "decrease": {
+            "reference_bins": 7,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 0.9512195121951219,
+          "rmse": 1.4952499315243513,
+          "exact_count": 65,
+          "exact_fraction": 0.5284552845528455,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 117,
+          "cumulative_signed_vehicle_samples": 117,
+          "final_error": 3,
+          "longest_mismatch_run_samples": 36,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 104,
+          "unchanged_bins": 117,
+          "changed_in_unchanged_bins": 13,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "symmetric_20s_accepted": {
+        "timing": {
+          "displayed_n": 17,
+          "median_delay_s": 22,
+          "min_delay_s": 20,
+          "max_delay_s": 25,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 1
+        },
+        "unique": {
+          "samples": 123,
+          "mae": 0.6829268292682927,
+          "rmse": 1.147638083514009,
+          "exact_count": 76,
+          "exact_fraction": 0.6178861788617886,
+          "max_absolute_error": 3,
+          "cumulative_abs_vehicle_samples": 84,
+          "cumulative_signed_vehicle_samples": 56,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 32,
+          "exact_changed_delta": 1,
+          "exact_signed_delta_all": 100,
+          "unchanged_bins": 109,
+          "changed_in_unchanged_bins": 10,
+          "increase": {
+            "reference_bins": 7,
+            "direction_hits": 1,
+            "exact_delta_hits": 1
+          },
+          "decrease": {
+            "reference_bins": 7,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 0.7886178861788617,
+          "rmse": 1.364473751263167,
+          "exact_count": 76,
+          "exact_fraction": 0.6178861788617886,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 97,
+          "cumulative_signed_vehicle_samples": 97,
+          "final_error": 3,
+          "longest_mismatch_run_samples": 35,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 104,
+          "unchanged_bins": 117,
+          "changed_in_unchanged_bins": 13,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      }
+    },
+    "after_180s_105": {
+      "fixed_18": {
+        "timing": {
+          "displayed_n": 0,
+          "median_delay_s": null,
+          "min_delay_s": null,
+          "max_delay_s": null,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 0
+        },
+        "unique": {
+          "samples": 105,
+          "mae": 0.8095238095238095,
+          "rmse": 0.9411239481143202,
+          "exact_count": 24,
+          "exact_fraction": 0.22857142857142856,
+          "max_absolute_error": 2,
+          "cumulative_abs_vehicle_samples": 85,
+          "cumulative_signed_vehicle_samples": -85,
+          "final_error": -1,
+          "longest_mismatch_run_samples": 78,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 96,
+          "unchanged_bins": 96,
+          "changed_in_unchanged_bins": 0,
+          "increase": {
+            "reference_bins": 5,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 4,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 0.6571428571428571,
+          "rmse": 0.8106434833777776,
+          "exact_count": 36,
+          "exact_fraction": 0.34285714285714286,
+          "max_absolute_error": 1,
+          "cumulative_abs_vehicle_samples": 69,
+          "cumulative_signed_vehicle_samples": -57,
+          "final_error": 0,
+          "longest_mismatch_run_samples": 63,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 99,
+          "unchanged_bins": 99,
+          "changed_in_unchanged_bins": 0,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "live_provisional": {
+        "timing": {
+          "displayed_n": 10,
+          "median_delay_s": 2.0,
+          "min_delay_s": 0,
+          "max_delay_s": 4,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 0
+        },
+        "unique": {
+          "samples": 105,
+          "mae": 0.638095238095238,
+          "rmse": 1.1084094137869043,
+          "exact_count": 69,
+          "exact_fraction": 0.6571428571428571,
+          "max_absolute_error": 2,
+          "cumulative_abs_vehicle_samples": 67,
+          "cumulative_signed_vehicle_samples": 65,
+          "final_error": 1,
+          "longest_mismatch_run_samples": 33,
+          "exact_changed_delta": 5,
+          "exact_signed_delta_all": 98,
+          "unchanged_bins": 96,
+          "changed_in_unchanged_bins": 3,
+          "increase": {
+            "reference_bins": 5,
+            "direction_hits": 3,
+            "exact_delta_hits": 3
+          },
+          "decrease": {
+            "reference_bins": 4,
+            "direction_hits": 2,
+            "exact_delta_hits": 2
+          }
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 0.8857142857142857,
+          "rmse": 1.4573295865416045,
+          "exact_count": 61,
+          "exact_fraction": 0.580952380952381,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 93,
+          "cumulative_signed_vehicle_samples": 93,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 36,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 91,
+          "unchanged_bins": 99,
+          "changed_in_unchanged_bins": 8,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "existing_loss_wait": {
+        "timing": {
+          "displayed_n": 9,
+          "median_delay_s": 4,
+          "min_delay_s": 2,
+          "max_delay_s": 22,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 1
+        },
+        "unique": {
+          "samples": 105,
+          "mae": 0.6857142857142857,
+          "rmse": 1.1710800875382399,
+          "exact_count": 67,
+          "exact_fraction": 0.638095238095238,
+          "max_absolute_error": 3,
+          "cumulative_abs_vehicle_samples": 72,
+          "cumulative_signed_vehicle_samples": 72,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 33,
+          "exact_changed_delta": 3,
+          "exact_signed_delta_all": 95,
+          "unchanged_bins": 96,
+          "changed_in_unchanged_bins": 4,
+          "increase": {
+            "reference_bins": 5,
+            "direction_hits": 3,
+            "exact_delta_hits": 3
+          },
+          "decrease": {
+            "reference_bins": 4,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 0.9523809523809523,
+          "rmse": 1.5244046456927123,
+          "exact_count": 57,
+          "exact_fraction": 0.5428571428571428,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 100,
+          "cumulative_signed_vehicle_samples": 100,
+          "final_error": 3,
+          "longest_mismatch_run_samples": 36,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 92,
+          "unchanged_bins": 99,
+          "changed_in_unchanged_bins": 7,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      },
+      "symmetric_20s_accepted": {
+        "timing": {
+          "displayed_n": 9,
+          "median_delay_s": 22,
+          "min_delay_s": 20,
+          "max_delay_s": 24,
+          "displayed_corrections_n": 0,
+          "canceled_before_display_n": 0,
+          "corrected_exposure_s": [],
+          "pending_at_end_n": 1
+        },
+        "unique": {
+          "samples": 105,
+          "mae": 0.6476190476190476,
+          "rmse": 1.1296860077873303,
+          "exact_count": 68,
+          "exact_fraction": 0.6476190476190476,
+          "max_absolute_error": 3,
+          "cumulative_abs_vehicle_samples": 68,
+          "cumulative_signed_vehicle_samples": 60,
+          "final_error": 2,
+          "longest_mismatch_run_samples": 32,
+          "exact_changed_delta": 1,
+          "exact_signed_delta_all": 91,
+          "unchanged_bins": 96,
+          "changed_in_unchanged_bins": 6,
+          "increase": {
+            "reference_bins": 5,
+            "direction_hits": 1,
+            "exact_delta_hits": 1
+          },
+          "decrease": {
+            "reference_bins": 4,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 0.8380952380952381,
+          "rmse": 1.4276187299469134,
+          "exact_count": 64,
+          "exact_fraction": 0.6095238095238096,
+          "max_absolute_error": 4,
+          "cumulative_abs_vehicle_samples": 88,
+          "cumulative_signed_vehicle_samples": 88,
+          "final_error": 3,
+          "longest_mismatch_run_samples": 35,
+          "exact_changed_delta": 0,
+          "exact_signed_delta_all": 92,
+          "unchanged_bins": 99,
+          "changed_in_unchanged_bins": 7,
+          "increase": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          },
+          "decrease": {
+            "reference_bins": 3,
+            "direction_hits": 0,
+            "exact_delta_hits": 0
+          }
+        }
+      }
+    }
+  }
+}

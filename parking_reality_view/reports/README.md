@@ -31,3 +31,4 @@
 - [세 CCTV 동시 관측 가능성 조사](parking-simultaneous-review/README.md)
 - [세 CCTV 최초 등장·최종 관측 단절의 양방향 증감 분석](parking-observation-deltas/README.md)
 - [세 CCTV 통합 관측 · 잠정 증감과 후속 정정](parking-causal-provisional/README.md)
+- [세 CCTV 잠정 증감 · 전체 영상 재검증](parking-causal-provisional-full/README.md)
