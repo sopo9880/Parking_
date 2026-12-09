@@ -1,0 +1,34 @@
+{
+  "controls_s": [
+    [
+      300,
+      314
+    ],
+    [
+      550,
+      564
+    ],
+    [
+      700,
+      714
+    ],
+    [
+      1050,
+      1064
+    ],
+    [
+      1150,
+      1164
+    ]
+  ],
+  "work_interval": "one second before recorded start through two seconds after last witness; merge overlapping windows",
+  "source_stride": 2,
+  "same_camera_only": true,
+  "validation_anchor_period": 3,
+  "max_retry_s": 0.35,
+  "max_without_detection_s": 1.15,
+  "bridge_gap_s": 0.5,
+  "minimum_common_anchor_overlap": 0.5,
+  "field_gate": "Require greater common-anchor coverage for both archived FPS cohorts, longer median continuously supported span, and no increase in independent stationary-attachment flags; also require zero wrong links and improved recovery in labelled synthetic cases. If any condition fails, stop before cross-camera replay.",
+  "identities": "Work only selects windows, no identity or historical count labels; archived prefix seed for each arm"
+}
