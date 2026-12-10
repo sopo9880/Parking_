@@ -48,3 +48,4 @@
 - [Work 관찰 재현 3단계 · 부호 없는 이동 사건과 통합 행동 판단](parking-unsigned-events/README.md)
 - [Work 관찰 재현 4단계 · 최초 180초 집중 검증](parking-first-180/README.md)
 - [Work 관찰 재현 5단계 · 실시간 이동 근거 전달](parking-motion-release/README.md)
+- [Work 관찰 재현 6단계 · 이동 사건과 차량 존재 기억 분리](parking-presence-memory/README.md)

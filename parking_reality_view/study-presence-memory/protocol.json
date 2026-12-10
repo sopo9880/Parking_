@@ -1,0 +1,9 @@
+{
+  "base": "fd99085eb33ca228c623b2e277ff2cdf8c299439",
+  "end_s": 180,
+  "initial_count": 18,
+  "rules": "Use the same 5 FPS edges and K proposals. Existence joins require a single uninterrupted existing detector chain, prior stationary observations and no competing association since the previous incident's anchor. Confirmed graph corrections require unique same-view detector overlap. Unknown remains unknown.",
+  "stationary_support_s": 2.0,
+  "confirmed_overlap_detections": 2,
+  "adoption": "Keep on-time direction coverage and four exact 10-second changes while reducing unmatched decisions and improving MAE over B; report comparison with C. No full video extension."
+}
