@@ -1,0 +1,1368 @@
+{
+  "media": {
+    "panel_resolution": [
+      864,
+      486
+    ],
+    "raw_frames": 105,
+    "panels": 315,
+    "maximum_archive_gray_mae": 0.0,
+    "capture_kind": "verified_source_colour_archive"
+  },
+  "elapsed_decode_and_compare_s": 20.844,
+  "case_counts": {
+    "early_open": 4,
+    "full_unresolved": 9,
+    "work_direction_gap": 4,
+    "balanced_control": 8
+  },
+  "comparison": {
+    "early_open": {
+      "anchors": 6,
+      "native_only_persistent": 0,
+      "cached_persistent": 2,
+      "cached_component_motion": 1,
+      "native_component_motion": 1,
+      "both_direction_compatible": 1,
+      "native_compatible_with_frozen_box_direction": 0,
+      "A_competing_boxes_in_footprint": 2,
+      "median_pair_span_s": 11.0,
+      "native_component_without_cache": 0,
+      "persistent_footprint_change": 0,
+      "unboxed_context_change": 1,
+      "median_native_chroma_only_fraction": 0.0,
+      "paired_multi_view_activity": 4,
+      "time_shift_multi_view_activity": 4
+    },
+    "full_unresolved": {
+      "anchors": 15,
+      "native_only_persistent": 3,
+      "cached_persistent": 9,
+      "cached_component_motion": 2,
+      "native_component_motion": 2,
+      "both_direction_compatible": 2,
+      "native_compatible_with_frozen_box_direction": 1,
+      "A_competing_boxes_in_footprint": 7,
+      "median_pair_span_s": 11.0,
+      "native_component_without_cache": 0,
+      "persistent_footprint_change": 4,
+      "unboxed_context_change": 4,
+      "median_native_chroma_only_fraction": 0.0,
+      "paired_multi_view_activity": 12,
+      "time_shift_multi_view_activity": 12
+    },
+    "balanced_control": {
+      "anchors": 13,
+      "native_only_persistent": 2,
+      "cached_persistent": 6,
+      "cached_component_motion": 0,
+      "native_component_motion": 0,
+      "both_direction_compatible": 0,
+      "native_compatible_with_frozen_box_direction": 0,
+      "A_competing_boxes_in_footprint": 3,
+      "median_pair_span_s": 11.0,
+      "native_component_without_cache": 0,
+      "persistent_footprint_change": 0,
+      "unboxed_context_change": 2,
+      "median_native_chroma_only_fraction": 0.0,
+      "paired_multi_view_activity": 10,
+      "time_shift_multi_view_activity": 7
+    }
+  },
+  "case_detail": [
+    {
+      "case": 1,
+      "group": "early_open",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.01112,
+          "cached_luma_fraction": 0.01279,
+          "native_luma_only_fraction": 0.00297,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.30136,
+          "box_presence_after": 0.30204,
+          "native_change_global_percent": 0.669,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.01112,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.03098,
+          "cached_luma_fraction": 0.04106,
+          "native_luma_only_fraction": 0.00373,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 0.86452,
+          "native_change_global_percent": 3.249,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.03098,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": true,
+          "native_component_motion": true,
+          "both_direction_compatible": true,
+          "native_compatible_with_frozen_box_direction": false,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "group": "early_open",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "GLOBAL_CHANGE_CONFOUND"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.11118,
+          "cached_luma_fraction": 0.15132,
+          "native_luma_only_fraction": 0.02286,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.05132,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.72854,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 9.987,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.11118,
+          "A_frames_with_footprint_box": 1,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 19.5,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "group": "early_open",
+      "flags": [
+        "GLOBAL_CHANGE_CONFOUND",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.00324,
+          "cached_luma_fraction": 0.00444,
+          "native_luma_only_fraction": 0.00077,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.00128,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.17697,
+          "box_presence_after": 0.28724,
+          "native_change_global_percent": 3.872,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.00324,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "group": "early_open",
+      "flags": [
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.07692,
+          "box_presence_after": 0.68442,
+          "native_change_global_percent": 0.913,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 2,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.5641,
+          "box_presence_after": 0.9497,
+          "native_change_global_percent": 0.913,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "group": "full_unresolved",
+      "flags": [
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 0.669,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.02558,
+          "cached_luma_fraction": 0.02317,
+          "native_luma_only_fraction": 0.01353,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.73766,
+          "box_presence_after": 0.72597,
+          "native_change_global_percent": 2.278,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.02558,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 19.5,
+          "cached_component_motion": true,
+          "native_component_motion": true,
+          "both_direction_compatible": true,
+          "native_compatible_with_frozen_box_direction": false,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "group": "full_unresolved",
+      "flags": [
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.28741,
+          "box_presence_after": 0.29478,
+          "native_change_global_percent": 0.107,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.69388,
+          "box_presence_after": 0.69388,
+          "native_change_global_percent": 0.107,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "group": "full_unresolved",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NATIVE_ADDITIONAL_PIXEL_EVIDENCE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.55391,
+          "cached_luma_fraction": 0.58569,
+          "native_luma_only_fraction": 0.04037,
+          "native_chroma_only_fraction": 0.00483,
+          "new_pixel_outside_box_fraction": 0.121,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 0.96774,
+          "native_change_global_percent": 7.355,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.55932,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": true,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.59165,
+          "cached_luma_fraction": 0.6184,
+          "native_luma_only_fraction": 0.04104,
+          "native_chroma_only_fraction": 0.00496,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 7.355,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.59722,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": true,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "group": "full_unresolved",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NO_LOCAL_PERSISTENT_CUE",
+        "PERSISTENT_FOOTPRINT_CHANGE_UNVERIFIED_SURFACE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.27901,
+          "cached_luma_fraction": 0.28957,
+          "native_luma_only_fraction": 0.01725,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.09821,
+          "stable_footprint_change_fraction": 0.34481,
+          "box_presence_before": 1.0,
+          "box_presence_after": 0.20692,
+          "native_change_global_percent": 7.355,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.27901,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.00206,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.00206,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 0.84291,
+          "native_change_global_percent": 0.151,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.00206,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 19.5,
+          "cached_component_motion": true,
+          "native_component_motion": true,
+          "both_direction_compatible": true,
+          "native_compatible_with_frozen_box_direction": true,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "group": "full_unresolved",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NATIVE_ADDITIONAL_PIXEL_EVIDENCE",
+        "PERSISTENT_FOOTPRINT_CHANGE_UNVERIFIED_SURFACE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.13385,
+          "cached_luma_fraction": 0.1519,
+          "native_luma_only_fraction": 0.01616,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.01508,
+          "stable_footprint_change_fraction": 0.05714,
+          "box_presence_before": 0.96571,
+          "box_presence_after": 0.48,
+          "native_change_global_percent": 4.318,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.13385,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.46144,
+          "cached_luma_fraction": 0.48431,
+          "native_luma_only_fraction": 0.05851,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.79212,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 4.318,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.46144,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": true,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "group": "full_unresolved",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "PERSISTENT_FOOTPRINT_CHANGE_UNVERIFIED_SURFACE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.37079,
+          "cached_luma_fraction": 0.38196,
+          "native_luma_only_fraction": 0.00993,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.09733,
+          "stable_footprint_change_fraction": 0.57928,
+          "box_presence_before": 0.82856,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 8.767,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.37079,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.53493,
+          "cached_luma_fraction": 0.55035,
+          "native_luma_only_fraction": 0.01383,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.18082,
+          "stable_footprint_change_fraction": 0.56906,
+          "box_presence_before": 1.0,
+          "box_presence_after": 0.11754,
+          "native_change_global_percent": 8.767,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.53493,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "group": "full_unresolved",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_right",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.02549,
+          "cached_luma_fraction": 0.02938,
+          "native_luma_only_fraction": 0.00481,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.00046,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.03042,
+          "box_presence_after": 0.47025,
+          "native_change_global_percent": 3.744,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.02549,
+          "A_frames_with_footprint_box": 2,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 20.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_right",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.0496,
+          "cached_luma_fraction": 0.05953,
+          "native_luma_only_fraction": 0.00799,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.00442,
+          "stable_footprint_change_fraction": 0.02076,
+          "box_presence_before": 0.66817,
+          "box_presence_after": 0.26131,
+          "native_change_global_percent": 6.605,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.0496,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "group": "full_unresolved",
+      "flags": [
+        "GLOBAL_CHANGE_CONFOUND"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_right",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_right",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "group": "full_unresolved",
+      "flags": [
+        "GLOBAL_CHANGE_CONFOUND",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.00266,
+          "cached_luma_fraction": 0.01063,
+          "native_luma_only_fraction": 0.00106,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 0.967,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.00266,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 19.5,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 14,
+      "group": "work_direction_gap",
+      "flags": [
+        "DIRECTION_GAP_NO_ANCHORED_VEHICLE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "work_window",
+          "target_camera": null,
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "screen_level_context_only": {
+            "top_left": {
+              "cached_luma_fraction": 0.43826,
+              "native_luma_only_fraction": 0.02703,
+              "native_chroma_only_fraction": 2e-05
+            },
+            "bottom_left": {
+              "cached_luma_fraction": 0.0142,
+              "native_luma_only_fraction": 0.00312,
+              "native_chroma_only_fraction": 5e-05
+            },
+            "bottom_right": {
+              "cached_luma_fraction": 8e-05,
+              "native_luma_only_fraction": 0.0,
+              "native_chroma_only_fraction": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "group": "work_direction_gap",
+      "flags": [
+        "DIRECTION_GAP_NO_ANCHORED_VEHICLE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "work_window",
+          "target_camera": null,
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 2,
+          "screen_level_context_only": {
+            "top_left": {
+              "cached_luma_fraction": 0.00099,
+              "native_luma_only_fraction": 0.0003,
+              "native_chroma_only_fraction": 0.0
+            },
+            "bottom_left": {
+              "cached_luma_fraction": 0.01326,
+              "native_luma_only_fraction": 0.00273,
+              "native_chroma_only_fraction": 0.0
+            },
+            "bottom_right": {
+              "cached_luma_fraction": 0.10363,
+              "native_luma_only_fraction": 0.00684,
+              "native_chroma_only_fraction": 0.00011
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "group": "work_direction_gap",
+      "flags": [
+        "DIRECTION_GAP_NO_ANCHORED_VEHICLE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "work_window",
+          "target_camera": null,
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "screen_level_context_only": {
+            "top_left": {
+              "cached_luma_fraction": 0.0,
+              "native_luma_only_fraction": 0.0,
+              "native_chroma_only_fraction": 0.0
+            },
+            "bottom_left": {
+              "cached_luma_fraction": 0.39589,
+              "native_luma_only_fraction": 0.01725,
+              "native_chroma_only_fraction": 0.00354
+            },
+            "bottom_right": {
+              "cached_luma_fraction": 0.10401,
+              "native_luma_only_fraction": 0.00751,
+              "native_chroma_only_fraction": 0.00014
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 17,
+      "group": "work_direction_gap",
+      "flags": [
+        "DIRECTION_GAP_NO_ANCHORED_VEHICLE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "work_window",
+          "target_camera": null,
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "screen_level_context_only": {
+            "top_left": {
+              "cached_luma_fraction": 0.06,
+              "native_luma_only_fraction": 0.00336,
+              "native_chroma_only_fraction": 0.0
+            },
+            "bottom_left": {
+              "cached_luma_fraction": 0.03549,
+              "native_luma_only_fraction": 0.00389,
+              "native_chroma_only_fraction": 0.0
+            },
+            "bottom_right": {
+              "cached_luma_fraction": 0.00023,
+              "native_luma_only_fraction": 0.00012,
+              "native_chroma_only_fraction": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "group": "balanced_control",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NATIVE_ADDITIONAL_PIXEL_EVIDENCE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.09309,
+          "cached_luma_fraction": 0.09284,
+          "native_luma_only_fraction": 0.04,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.08543,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.33333,
+          "box_presence_after": 0.375,
+          "native_change_global_percent": 3.064,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.09309,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": true,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.07531,
+          "cached_luma_fraction": 0.08,
+          "native_luma_only_fraction": 0.03333,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.06617,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 3.064,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.07531,
+          "A_frames_with_footprint_box": 0,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": true,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "group": "balanced_control",
+      "flags": [
+        "GLOBAL_CHANGE_CONFOUND",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.02752,
+          "cached_luma_fraction": 0.02417,
+          "native_luma_only_fraction": 0.00631,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 0.41463,
+          "native_change_global_percent": 9.177,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.02752,
+          "A_frames_with_footprint_box": 2,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1
+        }
+      ]
+    },
+    {
+      "case": 20,
+      "group": "balanced_control",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "GLOBAL_CHANGE_CONFOUND"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.05261,
+          "cached_luma_fraction": 0.05207,
+          "native_luma_only_fraction": 0.01727,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 4.315,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.05261,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 19.5,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 21,
+      "group": "balanced_control",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.05769,
+          "cached_luma_fraction": 0.07566,
+          "native_luma_only_fraction": 0.01099,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.78571,
+          "box_presence_after": 0.96501,
+          "native_change_global_percent": 0.912,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.05769,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 1.0,
+          "box_presence_after": 0.38776,
+          "native_change_global_percent": 0.783,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 20.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 22,
+      "group": "balanced_control",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.00172,
+          "cached_luma_fraction": 0.00762,
+          "native_luma_only_fraction": 0.00076,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.37668,
+          "box_presence_after": 1.0,
+          "native_change_global_percent": 0.132,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.00172,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": true,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "bottom_left",
+          "other_view_signal_count": 1,
+          "time_shift_view_signal_count": 1,
+          "native_luma_fraction": 0.02459,
+          "cached_luma_fraction": 0.03735,
+          "native_luma_only_fraction": 0.00553,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.01182,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.71154,
+          "box_presence_after": 0.69231,
+          "native_change_global_percent": 0.213,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.02459,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        }
+      ]
+    },
+    {
+      "case": 23,
+      "group": "balanced_control",
+      "flags": [
+        "CACHE_HAS_PIXEL_EVIDENCE",
+        "GLOBAL_CHANGE_CONFOUND"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.05627,
+          "cached_luma_fraction": 0.0549,
+          "native_luma_only_fraction": 0.0087,
+          "native_chroma_only_fraction": 0.0001,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.01384,
+          "box_presence_before": 0.99789,
+          "box_presence_after": 0.24002,
+          "native_change_global_percent": 4.476,
+          "roi_touches_edge": true,
+          "color_and_luma_change_fraction": 0.05637,
+          "A_frames_with_footprint_box": 3,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 20.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": true
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 0,
+          "time_shift_view_signal_count": 0
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "group": "balanced_control",
+      "flags": [
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 0,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 8.119,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 0,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.01761,
+          "cached_luma_fraction": 0.02007,
+          "native_luma_only_fraction": 0.00223,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.40541,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 7.559,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.01761,
+          "A_frames_with_footprint_box": 2,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    },
+    {
+      "case": 25,
+      "group": "balanced_control",
+      "flags": [
+        "NO_LOCAL_PERSISTENT_CUE"
+      ],
+      "physical_identity": "UNVERIFIED",
+      "phases": [
+        {
+          "phase": "first_motion",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.00291,
+          "cached_luma_fraction": 0.00332,
+          "native_luma_only_fraction": 0.00062,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.5,
+          "box_presence_after": 0.5,
+          "native_change_global_percent": 8.119,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.00291,
+          "A_frames_with_footprint_box": 6,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        },
+        {
+          "phase": "last_observed",
+          "target_camera": "top_left",
+          "other_view_signal_count": 2,
+          "time_shift_view_signal_count": 2,
+          "native_luma_fraction": 0.0,
+          "cached_luma_fraction": 0.0,
+          "native_luma_only_fraction": 0.0,
+          "native_chroma_only_fraction": 0.0,
+          "new_pixel_outside_box_fraction": 0.0,
+          "stable_footprint_change_fraction": 0.0,
+          "box_presence_before": 0.0,
+          "box_presence_after": 0.0,
+          "native_change_global_percent": 8.119,
+          "roi_touches_edge": false,
+          "color_and_luma_change_fraction": 0.0,
+          "A_frames_with_footprint_box": 0,
+          "A_competing_boxes_in_footprint": false,
+          "sample_before_after_span_s": 11.0,
+          "cached_component_motion": false,
+          "native_component_motion": false,
+          "both_direction_compatible": null,
+          "native_compatible_with_frozen_box_direction": null,
+          "native_only_persistent": false,
+          "cached_persistent": false
+        }
+      ]
+    }
+  ],
+  "new_vehicle_detection_verified": null,
+  "body_parts_or_occluder_labels_verified": null,
+  "new_cross_view_identity_verified": null,
+  "physical_departure_verified": null
+}

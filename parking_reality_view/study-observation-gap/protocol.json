@@ -1,0 +1,17 @@
+{
+  "base": "fc41cda8e74544b773deb8be7d7c3fb9bed3b2bf",
+  "early_cut_s": 180,
+  "capture_rate_hz": 5,
+  "before_offsets_s": [-0.8, -0.6, -0.4],
+  "after_offsets_s": [0.4, 0.6, 0.8],
+  "matched_control": "Chronological paired presence records in the same camera. Identical pixel and timestamp comparisons.",
+  "context_shift_s": 4.0,
+  "background_luma_min_delta": 10,
+  "chroma_min_delta": 12,
+  "coherent_native_min_pixels": 32,
+  "coherent_region_min_fraction": 0.025,
+  "expanded_roi_box_padding": 0.45,
+  "duplicate_global_shift_flag_percent": 10,
+  "frame_alignment": "Use exact archived 5 FPS timestamps and preceding source PTS, validate 864x486 rectification by regenerating 216x122 gray cache. No new detection or flow.",
+  "interpretation": "Persistent components are pixel evidence only. Human vehicle identity, body-part semantics, physical boundary crossings and occluder labels are unverified."
+}
