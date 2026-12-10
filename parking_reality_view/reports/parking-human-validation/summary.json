@@ -1,0 +1,27 @@
+{
+  "basis_commit": "6531a85",
+  "git_refs_examined": 117,
+  "research_branch_names": 55,
+  "unique_git_tip_commits": 67,
+  "report_path_versions": 226,
+  "local_files_inventoried": 1593,
+  "source_records": 55668,
+  "consolidated_records": 51400,
+  "registered_cases": 4268,
+  "unplaced_structured_records": 0,
+  "cases_with_target_overlays": 3316,
+  "cases_with_path_overlays": 715,
+  "adapter_errors": 0,
+  "browser_tests": {
+    "three_rectified_streams_played": true,
+    "uncorrected_stream_played": true,
+    "actual_path_overlays_rendered": true,
+    "deferral_persisted": true,
+    "autosave_draft": true,
+    "blind_gate_and_exports": true,
+    "revision_history": true,
+    "resumed_after_server_restart": true
+  },
+  "human_answers_collected": 0,
+  "cohort": "reused_development_video"
+}
