@@ -1,0 +1,32 @@
+{
+  "registered_cases": 4268,
+  "plan": {
+    "questions": {
+      "required": 85,
+      "optional": 12855,
+      "reusable": 126,
+      "unobservable": 956
+    },
+    "focus_events": 17,
+    "historical_count_samples": 124,
+    "historical_count_fields": 620,
+    "archive_human_question_links": 67,
+    "focus_events_with_followup_refs": 17,
+    "linked_case_aliases": 0,
+    "duplicate_question_links": 59
+  },
+  "local_catalog_hash_unchanged": true,
+  "local_answer_db_hash_unchanged": true,
+  "browser_tests": {
+    "three_rectified_streams_played": true,
+    "uncorrected_stream_played": true,
+    "actual_path_overlays_rendered": true,
+    "deferral_persisted": true,
+    "autosave_draft": true,
+    "blind_gate_and_exports": true,
+    "revision_history": true,
+    "resumed_after_server_restart": true,
+    "prior_human_archive_and_catalog_preserved": true,
+    "continuous_focus_questions_and_linkage": true
+  }
+}

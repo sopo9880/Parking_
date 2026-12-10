@@ -18,12 +18,13 @@ from urllib.request import urlopen
 import webbrowser
 
 from inventory import HERE,CAMS,read,sha,scan,coords
+from review_plan import ReviewPlan
 
 QUESTIONS=read(HERE/"questions.json")
 STATIC={"/":("index.html","text/html"),"/app.js":("app.js","text/javascript"),"/style.css":("style.css","text/css")}
 JSON="application/json; charset=utf-8"
 CSV_FIELDS=("case_id","status","video_hash","video_hash_role","video_time","cameras","questions","answer",
-            "confidence","note","viewed_original_segments","completed_at","saved_at","research_refs","target_references","revision_history","cohort")
+            "confidence","note","viewed_original_segments","completed_at","saved_at","research_refs","target_references","revision_history","cohort","answer_source","review_resolution","related_event_case_id")
 
 
 def utc():
@@ -31,7 +32,7 @@ def utc():
 
 
 class Store:
-    def __init__(self,out,catalog,cache,original):
+    def __init__(self,out,catalog,cache,original,root=None):
         self.output=out
         self.catalog=catalog
         self.cases={c["id"]:c for c in catalog["cases"]}
@@ -71,6 +72,8 @@ class Store:
                     t=seconds(row.get("timestamp"))
                     if t is not None:
                         self.reference[t]={k:v for k,v in row.items() if "count" in k or k=="timestamp"}
+        legacy=Path(os.environ.get("USERPROFILE",Path.home()))/"OneDrive"/"Desktop"/"parking_slot_engine"/"user_data"/"autonomous_research"
+        self.plan=ReviewPlan(root or out.parent,legacy,self.cases,self.reference)
         self.detections={}
         if cache.is_file():
             for line in cache.read_text(encoding="utf-8").splitlines():
@@ -131,21 +134,21 @@ class Store:
             row=db.execute("SELECT payload FROM current WHERE case_id=?",(key,)).fetchone()
         return json.loads(row[0]) if row else None
 
-    def statuses(self):
+    def saved_answers(self):
         with closing(self.connect()) as db:
-            return {k:json.loads(payload)["status"] for k,payload in db.execute("SELECT case_id,payload FROM current")
+            return {k:json.loads(payload) for k,payload in db.execute("SELECT case_id,payload FROM current")
                     if k in self.cases}
 
     def write(self,key,body):
-        case=self.cases[key]
         status=body.get("status")
         if status not in ("draft","deferred","completed"):
             raise ValueError("저장 상태가 잘못됐습니다.")
         picked=body.get("answer",{})
-        if not isinstance(picked,dict) or any(k not in case["questions"] or v not in QUESTIONS[k] for k,v in picked.items()):
+        active=self.plan.visible(key,self.saved_answers(),body.get("mode")=="focus")
+        if not isinstance(picked,dict) or any(k not in active or v not in QUESTIONS[k] for k,v in picked.items()):
             raise ValueError("지원하지 않는 질문 또는 응답입니다.")
-        if status=="completed" and set(picked)!=set(case["questions"]):
-            raise ValueError("각 질문의 답을 선택하세요. 판단 불가능도 응답입니다.")
+        if status=="completed" and (not active or set(picked)!=set(active)):
+            raise ValueError("표시된 질문의 답을 선택하세요. 판단 불가능도 응답입니다.")
         confidence=body.get("confidence","")
         if confidence not in ("","낮음","보통","높음"):
             raise ValueError("확신도가 잘못됐습니다.")
@@ -158,13 +161,15 @@ class Store:
         checked=[{"start_s":n,"sha256":self.raw_hashes[n]} for n in sorted(set(viewed))]
         payload={"status":status,"answer":picked,"confidence":confidence,"note":note,
                  "viewed_original_segments":checked,"saved_at":utc(),
-                 "completed_at":utc() if status=="completed" else None}
+                 "completed_at":utc() if status=="completed" else None,"answer_source":"local_human_review_form"}
         # Autosaves after a submission stay staged until intentionally resubmitted.
         with closing(self.connect()) as db, db:
             db.execute("BEGIN IMMEDIATE")
             old=db.execute("SELECT payload FROM current WHERE case_id=?",(key,)).fetchone()
             if old:
                 previous=json.loads(old[0])
+                old_answers=previous.get("staged",previous)["answer"]
+                payload["answer"]={**{k:v for k,v in old_answers.items() if k not in active},**picked}
                 old_material=previous.get("staged",previous).get("viewed_original_segments",[])
                 material={x["start_s"]:x for x in old_material+checked}
                 payload["viewed_original_segments"]=[material[n] for n in sorted(material)]
@@ -180,6 +185,7 @@ class Store:
 
     def export(self):
         result=[]
+        saved=self.saved_answers()
         with closing(self.connect()) as db:
             for key,value in db.execute("SELECT case_id,payload FROM current ORDER BY case_id"):
                 case=self.cases.get(key)
@@ -192,8 +198,9 @@ class Store:
                     selected=[self.hashes[c]["sha256"] for c in CAMS if c in self.hashes]
                 result.append({"case_id":key,"video_hash":self.primary_hash or selected,
                     "video_hash_role":"source_or_uncorrected_browser_proxy" if self.primary_hash else "rectified_media",
-                    "video_time":case["time"],"cameras":case["cameras"],"questions":case["questions"],**payload,
-                    "research_refs":[{k:v for k,v in e.items() if k!="prior"} for e in case["links"]],
+                    "video_time":case["time"],"cameras":case["cameras"],"questions":self.plan.questions(key),**payload,
+                    "research_refs":[{k:v for k,v in e.items() if k!="prior"} for e in case["links"]]+self.plan.refs.get(key,[]),
+                    "review_resolution":self.plan.resolution(key,saved),"related_event_case_id":self.plan.related.get(key),
                     "target_references":case["targets"],"cohort":"reused_development_video",
                     "revision_history":[json.loads(r[0]) for r in db.execute(
                         "SELECT payload FROM history WHERE case_id=? ORDER BY id",(key,))]})
@@ -297,10 +304,20 @@ def handler(store):
             if path=="/api/ready":
                 return self._json({"app":"parking-human-validation"})
             if path=="/api/index":
-                rows=[{k:v for k,v in c.items() if k in ("id","time","start","end","cameras","questions","priority")}
-                      for c in store.cases.values()]
-                return self._json({"cases":rows,"statuses":store.statuses(),"questions":QUESTIONS,
-                                   "media":list(store.media),"segmented_original":store.original_segmented,"unplaced":len(store.catalog["unplaced"])})
+                saved=store.saved_answers()
+                rows=[]
+                for c in store.cases.values():
+                    key=c["id"]
+                    rows.append({**{k:c[k] for k in ("id","time","start","end","cameras","priority")},
+                                 "questions":store.plan.questions(key),"classes":store.plan.classification(key,saved),
+                                 "focus":store.plan.focus.get(key)})
+                return self._json({"cases":rows,"statuses":{k:v["status"] for k,v in saved.items()},"questions":QUESTIONS,
+                                   "plan":store.plan.counts(saved),"media":list(store.media),
+                                   "segmented_original":store.original_segmented,"unplaced":len(store.catalog["unplaced"])})
+            if path=="/api/plan.json":
+                return self._json(store.plan.export(store.saved_answers()),name="parking-review-plan.json")
+            if path=="/api/plan-summary":
+                return self._json(store.plan.counts(store.saved_answers()))
             if path in ("/api/export.json","/api/export.csv"):
                 rows=store.export()
                 if path.endswith(".json"):
@@ -325,13 +342,23 @@ def handler(store):
                 _,route,key=parts
                 case=store.cases[key]
                 if route=="case":
-                    fields=("id","time","start","end","cameras","questions","targets","segments","region_asset")
-                    return self._json({**{k:case[k] for k in fields if k in case},"answer":store.answer(key)})
+                    fields=("id","time","start","end","cameras","targets","segments","region_asset")
+                    saved=store.saved_answers()
+                    focus=parse_qs(urlsplit(self.path).query).get("mode")==["focus"]
+                    info=store.plan.focus.get(key)
+                    return self._json({**{k:case[k] for k in fields if k in case},"answer":saved.get(key),
+                                       "questions":store.plan.visible(key,saved,focus),
+                                       "classes":store.plan.classification(key,saved),"focus":info,
+                                       "question_aliases":{q:store.plan.aliases[key,q] for q in store.plan.questions(key) if (key,q) in store.plan.aliases}})
                 if route=="prior":
                     value=store.answer(key)
                     if not value or value["status"]!="completed":
                         return self._json({"error":"답변을 제출한 후 비교할 수 있습니다."},403)
                     prior=list(case["links"])
+                    prior.extend(store.plan.refs.get(key,[]))
+                    resolution=store.plan.resolution(key,store.saved_answers())
+                    if resolution:
+                        prior.append({"study":"검증 계획 근거","resolution":resolution})
                     exact=store.reference.get(case["time"])
                     if exact:
                         prior.append({"study":"역사 수량 정답 · 같은 기록 시각의 개발 비교용","prior":exact})
@@ -366,7 +393,7 @@ def main():
     p.add_argument("--root",type=Path,default=Path(os.environ.get("LOCALAPPDATA",Path.home())))
     p.add_argument("--data",type=Path)
     p.add_argument("--original",type=Path)
-    p.add_argument("--port",type=int,default=8769)
+    p.add_argument("--port",type=int,default=8774)
     p.add_argument("--rebuild",action="store_true")
     p.add_argument("--no-browser",action="store_true")
     a=p.parse_args()
@@ -378,7 +405,7 @@ def main():
         proxy=out/"media"/"original.mp4"
         cfg=out/"original-path.txt"
         original=proxy if proxy.is_file() else Path(cfg.read_text(encoding="utf-8-sig").strip()) if cfg.is_file() else None
-    store=Store(out,read(out/"catalog.json"),a.root/"ParkingMovingCount"/"aisle"/"detections.jsonl",original)
+    store=Store(out,read(out/"catalog.json"),a.root/"ParkingMovingCount"/"aisle"/"detections.jsonl",original,a.root)
     try:
         server=ThreadingHTTPServer(("127.0.0.1",a.port),handler(store))
     except OSError:

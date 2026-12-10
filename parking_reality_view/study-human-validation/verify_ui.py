@@ -96,8 +96,9 @@ def main(a):
             with urlopen(Request(url+"/media/top_left",headers={"Range":"bytes=0-31"}),timeout=5) as sample:
                 assert sample.status==206 and len(sample.read())==32
             original_available="original" in read_json(url+"/api/index")["media"]
+            page.evaluate("localStorage.setItem('rvWorkset','archive')")
             if original_available:
-                page.evaluate("(id)=>localStorage.setItem('rvCurrent',id)",early["id"])
+                page.evaluate("(id)=>{localStorage.setItem('rvWorkset','archive');localStorage.setItem('rvCurrent',id)}",early["id"])
                 page.reload();page.locator("#title").get_by_text(early["id"],exact=False).wait_for()
                 page.locator("#mode").click()
                 wait(lambda:page.locator("#mode").get_attribute("aria-pressed")=="true" and
@@ -106,7 +107,7 @@ def main(a):
                 t=page.locator("video").first.evaluate("v=>v.currentTime")
                 wait(lambda:page.locator("video").first.evaluate("v=>v.currentTime")>t+.15)
                 result["uncorrected_stream_played"]=True
-            page.evaluate("(id)=>localStorage.setItem('rvCurrent',id)",selected["id"])
+            page.evaluate("(id)=>{localStorage.setItem('rvWorkset','archive');localStorage.setItem('rvCurrent',id)}",selected["id"])
             page.reload()
             page.locator("#title").get_by_text(selected["id"],exact=False).wait_for()
             assert page.locator("#compare").is_hidden()
@@ -146,7 +147,7 @@ def main(a):
             assert old["note"]=="로컬 브라우저 검증" and old["status"]=="completed"
             page.goto(url)
             page.locator("video").first.wait_for()
-            page.evaluate("(id)=>localStorage.setItem('rvCurrent',id)",selected["id"])
+            page.evaluate("(id)=>{localStorage.setItem('rvWorkset','archive');localStorage.setItem('rvCurrent',id)}",selected["id"])
             page.reload()
             page.locator("#title").get_by_text(selected["id"],exact=False).wait_for()
             page.locator("#note").fill("로컬 판정 수정")
@@ -156,6 +157,36 @@ def main(a):
             result["revision_history"]=True
             # Restart leaves the submitted record independent of the browser origin.
             result["resumed_after_server_restart"]=True
+            old_record=next(x for x in read_json(url+"/api/export.json") if x["case_id"]==selected["id"])
+            idx=read_json(url+"/api/index")
+            focus=[c for c in idx["cases"] if c["focus"]]
+            assert len(focus)==17 and len(idx["cases"])==len(catalog["cases"])
+            assert idx["plan"]["archive_human_question_links"]>0 and idx["plan"]["duplicate_question_links"]>0
+            assert idx["plan"]["historical_count_samples"]==124
+            result["prior_human_archive_and_catalog_preserved"]=True
+            page.locator("#workset").select_option("focus")
+            page.locator("#continuous").click()
+            page.locator("video").first.wait_for()
+            wait(lambda:page.locator("video").first.evaluate("v=>!v.paused && v.currentTime>0"))
+            page.locator("#scrub").evaluate("(el,t)=>{el.value=t;el.dispatchEvent(new Event('input'));}",focus[0]["focus"]["start"])
+            page.locator("#title").get_by_text(focus[0]["id"],exact=False).wait_for()
+            assert page.locator("video").first.evaluate("v=>!v.paused")
+            assert page.locator("fieldset").count()==5
+            assert page.locator("input[name=facility]").count()==0
+            assert page.locator("#compare").is_hidden()
+            for fields in page.locator("fieldset").all():
+                fields.get_by_text("판단 불가능",exact=True).click()
+            page.locator("#submit").click()
+            wait(lambda:read_json(url+"/api/plan-summary")["questions"]["required"]==80)
+            assert page.locator("video").first.evaluate("v=>!v.paused")
+            plan=read_json(url+"/api/plan.json")
+            event=next(x for x in plan["items"] if x["case_id"]==focus[0]["id"])
+            assert event["shared_event_research_refs"] and event["resolution"]["facility"]["origin"]=="video_scope_limit"
+            latest=read_json(url+"/api/export.json")
+            assert len(latest)==2
+            preserved=next(x for x in latest if x["case_id"]==selected["id"])
+            assert preserved["revision_history"]==old_record["revision_history"]
+            result["continuous_focus_questions_and_linkage"]=True
         browser.close()
     (a.sandbox/"test-results.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(result,ensure_ascii=False))

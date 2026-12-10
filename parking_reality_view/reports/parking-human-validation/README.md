@@ -27,3 +27,5 @@ Windows Edge에서 같은 시각의 보정 CCTV 세 화면과 원본 MOV에서 �
 GitHub 게시물은 코드, 사용 설명서, 사례 및 테스트 집계다. 영상, 원장, 검수 결과와 식별 가능한 화면은 연구 PC에 보관한다.
 
 [Windows 사용 및 재현 방법](../../study-human-validation/README.md) · [집계 및 시험 결과 JSON](summary.json)
+
+[우선 이동 사건 17건과 질문 분류](FOCUS_REVIEW_ko.md)

@@ -4,11 +4,11 @@ const cameras=["top_left","bottom_left","bottom_right"];
 const names={top_left:"좌상 CCTV",bottom_left:"좌하 CCTV",bottom_right:"우하 CCTV",original:"원본 모니터 영상"};
 const types={identity:"동일 차량",tracking:"추적 연결",detection:"차량 검출",origin:"차량 출신",
   observation:"관측 지속",action:"차량 행동",facility:"시설 진입·이탈",direction:"이동 방향",
-  parking:"주차면 후보",occupancy:"주차면 점유"};
+  parking:"주차면 후보",occupancy:"주차면 점유",global_loss:"세 화면 전체 관측 단절",reappearance:"후속 재등장",parking_action:"주차 위치 변화"};
 const previousReviewMs=Number(localStorage.getItem("parkingReviewElapsedMs"))||0;
 const ui={data:null,case:null,statuses:{},order:[],players:[],original:false,zoom:null,
   boxes:{},loadToken:0,draftTimer:null,pendingSave:Promise.resolve(),session:Date.now(),
-  opened:Date.now(),doneInSession:0,reviewSeconds:0,dirty:false,raw:null,rawToken:0,viewed:new Set()};
+  opened:Date.now(),doneInSession:0,reviewSeconds:0,dirty:false,raw:null,rawToken:0,viewed:new Set(),continuous:false,loading:false,seen:new Set()};
 
 async function api(path,body){
   const opts=body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{};
@@ -160,7 +160,7 @@ function draw(){
 function body(status){
   const answer={};
   el("questions").querySelectorAll("input:checked").forEach(b=>{answer[b.name]=b.value;});
-  return {status,answer,confidence:el("confidence").value,note:el("note").value,viewed_original_segments:[...ui.viewed]};
+  return {status,answer,mode:el("workset").value,confidence:el("confidence").value,note:el("note").value,viewed_original_segments:[...ui.viewed]};
 }
 function persist(status){
   if(!ui.case)return Promise.resolve();
@@ -170,11 +170,17 @@ function persist(status){
   const run=ui.pendingSave.catch(()=>{}).then(async()=>{
     const answer=await api("/api/answer/"+id,payload);
     ui.statuses[id]=answer.status;
+    if(status==="completed"){
+      const next=await api("/api/index");
+      setIndex(next);
+    }
     if(ui.case?.id===id){
       showError(status==="completed"?"판정을 제출했습니다.":status==="deferred"?"나중에 확인할 사례로 저장했습니다.":"변경 내용을 자동 저장했습니다.");
       el("compare").hidden=answer.status!=="completed";
     }
+    if(status==="completed"||status==="deferred")ui.seen.add(id);
     refresh();
+    if(status==="completed"||status==="deferred")pollFocus();
   });
   ui.pendingSave=run;
   run.catch(err=>{ui.dirty=true;showError(err.message);});
@@ -201,62 +207,131 @@ function options(caseData){
     }
     field.append(group);
   }
+  const hidden=Object.entries(caseData.classes).filter(([k,v])=>!caseData.questions.includes(k)&&["reusable","unobservable"].includes(v));
+  const policy=el("casePolicy");
+  policy.textContent=hidden.map(([k,v])=>types[k]+" · "+(v==="unobservable"?"영상으로 판단 불가":caseData.question_aliases[k]?"같은 관측의 대표 질문":"기존 답변 활용")).join(" / ");
+  for(const [question,id] of Object.entries(caseData.question_aliases)){
+    if(caseData.questions.includes(question))continue;
+    const button=make("button",types[question]+" 대표 질문 열기");
+    button.onclick=async()=>{
+      if(ui.dirty)try{await persist("draft");}catch{return;}
+      setContinuous(false);el("workset").value="archive";localStorage.setItem("rvWorkset","archive");
+      el("filter").value="all";await load(id);
+    };
+    policy.append(button);
+  }
+  el("submit").disabled=caseData.questions.length===0;
+  el("defer").disabled=caseData.questions.length===0;
   el("note").value=existing?.note||"";
   el("confidence").value=existing?.confidence||"";
   el("compare").hidden=caseData.answer?.status!=="completed";
   el("prior").hidden=true;el("prior").textContent="";
 }
-async function load(id){
-  if(ui.dirty)try{await persist("draft");}catch{return;}
+async function load(id,keepPlayback=false){
   const token=++ui.loadToken;
+  ui.loading=true;
   try{
-    const c=await api("/api/case/"+id);
+    if(ui.dirty)await persist("draft");
+    const c=await api("/api/case/"+id+"?mode="+el("workset").value);
     if(token!==ui.loadToken)return;
     ui.case=c;ui.dirty=false;ui.opened=Date.now();ui.boxes={};ui.viewed.clear();
-    localStorage.setItem("rvCurrent",id);
-    el("title").textContent=format(c.time)+" · "+c.id;
-    el("window").textContent=format(c.start)+"–"+format(c.end)+" · "+(c.cameras.map(k=>names[k]).join(", ")||"세 화면");
+    localStorage.setItem(el("workset").value==="focus"?"rvFocusCurrent":"rvCurrent",id);
+    el("title").textContent=(c.focus?"이동 사건 "+c.focus.number+" · ":"")+format(c.time)+" · "+c.id;
+    el("window").textContent=format(c.start)+"–"+format(c.end)+" · "+(c.focus?.hint||c.cameras.map(k=>names[k]).join(", ")||"세 화면");
     el("segments").replaceChildren();
-    for(const [i,segment] of c.segments.entries()){
+    const segments=c.focus&&el("workset").value==="focus"?c.focus.anchors.map(t=>({start:t})):c.segments;
+    for(const [i,segment] of segments.entries()){
       const b=make("button","장면 "+(i+1)+" · "+format(segment.start));
       b.addEventListener("click",()=>seek(segment.start));el("segments").append(b);
     }
-    showError("");options(c);players(c.start);refresh();
+    showError("");options(c);
+    if(!keepPlayback)players(c.start);
+    refresh();
     api("/api/boxes/"+id).then(x=>{if(ui.case?.id===id)ui.boxes=x;}).catch(()=>{});
   }catch(err){showError(err.message);}
+  finally{if(token===ui.loadToken)ui.loading=false;}
 }
 function refresh(){
   const all=ui.data.cases;
+  const workset=el("workset").value;
+  const relevant=all.filter(q=>workset==="focus"?q.focus:workset==="archive"?true:Object.values(q.classes).includes(workset));
   const filter=el("filter").value, type=el("filterType").value;
-  const counts={completed:0,deferred:0};
-  all.forEach(q=>{if(ui.statuses[q.id] in counts)counts[ui.statuses[q.id]]++;});
-  el("progress").textContent=counts.completed+" / "+all.length+" 완료 · "+(all.length-counts.completed)+" 미완료 · "+counts.deferred+" 보류";
-  const typed=all.filter(q=>!type||q.questions.includes(type));
+  const focusItems=all.filter(q=>q.focus);
+  const focusDone=focusItems.filter(q=>ui.statuses[q.id]==="completed"&&!Object.values(q.classes).includes("required")).length;
+  el("progress").textContent="우선 이동 사건 "+focusDone+" / "+focusItems.length+" 완료 · 전체 보관 "+all.length+"개";
+  const numbers=ui.data.plan.questions;
+  el("planCounts").textContent="질문 기준 · 필수 "+numbers.required+" · 선택 "+numbers.optional+" · 재사용 "+numbers.reusable+" · 영상 판단 불가 "+numbers.unobservable;
+  const typed=relevant.filter(q=>!type||q.questions.includes(type));
   el("typeProgress").textContent=(type?types[type]:"전체 유형")+" · "+
     typed.filter(q=>ui.statuses[q.id]==="completed").length+" / "+typed.length+" 완료";
-  ui.order=typed.filter(q=>filter==="all"||(filter==="open"?ui.statuses[q.id]!=="completed":ui.statuses[q.id]===filter)).sort((a,b)=>
+  ui.order=typed.filter(q=>{
+    if(filter==="all"||workset==="reusable"||workset==="unobservable")return true;
+    const pending=workset==="focus"?Object.values(q.classes).includes("required"):
+      workset==="optional"?Object.values(q.classes).includes("optional"):ui.statuses[q.id]!=="completed"||Object.values(q.classes).some(v=>v==="optional"||v==="required");
+    return filter==="open"?pending:filter==="completed"?!pending&&ui.statuses[q.id]==="completed":ui.statuses[q.id]===filter;
+  }).sort((a,b)=>workset==="focus"?a.focus.number-b.focus.number:
     el("order").value==="priority"?(b.priority-a.priority||a.time-b.time):a.time-b.time);
   const target=el("list");
   target.replaceChildren();
   for(const q of ui.order){
     const status=ui.statuses[q.id];
-    const label=[format(q.time),q.questions.map(x=>types[x]).slice(0,2).join(" · "),status==="deferred"?"보류":status==="completed"?"완료":""].filter(Boolean).join("  ");
+    const label=[q.focus?"사건 "+q.focus.number:"",format(q.time),q.questions.map(x=>types[x]).slice(0,2).join(" · "),status==="deferred"?"보류":status==="completed"?"완료":""].filter(Boolean).join("  ");
     const b=make("button",label);
     if(q.id===ui.case?.id)b.setAttribute("aria-current","true");
-    b.addEventListener("click",()=>load(q.id));target.append(b);
+    b.addEventListener("click",()=>load(q.id,ui.continuous));target.append(b);
   }
   if(!ui.order.length)target.append(make("p","이 조건의 사례가 없습니다."));
 }
 function relative(step){
   const i=ui.order.findIndex(x=>x.id===ui.case?.id);
   const item=ui.order[i<0?0:i+step];
-  if(item)load(item.id);
+  if(item)load(item.id,ui.continuous);
 }
 function frame(step){
   pause();
   seek(getTime()+step/(ui.original?30:2));
 }
+function pollFocus(){
+  if(!ui.continuous||ui.loading||ui.dirty||master()?.paused)return;
+  if(ui.case?.focus&&ui.seen.has(ui.case.id)===false&&getTime()<=ui.case.focus.end+8)return;
+  const now=getTime();
+  const next=ui.timeline.find(q=>Object.values(q.classes).includes("required")&&
+    q.focus.start<=now&&q.focus.end+8>=now&&!ui.seen.has(q.id)&&ui.statuses[q.id]!=="deferred");
+  if(next&&next.id!==ui.case?.id)load(next.id,true);
+}
+function setContinuous(value){
+  ui.continuous=value;
+  el("continuous").setAttribute("aria-pressed",String(value));
+  el("continuous").textContent=value?"연속 검증 종료":"전체 연속 검증";
+}
 function setup(){
+  setInterval(pollFocus,250);
+  el("continuous").onclick=async()=>{
+    if(ui.continuous){setContinuous(false);return;}
+    if(ui.dirty)try{await persist("draft");}catch{return;}
+    el("workset").value="focus";localStorage.setItem("rvWorkset","focus");
+    ui.original=false;ui.zoom=null;ui.rawToken++;
+    ui.case=null;ui.seen.clear();el("title").textContent="전체 영상 연속 검증";
+    el("window").textContent="이동 사건 구간에 도달하면 질문을 표시합니다.";
+    el("questions").replaceChildren();el("segments").replaceChildren();el("casePolicy").textContent="";
+    el("note").value="";el("confidence").value="";el("submit").disabled=true;el("defer").disabled=true;
+    el("compare").hidden=true;el("prior").hidden=true;showError("");
+    setContinuous(true);players(0);refresh();await toggle();
+  };
+  el("workset").onchange=async()=>{
+    const selected=el("workset").value;
+    const previous=localStorage.getItem("rvWorkset")||"focus";
+    if(ui.dirty){
+      el("workset").value=previous;
+      try{await persist("draft");}catch{return;}
+      el("workset").value=selected;
+    }
+    setContinuous(false);localStorage.setItem("rvWorkset",selected);refresh();
+    const remembered=localStorage.getItem(selected==="focus"?"rvFocusCurrent":"rvCurrent");
+    const first=ui.order.find(q=>q.id===remembered)||ui.order[0];
+    if(first)await load(first.id);
+    else{pause();ui.case=null;el("questions").replaceChildren();el("casePolicy").textContent="";el("title").textContent="해당 범위에 사례가 없습니다.";el("compare").hidden=true;el("prior").hidden=true;el("submit").disabled=true;el("defer").disabled=true;}
+  };
   el("mode").onclick=()=>{
     if(!ui.data.media.includes("original")){el("mediaMessage").textContent="원본 브라우저용 영상이 아직 등록되지 않았습니다.";return;}
     const at=getTime();ui.original=!ui.original;if(!ui.original)ui.rawToken++;players(at);
@@ -301,25 +376,32 @@ function setup(){
     }
   });
   setInterval(()=>{
-    const completed=ui.data.cases.filter(x=>ui.statuses[x.id]==="completed").length;
     const avg=ui.doneInSession?ui.reviewSeconds/ui.doneInSession:NaN;
     const here=(Date.now()-ui.opened)/1000;
     const total=previousReviewMs+Date.now()-ui.session;
     localStorage.setItem("parkingReviewElapsedMs",String(total));
     el("timing").textContent="전체 경과 "+duration(total/1000)+" · 현재 사례 "+duration(here)
         +" · 현재 사례 예상 "+duration(Math.max(0,avg-here))
-        +" · 전체 남은 예상 "+duration(avg*(ui.data.cases.length-completed));
+        +" · 전체 남은 예상 "+duration(avg*ui.order.length);
   },1000);
+}
+function setIndex(index){
+  ui.data=index;ui.statuses=index.statuses;
+  ui.timeline=index.cases.filter(q=>q.focus).sort((a,b)=>a.focus.number-b.focus.number);
 }
 (async()=>{
   try{
-    ui.data=await api("/api/index");ui.statuses=ui.data.statuses;
+    setIndex(await api("/api/index"));
     const filter=el("filterType");
     const every=make("option","모든 유형");every.value="";filter.append(every);
     for(const [value,label] of Object.entries(types)){const opt=make("option",label);opt.value=value;filter.append(opt);}
+    el("workset").value=localStorage.getItem("rvWorkset")||(ui.data.plan.focus_events?"focus":"archive");
     setup();refresh();requestAnimationFrame(draw);
-    const remembered=localStorage.getItem("rvCurrent");
-    const first=ui.data.cases.find(x=>x.id===remembered)||ui.order[0]||ui.data.cases[0];
+    const remembered=localStorage.getItem(el("workset").value==="focus"?"rvFocusCurrent":"rvCurrent");
+    if(el("workset").value==="archive"&&ui.statuses[remembered]==="completed"){
+      el("filter").value="all";refresh();
+    }
+    const first=ui.order.find(x=>x.id===remembered)||ui.order[0];
     if(first)await load(first.id);
   }catch(err){el("progress").textContent=err.message;}
 })();
