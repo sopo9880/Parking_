@@ -1,0 +1,9 @@
+{
+  "base": "0041eaf7adc709757552746a564cb5a01e7ac96f",
+  "initial_count": 18,
+  "decision_cadence_s": 5,
+  "frame_edge_margin_px": 2,
+  "audit_cut_s": 180,
+  "end_s": 1230,
+  "new_evidence": "Unique same-view overlap of at least two detector boxes with an active credited presence, a new released LOST graph with at least two actual boxes after the provisional endpoint, outward movement to within two detector pixels of a frame edge, and no later local or competing cross-view continuation. Time alone cannot create a debit."
+}

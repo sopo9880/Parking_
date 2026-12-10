@@ -1,0 +1,1070 @@
+{
+  "windows": {
+    "first_180": {
+      "D": {
+        "unique": {
+          "samples": 18,
+          "mae": 1.2222222222222223,
+          "rmse": 1.5986105077709065,
+          "exact": 4,
+          "within_one": 14,
+          "exact_fraction": 0.2222222222222222,
+          "within_one_fraction": 0.7777777777777778,
+          "increase_hit": 2,
+          "increase_reference": 2,
+          "decrease_hit": 3,
+          "decrease_reference": 3,
+          "exact_change": 5,
+          "incorrect_changes": 2,
+          "false_changes_in_unchanged_intervals": 2,
+          "absolute_cumulative_error": 22,
+          "signed_cumulative_error": 22,
+          "max_abs_error": 3,
+          "last_error": 3,
+          "mae_by_three_periods": [
+            0.3333333333333333,
+            1,
+            2.3333333333333335
+          ]
+        },
+        "occupied": {
+          "samples": 18,
+          "mae": 1.9444444444444444,
+          "rmse": 2.3213980461973533,
+          "exact": 2,
+          "within_one": 8,
+          "exact_fraction": 0.1111111111111111,
+          "within_one_fraction": 0.4444444444444444,
+          "increase_hit": 0,
+          "increase_reference": 0,
+          "decrease_hit": 0,
+          "decrease_reference": 0,
+          "exact_change": 0,
+          "incorrect_changes": 7,
+          "false_changes_in_unchanged_intervals": 7,
+          "absolute_cumulative_error": 35,
+          "signed_cumulative_error": 35,
+          "max_abs_error": 5,
+          "last_error": 3,
+          "mae_by_three_periods": [
+            1.6666666666666667,
+            1.1666666666666667,
+            3
+          ]
+        },
+        "on_time_direction": 7,
+        "work_events": 8,
+        "work_matches": 8,
+        "unmatched": 7,
+        "increases": 9,
+        "decreases": 6,
+        "end_count": 21
+      },
+      "F": {
+        "unique": {
+          "samples": 18,
+          "mae": 1.2222222222222223,
+          "rmse": 1.5986105077709065,
+          "exact": 4,
+          "within_one": 14,
+          "exact_fraction": 0.2222222222222222,
+          "within_one_fraction": 0.7777777777777778,
+          "increase_hit": 2,
+          "increase_reference": 2,
+          "decrease_hit": 3,
+          "decrease_reference": 3,
+          "exact_change": 5,
+          "incorrect_changes": 2,
+          "false_changes_in_unchanged_intervals": 2,
+          "absolute_cumulative_error": 22,
+          "signed_cumulative_error": 22,
+          "max_abs_error": 3,
+          "last_error": 3,
+          "mae_by_three_periods": [
+            0.3333333333333333,
+            1,
+            2.3333333333333335
+          ]
+        },
+        "occupied": {
+          "samples": 18,
+          "mae": 1.9444444444444444,
+          "rmse": 2.3213980461973533,
+          "exact": 2,
+          "within_one": 8,
+          "exact_fraction": 0.1111111111111111,
+          "within_one_fraction": 0.4444444444444444,
+          "increase_hit": 0,
+          "increase_reference": 0,
+          "decrease_hit": 0,
+          "decrease_reference": 0,
+          "exact_change": 0,
+          "incorrect_changes": 7,
+          "false_changes_in_unchanged_intervals": 7,
+          "absolute_cumulative_error": 35,
+          "signed_cumulative_error": 35,
+          "max_abs_error": 5,
+          "last_error": 3,
+          "mae_by_three_periods": [
+            1.6666666666666667,
+            1.1666666666666667,
+            3
+          ]
+        },
+        "on_time_direction": 7,
+        "work_events": 8,
+        "work_matches": 8,
+        "unmatched": 7,
+        "increases": 9,
+        "decreases": 6,
+        "end_count": 21
+      },
+      "Work": {
+        "unique": {
+          "samples": 18,
+          "mae": 0.2222222222222222,
+          "rmse": 0.4714045207910317,
+          "exact": 14,
+          "within_one": 18,
+          "exact_fraction": 0.7777777777777778,
+          "within_one_fraction": 1.0,
+          "increase_hit": 2,
+          "increase_reference": 2,
+          "decrease_hit": 2,
+          "decrease_reference": 3,
+          "exact_change": 1,
+          "incorrect_changes": 5,
+          "false_changes_in_unchanged_intervals": 2,
+          "absolute_cumulative_error": 4,
+          "signed_cumulative_error": -4,
+          "max_abs_error": 1,
+          "last_error": 0,
+          "mae_by_three_periods": [
+            0.3333333333333333,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        "occupied": {
+          "samples": 18,
+          "mae": 0.5,
+          "rmse": 0.9128709291752769,
+          "exact": 12,
+          "within_one": 15,
+          "exact_fraction": 0.6666666666666666,
+          "within_one_fraction": 0.8333333333333334,
+          "increase_hit": 0,
+          "increase_reference": 0,
+          "decrease_hit": 0,
+          "decrease_reference": 0,
+          "exact_change": 0,
+          "incorrect_changes": 6,
+          "false_changes_in_unchanged_intervals": 6,
+          "absolute_cumulative_error": 9,
+          "signed_cumulative_error": 9,
+          "max_abs_error": 2,
+          "last_error": 0,
+          "mae_by_three_periods": [
+            1,
+            0,
+            0.5
+          ]
+        },
+        "on_time_direction": null,
+        "work_events": 8,
+        "work_matches": null,
+        "unmatched": null,
+        "increases": 0,
+        "decreases": 0,
+        "end_count": 18
+      }
+    },
+    "after_180": {
+      "D": {
+        "unique": {
+          "samples": 105,
+          "mae": 3.4857142857142858,
+          "rmse": 4.033195589934446,
+          "exact": 0,
+          "within_one": 0,
+          "exact_fraction": 0.0,
+          "within_one_fraction": 0.0,
+          "increase_hit": 3,
+          "increase_reference": 5,
+          "decrease_hit": 3,
+          "decrease_reference": 4,
+          "exact_change": 2,
+          "incorrect_changes": 11,
+          "false_changes_in_unchanged_intervals": 7,
+          "absolute_cumulative_error": 366,
+          "signed_cumulative_error": 366,
+          "max_abs_error": 7,
+          "last_error": 6,
+          "mae_by_three_periods": [
+            2.057142857142857,
+            2.3142857142857145,
+            6.085714285714285
+          ]
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 3.7523809523809524,
+          "rmse": 4.338092624535306,
+          "exact": 0,
+          "within_one": 0,
+          "exact_fraction": 0.0,
+          "within_one_fraction": 0.0,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 13,
+          "false_changes_in_unchanged_intervals": 11,
+          "absolute_cumulative_error": 394,
+          "signed_cumulative_error": 394,
+          "max_abs_error": 8,
+          "last_error": 7,
+          "mae_by_three_periods": [
+            2.257142857142857,
+            2.3714285714285714,
+            6.628571428571429
+          ]
+        },
+        "on_time_direction": 7,
+        "work_events": 10,
+        "work_matches": 7,
+        "unmatched": 13,
+        "increases": 12,
+        "decreases": 8,
+        "end_count": 25
+      },
+      "F": {
+        "unique": {
+          "samples": 105,
+          "mae": 3.4857142857142858,
+          "rmse": 4.033195589934446,
+          "exact": 0,
+          "within_one": 0,
+          "exact_fraction": 0.0,
+          "within_one_fraction": 0.0,
+          "increase_hit": 3,
+          "increase_reference": 5,
+          "decrease_hit": 3,
+          "decrease_reference": 4,
+          "exact_change": 2,
+          "incorrect_changes": 11,
+          "false_changes_in_unchanged_intervals": 7,
+          "absolute_cumulative_error": 366,
+          "signed_cumulative_error": 366,
+          "max_abs_error": 7,
+          "last_error": 6,
+          "mae_by_three_periods": [
+            2.057142857142857,
+            2.3142857142857145,
+            6.085714285714285
+          ]
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 3.7523809523809524,
+          "rmse": 4.338092624535306,
+          "exact": 0,
+          "within_one": 0,
+          "exact_fraction": 0.0,
+          "within_one_fraction": 0.0,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 13,
+          "false_changes_in_unchanged_intervals": 11,
+          "absolute_cumulative_error": 394,
+          "signed_cumulative_error": 394,
+          "max_abs_error": 8,
+          "last_error": 7,
+          "mae_by_three_periods": [
+            2.257142857142857,
+            2.3714285714285714,
+            6.628571428571429
+          ]
+        },
+        "on_time_direction": 7,
+        "work_events": 10,
+        "work_matches": 7,
+        "unmatched": 13,
+        "increases": 12,
+        "decreases": 8,
+        "end_count": 25
+      },
+      "Work": {
+        "unique": {
+          "samples": 105,
+          "mae": 0.638095238095238,
+          "rmse": 1.1084094137869043,
+          "exact": 69,
+          "within_one": 74,
+          "exact_fraction": 0.6571428571428571,
+          "within_one_fraction": 0.7047619047619048,
+          "increase_hit": 3,
+          "increase_reference": 5,
+          "decrease_hit": 2,
+          "decrease_reference": 4,
+          "exact_change": 5,
+          "incorrect_changes": 3,
+          "false_changes_in_unchanged_intervals": 3,
+          "absolute_cumulative_error": 67,
+          "signed_cumulative_error": 65,
+          "max_abs_error": 2,
+          "last_error": 1,
+          "mae_by_three_periods": [
+            0,
+            0.05714285714285714,
+            1.8571428571428572
+          ]
+        },
+        "occupied": {
+          "samples": 105,
+          "mae": 0.8857142857142857,
+          "rmse": 1.4573295865416045,
+          "exact": 61,
+          "within_one": 70,
+          "exact_fraction": 0.580952380952381,
+          "within_one_fraction": 0.6666666666666666,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 8,
+          "false_changes_in_unchanged_intervals": 8,
+          "absolute_cumulative_error": 93,
+          "signed_cumulative_error": 93,
+          "max_abs_error": 4,
+          "last_error": 2,
+          "mae_by_three_periods": [
+            0.2,
+            0.05714285714285714,
+            2.4
+          ]
+        },
+        "on_time_direction": null,
+        "work_events": 10,
+        "work_matches": null,
+        "unmatched": null,
+        "increases": 0,
+        "decreases": 0,
+        "end_count": 20
+      }
+    },
+    "full": {
+      "D": {
+        "unique": {
+          "samples": 123,
+          "mae": 3.154471544715447,
+          "rmse": 3.776263047197059,
+          "exact": 4,
+          "within_one": 14,
+          "exact_fraction": 0.032520325203252036,
+          "within_one_fraction": 0.11382113821138211,
+          "increase_hit": 5,
+          "increase_reference": 7,
+          "decrease_hit": 6,
+          "decrease_reference": 7,
+          "exact_change": 7,
+          "incorrect_changes": 13,
+          "false_changes_in_unchanged_intervals": 9,
+          "absolute_cumulative_error": 388,
+          "signed_cumulative_error": 388,
+          "max_abs_error": 7,
+          "last_error": 6,
+          "mae_by_three_periods": [
+            1.7073170731707317,
+            2.1219512195121952,
+            5.634146341463414
+          ]
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 3.4878048780487805,
+          "rmse": 4.105320759281224,
+          "exact": 2,
+          "within_one": 8,
+          "exact_fraction": 0.016260162601626018,
+          "within_one_fraction": 0.06504065040650407,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 20,
+          "false_changes_in_unchanged_intervals": 18,
+          "absolute_cumulative_error": 429,
+          "signed_cumulative_error": 429,
+          "max_abs_error": 8,
+          "last_error": 7,
+          "mae_by_three_periods": [
+            2.1951219512195124,
+            2.1707317073170733,
+            6.097560975609756
+          ]
+        },
+        "on_time_direction": 14,
+        "work_events": 18,
+        "work_matches": 15,
+        "unmatched": 20,
+        "increases": 21,
+        "decreases": 14,
+        "end_count": 25
+      },
+      "F": {
+        "unique": {
+          "samples": 123,
+          "mae": 3.154471544715447,
+          "rmse": 3.776263047197059,
+          "exact": 4,
+          "within_one": 14,
+          "exact_fraction": 0.032520325203252036,
+          "within_one_fraction": 0.11382113821138211,
+          "increase_hit": 5,
+          "increase_reference": 7,
+          "decrease_hit": 6,
+          "decrease_reference": 7,
+          "exact_change": 7,
+          "incorrect_changes": 13,
+          "false_changes_in_unchanged_intervals": 9,
+          "absolute_cumulative_error": 388,
+          "signed_cumulative_error": 388,
+          "max_abs_error": 7,
+          "last_error": 6,
+          "mae_by_three_periods": [
+            1.7073170731707317,
+            2.1219512195121952,
+            5.634146341463414
+          ]
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 3.4878048780487805,
+          "rmse": 4.105320759281224,
+          "exact": 2,
+          "within_one": 8,
+          "exact_fraction": 0.016260162601626018,
+          "within_one_fraction": 0.06504065040650407,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 20,
+          "false_changes_in_unchanged_intervals": 18,
+          "absolute_cumulative_error": 429,
+          "signed_cumulative_error": 429,
+          "max_abs_error": 8,
+          "last_error": 7,
+          "mae_by_three_periods": [
+            2.1951219512195124,
+            2.1707317073170733,
+            6.097560975609756
+          ]
+        },
+        "on_time_direction": 14,
+        "work_events": 18,
+        "work_matches": 15,
+        "unmatched": 20,
+        "increases": 21,
+        "decreases": 14,
+        "end_count": 25
+      },
+      "Work": {
+        "unique": {
+          "samples": 123,
+          "mae": 0.5772357723577236,
+          "rmse": 1.0398561501516113,
+          "exact": 83,
+          "within_one": 92,
+          "exact_fraction": 0.6747967479674797,
+          "within_one_fraction": 0.7479674796747967,
+          "increase_hit": 5,
+          "increase_reference": 7,
+          "decrease_hit": 4,
+          "decrease_reference": 7,
+          "exact_change": 6,
+          "incorrect_changes": 8,
+          "false_changes_in_unchanged_intervals": 5,
+          "absolute_cumulative_error": 71,
+          "signed_cumulative_error": 61,
+          "max_abs_error": 2,
+          "last_error": 1,
+          "mae_by_three_periods": [
+            0.0975609756097561,
+            0.024390243902439025,
+            1.6097560975609757
+          ]
+        },
+        "occupied": {
+          "samples": 123,
+          "mae": 0.8292682926829268,
+          "rmse": 1.3910281627607315,
+          "exact": 73,
+          "within_one": 85,
+          "exact_fraction": 0.5934959349593496,
+          "within_one_fraction": 0.6910569105691057,
+          "increase_hit": 0,
+          "increase_reference": 3,
+          "decrease_hit": 0,
+          "decrease_reference": 3,
+          "exact_change": 0,
+          "incorrect_changes": 14,
+          "false_changes_in_unchanged_intervals": 14,
+          "absolute_cumulative_error": 102,
+          "signed_cumulative_error": 102,
+          "max_abs_error": 4,
+          "last_error": 2,
+          "mae_by_three_periods": [
+            0.3902439024390244,
+            0.024390243902439025,
+            2.073170731707317
+          ]
+        },
+        "on_time_direction": null,
+        "work_events": 18,
+        "work_matches": null,
+        "unmatched": null,
+        "increases": 0,
+        "decreases": 0,
+        "end_count": 20
+      }
+    }
+  },
+  "D_signed_audit_180": [
+    {
+      "case": 1,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "-x",
+      "delta": 1,
+      "decision_s": 25,
+      "camera": "top_left",
+      "observed_detector_at_s": 20.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 3,
+      "stationary_before_s": 0.4,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 63.8,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED",
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 0,
+      "presence_balance": 0,
+      "assessment": "PAIRED_WITH_DEBIT",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 2,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": 1,
+      "decision_s": 25,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 22.4,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 32.6,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": false,
+      "K_exit_branches": [
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 1,
+      "assessment": "OUTWARD_WITNESS_WITHOUT_DEBIT_UNVERIFIED",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 3,
+      "origin_image_sector_3x3": [
+        3,
+        2
+      ],
+      "last_path_dominant_screen_direction": "-x",
+      "delta": 1,
+      "decision_s": 45,
+      "camera": "top_left",
+      "observed_detector_at_s": 39.6,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": false,
+      "last_observation_s": 45.6,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": false,
+      "K_exit_branches": [
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 1,
+      "assessment": "LATER_OBSERVED_OR_PARKED",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 4,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "-y",
+      "delta": -1,
+      "decision_s": 65,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 50.0,
+      "initial_chain": true,
+      "origin_state": "INITIAL_PRESENT",
+      "proposal_reason": "DIRECTIONAL_LOSS_AFTER_STATIONARY_ORIGIN",
+      "same_presence_move_count": 3,
+      "stationary_before_s": 14.0,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 59.6,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "G_DECREASE"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": -1,
+      "assessment": "DIRECTIONAL_DEBIT_UNVERIFIED",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 5,
+      "origin_image_sector_3x3": [
+        1,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": -1,
+      "decision_s": 70,
+      "camera": "top_left",
+      "observed_detector_at_s": 58.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+      "same_presence_move_count": 3,
+      "stationary_before_s": 29.8,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 63.8,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED",
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "DEBIT_IN_PAIRED_PRESENCE",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 6,
+      "origin_image_sector_3x3": [
+        3,
+        1
+      ],
+      "last_path_dominant_screen_direction": "-x",
+      "delta": 1,
+      "decision_s": 70,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 65.0,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.8,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 68.6,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "PAIRED_WITH_DEBIT",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 7,
+      "origin_image_sector_3x3": [
+        3,
+        1
+      ],
+      "last_path_dominant_screen_direction": "-x",
+      "delta": -1,
+      "decision_s": 75,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 65.0,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.8,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 68.6,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "DEBIT_IN_PAIRED_PRESENCE",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 8,
+      "origin_image_sector_3x3": [
+        3,
+        2
+      ],
+      "last_path_dominant_screen_direction": "-x",
+      "delta": 1,
+      "decision_s": 140,
+      "camera": "top_left",
+      "observed_detector_at_s": 137.6,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 142.4,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": false,
+      "K_exit_branches": [
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 1,
+      "assessment": "OUTWARD_WITNESS_WITHOUT_DEBIT_UNVERIFIED",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 9,
+      "origin_image_sector_3x3": [
+        3,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": 1,
+      "decision_s": 140,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 134.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 138.2,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": false,
+      "K_exit_branches": [
+        "NO_DIRECTIONAL_LOSS"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 1,
+      "assessment": "OUTWARD_WITNESS_WITHOUT_DEBIT_UNVERIFIED",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 10,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": 1,
+      "decision_s": 145,
+      "camera": "top_left",
+      "observed_detector_at_s": 142.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 149.8,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "PAIRED_WITH_DEBIT",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 11,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": 1,
+      "decision_s": 145,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 143.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 150.0,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "PAIRED_WITH_DEBIT",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 12,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": -1,
+      "decision_s": 155,
+      "camera": "top_left",
+      "observed_detector_at_s": 142.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 149.8,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "DEBIT_IN_PAIRED_PRESENCE",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 13,
+      "origin_image_sector_3x3": [
+        2,
+        1
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": -1,
+      "decision_s": 155,
+      "camera": "bottom_left",
+      "observed_detector_at_s": 143.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 150.0,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "DEBIT_IN_PAIRED_PRESENCE",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 14,
+      "origin_image_sector_3x3": [
+        3,
+        2
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": 1,
+      "decision_s": 155,
+      "camera": "top_left",
+      "observed_detector_at_s": 149.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "INWARD_MOVEMENT_PROVISIONAL",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 150.4,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "PAIRED_WITH_DEBIT",
+      "true_vehicle_identity": null
+    },
+    {
+      "case": 15,
+      "origin_image_sector_3x3": [
+        3,
+        2
+      ],
+      "last_path_dominant_screen_direction": "+x",
+      "delta": -1,
+      "decision_s": 160,
+      "camera": "top_left",
+      "observed_detector_at_s": 149.8,
+      "initial_chain": false,
+      "origin_state": "PROVISIONALLY_ADDED",
+      "proposal_reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+      "same_presence_move_count": 1,
+      "stationary_before_s": 0.2,
+      "outward_seen_in_any_linked_move": true,
+      "last_observation_s": 150.4,
+      "cross_camera_hypothesis": false,
+      "K_debit_proposal": true,
+      "K_exit_branches": [
+        "EPISODE_ALREADY_DECREMENTED"
+      ],
+      "confirmation_records": 1,
+      "presence_balance": 0,
+      "assessment": "DEBIT_IN_PAIRED_PRESENCE",
+      "true_vehicle_identity": null
+    }
+  ],
+  "B_open_increase_mapping_180": [
+    {
+      "original_B_case": 1,
+      "outward_observed": true,
+      "D_cases": [
+        1,
+        5
+      ],
+      "D_disposition": "APPLIED_AS_PROPOSAL",
+      "D_presence_balance": 0
+    },
+    {
+      "original_B_case": 2,
+      "outward_observed": true,
+      "D_cases": [
+        2
+      ],
+      "D_disposition": "APPLIED_AS_PROPOSAL",
+      "D_presence_balance": 1
+    },
+    {
+      "original_B_case": 3,
+      "outward_observed": false,
+      "D_cases": [
+        1,
+        5
+      ],
+      "D_disposition": "SUPPRESSED_RESTART_OF_COUNTED_PRESENCE",
+      "D_presence_balance": 0
+    },
+    {
+      "original_B_case": 4,
+      "outward_observed": false,
+      "D_cases": [
+        3
+      ],
+      "D_disposition": "APPLIED_AS_PROPOSAL",
+      "D_presence_balance": 1
+    },
+    {
+      "original_B_case": 10,
+      "outward_observed": true,
+      "D_cases": [
+        8
+      ],
+      "D_disposition": "APPLIED_AS_PROPOSAL",
+      "D_presence_balance": 1
+    },
+    {
+      "original_B_case": 11,
+      "outward_observed": true,
+      "D_cases": [
+        9
+      ],
+      "D_disposition": "APPLIED_AS_PROPOSAL",
+      "D_presence_balance": 1
+    }
+  ],
+  "unchanged_historical_windows_changed_by_D": [
+    {
+      "window_s": [
+        40,
+        50
+      ],
+      "historical_net": 0,
+      "D_net": 1,
+      "F_net": 1,
+      "case_numbers": [
+        3
+      ],
+      "audit_reasons": [
+        "LATER_OBSERVED_OR_PARKED"
+      ]
+    },
+    {
+      "window_s": [
+        140,
+        150
+      ],
+      "historical_net": 0,
+      "D_net": 2,
+      "F_net": 2,
+      "case_numbers": [
+        10,
+        11
+      ],
+      "audit_reasons": [
+        "PAIRED_WITH_DEBIT",
+        "PAIRED_WITH_DEBIT"
+      ]
+    }
+  ],
+  "followup_180": {
+    "GRAPH_STILL_OBSERVED_OR_SEGMENT_CONTINUES": 3,
+    "ALREADY_DEBITED_OR_AMBIGUOUS_PRESENCE": 5,
+    "NO_CONFIRMED_OUTWARD_PATH": 1
+  },
+  "followup_full": {
+    "GRAPH_STILL_OBSERVED_OR_SEGMENT_CONTINUES": 6,
+    "ALREADY_DEBITED_OR_AMBIGUOUS_PRESENCE": 11,
+    "NO_CONFIRMED_OUTWARD_PATH": 2
+  },
+  "extra_debits": [],
+  "elapsed_s": 56.382,
+  "identity_and_facility_boundary_validated": null
+}
