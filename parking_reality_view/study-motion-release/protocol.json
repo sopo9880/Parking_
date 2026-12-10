@@ -1,0 +1,8 @@
+{
+  "base": "13da93bebf21756a59eab1d6319272a39743bb81",
+  "pilot_end_s": 180,
+  "initial_count": 18,
+  "gate": "Continue only if B or C has at least one new on-time Work direction window, a lower comparable median release delay, no more unmatched K decisions, and no more unsigned moving hypotheses than A on the same 180 seconds.",
+  "direction_window_s": 5,
+  "operation": "5 FPS primary B/C count input, 2 FPS parallel evidence audit without merging duplicate cadence events. A uses its original combined 2/5 FPS paths and archived detector proposals. Existing motion-weighted edges, one-to-one assignment, temporal segment motion thresholds, direction witness, and frozen K rules."
+}
