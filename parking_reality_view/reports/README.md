@@ -52,3 +52,4 @@
 - [Work 관찰 재현 7단계 · 차량 존재 원장의 미해결 증감 감사](parking-presence-audit/README.md)
 - [Work 관찰 재현 8단계 · 원본 영상과 로컬 관측 정보의 차이](parking-observation-gap/README.md)
 - [Work 실제 관찰 기록 기반 다중 CCTV 통합 사건 연구](parking-joint-episode-audit/README.md)
+- [Work 관찰 방식 최종 비교 · 동일성 확정 없는 잠정 수량 가설](parking-count-hypotheses/README.md)

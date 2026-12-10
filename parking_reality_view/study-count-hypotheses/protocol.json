@@ -1,0 +1,11 @@
+{
+  "base": "dd4d80ea71ab299302d6160aa62c4090d68cb78c",
+  "end_s": 180,
+  "initial_count": 18,
+  "shared_observation_ticks_min": 3,
+  "within_view_growth_min": 1.02,
+  "contrast_magnitude_gray": 5,
+  "contrast_support_fraction": 0.6666666666666666,
+  "pair_positive_evidence": "Both paths have observed inward motion, increasing apparent width within their own view over shared sample times, and a consistent common brightness polarity relative to each view. The checks are used only in combination for count-decision deferral.",
+  "policy": "Among active previously credited presences, only a unique supported alternative may cause a deferral. At most one independent disjoint hypothesis per anchor; known simultaneous separate boxes veto the hold. No identity merge. Display the lower supported hypothesis, report both endpoints, and collapse to separate only on later separation evidence. Count group union under the shared-observation branch even when one local episode ends."
+}
