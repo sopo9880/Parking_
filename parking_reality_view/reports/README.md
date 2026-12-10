@@ -46,3 +46,4 @@
 - [Work 순차 관찰 방식의 로컬 컴퓨터 비전 재현](parking-local-sequential/README.md)
 - [Work 관찰 재현 2단계 · 사건 발견과 증감 판단 분리](parking-separate-decisions/README.md)
 - [Work 관찰 재현 3단계 · 부호 없는 이동 사건과 통합 행동 판단](parking-unsigned-events/README.md)
+- [Work 관찰 재현 4단계 · 최초 180초 집중 검증](parking-first-180/README.md)

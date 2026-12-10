@@ -1,0 +1,9 @@
+{
+  "base": "e53eff38b294212ed46bdf97b763d45d7506d3d2",
+  "work_references": ["cbfb627", "ed8941f"],
+  "initial_count": 18,
+  "pilot_end_s": 180,
+  "extension_end_s": 1230,
+  "entry_rule": "G's movement, origin and direction evidence, with parking no longer required. Incoming and outgoing on the same path are evaluated independently in K.",
+  "extension_gate": "At least one of J or K has MAE no worse than both F and G, at least as many exact changes and Work time-sign matches as F, with a strict improvement on at least one of those two behavior metrics, and no greater unchanged-interval false changes than F."
+}
