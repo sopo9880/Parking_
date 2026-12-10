@@ -45,3 +45,4 @@
 - [현대 주차장 현장 중심 시간 구간 추적](parking-temporal-field/README.md)
 - [Work 순차 관찰 방식의 로컬 컴퓨터 비전 재현](parking-local-sequential/README.md)
 - [Work 관찰 재현 2단계 · 사건 발견과 증감 판단 분리](parking-separate-decisions/README.md)
+- [Work 관찰 재현 3단계 · 부호 없는 이동 사건과 통합 행동 판단](parking-unsigned-events/README.md)

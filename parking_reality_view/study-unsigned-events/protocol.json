@@ -1,0 +1,11 @@
+{
+  "base": "45454b08a8f711f6a4a8c510c1a106afc43a4a23",
+  "decision_s": 5,
+  "review_s": 10,
+  "initial_count": 18,
+  "shared_boxes": 2,
+  "cross_gap_s": 6,
+  "appearance_floor": 0.74,
+  "stationary_witnesses": 3,
+  "policy": "Unsigned path proposals, movement checks from F, observed parking required for increase, prior stationary evidence and no observed settlement required for decrease. Cross-camera hypotheses only defer; no physical transfer assumed. Corrections require unique raw same-view continuity and are appended at the current clock."
+}
