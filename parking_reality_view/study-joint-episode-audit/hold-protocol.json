@@ -1,0 +1,7 @@
+{
+  "end_s": 180,
+  "coincident_box_iou_min": 0.95,
+  "shared_edge_margin_px": 2,
+  "decision": "From frozen D proposals, hold only a unique same-camera boundary alias with same-time high box coincidence, different detector classes and outward-consistent motion on both paths. Do not create a global ID. Release at current time only if later actual observations separate into two distinct boxes on at least two shared times. A loss of a held unsigned proposal has no count effect.",
+  "historical_labels": "Post-seal evaluation only. No retuning."
+}

@@ -1,0 +1,710 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "range_s": [
+        25,
+        25
+      ],
+      "packets": [
+        {
+          "packet_s": 25,
+          "work_signed": [
+            1
+          ],
+          "D_signed": [
+            1,
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "top_left",
+              "first_pixel_s": 20.8,
+              "path_last_pixel_s": 23.8,
+              "last_chain_observation_s": 24.8,
+              "released_s": 21.8,
+              "points": 16,
+              "age_after_last_chain_s": 0.2,
+              "displacement_xy": [
+                -87.3,
+                4.6
+              ],
+              "width_ratio": 2.789,
+              "last_box_aspect": 1.906,
+              "gray_patch_median": 193.5,
+              "native_chroma_observations": 5,
+              "native_lab_ab_median": [
+                133.0,
+                113.0
+              ],
+              "relative_velocity_early_late": [
+                0.19,
+                0.22
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.4,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "bottom_left",
+              "first_pixel_s": 22.4,
+              "path_last_pixel_s": 25.0,
+              "last_chain_observation_s": 25.0,
+              "released_s": 23.4,
+              "points": 13,
+              "age_after_last_chain_s": 0.0,
+              "displacement_xy": [
+                123.8,
+                10.2
+              ],
+              "width_ratio": 5.091,
+              "last_box_aspect": 2.358,
+              "gray_patch_median": 211.5,
+              "native_chroma_observations": 5,
+              "native_lab_ab_median": [
+                132.0,
+                118.0
+              ],
+              "relative_velocity_early_late": [
+                0.41,
+                0.56
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": false,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "range_s": [
+        45,
+        45
+      ],
+      "packets": [
+        {
+          "packet_s": 45,
+          "work_signed": [
+            1
+          ],
+          "D_signed": [
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "top_left",
+              "first_pixel_s": 39.6,
+              "path_last_pixel_s": 44.6,
+              "last_chain_observation_s": 45.0,
+              "released_s": 40.4,
+              "points": 20,
+              "age_after_last_chain_s": 0.0,
+              "displacement_xy": [
+                -160.2,
+                1.1
+              ],
+              "width_ratio": 13.714,
+              "last_box_aspect": 1.482,
+              "gray_patch_median": 68.0,
+              "native_chroma_observations": 2,
+              "native_lab_ab_median": [
+                135.5,
+                111.0
+              ],
+              "relative_velocity_early_late": [
+                0.38,
+                0.11
+              ],
+              "local_direction_reversals": 1,
+              "observed_outward": false,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "range_s": [
+        65,
+        75
+      ],
+      "packets": [
+        {
+          "packet_s": 65,
+          "work_signed": [
+            -1
+          ],
+          "D_signed": [
+            -1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": -1,
+              "reason": "DIRECTIONAL_LOSS_AFTER_STATIONARY_ORIGIN",
+              "camera": "bottom_left",
+              "first_pixel_s": 50.0,
+              "path_last_pixel_s": 59.6,
+              "last_chain_observation_s": 59.6,
+              "released_s": 55.8,
+              "points": 46,
+              "age_after_last_chain_s": 5.4,
+              "displacement_xy": [
+                -0.5,
+                -8.8
+              ],
+              "width_ratio": 0.896,
+              "last_box_aspect": 2.457,
+              "gray_patch_median": 117.2,
+              "native_chroma_observations": 1,
+              "native_lab_ab_median": [
+                134.0,
+                113.0
+              ],
+              "relative_velocity_early_late": [
+                0.1,
+                0.14
+              ],
+              "local_direction_reversals": 2,
+              "observed_outward": true,
+              "observed_inward": false,
+              "prior_stationary_s": 14.0,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        },
+        {
+          "packet_s": 70,
+          "work_signed": [
+            -1
+          ],
+          "D_signed": [
+            -1,
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": -1,
+              "reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+              "camera": "top_left",
+              "first_pixel_s": 58.8,
+              "path_last_pixel_s": 63.8,
+              "last_chain_observation_s": 63.8,
+              "released_s": 59.8,
+              "points": 25,
+              "age_after_last_chain_s": 6.2,
+              "displacement_xy": [
+                619.8,
+                158.5
+              ],
+              "width_ratio": 0.455,
+              "last_box_aspect": 0.419,
+              "gray_patch_median": 189.0,
+              "native_chroma_observations": 1,
+              "native_lab_ab_median": [
+                135.0,
+                110.0
+              ],
+              "relative_velocity_early_late": [
+                0.42,
+                0.39
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 29.8,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "bottom_left",
+              "first_pixel_s": 65.0,
+              "path_last_pixel_s": 68.6,
+              "last_chain_observation_s": 68.6,
+              "released_s": 68.6,
+              "points": 16,
+              "age_after_last_chain_s": 1.4,
+              "displacement_xy": [
+                -37.4,
+                -16.3
+              ],
+              "width_ratio": 0.423,
+              "last_box_aspect": 0.724,
+              "gray_patch_median": 197.5,
+              "native_chroma_observations": 0,
+              "native_lab_ab_median": null,
+              "relative_velocity_early_late": [
+                0.26,
+                0.27
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.8,
+              "recent_other_view_candidates": 0,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        },
+        {
+          "packet_s": 75,
+          "work_signed": [],
+          "D_signed": [
+            -1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": -1,
+              "reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+              "camera": "bottom_left",
+              "first_pixel_s": 65.0,
+              "path_last_pixel_s": 68.6,
+              "last_chain_observation_s": 68.6,
+              "released_s": 68.6,
+              "points": 16,
+              "age_after_last_chain_s": 6.4,
+              "displacement_xy": [
+                -37.4,
+                -16.3
+              ],
+              "width_ratio": 0.423,
+              "last_box_aspect": 0.724,
+              "gray_patch_median": 197.5,
+              "native_chroma_observations": 0,
+              "native_lab_ab_median": null,
+              "relative_velocity_early_late": [
+                0.26,
+                0.27
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.8,
+              "recent_other_view_candidates": 0,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "range_s": [
+        140,
+        140
+      ],
+      "packets": [
+        {
+          "packet_s": 140,
+          "work_signed": [
+            1
+          ],
+          "D_signed": [
+            1,
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "top_left",
+              "first_pixel_s": 137.6,
+              "path_last_pixel_s": 140.0,
+              "last_chain_observation_s": 140.0,
+              "released_s": 138.2,
+              "points": 13,
+              "age_after_last_chain_s": 0.0,
+              "displacement_xy": [
+                -368.3,
+                -135.2
+              ],
+              "width_ratio": 1.699,
+              "last_box_aspect": 1.79,
+              "gray_patch_median": 201.0,
+              "native_chroma_observations": 4,
+              "native_lab_ab_median": [
+                133.0,
+                113.5
+              ],
+              "relative_velocity_early_late": [
+                0.52,
+                0.29
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 2,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "bottom_left",
+              "first_pixel_s": 134.8,
+              "path_last_pixel_s": 138.2,
+              "last_chain_observation_s": 138.2,
+              "released_s": 136.6,
+              "points": 16,
+              "age_after_last_chain_s": 1.8,
+              "displacement_xy": [
+                19.3,
+                18.9
+              ],
+              "width_ratio": 2.607,
+              "last_box_aspect": 1.896,
+              "gray_patch_median": 173.2,
+              "native_chroma_observations": 3,
+              "native_lab_ab_median": [
+                134.0,
+                114.0
+              ],
+              "relative_velocity_early_late": [
+                0.3,
+                0.38
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 1,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "range_s": [
+        145,
+        145
+      ],
+      "packets": [
+        {
+          "packet_s": 145,
+          "work_signed": [
+            1
+          ],
+          "D_signed": [
+            1,
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "top_left",
+              "first_pixel_s": 142.8,
+              "path_last_pixel_s": 145.0,
+              "last_chain_observation_s": 145.0,
+              "released_s": 144.0,
+              "points": 12,
+              "age_after_last_chain_s": 0.0,
+              "displacement_xy": [
+                -152.5,
+                17.5
+              ],
+              "width_ratio": 1.005,
+              "last_box_aspect": 1.935,
+              "gray_patch_median": 166.0,
+              "native_chroma_observations": 5,
+              "native_lab_ab_median": [
+                134.0,
+                113.0
+              ],
+              "relative_velocity_early_late": [
+                0.3,
+                0.32
+              ],
+              "local_direction_reversals": 2,
+              "observed_outward": false,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 2,
+              "local_separate_box_vetoes": 1,
+              "max_separate_coobserved_frames": 3,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "bottom_left",
+              "first_pixel_s": 143.8,
+              "path_last_pixel_s": 145.0,
+              "last_chain_observation_s": 145.0,
+              "released_s": 144.4,
+              "points": 5,
+              "age_after_last_chain_s": 0.0,
+              "displacement_xy": [
+                43.0,
+                -8.5
+              ],
+              "width_ratio": 4.383,
+              "last_box_aspect": 1.373,
+              "gray_patch_median": 172.0,
+              "native_chroma_observations": 2,
+              "native_lab_ab_median": [
+                132.5,
+                116.5
+              ],
+              "relative_velocity_early_late": [
+                1.04,
+                0.43
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 2,
+              "local_separate_box_vetoes": 1,
+              "max_separate_coobserved_frames": 5,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "range_s": [
+        155,
+        160
+      ],
+      "packets": [
+        {
+          "packet_s": 155,
+          "work_signed": [
+            -1,
+            -1
+          ],
+          "D_signed": [
+            -1,
+            -1,
+            1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": -1,
+              "reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+              "camera": "top_left",
+              "first_pixel_s": 142.8,
+              "path_last_pixel_s": 149.8,
+              "last_chain_observation_s": 149.8,
+              "released_s": 144.0,
+              "points": 35,
+              "age_after_last_chain_s": 5.2,
+              "displacement_xy": [
+                277.7,
+                161.6
+              ],
+              "width_ratio": 2.66,
+              "last_box_aspect": 1.346,
+              "gray_patch_median": 152.0,
+              "native_chroma_observations": 4,
+              "native_lab_ab_median": [
+                135.5,
+                110.0
+              ],
+              "relative_velocity_early_late": [
+                0.25,
+                0.43
+              ],
+              "local_direction_reversals": 2,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 3,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": -1,
+              "reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+              "camera": "bottom_left",
+              "first_pixel_s": 143.8,
+              "path_last_pixel_s": 150.0,
+              "last_chain_observation_s": 150.0,
+              "released_s": 144.4,
+              "points": 28,
+              "age_after_last_chain_s": 5.0,
+              "displacement_xy": [
+                415.6,
+                -1.1
+              ],
+              "width_ratio": 3.667,
+              "last_box_aspect": 2.157,
+              "gray_patch_median": 187.2,
+              "native_chroma_observations": 3,
+              "native_lab_ab_median": [
+                133.0,
+                115.0
+              ],
+              "relative_velocity_early_late": [
+                0.38,
+                0.41
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 2,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 1,
+              "same_chain_continuations": 0
+            },
+            {
+              "delta": 1,
+              "reason": "INWARD_MOVEMENT_PROVISIONAL",
+              "camera": "top_left",
+              "first_pixel_s": 149.8,
+              "path_last_pixel_s": 150.4,
+              "last_chain_observation_s": 150.4,
+              "released_s": 150.4,
+              "points": 4,
+              "age_after_last_chain_s": 4.6,
+              "displacement_xy": [
+                120.7,
+                13.7
+              ],
+              "width_ratio": 0.492,
+              "last_box_aspect": 0.718,
+              "gray_patch_median": 194.5,
+              "native_chroma_observations": 0,
+              "native_lab_ab_median": null,
+              "relative_velocity_early_late": [
+                0.42,
+                0.59
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 3,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        },
+        {
+          "packet_s": 160,
+          "work_signed": [],
+          "D_signed": [
+            -1
+          ],
+          "D_cross_view_possible": 0,
+          "D_cues": [
+            {
+              "delta": -1,
+              "reason": "COUNTED_EPISODE_DIRECTIONAL_LOSS",
+              "camera": "top_left",
+              "first_pixel_s": 149.8,
+              "path_last_pixel_s": 150.4,
+              "last_chain_observation_s": 150.4,
+              "released_s": 150.4,
+              "points": 4,
+              "age_after_last_chain_s": 9.6,
+              "displacement_xy": [
+                120.7,
+                13.7
+              ],
+              "width_ratio": 0.492,
+              "last_box_aspect": 0.718,
+              "gray_patch_median": 194.5,
+              "native_chroma_observations": 0,
+              "native_lab_ab_median": null,
+              "relative_velocity_early_late": [
+                0.42,
+                0.59
+              ],
+              "local_direction_reversals": 0,
+              "observed_outward": true,
+              "observed_inward": true,
+              "prior_stationary_s": 0.2,
+              "recent_other_view_candidates": 0,
+              "local_separate_box_vetoes": 0,
+              "max_separate_coobserved_frames": 0,
+              "same_chain_continuations": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parking_memory": [
+    {
+      "camera": "bottom_left",
+      "motion_candidates": [],
+      "all_detector_chains_spanning_times": 8
+    },
+    {
+      "camera": "bottom_right",
+      "motion_candidates": [
+        {
+          "motion_s": 292.4,
+          "release_s": 325.4,
+          "released_by_restart_note": false,
+          "chain_first_s": 194.0,
+          "chain_last_s": 334.2,
+          "has_observations_near_park_time": true,
+          "prior_stationary_s": 4.0,
+          "bridge_observations": 468,
+          "non_stationary_bridge_links": 116,
+          "bridge_competing_associations": 30
+        }
+      ],
+      "all_detector_chains_spanning_times": 8
+    }
+  ],
+  "confirmed_cross_view_links": null,
+  "actual_vehicle_identity_verified": null,
+  "elapsed_replay_s": 16.616
+}

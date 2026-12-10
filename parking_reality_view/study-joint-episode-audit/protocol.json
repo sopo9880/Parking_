@@ -1,0 +1,9 @@
+{
+  "bases": ["fc41cda", "ce98cc1"],
+  "count_audit_end_s": 180,
+  "memory_observation_end_s": 335,
+  "case_ranges_post_seal_only": [[25,25],[45,45],[65,75],[140,140],[145,145],[155,160]],
+  "same_camera_veto": "two selected detector chains with non-overlapping actual boxes in at least two common sample times",
+  "separation": "Local distinctness is recorded separately from cross-view compatibility and never establishes a global identity.",
+  "experiment_gate": "A new count comparison requires a local observable combination that distinguishes competing interpretations in at least one ambiguous cross-view case and preserves the simultaneous distinct-vehicle control; timestamp or crop similarity alone is insufficient."
+}

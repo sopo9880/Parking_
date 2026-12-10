@@ -1,0 +1,93 @@
+{
+  "cohort_end_s": 180,
+  "cohorts": {
+    "D": {
+      "historical_unique": {
+        "samples": 18,
+        "mae": 1.2222222222222223,
+        "rmse": 1.5986105077709065,
+        "exact": 4,
+        "within_one": 14,
+        "exact_fraction": 0.2222222222222222,
+        "within_one_fraction": 0.7777777777777778,
+        "increase_hit": 2,
+        "increase_reference": 2,
+        "decrease_hit": 3,
+        "decrease_reference": 3,
+        "exact_change": 5,
+        "incorrect_changes": 2,
+        "false_changes_in_unchanged_intervals": 2,
+        "absolute_cumulative_error": 22,
+        "signed_cumulative_error": 22,
+        "max_abs_error": 3,
+        "last_error": 3,
+        "mae_by_three_periods": [
+          0.3333333333333333,
+          1,
+          2.3333333333333335
+        ]
+      },
+      "work_time_sign_matches": 8,
+      "unmatched": 7,
+      "increases": 9,
+      "decreases": 6
+    },
+    "Held": {
+      "historical_unique": {
+        "samples": 18,
+        "mae": 1.2222222222222223,
+        "rmse": 1.5986105077709065,
+        "exact": 4,
+        "within_one": 14,
+        "exact_fraction": 0.2222222222222222,
+        "within_one_fraction": 0.7777777777777778,
+        "increase_hit": 2,
+        "increase_reference": 2,
+        "decrease_hit": 3,
+        "decrease_reference": 3,
+        "exact_change": 5,
+        "incorrect_changes": 2,
+        "false_changes_in_unchanged_intervals": 2,
+        "absolute_cumulative_error": 22,
+        "signed_cumulative_error": 22,
+        "max_abs_error": 3,
+        "last_error": 3,
+        "mae_by_three_periods": [
+          0.3333333333333333,
+          1,
+          2.3333333333333335
+        ]
+      },
+      "work_time_sign_matches": 8,
+      "unmatched": 5,
+      "increases": 8,
+      "decreases": 5
+    }
+  },
+  "trace": {
+    "1": {
+      "time": 155,
+      "state": "HELD_EDGE_CLASS_SPLIT_HYPOTHESIS",
+      "shared_capture_s": 149.8,
+      "coincident_box_iou": 0.9827,
+      "old_detector_class": 2,
+      "new_detector_class": 5
+    },
+    "2": {
+      "time": 160,
+      "state": "UNRESOLVED_AT_LOSS_NO_DEBIT"
+    }
+  },
+  "simultaneity_review_windows": [
+    {
+      "decision_s": 45,
+      "candidate_publication_unchanged": true
+    },
+    {
+      "decision_s": 145,
+      "candidate_publication_unchanged": true
+    }
+  ],
+  "confirmed_global_vehicle_links": 0,
+  "same_vehicle_truth_available": false
+}
