@@ -99,17 +99,21 @@ def regions():
 def extract():
     start=perf_counter()
     stamp=pts()
+    from refresh import Recorder
+    recorder=Recorder(len(stamp))
     a,b=regions()
     count=len(CAMS)*K
     length=SIDE+8
     data=np.empty([len(stamp),count,SIDE,SIDE],np.float32)
     for i,im in frames():
+        recorder.add(i,im)
         small=features(cv.remap(im,a,b,cv.INTER_LINEAR))
         data[i]=small.reshape(count,length,length)[:,4:-4,4:-4]
         if i%6000==0:print('native observations',i,'/',len(stamp),round(perf_counter()-start,1),flush=True)
     if i!=len(stamp)-1:raise ValueError('Decoded timestamps do not match')
     path=OUT/'clock-patches-local.npy'
     np.save(path,data)
+    recorder.save()
     dump('clock-extract-local.json',dict(n=len(data),elapsed=perf_counter()-start,
         roi_hash=sha(OUT/'clock-rois-local.json'),patches_hash=sha(path)))
 
