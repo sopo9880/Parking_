@@ -1,0 +1,74 @@
+{
+  "top_left": {
+    "prefix": 0.9024537037037037,
+    "later": 0.9048225308641975,
+    "newly_visible": 0.006589506172839506,
+    "common": 0.898233024691358,
+    "common_pixels": {
+      "n": 116411,
+      "mae_rgb": 8.970309220491762
+    },
+    "previously_covered": {
+      "n": 112,
+      "mae_rgb": 15.654761904761903
+    },
+    "stationary_risk": {
+      "n": 815,
+      "mae_rgb": 24.4159509202454
+    },
+    "illumination_risk": {
+      "n": 10352,
+      "mae_rgb": 52.66483127253992
+    },
+    "permanent_risk_pixels": 916,
+    "newly_exposed_after_vehicle": 15
+  },
+  "bottom_left": {
+    "prefix": 0.822554012345679,
+    "later": 0.793233024691358,
+    "newly_visible": 0.03194444444444444,
+    "common": 0.7612885802469136,
+    "common_pixels": {
+      "n": 98663,
+      "mae_rgb": 8.901851082303734
+    },
+    "previously_covered": {
+      "n": 175,
+      "mae_rgb": 8.44
+    },
+    "stationary_risk": {
+      "n": 2873,
+      "mae_rgb": 15.506323239354915
+    },
+    "illumination_risk": {
+      "n": 7192,
+      "mae_rgb": 43.1152206154987
+    },
+    "permanent_risk_pixels": 5876,
+    "newly_exposed_after_vehicle": 0
+  },
+  "bottom_right": {
+    "prefix": 0.82625,
+    "later": 0.839320987654321,
+    "newly_visible": 0.054552469135802466,
+    "common": 0.7847685185185185,
+    "common_pixels": {
+      "n": 101706,
+      "mae_rgb": 6.004290143485471
+    },
+    "previously_covered": {
+      "n": 7,
+      "mae_rgb": 4.285714285714286
+    },
+    "stationary_risk": {
+      "n": 2334,
+      "mae_rgb": 14.729077406455298
+    },
+    "illumination_risk": {
+      "n": 3032,
+      "mae_rgb": 42.71240105540897
+    },
+    "permanent_risk_pixels": 2304,
+    "newly_exposed_after_vehicle": 0
+  }
+}
