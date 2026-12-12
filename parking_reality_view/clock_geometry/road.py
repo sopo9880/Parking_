@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 import numpy as np
 
 from base import OUT, dump, read, sha
-from observations import anonymous, ids_for_evaluation
+from observations import anonymous, sorted_view
 from public_infer import predict
 from public_score import load_predictions, reduce_triplets, report
 
@@ -73,8 +73,19 @@ def infer():
 
 def score():
     seal = read('road-seal.json')
-    labels = ids_for_evaluation(annotations(True)[START:])
+    # Published annotations have repeated same-view IDs at some timestamps.
+    # Do not guess which row is correct or use this fact during fitting.
+    frames = annotations(True)[START:]
+    labels = [[sorted_view(f[c])[:, 2].astype(int) for f in frames] for c in range(4)]
     edges, _ = load_predictions(NAME, labels, seal)
+    # The primary evaluation keeps all supplied rows, treating labels literally.
+    # Report a second estimate removing full instants with any ID collision.
+    valid = [t for t in range(len(frames))
+             if all(len(view[t]) == len(set(view[t])) for view in labels)]
+    subset = [[view[t] for t in valid] for view in labels]
+    restricted = {ij: {m: {i: rows[t] for i, t in enumerate(valid) if t in rows}
+                       for m, rows in group.items()} for ij, group in edges.items()}
+    clean = reduce_triplets(subset, restricted)
     stats = reduce_triplets(labels, edges)
     summary = {m: report(s) for m, s in stats.items()}
     observations = [set().union(*[set(p) for p in view]) for view in labels]
@@ -85,7 +96,9 @@ def score():
         pairs[f'{i}-{j}'] = dict(same_id_simultaneous=overlap,
                              common_over_clip=len(observations[i] & observations[j]),
                              proposals={m: sum(map(len, rows.values())) for m, rows in table.items()})
-    dump('road.json', dict(sets=summary, views_per_id=dict(views), pairs=pairs, seal=seal))
+    dump('road.json', dict(sets=summary, views_per_id=dict(views), pairs=pairs, seal=seal,
+         evaluator=sha(Path(__file__)), repeated_id_ticks=len(frames)-len(valid),
+         sensitivity={m: report(s) for m, s in clean.items()}))
     print('real control', views)
     for m, s in summary.items():
         print(m, round(s['mae'], 5), round(s['exact'], 4), s['observations']['actual_pairs'],
