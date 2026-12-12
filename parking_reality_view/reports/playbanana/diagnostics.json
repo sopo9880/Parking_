@@ -1,0 +1,119 @@
+{
+  "top_left": {
+    "line_candidates": 0,
+    "A_vertical_px": null,
+    "B+plane": {
+      "p95_H": 0.9241964265673788,
+      "valid": 14085,
+      "total": 14203,
+      "vertical_px": null
+    },
+    "C+plane": {
+      "p95_H": 0.1958464148949859,
+      "valid": 14203,
+      "total": 14203,
+      "vertical_px": null
+    },
+    "D+plane": {
+      "p95_H": 0.19264308182993595,
+      "valid": 14203,
+      "total": 14203,
+      "vertical_px": null
+    },
+    "E+plane": {
+      "p95_H": 0.17595588276129578,
+      "valid": 14203,
+      "total": 14203,
+      "vertical_px": null
+    },
+    "model_support_fraction": 0.8296373456790124,
+    "structure_pixels": {
+      "unknown": 0,
+      "floor": 99155,
+      "wall": 7202,
+      "column": 171,
+      "ceiling": 993
+    },
+    "points": 6689,
+    "triangles": 12234,
+    "scene_bytes": 744989
+  },
+  "bottom_left": {
+    "line_candidates": 0,
+    "A_vertical_px": null,
+    "B+plane": {
+      "p95_H": 0.6215083340708379,
+      "valid": 10155,
+      "total": 10523,
+      "vertical_px": null
+    },
+    "C+plane": {
+      "p95_H": 1.0677725674254082,
+      "valid": 10523,
+      "total": 10523,
+      "vertical_px": null
+    },
+    "D+plane": {
+      "p95_H": 1.0635539484960965,
+      "valid": 10523,
+      "total": 10523,
+      "vertical_px": null
+    },
+    "E+plane": {
+      "p95_H": 1.0880827218995914,
+      "valid": 10523,
+      "total": 10523,
+      "vertical_px": null
+    },
+    "model_support_fraction": 0.7186574074074074,
+    "structure_pixels": {
+      "unknown": 0,
+      "floor": 75873,
+      "wall": 8279,
+      "column": 116,
+      "ceiling": 8870
+    },
+    "points": 5804,
+    "triangles": 9416,
+    "scene_bytes": 669580
+  },
+  "bottom_right": {
+    "line_candidates": 7,
+    "A_vertical_px": 0.3805055499719174,
+    "B+plane": {
+      "p95_H": 0.6283333930815405,
+      "valid": 9092,
+      "total": 9806,
+      "vertical_px": 0.5226202129139349
+    },
+    "C+plane": {
+      "p95_H": 0.24613654077692268,
+      "valid": 9806,
+      "total": 9806,
+      "vertical_px": 0.7663595945712514
+    },
+    "D+plane": {
+      "p95_H": 0.27319875910511177,
+      "valid": 9806,
+      "total": 9806,
+      "vertical_px": 0.7685547791615863
+    },
+    "E+plane": {
+      "p95_H": 0.25804060693063513,
+      "valid": 9806,
+      "total": 9806,
+      "vertical_px": 0.759299136415367
+    },
+    "model_support_fraction": 0.7387422839506173,
+    "structure_pixels": {
+      "unknown": 0,
+      "floor": 70376,
+      "wall": 10168,
+      "column": 1434,
+      "ceiling": 13763
+    },
+    "points": 5964,
+    "triangles": 10382,
+    "scene_bytes": 671473
+  }
+}

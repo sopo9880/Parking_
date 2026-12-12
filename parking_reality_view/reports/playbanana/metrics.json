@@ -1,0 +1,253 @@
+{
+  "synthetic": {
+    "shift": -0.5897763094440152,
+    "applied_bias": 0.6,
+    "fit": {
+      "n": 6318,
+      "quartiles": [
+        -0.6432466179784223,
+        -0.5897763094440152,
+        -0.5238823727341397
+      ],
+      "accepted": true
+    },
+    "depth_mae": [
+      0.6000113647097625,
+      0.011006339042834407,
+      0.01059797084541521
+    ]
+  },
+  "KITTI": {
+    "images": 6,
+    "known_box_edge_mae_px": 0.6436471640628042,
+    "normal_gt": null
+  },
+  "views": {
+    "top_left": {
+      "dev1": {
+        "offset": {
+          "n": 9141,
+          "quartiles": [
+            0.4515616435273401,
+            0.801072980990443,
+            1.7874642671299497
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.6561652585259887,
+          0.6401991573422259
+        ],
+        "replaced_fraction": 0.009922839506172839,
+        "floor_normal_difference_deg": 3.914207731993316,
+        "median_normal_disagreement_deg": {
+          "B": 8.329766886247157,
+          "C": 6.416432364452292,
+          "D": 6.458926312310778,
+          "E": 6.482545328529927,
+          "F": 2.1224953357386065
+        }
+      },
+      "dev2": {
+        "offset": {
+          "n": 8891,
+          "quartiles": [
+            0.48983425885284965,
+            0.8598249624169314,
+            1.8255226748184255
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.6389299640366101,
+          0.6706960646912759
+        ],
+        "replaced_fraction": 0.0031635802469135803,
+        "floor_normal_difference_deg": 5.3210574064725185,
+        "median_normal_disagreement_deg": {
+          "B": 8.074114178904019,
+          "C": 6.297914040515961,
+          "D": 6.350286334094055,
+          "E": 6.352156443635887,
+          "F": 2.7377195979376374
+        }
+      },
+      "A_to_E": {
+        "p95_H": 1.0165929409502652,
+        "valid": 14203,
+        "total": 14203
+      },
+      "F": {
+        "p95_H": 0.17595588276129578,
+        "valid": 14203,
+        "total": 14203
+      },
+      "observed_fraction": 0.9092746913580247,
+      "unknown_fraction": 0.09072530864197531,
+      "generated_fraction": 0,
+      "val_floor_iou": 0.9891548763257915
+    },
+    "bottom_left": {
+      "dev1": {
+        "offset": {
+          "n": 8526,
+          "quartiles": [
+            0.29950360218909433,
+            0.613954650867895,
+            1.609704233525824
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.7396910532194947,
+          0.5072074022139205
+        ],
+        "replaced_fraction": 0.031026234567901236,
+        "floor_normal_difference_deg": 1.1589002083352484,
+        "median_normal_disagreement_deg": {
+          "B": 7.525995583303017,
+          "C": 5.944252521274956,
+          "D": 5.939966931785454,
+          "E": 5.97912282410241,
+          "F": 1.84951296464825
+        }
+      },
+      "dev2": {
+        "offset": {
+          "n": 7424,
+          "quartiles": [
+            0.43939243664295025,
+            0.8135113093660884,
+            2.2176057127464235
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.6971156914159352,
+          0.6286540744967964
+        ],
+        "replaced_fraction": 0.016350308641975307,
+        "floor_normal_difference_deg": 1.814507066704986,
+        "median_normal_disagreement_deg": {
+          "B": 9.237846693938712,
+          "C": 7.148353380003296,
+          "D": 7.289984298020087,
+          "E": 7.292069309349931,
+          "F": 2.401380978450261
+        }
+      },
+      "A_to_E": {
+        "p95_H": 0.9136299746888236,
+        "valid": 10505,
+        "total": 10523
+      },
+      "F": {
+        "p95_H": 1.0880827218995914,
+        "valid": 10523,
+        "total": 10523
+      },
+      "observed_fraction": 0.8625308641975309,
+      "unknown_fraction": 0.13746913580246914,
+      "generated_fraction": 0,
+      "val_floor_iou": 0.9869487732650846
+    },
+    "bottom_right": {
+      "dev1": {
+        "offset": {
+          "n": 8109,
+          "quartiles": [
+            0.32985075414725284,
+            0.6241189270659339,
+            1.574303362821302
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.7552281004867869,
+          0.51740632119778
+        ],
+        "replaced_fraction": 0.014189814814814815,
+        "floor_normal_difference_deg": 10.084445535756666,
+        "median_normal_disagreement_deg": {
+          "B": 8.6403043965324,
+          "C": 6.10895667415789,
+          "D": 6.0349284110859465,
+          "E": 6.0365775641332124,
+          "F": 1.0404435087686519
+        }
+      },
+      "dev2": {
+        "offset": {
+          "n": 7686,
+          "quartiles": [
+            0.3518851176565469,
+            0.6557086431862881,
+            1.4402656826617353
+          ],
+          "accepted": true
+        },
+        "background_affine": [
+          0.7421775336081843,
+          0.5387781624460632
+        ],
+        "replaced_fraction": 0.019328703703703702,
+        "floor_normal_difference_deg": 10.726528714212934,
+        "median_normal_disagreement_deg": {
+          "B": 8.970638662639395,
+          "C": 6.027595264193627,
+          "D": 5.9348992926109485,
+          "E": 5.935731798005259,
+          "F": 0.8172791650279496
+        }
+      },
+      "A_to_E": {
+        "p95_H": 0.8915295507270892,
+        "valid": 8705,
+        "total": 9806
+      },
+      "F": {
+        "p95_H": 0.25804060693063513,
+        "valid": 9806,
+        "total": 9806
+      },
+      "observed_fraction": 0.8811496913580247,
+      "unknown_fraction": 0.11885030864197531,
+      "generated_fraction": 0,
+      "val_floor_iou": 0.9836775053381293
+    }
+  },
+  "G": {
+    "top_left-bottom_left": {
+      "features": [
+        121,
+        84
+      ],
+      "mutual": 0,
+      "accepted": false
+    },
+    "top_left-bottom_right": {
+      "features": [
+        121,
+        47
+      ],
+      "mutual": 0,
+      "accepted": false
+    },
+    "bottom_left-bottom_right": {
+      "features": [
+        84,
+        47
+      ],
+      "mutual": 0,
+      "accepted": false
+    }
+  },
+  "resources": {
+    "seconds": 12.646112199989147,
+    "peak_cuda_MiB": 537.93603515625,
+    "peak_rss_MiB": 2019.22265625,
+    "weights_bytes": 291298581,
+    "device": "NVIDIA GeForce RTX 5060 Ti",
+    "torch": "2.11.0+cu128"
+  }
+}

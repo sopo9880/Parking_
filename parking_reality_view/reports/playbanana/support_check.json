@@ -1,0 +1,46 @@
+{
+  "top_left": {
+    "common": 14203,
+    "A": 1.0165929409502652,
+    "F": 0.17595588276134125,
+    "F_all": 0.17595588276134125
+  },
+  "bottom_left": {
+    "common": 10505,
+    "A": 0.9136299746888236,
+    "F": 1.0701142600148064,
+    "F_all": 1.0880827218996123
+  },
+  "bottom_right": {
+    "common": 8705,
+    "A": 0.8915295507270892,
+    "F": 0.13123437993317244,
+    "F_all": 0.2580406069307726
+  },
+  "wall_column": {
+    "top_left-bottom_left": {
+      "features": [
+        21,
+        18
+      ],
+      "mutual": 0,
+      "accepted": false
+    },
+    "top_left-bottom_right": {
+      "features": [
+        21,
+        5
+      ],
+      "mutual": 0,
+      "accepted": false
+    },
+    "bottom_left-bottom_right": {
+      "features": [
+        18,
+        5
+      ],
+      "mutual": 0,
+      "accepted": false
+    }
+  }
+}
