@@ -1,0 +1,210 @@
+{
+  "terms": {
+    "local": {
+      "n": 4571,
+      "totals": {
+        "total": 349495,
+        "truth": 249924,
+        "unknown_only": 79534,
+        "known_count": 269961,
+        "missed_occupied": 22225,
+        "seen_on_free": 609,
+        "remaining_duplicates": 41653,
+        "correct_collapse": 0,
+        "collapsed_different": 0,
+        "unlocated_raw": 79534,
+        "unverified_collapse": 0,
+        "exact_locations": 353,
+        "wrong_at_exact": 9
+      },
+      "means": {
+        "total": 76.45919929993437,
+        "truth": 54.67600087508204,
+        "unknown_only": 17.399693721286372,
+        "known_count": 59.059505578648,
+        "missed_occupied": 4.862174578866769,
+        "seen_on_free": 0.1332312404287902,
+        "remaining_duplicates": 9.112448042003939,
+        "correct_collapse": 0.0,
+        "collapsed_different": 0.0,
+        "unlocated_raw": 17.399693721286372,
+        "unverified_collapse": 0.0,
+        "exact_locations": 0.07722598993655655,
+        "wrong_at_exact": 0.001968934587617589
+      },
+      "matched_domain_diagnostic": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 59.059505578648,
+        "mae": 7.214395099540582,
+        "bias": 4.38350470356596,
+        "rmse": 10.643843399776577,
+        "exact": 0.14329468387661343,
+        "within_one": 0.3025596149639029,
+        "under": 0.2559614963902866,
+        "over": 0.6007438197331,
+        "max_absolute": 43
+      }
+    },
+    "weak": {
+      "n": 4571,
+      "totals": {
+        "total": 291236,
+        "truth": 249924,
+        "unknown_only": 61879,
+        "known_count": 229357,
+        "missed_occupied": 22225,
+        "seen_on_free": 609,
+        "remaining_duplicates": 16032,
+        "correct_collapse": 25621,
+        "collapsed_different": 14983,
+        "unlocated_raw": 79534,
+        "unverified_collapse": 17655,
+        "exact_locations": 535,
+        "wrong_at_exact": 93
+      },
+      "means": {
+        "total": 63.71384817326624,
+        "truth": 54.67600087508204,
+        "unknown_only": 13.537300371909867,
+        "known_count": 50.17654780135638,
+        "missed_occupied": 4.862174578866769,
+        "seen_on_free": 0.1332312404287902,
+        "remaining_duplicates": 3.5073288120761323,
+        "correct_collapse": 5.605119229927806,
+        "collapsed_different": 3.277838547363815,
+        "unlocated_raw": 17.399693721286372,
+        "unverified_collapse": 3.862393349376504,
+        "exact_locations": 0.11704222270837891,
+        "wrong_at_exact": 0.020345657405381756
+      },
+      "matched_domain_diagnostic": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 50.17654780135638,
+        "mae": 5.890395974622621,
+        "bias": -4.499453073725662,
+        "rmse": 8.528421604268981,
+        "exact": 0.16604681688908335,
+        "within_one": 0.346751257930431,
+        "under": 0.6344344782323342,
+        "over": 0.19951870487858236,
+        "max_absolute": 34
+      }
+    },
+    "guarded": {
+      "n": 4571,
+      "totals": {
+        "total": 310862,
+        "truth": 249924,
+        "unknown_only": 69461,
+        "known_count": 241401,
+        "missed_occupied": 22225,
+        "seen_on_free": 609,
+        "remaining_duplicates": 13093,
+        "correct_collapse": 28560,
+        "collapsed_different": 0,
+        "unlocated_raw": 79534,
+        "unverified_collapse": 10073,
+        "exact_locations": 724,
+        "wrong_at_exact": 28
+      },
+      "means": {
+        "total": 68.007438197331,
+        "truth": 54.67600087508204,
+        "unknown_only": 15.196018376722817,
+        "known_count": 52.81141982060818,
+        "missed_occupied": 4.862174578866769,
+        "seen_on_free": 0.1332312404287902,
+        "remaining_duplicates": 2.864362283964122,
+        "correct_collapse": 6.248085758039816,
+        "collapsed_different": 0.0,
+        "unlocated_raw": 17.399693721286372,
+        "unverified_collapse": 2.203675344563553,
+        "exact_locations": 0.15838984904834827,
+        "wrong_at_exact": 0.006125574272588055
+      },
+      "matched_domain_diagnostic": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 52.81141982060818,
+        "mae": 3.757383504703566,
+        "bias": -1.864581054473857,
+        "rmse": 5.616353438502821,
+        "exact": 0.21920805075475827,
+        "within_one": 0.4123824108510173,
+        "under": 0.5252679938744257,
+        "over": 0.255523955370816,
+        "max_absolute": 27
+      }
+    }
+  },
+  "coactivity": {
+    "guarded_same": {
+      "values": {
+        "n": 13054,
+        "both": 7027,
+        "either": 7629,
+        "agree": 12452,
+        "edges": 112,
+        "scored": 112,
+        "with_positive": 112
+      },
+      "agreement": 0.9538838670139421,
+      "iou": 0.921090575435837
+    },
+    "guarded_unverified": {
+      "values": {
+        "n": 6128,
+        "both": 2660,
+        "either": 2999,
+        "agree": 5789,
+        "edges": 49,
+        "scored": 49,
+        "with_positive": 49
+      },
+      "agreement": 0.9446801566579635,
+      "iou": 0.8869623207735912
+    },
+    "weak_only_different": {
+      "values": {
+        "n": 17313,
+        "both": 8499,
+        "either": 11842,
+        "agree": 13970,
+        "edges": 202,
+        "scored": 202,
+        "with_positive": 202
+      },
+      "agreement": 0.8069081037370762,
+      "iou": 0.7176997128863367
+    },
+    "weak_only_unverified": {
+      "values": {
+        "n": 26935,
+        "both": 5481,
+        "either": 12365,
+        "agree": 20051,
+        "edges": 276,
+        "scored": 276,
+        "with_positive": 268
+      },
+      "agreement": 0.7444217560794505,
+      "iou": 0.44326728669632026
+    },
+    "weak_only_same": {
+      "values": {
+        "n": 4590,
+        "both": 1782,
+        "either": 2490,
+        "agree": 3882,
+        "edges": 42,
+        "scored": 42,
+        "with_positive": 42
+      },
+      "agreement": 0.8457516339869281,
+      "iou": 0.7156626506024096
+    }
+  },
+  "seconds": 1.8874432999873534
+}

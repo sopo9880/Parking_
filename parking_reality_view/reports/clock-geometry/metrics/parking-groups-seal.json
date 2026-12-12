@@ -1,0 +1,17 @@
+{
+  "seal": "ae9aeef914360879eaa920db2c50f0dc533a040ccd52e82fda3b5ac3cd61ad51",
+  "parent": "06bd103e0c57c63fa88fd85e891867368af05689c2b49bbb792b6c4c5f35e3f9",
+  "code": {
+    "parking_groups.py": "c3d8f4d5d8d61328827d03321a81964e61b9fec84acb94218359c33c628e6004",
+    "public_score.py": "6ff9e079fc08b32429f2ed23bd88778f96b5c5e947b83f4fb3de74ee3f7609a7"
+  },
+  "seconds": 1.2774842000217177,
+  "triples": 84,
+  "with_tests": 81,
+  "same_minute": 26,
+  "sets": 4572,
+  "changes": {
+    "weak": 58273,
+    "guarded": 38645
+  }
+}

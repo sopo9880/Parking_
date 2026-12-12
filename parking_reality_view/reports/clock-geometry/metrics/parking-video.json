@@ -1,0 +1,12 @@
+{
+  "checked_cli_sets": 120,
+  "same_slot_candidates": 38,
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 850,
+    "duration": "60.000000",
+    "nb_frames": "120"
+  },
+  "runtime_s": 4.322434499976225
+}

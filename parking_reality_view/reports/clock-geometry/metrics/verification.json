@@ -1,0 +1,19 @@
+{
+  "unit_tests": 24,
+  "site_brute_force": 3,
+  "anonymous_public_pairs": 367,
+  "three": {
+    "sets": 4572,
+    "standalone_sets": 120,
+    "verified_splits": 3
+  },
+  "jpeg_cli": true,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "opencv": "5.0.0",
+    "psutil": "7.2.2",
+    "system": "Windows"
+  }
+}

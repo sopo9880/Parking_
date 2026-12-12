@@ -1,0 +1,76 @@
+{
+  "links": {
+    "retained": {
+      "proposals": 175,
+      "same": 123,
+      "different": 0,
+      "unverified": 52,
+      "evaluable_fraction": 0.7028571428571428,
+      "same_fraction": 1.0,
+      "possible_global_pairs": 199,
+      "possible_local_pairs": 189,
+      "fraction_all": 0.6180904522613065,
+      "fraction_assignable": 0.6507936507936508
+    },
+    "unstable": {
+      "proposals": 8,
+      "same": 6,
+      "different": 1,
+      "unverified": 1,
+      "evaluable_fraction": 0.875,
+      "same_fraction": 0.8571428571428571,
+      "possible_global_pairs": 199,
+      "possible_local_pairs": 189,
+      "fraction_all": 0.03015075376884422,
+      "fraction_assignable": 0.031746031746031744
+    }
+  },
+  "count": {
+    "n": 4571,
+    "mean_reference": 54.67600087508204,
+    "mean_prediction": 67.5375191424196,
+    "mae": 12.993218114198205,
+    "bias": 12.861518267337562,
+    "rmse": 15.912952336615017,
+    "exact": 0.010719754977029096,
+    "within_one": 0.05206738131699847,
+    "under": 0.0177204112885583,
+    "over": 0.9715598337344126,
+    "max_absolute": 44
+  },
+  "matched_domain_diagnostic": {
+    "n": 4571,
+    "mean_reference": 54.67600087508204,
+    "mean_prediction": 52.40144388536425,
+    "mae": 3.771822358346095,
+    "bias": -2.274556989717786,
+    "rmse": 5.677872936681634,
+    "exact": 0.2185517392255524,
+    "within_one": 0.4189455261430759,
+    "under": 0.5565521767665719,
+    "over": 0.22489608400787575,
+    "max_absolute": 27
+  },
+  "comparison": {
+    "changed": 196,
+    "improved": 13,
+    "worse": 183,
+    "unstable": 221
+  },
+  "totals": {
+    "total": 308714,
+    "truth": 249924,
+    "unknown_only": 69187,
+    "known_count": 239527,
+    "missed_occupied": 22225,
+    "seen_on_free": 609,
+    "remaining_duplicates": 11219,
+    "correct_collapse": 30434,
+    "collapsed_different": 0,
+    "unlocated_raw": 79534,
+    "unverified_collapse": 10347,
+    "exact_locations": 730,
+    "wrong_at_exact": 31
+  },
+  "prediction_hash": "ea75a1875c5b3fd599572143ebaccfa6e5fddc3150ca1ab07ac99d84416811e5"
+}

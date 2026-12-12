@@ -1,0 +1,21 @@
+{
+  "incompatible": [
+    {
+      "observations": {
+        "scored": 24,
+        "both_active": 11,
+        "both_occupied": 11,
+        "numerically_closer_despite_wrong_merge": 11
+      },
+      "score": 0.620259627240654,
+      "adjusted_p_nine": 0.7355,
+      "adjusted_p_three": 0.047
+    }
+  ],
+  "negative_slots": {
+    "view_pairs_with_no_shared_annotated_locations": 140,
+    "retained": 1,
+    "known_wrong": 1
+  },
+  "observed_reductions": 11
+}

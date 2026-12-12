@@ -1,0 +1,25 @@
+{
+  "edge": "159.0.4402.55",
+  "screen": [
+    1440,
+    960
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "tabs": 6,
+  "date_buttons": 8,
+  "nonlocal_requests": 0,
+  "errors": 0,
+  "video": {
+    "codec_name": "h264",
+    "width": 1440,
+    "height": 960,
+    "duration": "34.000000",
+    "nb_frames": "408",
+    "side_data_list": [
+      {}
+    ]
+  }
+}

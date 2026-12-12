@@ -1,0 +1,12 @@
+{
+  "digests": {
+    "RoundaboutHD.json": "0f813642d450447b44919143257c74e28156e1f0b47a505d8017888e3d590100"
+  },
+  "gt_file": "bc6bb7926c84e700d53784bda9909a4764b7ba70e1cacdc440463540816017c7",
+  "seconds": 4.948280600016005,
+  "code": {
+    "align.py": "cfb590230ddb6db3239dfb1d8f138f7723cdf1a6e0c909c1b99693b34579dcb1",
+    "public_infer.py": "c48f8e4a7a6db696dbd664ec14b5fbf66d045139641779cf1f0d9425310a016a",
+    "road.py": "027908ee44f02b7b46ca16ae7ce1bc8d406092ce835cb2d9a2693618416f1a23"
+  }
+}

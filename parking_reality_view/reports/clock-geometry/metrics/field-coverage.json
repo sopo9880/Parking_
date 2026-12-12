@@ -1,0 +1,49 @@
+{
+  "frequencies": {
+    "2": {
+      "instants": 2461,
+      "per_view_boxes": [
+        11212,
+        30949,
+        22842
+      ],
+      "sum_observation_boxes": 65003,
+      "mean_boxes": [
+        4.555871596911825,
+        12.575782202356766,
+        9.281592848435595
+      ],
+      "mean_sum": 26.413246647704185,
+      "min_mean_if_perfect": 12.587566030069077,
+      "width_mean_if_perfect": 13.825680617635108
+    },
+    "5": {
+      "instants": 6151,
+      "per_view_boxes": [
+        28014,
+        77460,
+        57025
+      ],
+      "sum_observation_boxes": 162499,
+      "mean_boxes": [
+        4.554381401398147,
+        12.593074296862298,
+        9.270850268249065
+      ],
+      "mean_sum": 26.41830596650951,
+      "min_mean_if_perfect": 12.60282880832385,
+      "width_mean_if_perfect": 13.815477158185661
+    }
+  },
+  "days": 1,
+  "minutes_visited": 21,
+  "date_eligible": false,
+  "days_in_protocol": 15,
+  "actual_vehicle_count": null,
+  "eligible_unique_accuracy": null,
+  "global_locations": null,
+  "cache_hash": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+  "unique_ticks": 7381,
+  "boxes": 194995,
+  "record_hash": "992799d9b524d269b717b746477f13d1e65e7db92ec48465653327b55f5d4b47"
+}

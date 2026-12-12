@@ -1,0 +1,36 @@
+{
+  "input_hash": "4979c501e6bc7a9ded5d74edb166ed51b86d1306ec2b3714a46aae06d8cda9bc",
+  "images": 4073,
+  "size": [
+    480,
+    360
+  ],
+  "detector_hash": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "cached": "e2115727079bb20bc818d8e1bedf846c728a0414e5015fae4fdabb2b8f047e42",
+  "settings": {
+    "imgsz": 960,
+    "conf": 0.25,
+    "iou": 0.6,
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "device": 0,
+    "quantize": 16,
+    "batch": 1,
+    "verbose": false,
+    "save": false
+  },
+  "secs": 87.22119559999555,
+  "peak_torch_MiB": 102.97802734375,
+  "peak_RAM_MiB": 2117.046875,
+  "prediction_ms": [
+    12.813200009986758,
+    17.040480009745806,
+    22.501807988155615
+  ],
+  "images_s": 46.6973649235348,
+  "boxes": 88020
+}

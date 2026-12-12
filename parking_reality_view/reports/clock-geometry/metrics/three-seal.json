@@ -1,0 +1,21 @@
+{
+  "sealed": "62148c4ffc60ff3508403e19a16160d28a2a6080f68ab4807c174813e5fd9579",
+  "source": "5f69b4d6e3107bf5d7f1aa655e16ecd42653baddeb26929ad796799febee4cb8",
+  "code": {
+    "three.py": "9334b7c39129e547846335495f5310507bf14919bd236e4894baddae0f08d3b6",
+    "three_trial.py": "c389549ff01b88303745f882bebe4015d08e48786e847cf6f5573436119f829e",
+    "parking_infer.py": "edced7ddcb2660421ea729a14ce871da317e2846b31976f04272610de07ce306",
+    "parking_groups.py": "c3d8f4d5d8d61328827d03321a81964e61b9fec84acb94218359c33c628e6004"
+  },
+  "independent_build": true,
+  "triples": 84,
+  "samples": 4572,
+  "seconds": 28.592723999987356,
+  "precompute_s": 22.44930330000352,
+  "update_ms": [
+    0.371000001905486,
+    0.6016599829308688,
+    0.8298899745568633
+  ],
+  "peak_MiB": 332.44921875
+}

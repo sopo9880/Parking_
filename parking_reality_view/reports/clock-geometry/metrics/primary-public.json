@@ -1,0 +1,1359 @@
+{
+  "pairs": {
+    "wildtrack": {
+      "0-1": {
+        "shared": 3532,
+        "methods": {
+          "B": {
+            "links": 959,
+            "correct": 750
+          },
+          "C": {
+            "links": 3302,
+            "correct": 3300
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 353,
+            "correct": 324
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 8.516998339349133,
+          "eligible": false,
+          "peak": 8.777169656186427
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "0-2": {
+        "shared": 3183,
+        "methods": {
+          "B": {
+            "links": 943,
+            "correct": 510
+          },
+          "C": {
+            "links": 439,
+            "correct": 388
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 144,
+            "correct": 126
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.18246200492485132,
+          "eligible": false,
+          "peak": 0.26131788712781495
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "0-3": {
+        "shared": 957,
+        "methods": {
+          "B": {
+            "links": 572,
+            "correct": 182
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 94,
+            "correct": 35
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.597110844690487,
+          "eligible": false,
+          "peak": 0.7706375576049055
+        },
+        "full_fit": false,
+        "pass_dev": false
+      },
+      "0-4": {
+        "shared": 2344,
+        "methods": {
+          "B": {
+            "links": 790,
+            "correct": 436
+          },
+          "C": {
+            "links": 85,
+            "correct": 57
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 42,
+            "correct": 16
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.0695186188839112,
+          "eligible": false,
+          "peak": 0.19030133834827062
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "0-5": {
+        "shared": 4104,
+        "methods": {
+          "B": {
+            "links": 899,
+            "correct": 423
+          },
+          "C": {
+            "links": 4067,
+            "correct": 4067
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 218,
+            "correct": 176
+          }
+        },
+        "delay": {
+          "selected": 1,
+          "gap": 0.03412730867625735,
+          "eligible": false,
+          "peak": 0.33865747838490523
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "0-6": {
+        "shared": 2196,
+        "methods": {
+          "B": {
+            "links": 853,
+            "correct": 535
+          },
+          "C": {
+            "links": 324,
+            "correct": 152
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 133,
+            "correct": 99
+          }
+        },
+        "delay": {
+          "selected": -4,
+          "gap": 0.0034261785468670675,
+          "eligible": false,
+          "peak": 0.024467239070982964
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "1-2": {
+        "shared": 3069,
+        "methods": {
+          "B": {
+            "links": 765,
+            "correct": 364
+          },
+          "C": {
+            "links": 3051,
+            "correct": 3051
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 133,
+            "correct": 53
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 6.536650090717912,
+          "eligible": false,
+          "peak": 6.5722420323560655
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "1-3": {
+        "shared": 783,
+        "methods": {
+          "B": {
+            "links": 380,
+            "correct": 28
+          },
+          "C": {
+            "links": 72,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 6,
+            "correct": 2
+          }
+        },
+        "delay": {
+          "selected": -1,
+          "gap": 0.002314187439662411,
+          "eligible": false,
+          "peak": 0.01476660905775227
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "1-4": {
+        "shared": 2302,
+        "methods": {
+          "B": {
+            "links": 699,
+            "correct": 371
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 59,
+            "correct": 27
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.19188179059317956,
+          "eligible": false,
+          "peak": 0.31279729903661296
+        },
+        "full_fit": false,
+        "pass_dev": false
+      },
+      "1-5": {
+        "shared": 3704,
+        "methods": {
+          "B": {
+            "links": 769,
+            "correct": 265
+          },
+          "C": {
+            "links": 2168,
+            "correct": 1482
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 84,
+            "correct": 46
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.14337373700019837,
+          "eligible": false,
+          "peak": 0.3525602728761168
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "1-6": {
+        "shared": 1959,
+        "methods": {
+          "B": {
+            "links": 625,
+            "correct": 417
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 203,
+            "correct": 188
+          }
+        },
+        "delay": {
+          "selected": 3,
+          "gap": 0.020573375891290404,
+          "eligible": false,
+          "peak": 0.04190310499091625
+        },
+        "full_fit": false,
+        "pass_dev": false
+      },
+      "2-3": {
+        "shared": 1182,
+        "methods": {
+          "B": {
+            "links": 471,
+            "correct": 117
+          },
+          "C": {
+            "links": 391,
+            "correct": 370
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 206,
+            "correct": 37
+          }
+        },
+        "delay": {
+          "selected": 3,
+          "gap": 0.05619436320170089,
+          "eligible": false,
+          "peak": 0.14619789162862454
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "2-4": {
+        "shared": 2344,
+        "methods": {
+          "B": {
+            "links": 768,
+            "correct": 453
+          },
+          "C": {
+            "links": 2344,
+            "correct": 2344
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 135,
+            "correct": 126
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 4.647830075719745,
+          "eligible": false,
+          "peak": 4.76998220192584
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "2-5": {
+        "shared": 3431,
+        "methods": {
+          "B": {
+            "links": 832,
+            "correct": 380
+          },
+          "C": {
+            "links": 3229,
+            "correct": 3229
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 89,
+            "correct": 78
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.035215829208717894,
+          "eligible": false,
+          "peak": 0.1373968408477985
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "2-6": {
+        "shared": 2142,
+        "methods": {
+          "B": {
+            "links": 732,
+            "correct": 552
+          },
+          "C": {
+            "links": 172,
+            "correct": 163
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 24,
+            "correct": 20
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.0021145118119010754,
+          "eligible": false,
+          "peak": 0.011447381267151089
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "3-4": {
+        "shared": 468,
+        "methods": {
+          "B": {
+            "links": 449,
+            "correct": 194
+          },
+          "C": {
+            "links": 3,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 11,
+            "correct": 1
+          }
+        },
+        "delay": {
+          "selected": -2,
+          "gap": 0.031110787715754575,
+          "eligible": false,
+          "peak": 0.04999202040127425
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "3-5": {
+        "shared": 1159,
+        "methods": {
+          "B": {
+            "links": 393,
+            "correct": 61
+          },
+          "C": {
+            "links": 17,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 16,
+            "correct": 1
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.02034119284990149,
+          "eligible": false,
+          "peak": 0.0880401057665661
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "3-6": {
+        "shared": 692,
+        "methods": {
+          "B": {
+            "links": 439,
+            "correct": 137
+          },
+          "C": {
+            "links": 267,
+            "correct": 210
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 25,
+            "correct": 17
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.0026509462966997632,
+          "eligible": false,
+          "peak": 0.2383076347353476
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "4-5": {
+        "shared": 2344,
+        "methods": {
+          "B": {
+            "links": 574,
+            "correct": 177
+          },
+          "C": {
+            "links": 175,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 65,
+            "correct": 34
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.013710560961213675,
+          "eligible": false,
+          "peak": 0.14669983875122125
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "4-6": {
+        "shared": 1871,
+        "methods": {
+          "B": {
+            "links": 1130,
+            "correct": 938
+          },
+          "C": {
+            "links": 3,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 220,
+            "correct": 218
+          }
+        },
+        "delay": {
+          "selected": 4,
+          "gap": 0.006285642289863207,
+          "eligible": false,
+          "peak": 0.024017906264166264
+        },
+        "full_fit": true,
+        "pass_dev": false
+      },
+      "5-6": {
+        "shared": 2196,
+        "methods": {
+          "B": {
+            "links": 501,
+            "correct": 87
+          },
+          "C": {
+            "links": 14,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 15,
+            "correct": 9
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.0075041023857264424,
+          "eligible": false,
+          "peak": 0.06832313241628915
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-N-dawn": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 3,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.0,
+          "eligible": false,
+          "peak": 0.0
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-N-day": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 28,
+            "correct": 0
+          },
+          "C": {
+            "links": 1,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.0,
+          "eligible": false,
+          "peak": 0.0
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-N-night": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 0,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.0,
+          "eligible": false,
+          "peak": 0.0
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-N-rain": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 26,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.0,
+          "eligible": false,
+          "peak": 0.0
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-O-dawn": {
+      "0-1": {
+        "shared": 146,
+        "methods": {
+          "B": {
+            "links": 116,
+            "correct": 102
+          },
+          "C": {
+            "links": 1,
+            "correct": 1
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 68,
+            "correct": 63
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.2590120022814105,
+          "eligible": false,
+          "peak": 0.2777685987111765
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-O-day": {
+      "0-1": {
+        "shared": 108,
+        "methods": {
+          "B": {
+            "links": 115,
+            "correct": 79
+          },
+          "C": {
+            "links": 98,
+            "correct": 98
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 79,
+            "correct": 54
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.1426691913348382,
+          "eligible": false,
+          "peak": 0.1857876562795046
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-O-night": {
+      "0-1": {
+        "shared": 134,
+        "methods": {
+          "B": {
+            "links": 115,
+            "correct": 65
+          },
+          "C": {
+            "links": 96,
+            "correct": 95
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 50,
+            "correct": 46
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.1479436512979992,
+          "eligible": false,
+          "peak": 0.2064489038671739
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town06-O-rain": {
+      "0-1": {
+        "shared": 130,
+        "methods": {
+          "B": {
+            "links": 161,
+            "correct": 101
+          },
+          "C": {
+            "links": 109,
+            "correct": 109
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 79,
+            "correct": 63
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.37934095822740543,
+          "eligible": false,
+          "peak": 0.4831910666840459
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-N-dawn": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 30,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 13,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": -4,
+          "gap": 0.01024362085820584,
+          "eligible": false,
+          "peak": 0.021062188184411065
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-N-day": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 48,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 6,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": -4,
+          "gap": 0.017447082956040937,
+          "eligible": false,
+          "peak": 0.05122478325753363
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-N-night": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 74,
+            "correct": 0
+          },
+          "C": {
+            "links": 1,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 17,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": -4,
+          "gap": 0.025720539943976724,
+          "eligible": false,
+          "peak": 0.03369366129264566
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-N-rain": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 9,
+            "correct": 0
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 5,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 0,
+          "gap": 0.0013798742512560018,
+          "eligible": false,
+          "peak": 0.0054398415328234615
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-O-dawn": {
+      "0-1": {
+        "shared": 516,
+        "methods": {
+          "B": {
+            "links": 482,
+            "correct": 310
+          },
+          "C": {
+            "links": 9,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 143,
+            "correct": 127
+          }
+        },
+        "delay": {
+          "selected": 4,
+          "gap": 0.16564414375520345,
+          "eligible": false,
+          "peak": 0.274183623956583
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-O-day": {
+      "0-1": {
+        "shared": 388,
+        "methods": {
+          "B": {
+            "links": 445,
+            "correct": 194
+          },
+          "C": {
+            "links": 7,
+            "correct": 7
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 124,
+            "correct": 62
+          }
+        },
+        "delay": {
+          "selected": -2,
+          "gap": 0.023581704707151985,
+          "eligible": false,
+          "peak": 0.243033661521301
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town07-O-night": {
+      "0-1": {
+        "shared": 1081,
+        "methods": {
+          "B": {
+            "links": 179,
+            "correct": 11
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 7,
+            "correct": 5
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.03243208381266521,
+          "eligible": false,
+          "peak": 0.441290114479614
+        },
+        "full_fit": false,
+        "pass_dev": false
+      }
+    },
+    "Town07-O-rain": {
+      "0-1": {
+        "shared": 387,
+        "methods": {
+          "B": {
+            "links": 446,
+            "correct": 290
+          },
+          "C": {
+            "links": 54,
+            "correct": 54
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 140,
+            "correct": 124
+          }
+        },
+        "delay": {
+          "selected": 3,
+          "gap": 0.04745753996734671,
+          "eligible": false,
+          "peak": 0.10434486602876752
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-N-dawn": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 342,
+            "correct": 0
+          },
+          "C": {
+            "links": 27,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 4,
+          "gap": 0.04568873122194206,
+          "eligible": false,
+          "peak": 0.8046921373138969
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-N-day": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 441,
+            "correct": 0
+          },
+          "C": {
+            "links": 12,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 0,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": -1,
+          "gap": 0.21103215975777648,
+          "eligible": false,
+          "peak": 0.4252749285935164
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-N-night": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 445,
+            "correct": 0
+          },
+          "C": {
+            "links": 159,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 5,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": 2,
+          "gap": 0.12249025699610355,
+          "eligible": false,
+          "peak": 0.30866898658614295
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-N-rain": {
+      "0-1": {
+        "shared": 0,
+        "methods": {
+          "B": {
+            "links": 337,
+            "correct": 0
+          },
+          "C": {
+            "links": 39,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 120,
+            "correct": 0
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.09842779810088764,
+          "eligible": false,
+          "peak": 0.38314778113010006
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-O-dawn": {
+      "0-1": {
+        "shared": 597,
+        "methods": {
+          "B": {
+            "links": 640,
+            "correct": 450
+          },
+          "C": {
+            "links": 10,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 231,
+            "correct": 222
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.012252312759038708,
+          "eligible": false,
+          "peak": 0.4330577811613587
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-O-day": {
+      "0-1": {
+        "shared": 2850,
+        "methods": {
+          "B": {
+            "links": 1109,
+            "correct": 727
+          },
+          "C": {
+            "links": 193,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 198,
+            "correct": 149
+          }
+        },
+        "delay": {
+          "selected": -4,
+          "gap": 0.004107081734586959,
+          "eligible": false,
+          "peak": 0.8237779569803464
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-O-night": {
+      "0-1": {
+        "shared": 516,
+        "methods": {
+          "B": {
+            "links": 515,
+            "correct": 295
+          },
+          "C": {
+            "links": 22,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 204,
+            "correct": 143
+          }
+        },
+        "delay": {
+          "selected": 1,
+          "gap": 0.32969560799367637,
+          "eligible": false,
+          "peak": 1.0169312547587697
+        },
+        "full_fit": true,
+        "pass_dev": false
+      }
+    },
+    "Town10HD-O-rain": {
+      "0-1": {
+        "shared": 509,
+        "methods": {
+          "B": {
+            "links": 487,
+            "correct": 235
+          },
+          "C": {
+            "links": 0,
+            "correct": 0
+          },
+          "D": {
+            "links": 0,
+            "correct": 0
+          },
+          "E": {
+            "links": 114,
+            "correct": 76
+          }
+        },
+        "delay": {
+          "selected": -3,
+          "gap": 0.25590762724028127,
+          "eligible": false,
+          "peak": 0.9136885222115074
+        },
+        "full_fit": false,
+        "pass_dev": false
+      }
+    }
+  }
+}

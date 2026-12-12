@@ -1,0 +1,50 @@
+{
+  "sha_weights": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "sha_inputs": "4979c501e6bc7a9ded5d74edb166ed51b86d1306ec2b3714a46aae06d8cda9bc",
+  "sha_cache": "5f69b4d6e3107bf5d7f1aa655e16ecd42653baddeb26929ad796799febee4cb8",
+  "images": 4073,
+  "shapes": {
+    "1000x750": 4073
+  },
+  "config": {
+    "imgsz": 960,
+    "conf": 0.25,
+    "iou": 0.6,
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "device": 0,
+    "quantize": 16,
+    "batch": 1,
+    "verbose": false,
+    "save": false
+  },
+  "fp16": true,
+  "classes": {
+    "2": "car",
+    "3": "motorcycle",
+    "5": "bus",
+    "7": "truck"
+  },
+  "software": {
+    "opencv": "5.0.0",
+    "ultralytics": "8.4.191",
+    "torch": "2.11.0+cu128"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "cuda": "12.8",
+  "vram_peak_allocated_MiB": 102.97802734375,
+  "vram_peak_reserved_MiB": 154.0,
+  "working_set_peak_MiB": 1844.0234375,
+  "seconds": 81.64583969995147,
+  "images_s": 49.88619156797552,
+  "predict_and_copy_ms": [
+    14.065399998798966,
+    18.281619972549375,
+    22.102636031340804
+  ],
+  "boxes": 97751
+}

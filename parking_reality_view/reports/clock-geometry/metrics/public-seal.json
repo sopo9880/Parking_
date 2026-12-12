@@ -1,0 +1,36 @@
+{
+  "digests": {
+    "wildtrack.json": "edbcd07a58133001d22a49f71621c5da43aa70871136d6b58759f01ffb8ee63a",
+    "Town06-N-dawn.json": "55140524270c8f040afcdc59572e1634fc83d4062febdf003f23c89d4dd1c42a",
+    "Town06-N-day.json": "87e75603d59ff2186fd7af2527f84fa3ca305088c52de00455542f6c8cfa2375",
+    "Town06-N-night.json": "252dfad3182e1255dbc2aeead5e8467501ecaf80215f63762d7e540c8176c7d0",
+    "Town06-N-rain.json": "4ee5eb88e546cb85a53e6e9d2f88101a1171b58dfcc1efdf3714434c68c851ad",
+    "Town06-O-dawn.json": "6eb6c3194812f8362d1d7e7b177f692736ad2d6be721a3734d0b450980acf8ce",
+    "Town06-O-day.json": "0bead4699988c9bcbcf834cadcd3830bef8408d69918573794832698c48cd385",
+    "Town06-O-night.json": "13ae40a9e7c48d4358cfb1c167456a3cdbf051a56bb53552199b1512e4d46ed7",
+    "Town06-O-rain.json": "7b3da8ac6614cef7bfac27ac785a07c92cd73809832e64610626b5b1cd2465fe",
+    "Town07-N-dawn.json": "22c65ab2b3eec2dfbf015c70bdc72764fd68126e4a3f97088d4ffe020584e2cf",
+    "Town07-N-day.json": "47306f14966932f2441304c9eb02008b6fe48525b9c274911a1485dae82e31a7",
+    "Town07-N-night.json": "0c869a75a584d24759524899f97f79be9e0ef4d70ed4c3f4a7a0e2492118092a",
+    "Town07-N-rain.json": "db8b116707ebc868fe7d889073f60591e1c21c206023e9a575c22647249242dc",
+    "Town07-O-dawn.json": "b2b85a915dab8a4f2f50a03e21c36bb4bed3846c43ea1b7087f0a45e3e2b2327",
+    "Town07-O-day.json": "602e97d031fe903e0703503f4ec09f135566afcfdca6819624c33a8e16e21c39",
+    "Town07-O-night.json": "917485ea1aaf0fba6c2fc184717e691beaf57ef25ab066f15ef1761f68d20541",
+    "Town07-O-rain.json": "6888fba32ae933acf304ab04f40049e383c7c9885fb05258291d52c3037cda07",
+    "Town10HD-N-dawn.json": "52733fccb0d8dfacbf9952e97ef3c9f20c5a398cf624757cd4d4d4034ebccbcd",
+    "Town10HD-N-day.json": "cbbfc05749d01667e60918b672bd5d29b4c5ad4b13b595da6e0aa9f2dbe1e242",
+    "Town10HD-N-night.json": "6aae8a43745964923d14ed28073e22f42918b639ddd88030234a8e22cd836a3d",
+    "Town10HD-N-rain.json": "167b6940d9513d33122ea21940a39fa56a4c628721370a17d39a93cb26bb9919",
+    "Town10HD-O-dawn.json": "fa483292115b3374df8e809d226876a794836c94a458452178fe84d26e3fc9cd",
+    "Town10HD-O-day.json": "07a328ca4d1a2fcbcdc17191977ce2406693bf02dab6f07c017a7b8082308aa7",
+    "Town10HD-O-night.json": "0fec090d1a8108d7157724cd243e74cf4fab92467e377c21413c6fa497042b83",
+    "Town10HD-O-rain.json": "43f94907918484024eb4d967b9a065ffe8982c4aec613f3b051c53dbe092f6fd"
+  },
+  "implementation": {
+    "align.py": "cfb590230ddb6db3239dfb1d8f138f7723cdf1a6e0c909c1b99693b34579dcb1",
+    "public_infer.py": "c48f8e4a7a6db696dbd664ec14b5fbf66d045139641779cf1f0d9425310a016a",
+    "observations.py": "8d10363b57b8ccbf0c0810cf40b16aac12bbd74b04b58b4ee24c1e6513eab6a7"
+  },
+  "compute_s": 55.72134129994083,
+  "last_invocation_s": 57.627616599958856
+}

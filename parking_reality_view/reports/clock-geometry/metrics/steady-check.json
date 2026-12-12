@@ -1,0 +1,17 @@
+{
+  "configuration": "1-2-5",
+  "six_builds_s": [
+    12.022290199995041,
+    11.150214400026016,
+    10.19714980002027,
+    9.889423499989789,
+    11.559766300022602,
+    10.301860800012946
+  ],
+  "elapsed_s": 65.7228846999933,
+  "observations": 120,
+  "bundles": 20,
+  "unstable_pairs": 1,
+  "cli_build_and_snapshot": true,
+  "changed": 0
+}

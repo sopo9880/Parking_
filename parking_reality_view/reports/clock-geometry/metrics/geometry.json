@@ -1,0 +1,1455 @@
+{
+  "seal": {
+    "weights": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+    "outputs": {
+      "geometry-2-local.json": "2d7720e8752b5a9e552f49fe7dd20221072df15527a58d68ed6b671db589d01a",
+      "geometry-5-local.json": "bed1c740d12065a4dbdc8508cbe994121ea260dba83f6dd6201da77c6dca0681"
+    },
+    "duration_s": 1.665944300009869
+  },
+  "lines": {
+    "top_left": {
+      "val1": 43,
+      "val2": 43,
+      "repeat": 37,
+      "distinct": 36
+    },
+    "bottom_left": {
+      "val1": 15,
+      "val2": 11,
+      "repeat": 11,
+      "distinct": 9
+    },
+    "bottom_right": {
+      "val1": 6,
+      "val2": 6,
+      "repeat": 5,
+      "distinct": 5
+    }
+  },
+  "frequencies": {
+    "2": {
+      "top_left__bottom_left": {
+        "train": {
+          "lag": 0,
+          "lag_s": 0.0,
+          "folds": [
+            {
+              "score": 0.028002973205626464,
+              "matches": 23,
+              "times": 23,
+              "p50": 0.010677403567778682,
+              "p95": 0.022858953087268926,
+              "area_a": 0.15627696241934302,
+              "area_b": 0.024244609736149256
+            },
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.0,
+          "stability_p95": null,
+          "full": {
+            "score": 0.013035395975885527,
+            "matches": 21,
+            "times": 21,
+            "p50": 0.009601113755279276,
+            "p95": 0.022802211196505145,
+            "area_a": 0.06149922237944446,
+            "area_b": 0.01270149864138206
+          },
+          "lag_profile": [
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            }
+          ]
+        },
+        "movement": {
+          "frames": 1150,
+          "source": 21,
+          "target": 31,
+          "possible_H": true,
+          "matched_frames": 3,
+          "matches": 3,
+          "matched_p95": 0.019603334641474488,
+          "score": 0.0017104698277095078,
+          "blocks": 3,
+          "max_block_share": 0.3333333333333333,
+          "shifts": 1071,
+          "null_mean": 1.42037581012394e-05,
+          "null_p95": 0.0,
+          "p": 0.0009328358208955224,
+          "considered": true,
+          "holm": 0.002798507462686567,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 1150,
+          "source": 21,
+          "target": 31,
+          "possible_H": true,
+          "matched_frames": 3,
+          "matches": 3,
+          "matched_p95": 0.019603334641474488,
+          "score": 0.0017104698277095078,
+          "blocks": 3,
+          "max_block_share": 0.3333333333333333,
+          "shifts": 1071,
+          "null_mean": 1.42037581012394e-05,
+          "null_p95": 0.0,
+          "p": 0.0009328358208955224,
+          "considered": true
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "inside": [
+            0,
+            0
+          ],
+          "reason": "no_supported_line_pair"
+        },
+        "all_contacts": [
+          111,
+          457
+        ]
+      },
+      "top_left__bottom_right": {
+        "train": {
+          "lag": 0,
+          "lag_s": 0.0,
+          "folds": [
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            },
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.0,
+          "stability_p95": null,
+          "full": {
+            "score": 0.0,
+            "matches": 0,
+            "times": 0,
+            "p50": null,
+            "p95": null,
+            "area_a": 0.0,
+            "area_b": 0.0
+          },
+          "lag_profile": [
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            }
+          ]
+        },
+        "movement": {
+          "frames": 1150,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 1071,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false,
+          "holm": 1.0,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 1150,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 1071,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "reason": "no_mapping"
+        },
+        "all_contacts": [
+          111,
+          556
+        ]
+      },
+      "bottom_left__bottom_right": {
+        "train": {
+          "lag": -4,
+          "lag_s": -2.0,
+          "folds": [
+            {
+              "score": 0.02097985966169306,
+              "matches": 14,
+              "times": 14,
+              "p50": 0.008677732217735419,
+              "p95": 0.013537959326023566,
+              "area_a": 0.030973996767937786,
+              "area_b": 0.014503757946627616
+            },
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.0007682194693073457,
+          "stability_p95": null,
+          "full": {
+            "score": 0.009597746110629695,
+            "matches": 14,
+            "times": 14,
+            "p50": 0.008581817494014932,
+            "p95": 0.02218188246119997,
+            "area_a": 0.06024937095913982,
+            "area_b": 0.02490705724950093
+          },
+          "lag_profile": [
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.005473377807734521
+              ],
+              "score": 0.0027366889038672607,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.0,
+                0.0033319168821693817
+              ],
+              "score": 0.0016659584410846908,
+              "min_score": 0.0
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.0,
+                0.002735600857575321
+              ],
+              "score": 0.0013678004287876605,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.0,
+                0.0014742208821126614
+              ],
+              "score": 0.0007371104410563307,
+              "min_score": 0.0
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.0,
+                0.00393693886911983
+              ],
+              "score": 0.001968469434559915,
+              "min_score": 0.0
+            }
+          ]
+        },
+        "movement": {
+          "frames": 1150,
+          "source": 20,
+          "target": 50,
+          "possible_H": true,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 1071,
+          "null_mean": 2.22850766956313e-05,
+          "null_p95": 8.533767272723741e-05,
+          "p": 1.0,
+          "considered": true,
+          "holm": 1.0,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 1150,
+          "source": 20,
+          "target": 50,
+          "possible_H": true,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 1071,
+          "null_mean": 2.315711853803129e-05,
+          "null_p95": 8.682893634726634e-05,
+          "p": 1.0,
+          "considered": true
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "inside": [
+            0,
+            0
+          ],
+          "reason": "no_supported_line_pair"
+        },
+        "all_contacts": [
+          457,
+          556
+        ]
+      }
+    },
+    "5": {
+      "top_left__bottom_left": {
+        "train": {
+          "lag": -1,
+          "lag_s": -0.2,
+          "folds": [
+            {
+              "score": 0.013576438670546476,
+              "matches": 32,
+              "times": 32,
+              "p50": 0.014152449082983881,
+              "p95": 0.023692107674639716,
+              "area_a": 0.05759557290186853,
+              "area_b": 0.016168130761305202
+            },
+            {
+              "score": 0.0027586206869155095,
+              "matches": 4,
+              "times": 4,
+              "p50": 7.215463994003001e-07,
+              "p95": 1.0868140812276825e-06,
+              "area_a": 0.004813618128766153,
+              "area_b": 0.003177219854634138
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.0011058254160005382,
+          "stability_p95": null,
+          "full": {
+            "score": 0.0,
+            "matches": 0,
+            "times": 0,
+            "p50": null,
+            "p95": null,
+            "area_a": 0.0,
+            "area_b": 0.0
+          },
+          "lag_profile": [
+            {
+              "delta": -10,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -9,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -8,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -7,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -6,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -5,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.0016070262686855292,
+                0.0006046245633155473
+              ],
+              "score": 0.0011058254160005382,
+              "min_score": 0.0006046245633155473
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 5,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 6,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 7,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 8,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 9,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 10,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            }
+          ]
+        },
+        "movement": {
+          "frames": 2875,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false,
+          "holm": 1.0,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 2875,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "reason": "no_mapping"
+        },
+        "all_contacts": [
+          273,
+          1132
+        ]
+      },
+      "top_left__bottom_right": {
+        "train": {
+          "lag": 0,
+          "lag_s": 0.0,
+          "folds": [
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            },
+            {
+              "score": 0.0,
+              "matches": 0,
+              "times": 0,
+              "p50": null,
+              "p95": null,
+              "area_a": 0.0,
+              "area_b": 0.0
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.0,
+          "stability_p95": null,
+          "full": {
+            "score": 0.0,
+            "matches": 0,
+            "times": 0,
+            "p50": null,
+            "p95": null,
+            "area_a": 0.0,
+            "area_b": 0.0
+          },
+          "lag_profile": [
+            {
+              "delta": -10,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -9,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -8,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -7,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -6,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -5,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 5,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 6,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 7,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 8,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 9,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            },
+            {
+              "delta": 10,
+              "cross": [
+                0.0,
+                0.0
+              ],
+              "score": 0.0,
+              "min_score": 0.0
+            }
+          ]
+        },
+        "movement": {
+          "frames": 2875,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false,
+          "holm": 1.0,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 2875,
+          "source": 0,
+          "target": 0,
+          "possible_H": false,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": false
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "reason": "no_mapping"
+        },
+        "all_contacts": [
+          273,
+          1353
+        ]
+      },
+      "bottom_left__bottom_right": {
+        "train": {
+          "lag": -5,
+          "lag_s": -1.0,
+          "folds": [
+            {
+              "score": 0.004806554779666425,
+              "matches": 7,
+              "times": 7,
+              "p50": 0.0012721050583138663,
+              "p95": 0.0023662371826814006,
+              "area_a": 0.0003293738560172541,
+              "area_b": 0.0003765485924659294
+            },
+            {
+              "score": 0.01756736100023069,
+              "matches": 42,
+              "times": 42,
+              "p50": 0.012171047783065143,
+              "p95": 0.024723652422180574,
+              "area_a": 2.417218443303189e-05,
+              "area_b": 0.00044380024134029996
+            }
+          ],
+          "checks": {
+            "time_support": false,
+            "spatial_support": false,
+            "fold_agreement": false
+          },
+          "ok": false,
+          "gap": 0.00106761262112306,
+          "stability_p95": 0.3854112928320952,
+          "full": {
+            "score": 0.0013672831656987268,
+            "matches": 4,
+            "times": 4,
+            "p50": 3.852824357395104e-05,
+            "p95": 0.000566956673399735,
+            "area_a": 0.0008938610963069335,
+            "area_b": 0.003498920185974678
+          },
+          "lag_profile": [
+            {
+              "delta": -10,
+              "cross": [
+                0.006109337543811932,
+                0.0
+              ],
+              "score": 0.003054668771905966,
+              "min_score": 0.0
+            },
+            {
+              "delta": -9,
+              "cross": [
+                0.0019011233738442336,
+                0.0005226296854858167
+              ],
+              "score": 0.0012118765296650251,
+              "min_score": 0.0005226296854858167
+            },
+            {
+              "delta": -8,
+              "cross": [
+                0.0,
+                0.01203159284983169
+              ],
+              "score": 0.006015796424915845,
+              "min_score": 0.0
+            },
+            {
+              "delta": -7,
+              "cross": [
+                0.002724801759503337,
+                5.676824835302419e-05
+              ],
+              "score": 0.0013907850039281808,
+              "min_score": 5.676824835302419e-05
+            },
+            {
+              "delta": -6,
+              "cross": [
+                0.0006306033211710876,
+                0.0
+              ],
+              "score": 0.0003153016605855438,
+              "min_score": 0.0
+            },
+            {
+              "delta": -5,
+              "cross": [
+                0.008481161240583535,
+                0.005685656851494275
+              ],
+              "score": 0.007083409046038905,
+              "min_score": 0.005685656851494275
+            },
+            {
+              "delta": -4,
+              "cross": [
+                0.0,
+                0.00426624145610868
+              ],
+              "score": 0.00213312072805434,
+              "min_score": 0.0
+            },
+            {
+              "delta": -3,
+              "cross": [
+                0.00512952313432928,
+                0.0038321550019234534
+              ],
+              "score": 0.004480839068126367,
+              "min_score": 0.0038321550019234534
+            },
+            {
+              "delta": -2,
+              "cross": [
+                0.0005325783779015673,
+                0.0
+              ],
+              "score": 0.00026628918895078363,
+              "min_score": 0.0
+            },
+            {
+              "delta": -1,
+              "cross": [
+                0.003987181863704859,
+                0.005876473340681041
+              ],
+              "score": 0.00493182760219295,
+              "min_score": 0.003987181863704859
+            },
+            {
+              "delta": 0,
+              "cross": [
+                0.0,
+                0.008932246509422996
+              ],
+              "score": 0.004466123254711498,
+              "min_score": 0.0
+            },
+            {
+              "delta": 1,
+              "cross": [
+                0.002919811553150099,
+                0.0
+              ],
+              "score": 0.0014599057765750495,
+              "min_score": 0.0
+            },
+            {
+              "delta": 2,
+              "cross": [
+                0.004189372034746859,
+                0.003037324864821668
+              ],
+              "score": 0.0036133484497842634,
+              "min_score": 0.003037324864821668
+            },
+            {
+              "delta": 3,
+              "cross": [
+                0.004340736476380955,
+                0.001556602129172147
+              ],
+              "score": 0.002948669302776551,
+              "min_score": 0.001556602129172147
+            },
+            {
+              "delta": 4,
+              "cross": [
+                0.004684265027368586,
+                0.0034427004398163616
+              ],
+              "score": 0.004063482733592473,
+              "min_score": 0.0034427004398163616
+            },
+            {
+              "delta": 5,
+              "cross": [
+                0.006552690018728382,
+                0.00197603817514219
+              ],
+              "score": 0.004264364096935286,
+              "min_score": 0.00197603817514219
+            },
+            {
+              "delta": 6,
+              "cross": [
+                0.004232376477202401,
+                0.004986579266928776
+              ],
+              "score": 0.004609477872065589,
+              "min_score": 0.004232376477202401
+            },
+            {
+              "delta": 7,
+              "cross": [
+                0.0,
+                0.0030345144593539436
+              ],
+              "score": 0.0015172572296769718,
+              "min_score": 0.0
+            },
+            {
+              "delta": 8,
+              "cross": [
+                0.0,
+                0.00022735091207999524
+              ],
+              "score": 0.00011367545603999762,
+              "min_score": 0.0
+            },
+            {
+              "delta": 9,
+              "cross": [
+                0.0014752613441474268,
+                0.0
+              ],
+              "score": 0.0007376306720737134,
+              "min_score": 0.0
+            },
+            {
+              "delta": 10,
+              "cross": [
+                0.006062904209500689,
+                0.00175779420349125
+              ],
+              "score": 0.00391034920649597,
+              "min_score": 0.00175779420349125
+            }
+          ]
+        },
+        "movement": {
+          "frames": 2875,
+          "source": 9,
+          "target": 10,
+          "possible_H": true,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": true,
+          "holm": 1.0,
+          "pass_time": false
+        },
+        "fixed_clock": {
+          "frames": 2875,
+          "source": 9,
+          "target": 10,
+          "possible_H": true,
+          "matched_frames": 0,
+          "matches": 0,
+          "matched_p95": null,
+          "score": 0.0,
+          "blocks": 0,
+          "max_block_share": null,
+          "shifts": 2676,
+          "null_mean": 0.0,
+          "null_p95": 0.0,
+          "p": 1.0,
+          "considered": true
+        },
+        "structure": {
+          "evaluated": false,
+          "pass_lines": false,
+          "inside": [
+            0,
+            0
+          ],
+          "reason": "no_supported_line_pair"
+        },
+        "all_contacts": [
+          1132,
+          1353
+        ]
+      }
+    }
+  },
+  "connections": {
+    "top_left__bottom_left": {
+      "stability": {
+        "usable": false,
+        "p95": null,
+        "reason": "no_mapping"
+      },
+      "criteria": {
+        "stable": false,
+        "development_2": false,
+        "motion_2": false,
+        "structure_2": false,
+        "development_5": false,
+        "motion_5": false,
+        "structure_5": false
+      },
+      "qualified": false
+    },
+    "top_left__bottom_right": {
+      "stability": {
+        "usable": false,
+        "p95": null,
+        "reason": "no_mapping"
+      },
+      "criteria": {
+        "stable": false,
+        "development_2": false,
+        "motion_2": false,
+        "structure_2": false,
+        "development_5": false,
+        "motion_5": false,
+        "structure_5": false
+      },
+      "qualified": false
+    },
+    "bottom_left__bottom_right": {
+      "stability": {
+        "usable": false,
+        "p95": null,
+        "reason": "no_common_support"
+      },
+      "criteria": {
+        "stable": false,
+        "development_2": false,
+        "motion_2": false,
+        "structure_2": false,
+        "development_5": false,
+        "motion_5": false,
+        "structure_5": false
+      },
+      "qualified": false
+    }
+  },
+  "vehicle_id_accuracy": null,
+  "physical_error_m": null,
+  "duration_s": 1.0266281999647617,
+  "peak_working_set_mib": 112.81640625
+}

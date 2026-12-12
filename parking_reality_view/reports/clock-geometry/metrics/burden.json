@@ -1,0 +1,178 @@
+{
+  "eight": {
+    "anchors": 464,
+    "scores": {
+      "raw": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 81.86808138262963,
+        "mae": 27.208707066287463,
+        "bias": 27.192080507547583,
+        "rmse": 32.47912679756444,
+        "exact": 0.0006563115292058631,
+        "within_one": 0.001968934587617589,
+        "under": 0.0015313935681470138,
+        "over": 0.9978122949026471,
+        "max_absolute": 84
+      },
+      "local": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 72.82170203456575,
+        "mae": 18.253773791292932,
+        "bias": 18.1457011594837,
+        "rmse": 22.775516028999732,
+        "exact": 0.0059068037628527675,
+        "within_one": 0.02384598556114636,
+        "under": 0.01312623058411726,
+        "over": 0.98096696565303,
+        "max_absolute": 64
+      },
+      "total": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 69.53992561802669,
+        "mae": 14.99956245898053,
+        "bias": 14.86392474294465,
+        "rmse": 18.823821351507327,
+        "exact": 0.00656311529205863,
+        "within_one": 0.03522205206738132,
+        "under": 0.01881426383723474,
+        "over": 0.9746226208707066,
+        "max_absolute": 57
+      },
+      "known_count": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 55.23474075694596,
+        "mae": 5.470575366440603,
+        "bias": 0.5587398818639248,
+        "rmse": 8.081784970198635,
+        "exact": 0.17632903084664187,
+        "within_one": 0.3445635528330781,
+        "under": 0.40100634434478233,
+        "over": 0.4226646248085758,
+        "max_absolute": 33
+      }
+    },
+    "assigned": 307,
+    "links": {
+      "proposals": 75,
+      "same": 48,
+      "different": 0,
+      "unverified": 27,
+      "evaluable_fraction": 0.64,
+      "same_fraction": 1.0,
+      "possible_global_pairs": 199,
+      "possible_local_pairs": 186,
+      "fraction_all": 0.24120603015075376,
+      "fraction_assignable": 0.25806451612903225
+    },
+    "totals": {
+      "collapsed_different": 0,
+      "remaining_duplicates": 29407,
+      "correct_collapse": 10626,
+      "missed_occupied": 27517,
+      "unknown_only": 65389,
+      "unverified_collapse": 4375
+    },
+    "daily_mae": [
+      3.705263157894737,
+      14.085501858736059,
+      16.48421052631579,
+      16.72176308539945,
+      20.117224880382775,
+      4.1045454545454545,
+      22.29787234042553,
+      20.032894736842106
+    ]
+  },
+  "reduced": {
+    "anchors": 540,
+    "scores": {
+      "raw": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 74.02297090352221,
+        "mae": 19.462043316560926,
+        "bias": 19.346970028440165,
+        "rmse": 23.961570450525155,
+        "exact": 0.004594180704441042,
+        "within_one": 0.01618901772041129,
+        "under": 0.014438853642528986,
+        "over": 0.98096696565303,
+        "max_absolute": 71
+      },
+      "local": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 68.85211113541895,
+        "mae": 14.550207831984249,
+        "bias": 14.176110260336907,
+        "rmse": 18.60690198757299,
+        "exact": 0.012032378035440822,
+        "within_one": 0.04353533143732225,
+        "under": 0.0409100853204988,
+        "over": 0.9470575366440603,
+        "max_absolute": 58
+      },
+      "total": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 62.38350470356596,
+        "mae": 8.678407350689127,
+        "bias": 7.707503828483921,
+        "rmse": 11.184330930725002,
+        "exact": 0.02625246116823452,
+        "within_one": 0.10522861518267337,
+        "under": 0.10719754977029096,
+        "over": 0.8665499890614745,
+        "max_absolute": 35
+      },
+      "known_count": {
+        "n": 4571,
+        "mean_reference": 54.67600087508204,
+        "mean_prediction": 49.62065193611901,
+        "mae": 6.154451979873113,
+        "bias": -5.055348938963028,
+        "rmse": 9.017424004751586,
+        "exact": 0.19492452417414133,
+        "within_one": 0.34915773353751917,
+        "under": 0.6598118573616276,
+        "over": 0.14526361846423103,
+        "max_absolute": 34
+      }
+    },
+    "assigned": 314,
+    "links": {
+      "proposals": 131,
+      "same": 87,
+      "different": 0,
+      "unverified": 44,
+      "evaluable_fraction": 0.6641221374045801,
+      "same_fraction": 1.0,
+      "possible_global_pairs": 199,
+      "possible_local_pairs": 189,
+      "fraction_all": 0.4371859296482412,
+      "fraction_assignable": 0.4603174603174603
+    },
+    "totals": {
+      "collapsed_different": 0,
+      "remaining_duplicates": 13357,
+      "correct_collapse": 21907,
+      "missed_occupied": 37080,
+      "unknown_only": 58339,
+      "unverified_collapse": 7661
+    },
+    "daily_mae": [
+      3.4273684210526314,
+      6.438661710037175,
+      9.14436090225564,
+      9.353535353535353,
+      11.423444976076555,
+      3.868181818181818,
+      13.75531914893617,
+      12.407894736842104
+    ]
+  }
+}

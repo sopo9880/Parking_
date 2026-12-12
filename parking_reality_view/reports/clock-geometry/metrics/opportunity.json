@@ -1,0 +1,338 @@
+{
+  "frequencies": {
+    "2": {
+      "top_left__bottom_left": {
+        "fold1": {
+          "ticks": 580,
+          "coactive": 81,
+          "blocks": 6,
+          "upper_pairs": 87,
+          "hull_fraction": [
+            0.43376419454787385,
+            0.25042241048414365
+          ],
+          "active": [
+            103,
+            254
+          ],
+          "zero_lag": 81,
+          "min_all_lags": 74,
+          "max_all_lags": 81
+        },
+        "fold2": {
+          "ticks": 580,
+          "coactive": 2,
+          "blocks": 1,
+          "upper_pairs": 2,
+          "hull_fraction": [
+            0.0,
+            0.0
+          ],
+          "active": [
+            3,
+            201
+          ],
+          "zero_lag": 2,
+          "min_all_lags": 0,
+          "max_all_lags": 3
+        },
+        "holdout": {
+          "ticks": 1150,
+          "coactive": 65,
+          "blocks": 10,
+          "upper_pairs": 68,
+          "hull_fraction": [
+            0.4036035264311707,
+            0.4262577728070737
+          ],
+          "active": [
+            104,
+            356
+          ],
+          "inside_both": 9,
+          "matching_times": 3,
+          "zero_lag": 65,
+          "min_all_lags": 58,
+          "max_all_lags": 68
+        }
+      },
+      "top_left__bottom_right": {
+        "fold1": {
+          "ticks": 580,
+          "coactive": 1,
+          "blocks": 1,
+          "upper_pairs": 1,
+          "hull_fraction": [
+            0.0,
+            0.0
+          ],
+          "active": [
+            103,
+            98
+          ],
+          "zero_lag": 1,
+          "min_all_lags": 1,
+          "max_all_lags": 2
+        },
+        "fold2": {
+          "ticks": 580,
+          "coactive": 0,
+          "blocks": 0,
+          "upper_pairs": 0,
+          "hull_fraction": [
+            0.0,
+            0.0
+          ],
+          "active": [
+            3,
+            96
+          ],
+          "zero_lag": 0,
+          "min_all_lags": 0,
+          "max_all_lags": 1
+        },
+        "holdout": {
+          "ticks": 1150,
+          "coactive": 37,
+          "blocks": 11,
+          "upper_pairs": 37,
+          "hull_fraction": [
+            0.3558425438706329,
+            0.11182210510503923
+          ],
+          "active": [
+            104,
+            458
+          ],
+          "inside_both": null,
+          "matching_times": null,
+          "zero_lag": 37,
+          "min_all_lags": 34,
+          "max_all_lags": 43
+        }
+      },
+      "bottom_left__bottom_right": {
+        "fold1": {
+          "ticks": 580,
+          "coactive": 48,
+          "blocks": 6,
+          "upper_pairs": 51,
+          "hull_fraction": [
+            0.30725378682653015,
+            0.23944267584492293
+          ],
+          "active": [
+            254,
+            97
+          ],
+          "zero_lag": 44,
+          "min_all_lags": 44,
+          "max_all_lags": 52
+        },
+        "fold2": {
+          "ticks": 580,
+          "coactive": 27,
+          "blocks": 9,
+          "upper_pairs": 27,
+          "hull_fraction": [
+            0.17893382284509332,
+            0.08557678876415922
+          ],
+          "active": [
+            201,
+            95
+          ],
+          "zero_lag": 30,
+          "min_all_lags": 22,
+          "max_all_lags": 34
+        },
+        "holdout": {
+          "ticks": 1150,
+          "coactive": 145,
+          "blocks": 26,
+          "upper_pairs": 151,
+          "hull_fraction": [
+            0.6146009506128323,
+            0.5060673097652753
+          ],
+          "active": [
+            356,
+            457
+          ],
+          "inside_both": 0,
+          "matching_times": 0,
+          "zero_lag": 147,
+          "min_all_lags": 134,
+          "max_all_lags": 155
+        }
+      }
+    },
+    "5": {
+      "top_left__bottom_left": {
+        "fold1": {
+          "ticks": 1450,
+          "coactive": 192,
+          "blocks": 6,
+          "upper_pairs": 214,
+          "hull_fraction": [
+            0.4676851511043755,
+            0.24801671953394688
+          ],
+          "active": [
+            238,
+            642
+          ],
+          "zero_lag": 192,
+          "min_all_lags": 178,
+          "max_all_lags": 195
+        },
+        "fold2": {
+          "ticks": 1450,
+          "coactive": 6,
+          "blocks": 2,
+          "upper_pairs": 6,
+          "hull_fraction": [
+            0.00507258328572825,
+            0.004433005683021444
+          ],
+          "active": [
+            8,
+            508
+          ],
+          "zero_lag": 6,
+          "min_all_lags": 2,
+          "max_all_lags": 7
+        },
+        "holdout": {
+          "ticks": 2875,
+          "coactive": 164,
+          "blocks": 12,
+          "upper_pairs": 167,
+          "hull_fraction": [
+            0.42065366149575845,
+            0.43237477638908506
+          ],
+          "active": [
+            252,
+            866
+          ],
+          "inside_both": null,
+          "matching_times": null,
+          "zero_lag": 162,
+          "min_all_lags": 142,
+          "max_all_lags": 168
+        }
+      },
+      "top_left__bottom_right": {
+        "fold1": {
+          "ticks": 1450,
+          "coactive": 1,
+          "blocks": 1,
+          "upper_pairs": 1,
+          "hull_fraction": [
+            0.0,
+            0.0
+          ],
+          "active": [
+            238,
+            247
+          ],
+          "zero_lag": 1,
+          "min_all_lags": 0,
+          "max_all_lags": 7
+        },
+        "fold2": {
+          "ticks": 1450,
+          "coactive": 0,
+          "blocks": 0,
+          "upper_pairs": 0,
+          "hull_fraction": [
+            0.0,
+            0.0
+          ],
+          "active": [
+            8,
+            259
+          ],
+          "zero_lag": 0,
+          "min_all_lags": 0,
+          "max_all_lags": 1
+        },
+        "holdout": {
+          "ticks": 2875,
+          "coactive": 80,
+          "blocks": 13,
+          "upper_pairs": 80,
+          "hull_fraction": [
+            0.4044007793548584,
+            0.40174038909207316
+          ],
+          "active": [
+            252,
+            1120
+          ],
+          "inside_both": null,
+          "matching_times": null,
+          "zero_lag": 80,
+          "min_all_lags": 71,
+          "max_all_lags": 91
+        }
+      },
+      "bottom_left__bottom_right": {
+        "fold1": {
+          "ticks": 1450,
+          "coactive": 127,
+          "blocks": 10,
+          "upper_pairs": 144,
+          "hull_fraction": [
+            0.4949217745281522,
+            0.39201870206147327
+          ],
+          "active": [
+            642,
+            245
+          ],
+          "zero_lag": 135,
+          "min_all_lags": 119,
+          "max_all_lags": 139
+        },
+        "fold2": {
+          "ticks": 1450,
+          "coactive": 77,
+          "blocks": 13,
+          "upper_pairs": 77,
+          "hull_fraction": [
+            0.2132462779531357,
+            0.1646074185815148
+          ],
+          "active": [
+            508,
+            261
+          ],
+          "zero_lag": 91,
+          "min_all_lags": 74,
+          "max_all_lags": 93
+        },
+        "holdout": {
+          "ticks": 2875,
+          "coactive": 329,
+          "blocks": 29,
+          "upper_pairs": 348,
+          "hull_fraction": [
+            0.6185451506011513,
+            0.5817035122852879
+          ],
+          "active": [
+            865,
+            1118
+          ],
+          "inside_both": 0,
+          "matching_times": 0,
+          "zero_lag": 358,
+          "min_all_lags": 329,
+          "max_all_lags": 364
+        }
+      }
+    }
+  }
+}

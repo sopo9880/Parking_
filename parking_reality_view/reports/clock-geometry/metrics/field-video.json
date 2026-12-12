@@ -1,0 +1,13 @@
+{
+  "alignment_samples": 372,
+  "mean_luma_absdiff": 1.8739356258691269,
+  "max_panel_mean_absdiff": 2.079348816029144,
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 850,
+    "duration": "1230.500000",
+    "nb_frames": "2461"
+  },
+  "runtime_s": 29.52598759997636
+}
