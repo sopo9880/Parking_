@@ -1,0 +1,5 @@
+﻿method,n,covered,hit,proposals,unmatched,rare,rare_hit,extra,extra_distinct_annotations
+full,9370,9370,6835,11410,4575,1505,245,,
+motion_prior,9370,1295,635,3910,3275,1505,55,0,0
+detector_prior,9370,6090,4590,6360,1770,1505,20,25,5
+transfer,9370,541,295,3303,3008,1505,73,3,2

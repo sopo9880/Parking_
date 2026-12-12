@@ -1,0 +1,9 @@
+﻿reference,method,positions,center,cover90,matched,window_detections,unmatched,active_frames,matched_frames
+same_frame,A,112,55,31,51,143,53,106,50
+same_frame,B,112,68,38,58,184,57,106,56
+same_frame,C,112,79,37,67,1218,600,106,66
+same_frame,history_then_C,112,81,44,67,1192,572,106,65
+archived,A,111,55,31,51,143,54,104,50
+archived,B,111,70,38,59,184,58,104,58
+archived,C,111,78,37,67,1218,603,104,66
+archived,history_then_C,111,82,44,68,1192,575,104,67

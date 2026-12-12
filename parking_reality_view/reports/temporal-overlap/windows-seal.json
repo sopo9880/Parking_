@@ -1,0 +1,36 @@
+{
+  "fits": {
+    "bottom_left__top_left": {
+      "history_frames": 2946,
+      "fit_C": 256,
+      "fit_D": 55
+    },
+    "bottom_right__top_left": {
+      "history_frames": 2946,
+      "fit_C": 72,
+      "fit_D": 4
+    },
+    "top_left__bottom_left": {
+      "history_frames": 2946,
+      "fit_C": 256,
+      "fit_D": 80
+    },
+    "bottom_right__bottom_left": {
+      "history_frames": 2946,
+      "fit_C": 225,
+      "fit_D": 48
+    },
+    "top_left__bottom_right": {
+      "history_frames": 2946,
+      "fit_C": 72,
+      "fit_D": 16
+    },
+    "bottom_left__bottom_right": {
+      "history_frames": 2946,
+      "fit_C": 225,
+      "fit_D": 45
+    }
+  },
+  "sha256": "6b2164b5c57311d518b9e265fb02db5937202131b4e10bc3b0d9c0b2d862e71d",
+  "n": 2272
+}

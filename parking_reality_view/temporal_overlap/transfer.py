@@ -148,4 +148,3 @@ def holm(records):
                           robust=r.get('min_leave_one_block',-1)>0.)
         r['checks'] = conditions
         r['pass_direction'] = all(conditions.values())
-

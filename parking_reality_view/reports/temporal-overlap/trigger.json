@@ -1,0 +1,506 @@
+{
+  "top_left__bottom_left": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 652,
+        "movement": 673,
+        "requests_with_motion": 265,
+        "requests_without_motion": 387,
+        "missed_movement": 408,
+        "hits_in_window": 237,
+        "base_rate": 0.2962147887323944,
+        "given_request": 0.40644171779141103,
+        "coverage": 0.3937592867756315,
+        "coverage_inside_window": 0.3521545319465082
+      },
+      "absent": {
+        "times": 1598,
+        "requests": 387,
+        "movement": 256,
+        "requests_with_motion": 63,
+        "requests_without_motion": 324,
+        "missed_movement": 193,
+        "hits_in_window": 50,
+        "base_rate": 0.16020025031289112,
+        "given_request": 0.16279069767441862,
+        "coverage": 0.24609375,
+        "coverage_inside_window": 0.1953125
+      },
+      "previous": {
+        "times": 674,
+        "requests": 265,
+        "movement": 417,
+        "requests_with_motion": 202,
+        "requests_without_motion": 63,
+        "missed_movement": 215,
+        "hits_in_window": 187,
+        "base_rate": 0.6186943620178041,
+        "given_request": 0.7622641509433963,
+        "coverage": 0.4844124700239808,
+        "coverage_inside_window": 0.44844124700239807
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 444,
+        "movement": 673,
+        "requests_with_motion": 232,
+        "requests_without_motion": 212,
+        "missed_movement": 441,
+        "hits_in_window": 212,
+        "base_rate": 0.2962147887323944,
+        "given_request": 0.5225225225225225,
+        "coverage": 0.3447251114413076,
+        "coverage_inside_window": 0.3150074294205052
+      },
+      "absent": {
+        "times": 1598,
+        "requests": 209,
+        "movement": 256,
+        "requests_with_motion": 47,
+        "requests_without_motion": 162,
+        "missed_movement": 209,
+        "hits_in_window": 38,
+        "base_rate": 0.16020025031289112,
+        "given_request": 0.22488038277511962,
+        "coverage": 0.18359375,
+        "coverage_inside_window": 0.1484375
+      },
+      "previous": {
+        "times": 674,
+        "requests": 235,
+        "movement": 417,
+        "requests_with_motion": 185,
+        "requests_without_motion": 50,
+        "missed_movement": 232,
+        "hits_in_window": 174,
+        "base_rate": 0.6186943620178041,
+        "given_request": 0.7872340425531915,
+        "coverage": 0.44364508393285373,
+        "coverage_inside_window": 0.4172661870503597
+      }
+    }
+  },
+  "top_left__bottom_right": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 652,
+        "movement": 889,
+        "requests_with_motion": 230,
+        "requests_without_motion": 422,
+        "missed_movement": 659,
+        "hits_in_window": 66,
+        "base_rate": 0.3912852112676056,
+        "given_request": 0.35276073619631904,
+        "coverage": 0.25871766029246346,
+        "coverage_inside_window": 0.07424071991001124
+      },
+      "absent": {
+        "times": 1383,
+        "requests": 421,
+        "movement": 377,
+        "requests_with_motion": 99,
+        "requests_without_motion": 322,
+        "missed_movement": 278,
+        "hits_in_window": 16,
+        "base_rate": 0.2725958062183659,
+        "given_request": 0.23515439429928742,
+        "coverage": 0.2625994694960212,
+        "coverage_inside_window": 0.042440318302387266
+      },
+      "previous": {
+        "times": 889,
+        "requests": 231,
+        "movement": 512,
+        "requests_with_motion": 131,
+        "requests_without_motion": 100,
+        "missed_movement": 381,
+        "hits_in_window": 50,
+        "base_rate": 0.5759280089988752,
+        "given_request": 0.5670995670995671,
+        "coverage": 0.255859375,
+        "coverage_inside_window": 0.09765625
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 444,
+        "movement": 889,
+        "requests_with_motion": 162,
+        "requests_without_motion": 282,
+        "missed_movement": 727,
+        "hits_in_window": 54,
+        "base_rate": 0.3912852112676056,
+        "given_request": 0.36486486486486486,
+        "coverage": 0.18222722159730034,
+        "coverage_inside_window": 0.06074240719910011
+      },
+      "absent": {
+        "times": 1383,
+        "requests": 289,
+        "movement": 377,
+        "requests_with_motion": 70,
+        "requests_without_motion": 219,
+        "missed_movement": 307,
+        "hits_in_window": 12,
+        "base_rate": 0.2725958062183659,
+        "given_request": 0.2422145328719723,
+        "coverage": 0.1856763925729443,
+        "coverage_inside_window": 0.03183023872679045
+      },
+      "previous": {
+        "times": 889,
+        "requests": 155,
+        "movement": 512,
+        "requests_with_motion": 92,
+        "requests_without_motion": 63,
+        "missed_movement": 420,
+        "hits_in_window": 42,
+        "base_rate": 0.5759280089988752,
+        "given_request": 0.5935483870967742,
+        "coverage": 0.1796875,
+        "coverage_inside_window": 0.08203125
+      }
+    }
+  },
+  "bottom_left__top_left": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 1220,
+        "movement": 205,
+        "requests_with_motion": 187,
+        "requests_without_motion": 1033,
+        "missed_movement": 18,
+        "hits_in_window": 141,
+        "base_rate": 0.09022887323943662,
+        "given_request": 0.15327868852459017,
+        "coverage": 0.9121951219512195,
+        "coverage_inside_window": 0.6878048780487804
+      },
+      "absent": {
+        "times": 2067,
+        "requests": 1032,
+        "movement": 80,
+        "requests_with_motion": 67,
+        "requests_without_motion": 965,
+        "missed_movement": 13,
+        "hits_in_window": 48,
+        "base_rate": 0.038703434929850025,
+        "given_request": 0.06492248062015504,
+        "coverage": 0.8375,
+        "coverage_inside_window": 0.6
+      },
+      "previous": {
+        "times": 205,
+        "requests": 188,
+        "movement": 125,
+        "requests_with_motion": 120,
+        "requests_without_motion": 68,
+        "missed_movement": 5,
+        "hits_in_window": 93,
+        "base_rate": 0.6097560975609756,
+        "given_request": 0.6382978723404256,
+        "coverage": 0.96,
+        "coverage_inside_window": 0.744
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 1054,
+        "movement": 205,
+        "requests_with_motion": 178,
+        "requests_without_motion": 876,
+        "missed_movement": 27,
+        "hits_in_window": 139,
+        "base_rate": 0.09022887323943662,
+        "given_request": 0.16888045540796964,
+        "coverage": 0.8682926829268293,
+        "coverage_inside_window": 0.6780487804878049
+      },
+      "absent": {
+        "times": 2067,
+        "requests": 880,
+        "movement": 80,
+        "requests_with_motion": 64,
+        "requests_without_motion": 816,
+        "missed_movement": 16,
+        "hits_in_window": 46,
+        "base_rate": 0.038703434929850025,
+        "given_request": 0.07272727272727272,
+        "coverage": 0.8,
+        "coverage_inside_window": 0.575
+      },
+      "previous": {
+        "times": 205,
+        "requests": 174,
+        "movement": 125,
+        "requests_with_motion": 114,
+        "requests_without_motion": 60,
+        "missed_movement": 11,
+        "hits_in_window": 93,
+        "base_rate": 0.6097560975609756,
+        "given_request": 0.6551724137931034,
+        "coverage": 0.912,
+        "coverage_inside_window": 0.744
+      }
+    }
+  },
+  "bottom_left__bottom_right": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 1220,
+        "movement": 889,
+        "requests_with_motion": 523,
+        "requests_without_motion": 697,
+        "missed_movement": 366,
+        "hits_in_window": 160,
+        "base_rate": 0.3912852112676056,
+        "given_request": 0.42868852459016393,
+        "coverage": 0.5883014623172104,
+        "coverage_inside_window": 0.17997750281214847
+      },
+      "absent": {
+        "times": 1383,
+        "requests": 711,
+        "movement": 377,
+        "requests_with_motion": 208,
+        "requests_without_motion": 503,
+        "missed_movement": 169,
+        "hits_in_window": 48,
+        "base_rate": 0.2725958062183659,
+        "given_request": 0.29254571026722925,
+        "coverage": 0.5517241379310345,
+        "coverage_inside_window": 0.1273209549071618
+      },
+      "previous": {
+        "times": 889,
+        "requests": 509,
+        "movement": 512,
+        "requests_with_motion": 315,
+        "requests_without_motion": 194,
+        "missed_movement": 197,
+        "hits_in_window": 112,
+        "base_rate": 0.5759280089988752,
+        "given_request": 0.618860510805501,
+        "coverage": 0.615234375,
+        "coverage_inside_window": 0.21875
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 1054,
+        "movement": 889,
+        "requests_with_motion": 475,
+        "requests_without_motion": 579,
+        "missed_movement": 414,
+        "hits_in_window": 151,
+        "base_rate": 0.3912852112676056,
+        "given_request": 0.4506641366223909,
+        "coverage": 0.5343082114735658,
+        "coverage_inside_window": 0.16985376827896512
+      },
+      "absent": {
+        "times": 1383,
+        "requests": 597,
+        "movement": 377,
+        "requests_with_motion": 185,
+        "requests_without_motion": 412,
+        "missed_movement": 192,
+        "hits_in_window": 45,
+        "base_rate": 0.2725958062183659,
+        "given_request": 0.3098827470686767,
+        "coverage": 0.4907161803713528,
+        "coverage_inside_window": 0.11936339522546419
+      },
+      "previous": {
+        "times": 889,
+        "requests": 457,
+        "movement": 512,
+        "requests_with_motion": 290,
+        "requests_without_motion": 167,
+        "missed_movement": 222,
+        "hits_in_window": 106,
+        "base_rate": 0.5759280089988752,
+        "given_request": 0.6345733041575492,
+        "coverage": 0.56640625,
+        "coverage_inside_window": 0.20703125
+      }
+    }
+  },
+  "bottom_right__top_left": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 796,
+        "movement": 205,
+        "requests_with_motion": 60,
+        "requests_without_motion": 736,
+        "missed_movement": 145,
+        "hits_in_window": 6,
+        "base_rate": 0.09022887323943662,
+        "given_request": 0.07537688442211055,
+        "coverage": 0.2926829268292683,
+        "coverage_inside_window": 0.02926829268292683
+      },
+      "absent": {
+        "times": 2067,
+        "requests": 742,
+        "movement": 80,
+        "requests_with_motion": 41,
+        "requests_without_motion": 701,
+        "missed_movement": 39,
+        "hits_in_window": 4,
+        "base_rate": 0.038703434929850025,
+        "given_request": 0.05525606469002695,
+        "coverage": 0.5125,
+        "coverage_inside_window": 0.05
+      },
+      "previous": {
+        "times": 205,
+        "requests": 54,
+        "movement": 125,
+        "requests_with_motion": 19,
+        "requests_without_motion": 35,
+        "missed_movement": 106,
+        "hits_in_window": 2,
+        "base_rate": 0.6097560975609756,
+        "given_request": 0.35185185185185186,
+        "coverage": 0.152,
+        "coverage_inside_window": 0.016
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 720,
+        "movement": 205,
+        "requests_with_motion": 50,
+        "requests_without_motion": 670,
+        "missed_movement": 155,
+        "hits_in_window": 4,
+        "base_rate": 0.09022887323943662,
+        "given_request": 0.06944444444444445,
+        "coverage": 0.24390243902439024,
+        "coverage_inside_window": 0.01951219512195122
+      },
+      "absent": {
+        "times": 2067,
+        "requests": 674,
+        "movement": 80,
+        "requests_with_motion": 35,
+        "requests_without_motion": 639,
+        "missed_movement": 45,
+        "hits_in_window": 4,
+        "base_rate": 0.038703434929850025,
+        "given_request": 0.05192878338278932,
+        "coverage": 0.4375,
+        "coverage_inside_window": 0.05
+      },
+      "previous": {
+        "times": 205,
+        "requests": 46,
+        "movement": 125,
+        "requests_with_motion": 15,
+        "requests_without_motion": 31,
+        "missed_movement": 110,
+        "hits_in_window": 0,
+        "base_rate": 0.6097560975609756,
+        "given_request": 0.32608695652173914,
+        "coverage": 0.12,
+        "coverage_inside_window": 0.0
+      }
+    }
+  },
+  "bottom_right__bottom_left": {
+    "raw_val": {
+      "all": {
+        "times": 2272,
+        "requests": 796,
+        "movement": 673,
+        "requests_with_motion": 331,
+        "requests_without_motion": 465,
+        "missed_movement": 342,
+        "hits_in_window": 71,
+        "base_rate": 0.2962147887323944,
+        "given_request": 0.4158291457286432,
+        "coverage": 0.4918276374442793,
+        "coverage_inside_window": 0.10549777117384844
+      },
+      "absent": {
+        "times": 1598,
+        "requests": 468,
+        "movement": 256,
+        "requests_with_motion": 109,
+        "requests_without_motion": 359,
+        "missed_movement": 147,
+        "hits_in_window": 21,
+        "base_rate": 0.16020025031289112,
+        "given_request": 0.2329059829059829,
+        "coverage": 0.42578125,
+        "coverage_inside_window": 0.08203125
+      },
+      "previous": {
+        "times": 674,
+        "requests": 328,
+        "movement": 417,
+        "requests_with_motion": 222,
+        "requests_without_motion": 106,
+        "missed_movement": 195,
+        "hits_in_window": 50,
+        "base_rate": 0.6186943620178041,
+        "given_request": 0.676829268292683,
+        "coverage": 0.5323741007194245,
+        "coverage_inside_window": 0.11990407673860912
+      }
+    },
+    "val": {
+      "all": {
+        "times": 2272,
+        "requests": 720,
+        "movement": 673,
+        "requests_with_motion": 304,
+        "requests_without_motion": 416,
+        "missed_movement": 369,
+        "hits_in_window": 71,
+        "base_rate": 0.2962147887323944,
+        "given_request": 0.4222222222222222,
+        "coverage": 0.45170876671619614,
+        "coverage_inside_window": 0.10549777117384844
+      },
+      "absent": {
+        "times": 1598,
+        "requests": 419,
+        "movement": 256,
+        "requests_with_motion": 101,
+        "requests_without_motion": 318,
+        "missed_movement": 155,
+        "hits_in_window": 21,
+        "base_rate": 0.16020025031289112,
+        "given_request": 0.24105011933174225,
+        "coverage": 0.39453125,
+        "coverage_inside_window": 0.08203125
+      },
+      "previous": {
+        "times": 674,
+        "requests": 301,
+        "movement": 417,
+        "requests_with_motion": 203,
+        "requests_without_motion": 98,
+        "missed_movement": 214,
+        "hits_in_window": 50,
+        "base_rate": 0.6186943620178041,
+        "given_request": 0.6744186046511628,
+        "coverage": 0.486810551558753,
+        "coverage_inside_window": 0.11990407673860912
+      }
+    }
+  }
+}

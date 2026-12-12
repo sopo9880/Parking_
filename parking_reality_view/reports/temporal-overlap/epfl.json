@@ -1,0 +1,387 @@
+{
+  "all": {
+    "unique_targets": 1874,
+    "prediction_targets": 9370,
+    "pairs": {
+      "0-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 4,
+        "transfer": 48
+      },
+      "0-2": {
+        "n": 374,
+        "prior": 3,
+        "global_only": 5,
+        "transfer": 5
+      },
+      "0-3": {
+        "n": 491,
+        "prior": 121,
+        "global_only": 10,
+        "transfer": 124
+      },
+      "0-4": {
+        "n": 497,
+        "prior": 4,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "0-5": {
+        "n": 333,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 2
+      },
+      "1-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 1,
+        "transfer": 78
+      },
+      "1-2": {
+        "n": 374,
+        "prior": 3,
+        "global_only": 6,
+        "transfer": 5
+      },
+      "1-3": {
+        "n": 491,
+        "prior": 121,
+        "global_only": 123,
+        "transfer": 121
+      },
+      "1-4": {
+        "n": 497,
+        "prior": 4,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "1-5": {
+        "n": 333,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 1
+      },
+      "2-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 8,
+        "transfer": 73
+      },
+      "2-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 12,
+        "transfer": 23
+      },
+      "2-3": {
+        "n": 491,
+        "prior": 121,
+        "global_only": 153,
+        "transfer": 127
+      },
+      "2-4": {
+        "n": 497,
+        "prior": 4,
+        "global_only": 6,
+        "transfer": 7
+      },
+      "2-5": {
+        "n": 333,
+        "prior": 1,
+        "global_only": 17,
+        "transfer": 2
+      },
+      "3-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 42,
+        "transfer": 69
+      },
+      "3-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 6,
+        "transfer": 8
+      },
+      "3-2": {
+        "n": 374,
+        "prior": 3,
+        "global_only": 6,
+        "transfer": 8
+      },
+      "3-4": {
+        "n": 497,
+        "prior": 4,
+        "global_only": 5,
+        "transfer": 7
+      },
+      "3-5": {
+        "n": 333,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 4
+      },
+      "4-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 1,
+        "transfer": 78
+      },
+      "4-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 2,
+        "transfer": 7
+      },
+      "4-2": {
+        "n": 374,
+        "prior": 3,
+        "global_only": 5,
+        "transfer": 5
+      },
+      "4-3": {
+        "n": 491,
+        "prior": 121,
+        "global_only": 123,
+        "transfer": 121
+      },
+      "4-5": {
+        "n": 333,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 2
+      },
+      "5-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 4,
+        "transfer": 78
+      },
+      "5-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 5,
+        "transfer": 8
+      },
+      "5-2": {
+        "n": 374,
+        "prior": 3,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "5-3": {
+        "n": 491,
+        "prior": 121,
+        "global_only": 124,
+        "transfer": 121
+      },
+      "5-4": {
+        "n": 497,
+        "prior": 4,
+        "global_only": 6,
+        "transfer": 6
+      }
+    },
+    "coverage": {
+      "prior": 0.11366061899679829,
+      "global_only": 0.07534685165421558,
+      "transfer": 0.12273212379935966
+    }
+  },
+  "rare": {
+    "unique_targets": 301,
+    "prediction_targets": 1505,
+    "pairs": {
+      "0-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 4,
+        "transfer": 48
+      },
+      "0-2": {
+        "n": 11,
+        "prior": 3,
+        "global_only": 5,
+        "transfer": 5
+      },
+      "0-3": {
+        "n": 7,
+        "prior": 0,
+        "global_only": 2,
+        "transfer": 0
+      },
+      "0-4": {
+        "n": 13,
+        "prior": 4,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "0-5": {
+        "n": 91,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 2
+      },
+      "1-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 1,
+        "transfer": 78
+      },
+      "1-2": {
+        "n": 11,
+        "prior": 3,
+        "global_only": 6,
+        "transfer": 5
+      },
+      "1-3": {
+        "n": 7,
+        "prior": 0,
+        "global_only": 2,
+        "transfer": 0
+      },
+      "1-4": {
+        "n": 13,
+        "prior": 4,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "1-5": {
+        "n": 91,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 1
+      },
+      "2-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 8,
+        "transfer": 73
+      },
+      "2-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 12,
+        "transfer": 23
+      },
+      "2-3": {
+        "n": 7,
+        "prior": 0,
+        "global_only": 3,
+        "transfer": 1
+      },
+      "2-4": {
+        "n": 13,
+        "prior": 4,
+        "global_only": 6,
+        "transfer": 7
+      },
+      "2-5": {
+        "n": 91,
+        "prior": 1,
+        "global_only": 6,
+        "transfer": 2
+      },
+      "3-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 42,
+        "transfer": 69
+      },
+      "3-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 6,
+        "transfer": 8
+      },
+      "3-2": {
+        "n": 11,
+        "prior": 3,
+        "global_only": 6,
+        "transfer": 5
+      },
+      "3-4": {
+        "n": 13,
+        "prior": 4,
+        "global_only": 5,
+        "transfer": 7
+      },
+      "3-5": {
+        "n": 91,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 2
+      },
+      "4-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 1,
+        "transfer": 78
+      },
+      "4-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 2,
+        "transfer": 7
+      },
+      "4-2": {
+        "n": 11,
+        "prior": 3,
+        "global_only": 5,
+        "transfer": 5
+      },
+      "4-3": {
+        "n": 7,
+        "prior": 0,
+        "global_only": 2,
+        "transfer": 0
+      },
+      "4-5": {
+        "n": 91,
+        "prior": 1,
+        "global_only": 5,
+        "transfer": 2
+      },
+      "5-0": {
+        "n": 91,
+        "prior": 77,
+        "global_only": 4,
+        "transfer": 78
+      },
+      "5-1": {
+        "n": 88,
+        "prior": 7,
+        "global_only": 5,
+        "transfer": 8
+      },
+      "5-2": {
+        "n": 11,
+        "prior": 3,
+        "global_only": 4,
+        "transfer": 4
+      },
+      "5-3": {
+        "n": 7,
+        "prior": 0,
+        "global_only": 3,
+        "transfer": 0
+      },
+      "5-4": {
+        "n": 13,
+        "prior": 4,
+        "global_only": 6,
+        "transfer": 6
+      }
+    },
+    "coverage": {
+      "prior": 0.30564784053156147,
+      "global_only": 0.11561461794019934,
+      "transfer": 0.35348837209302325
+    }
+  },
+  "labels_read": 3554,
+  "predictions_sha256": "bc1058747b430dad8bcd1794b9137a061f1ba74d5a92911e1c97c8e69638fc8f",
+  "seconds": 2.648482300020987
+}

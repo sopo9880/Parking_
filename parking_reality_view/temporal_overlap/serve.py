@@ -4,6 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import os
 import re
+import socket
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 import webbrowser
@@ -25,6 +26,16 @@ def span(value,size):
     end=min(size-1,int(b)) if a and b else size-1
     if start>end:return None
     return start,end
+
+
+class LocalServer(ThreadingHTTPServer):
+    # Windows HTTPServer's default REUSEADDR can silently create two listeners.
+    allow_reuse_address = (os.name != 'nt')
+
+    def server_bind(self):
+        if hasattr(socket,'SO_EXCLUSIVEADDRUSE'):
+            self.socket.setsockopt(socket.SOL_SOCKET,socket.SO_EXCLUSIVEADDRUSE,1)
+        super().server_bind()
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -84,7 +95,7 @@ if __name__=='__main__':
     for k,(path,_) in FILES.items():
         if k!='/summary' and not path.is_file():raise FileNotFoundError(path)
     try:
-        server=ThreadingHTTPServer(('127.0.0.1',8791),Handler)
+        server=LocalServer(('127.0.0.1',8791),Handler)
     except OSError:
         with urlopen(url,timeout=2) as resp:
             if resp.headers.get('X-Parking-Viewer')!='temporal-overlap':

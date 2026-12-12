@@ -113,4 +113,3 @@ if __name__=='__main__':
     verify_logs(args.archive)
     compare_publication()
     if args.browser:check_browser()
-

@@ -94,4 +94,3 @@ if __name__=='__main__':
     for k in ('raw','primary','exterior'):
         print(k,[(t,v['both'],*[round(v.get(n) or 0,3) for n in ['shift_fit','same_pixel','transfer','min_leave_one_block']])
                  for t,v in list(result[k].items())[:3]])
-

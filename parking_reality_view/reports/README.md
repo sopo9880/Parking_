@@ -55,3 +55,4 @@
 - [Work 관찰 방식 최종 비교 · 동일성 확정 없는 잠정 수량 가설](parking-count-hypotheses/README.md)
 - [PlayBanana3 기반 주차장 상대 깊이와 지면 검증](playbanana/README.md)
 - [PlayBanana3 후속 검증 · 지면 일관성과 실제 정확도](banana-validation/README.md)
+- [세 CCTV의 관측 공백 · 다른 화면이 차량 탐색을 도울 수 있는가](temporal-overlap/README.md)

@@ -1,0 +1,53 @@
+{
+  "A": {
+    "unmatched": 53,
+    "at_no_reference_motion": 23,
+    "contained_by_reference": 42,
+    "edge_3px": 53,
+    "newly_matched_after_clipping_reference": 40,
+    "ticks_with_unmatched": 50,
+    "most_frequent_cell": 24,
+    "max_contribution_one_roi": 53,
+    "event_integrity": {
+      "blocks_with_motion": 9,
+      "totals": [
+        112,
+        51
+      ]
+    }
+  },
+  "B": {
+    "unmatched": 57,
+    "at_no_reference_motion": 28,
+    "contained_by_reference": 46,
+    "edge_3px": 53,
+    "newly_matched_after_clipping_reference": 43,
+    "ticks_with_unmatched": 51,
+    "most_frequent_cell": 18,
+    "max_contribution_one_roi": 37,
+    "event_integrity": {
+      "blocks_with_motion": 9,
+      "totals": [
+        112,
+        58
+      ]
+    }
+  },
+  "C": {
+    "unmatched": 600,
+    "at_no_reference_motion": 554,
+    "contained_by_reference": 321,
+    "edge_3px": 463,
+    "newly_matched_after_clipping_reference": 268,
+    "ticks_with_unmatched": 276,
+    "most_frequent_cell": 301,
+    "max_contribution_one_roi": 543,
+    "event_integrity": {
+      "blocks_with_motion": 9,
+      "totals": [
+        112,
+        67
+      ]
+    }
+  }
+}

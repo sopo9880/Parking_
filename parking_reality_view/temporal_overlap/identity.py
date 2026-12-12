@@ -121,4 +121,3 @@ if __name__=='__main__':
     summary={k:report(c) for k,c in aggregate.items()}
     dump('identity.json',dict(summary=summary,scenes=scenes,seconds=perf_counter()-start))
     for name,r in summary.items():print(name,r['rank'],r['precision'],r['recall'])
-

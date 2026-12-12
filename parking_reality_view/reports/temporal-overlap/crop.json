@@ -1,0 +1,123 @@
+{
+  "resources": {
+    "device": "NVIDIA GeForce RTX 5060 Ti",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191",
+    "fp16": true,
+    "max_cuda_MiB": 89.95166015625,
+    "max_process_MiB": 1953.265625,
+    "measured": {
+      "full": {
+        "n": 1137,
+        "mean_ms": 14.564609674269148,
+        "p50_ms": 14.483899984043092,
+        "p95_ms": 16.749720001826063
+      },
+      "A": {
+        "n": 1137,
+        "mean_ms": 12.12790800335206,
+        "p50_ms": 12.024399999063462,
+        "p95_ms": 14.30394000490196
+      },
+      "B": {
+        "n": 1137,
+        "mean_ms": 11.449621724113888,
+        "p50_ms": 11.31050000549294,
+        "p95_ms": 13.664660009089857
+      },
+      "C": {
+        "n": 1137,
+        "mean_ms": 11.724099207886765,
+        "p50_ms": 11.665500001981854,
+        "p95_ms": 13.829219999024644
+      }
+    },
+    "weights_sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"
+  },
+  "decision_hash": "58b8e1d366dbd79c3140648b70087869bbe2ec40353c7e5d5cbb50cf6500be7e",
+  "view": "bottom_left__top_left",
+  "same_frame": {
+    "A": {
+      "positions": 112,
+      "center": 55,
+      "cover90": 31,
+      "matched": 51,
+      "window_detections": 143,
+      "unmatched": 53,
+      "active_frames": 106,
+      "matched_frames": 50
+    },
+    "B": {
+      "positions": 112,
+      "center": 68,
+      "cover90": 38,
+      "matched": 58,
+      "window_detections": 184,
+      "unmatched": 57,
+      "active_frames": 106,
+      "matched_frames": 56
+    },
+    "C": {
+      "positions": 112,
+      "center": 79,
+      "cover90": 37,
+      "matched": 67,
+      "window_detections": 1218,
+      "unmatched": 600,
+      "active_frames": 106,
+      "matched_frames": 66
+    },
+    "history_then_C": {
+      "positions": 112,
+      "center": 81,
+      "cover90": 44,
+      "matched": 67,
+      "window_detections": 1192,
+      "unmatched": 572,
+      "active_frames": 106,
+      "matched_frames": 65
+    }
+  },
+  "archived": {
+    "A": {
+      "positions": 111,
+      "center": 55,
+      "cover90": 31,
+      "matched": 51,
+      "window_detections": 143,
+      "unmatched": 54,
+      "active_frames": 104,
+      "matched_frames": 50
+    },
+    "B": {
+      "positions": 111,
+      "center": 70,
+      "cover90": 38,
+      "matched": 59,
+      "window_detections": 184,
+      "unmatched": 58,
+      "active_frames": 104,
+      "matched_frames": 58
+    },
+    "C": {
+      "positions": 111,
+      "center": 78,
+      "cover90": 37,
+      "matched": 67,
+      "window_detections": 1218,
+      "unmatched": 603,
+      "active_frames": 104,
+      "matched_frames": 66
+    },
+    "history_then_C": {
+      "positions": 111,
+      "center": 82,
+      "cover90": 44,
+      "matched": 68,
+      "window_detections": 1192,
+      "unmatched": 575,
+      "active_frames": 104,
+      "matched_frames": 67
+    }
+  }
+}

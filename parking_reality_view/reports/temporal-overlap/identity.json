@@ -1,0 +1,1078 @@
+{
+  "summary": {
+    "O": {
+      "counts": {
+        "camera_pairs": 88,
+        "simultaneous_pair_frames": 12828,
+        "true_pairs": 74352,
+        "nominations": 42347,
+        "correct": 24613,
+        "incorrect": 17734,
+        "multi_queries": 250445,
+        "queries": 147592,
+        "unseen": 33368,
+        "uniform": 13134.94918560462,
+        "uniform_new": 4165.8557609014315,
+        "geo_naive": 14328.0,
+        "geo_naive_new": 4625.0,
+        "shuffled": 21703.625036075035,
+        "shuffled_new": 6335.958333333334,
+        "transfer": 77794.12503607504,
+        "transfer_new": 18156.958333333332,
+        "no_shared_frames": 951,
+        "no_shared_wrong": 1191,
+        "no_shared_triggered": 846
+      },
+      "rank": {
+        "uniform": 0.08899499421109966,
+        "geo_naive": 0.09707843243536235,
+        "shuffled": 0.14705150032572928,
+        "transfer": 0.5270890362355347
+      },
+      "unseen_rank": {
+        "uniform": 0.12484583316055596,
+        "geo_naive": 0.13860584991608726,
+        "shuffled": 0.18988127347558542,
+        "transfer": 0.5441428414448972
+      },
+      "precision": 0.58122181028172,
+      "recall": 0.33103346244889176,
+      "wrong_fraction": 0.4187781897182799,
+      "false_trigger_rate_given_no_share": 0.889589905362776
+    },
+    "N": {
+      "counts": {
+        "camera_pairs": 252,
+        "simultaneous_pair_frames": 21746,
+        "true_pairs": 998,
+        "nominations": 36416,
+        "correct": 261,
+        "incorrect": 36155,
+        "no_shared_frames": 21188,
+        "no_shared_wrong": 35485,
+        "no_shared_triggered": 18628,
+        "multi_queries": 302681,
+        "queries": 1861,
+        "unseen": 212,
+        "uniform": 346.4320333805134,
+        "uniform_new": 71.45476190476188,
+        "geo_naive": 57.0,
+        "geo_naive_new": 22.0,
+        "shuffled": 243.7,
+        "shuffled_new": 38.0,
+        "transfer": 934.7,
+        "transfer_new": 171.0
+      },
+      "rank": {
+        "uniform": 0.1861536987536343,
+        "geo_naive": 0.03062869425040301,
+        "shuffled": 0.13095110155830197,
+        "transfer": 0.5022568511552928
+      },
+      "unseen_rank": {
+        "uniform": 0.337050763701707,
+        "geo_naive": 0.10377358490566038,
+        "shuffled": 0.1792452830188679,
+        "transfer": 0.8066037735849056
+      },
+      "precision": 0.007167179261862918,
+      "recall": 0.26152304609218435,
+      "wrong_fraction": 0.9928328207381371,
+      "false_trigger_rate_given_no_share": 0.8791768925807061
+    },
+    "WILDTRACK": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 3990,
+        "true_pairs": 45962,
+        "nominations": 14543,
+        "correct": 7377,
+        "incorrect": 7166,
+        "multi_queries": 128376,
+        "queries": 91924,
+        "unseen": 43194,
+        "uniform": 5939.432656763079,
+        "uniform_new": 2458.5795463343215,
+        "geo_naive": 6150.0,
+        "geo_naive_new": 2202.0,
+        "shuffled": 4145.409563523229,
+        "shuffled_new": 2985.4095635232293,
+        "transfer": 31515.90956352321,
+        "transfer_new": 15013.409563523233
+      },
+      "rank": {
+        "uniform": 0.06461242609941995,
+        "geo_naive": 0.06690309386014534,
+        "shuffled": 0.045096052864575395,
+        "transfer": 0.3428474561977635
+      },
+      "unseen_rank": {
+        "uniform": 0.056919469054366845,
+        "geo_naive": 0.05097930268092791,
+        "shuffled": 0.06911630234577093,
+        "transfer": 0.3475809039108032
+      },
+      "precision": 0.5072543491714226,
+      "recall": 0.16050215395326575,
+      "wrong_fraction": 0.4927456508285773,
+      "false_trigger_rate_given_no_share": null
+    }
+  },
+  "scenes": {
+    "Town06-N-dawn": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 807,
+        "true_pairs": 0,
+        "nominations": 782,
+        "correct": 0,
+        "incorrect": 782,
+        "no_shared_frames": 807,
+        "no_shared_wrong": 782,
+        "no_shared_triggered": 618,
+        "multi_queries": 5962,
+        "queries": 0,
+        "unseen": 0,
+        "uniform": 0.0,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 0.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0,
+      "recall": null,
+      "wrong_fraction": 1.0,
+      "false_trigger_rate_given_no_share": 0.7657992565055762
+    },
+    "Town06-N-day": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1150,
+        "true_pairs": 0,
+        "nominations": 1241,
+        "correct": 0,
+        "incorrect": 1241,
+        "no_shared_frames": 1150,
+        "no_shared_wrong": 1241,
+        "no_shared_triggered": 941,
+        "multi_queries": 8177,
+        "queries": 0,
+        "unseen": 0,
+        "uniform": 0.0,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 0.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0,
+      "recall": null,
+      "wrong_fraction": 1.0,
+      "false_trigger_rate_given_no_share": 0.8182608695652174
+    },
+    "Town06-N-night": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1135,
+        "true_pairs": 0,
+        "nominations": 1161,
+        "correct": 0,
+        "incorrect": 1161,
+        "no_shared_frames": 1135,
+        "no_shared_wrong": 1161,
+        "no_shared_triggered": 881,
+        "multi_queries": 5945,
+        "queries": 0,
+        "unseen": 0,
+        "uniform": 0.0,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 0.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0,
+      "recall": null,
+      "wrong_fraction": 1.0,
+      "false_trigger_rate_given_no_share": 0.7762114537444934
+    },
+    "Town06-N-rain": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1173,
+        "true_pairs": 1,
+        "nominations": 1386,
+        "correct": 0,
+        "incorrect": 1386,
+        "no_shared_frames": 1172,
+        "no_shared_wrong": 1385,
+        "no_shared_triggered": 987,
+        "multi_queries": 10157,
+        "queries": 2,
+        "unseen": 0,
+        "uniform": 0.38596491228070173,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 1.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": 0.19298245614035087,
+        "geo_naive": 0.0,
+        "shuffled": 0.0,
+        "transfer": 0.5
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "wrong_fraction": 1.0,
+      "false_trigger_rate_given_no_share": 0.8421501706484642
+    },
+    "Town06-O-dawn": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 600,
+        "true_pairs": 1040,
+        "nominations": 806,
+        "correct": 634,
+        "incorrect": 172,
+        "multi_queries": 2260,
+        "queries": 1772,
+        "unseen": 1009,
+        "uniform": 507.1499999999998,
+        "uniform_new": 334.64999999999924,
+        "geo_naive": 518.0,
+        "geo_naive_new": 337.0,
+        "shuffled": 426.0,
+        "shuffled_new": 316.0,
+        "transfer": 1177.0,
+        "transfer_new": 726.0,
+        "no_shared_frames": 109,
+        "no_shared_wrong": 60,
+        "no_shared_triggered": 60
+      },
+      "rank": {
+        "uniform": 0.2862020316027087,
+        "geo_naive": 0.29232505643340856,
+        "shuffled": 0.24040632054176073,
+        "transfer": 0.6642212189616253
+      },
+      "unseen_rank": {
+        "uniform": 0.3316650148662034,
+        "geo_naive": 0.333994053518335,
+        "shuffled": 0.313181367690783,
+        "transfer": 0.7195242814667988
+      },
+      "precision": 0.7866004962779156,
+      "recall": 0.6096153846153847,
+      "wrong_fraction": 0.21339950372208435,
+      "false_trigger_rate_given_no_share": 0.5504587155963303
+    },
+    "Town06-O-day": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 506,
+        "true_pairs": 659,
+        "nominations": 708,
+        "correct": 490,
+        "incorrect": 218,
+        "no_shared_frames": 108,
+        "no_shared_wrong": 91,
+        "no_shared_triggered": 91,
+        "multi_queries": 1514,
+        "queries": 1055,
+        "unseen": 562,
+        "uniform": 371.1333333333334,
+        "uniform_new": 193.36666666666727,
+        "geo_naive": 362.0,
+        "geo_naive_new": 173.0,
+        "shuffled": 284.58333333333337,
+        "shuffled_new": 154.0,
+        "transfer": 854.5833333333334,
+        "transfer_new": 477.0
+      },
+      "rank": {
+        "uniform": 0.351785150078989,
+        "geo_naive": 0.34312796208530805,
+        "shuffled": 0.26974723538704587,
+        "transfer": 0.8100315955766193
+      },
+      "unseen_rank": {
+        "uniform": 0.34406880189798444,
+        "geo_naive": 0.30782918149466193,
+        "shuffled": 0.27402135231316727,
+        "transfer": 0.8487544483985765
+      },
+      "precision": 0.692090395480226,
+      "recall": 0.7435508345978755,
+      "wrong_fraction": 0.307909604519774,
+      "false_trigger_rate_given_no_share": 0.8425925925925926
+    },
+    "Town06-O-night": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 711,
+        "true_pairs": 1054,
+        "nominations": 857,
+        "correct": 568,
+        "incorrect": 289,
+        "no_shared_frames": 136,
+        "no_shared_wrong": 123,
+        "no_shared_triggered": 119,
+        "multi_queries": 2835,
+        "queries": 1752,
+        "unseen": 870,
+        "uniform": 526.5642857142855,
+        "uniform_new": 243.33095238095223,
+        "geo_naive": 479.0,
+        "geo_naive_new": 186.0,
+        "shuffled": 482.0499999999996,
+        "shuffled_new": 254.4666666666666,
+        "transfer": 1067.5500000000006,
+        "transfer_new": 408.96666666666624
+      },
+      "rank": {
+        "uniform": 0.30055039138943235,
+        "geo_naive": 0.2734018264840183,
+        "shuffled": 0.2751426940639267,
+        "transfer": 0.6093321917808223
+      },
+      "unseen_rank": {
+        "uniform": 0.2796907498631635,
+        "geo_naive": 0.21379310344827587,
+        "shuffled": 0.2924904214559386,
+        "transfer": 0.4700766283524899
+      },
+      "precision": 0.662777129521587,
+      "recall": 0.538899430740038,
+      "wrong_fraction": 0.3372228704784131,
+      "false_trigger_rate_given_no_share": 0.875
+    },
+    "Town06-O-rain": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 663,
+        "true_pairs": 962,
+        "nominations": 977,
+        "correct": 672,
+        "incorrect": 305,
+        "no_shared_frames": 162,
+        "no_shared_wrong": 142,
+        "no_shared_triggered": 140,
+        "multi_queries": 3000,
+        "queries": 1822,
+        "unseen": 1024,
+        "uniform": 664.4857142857135,
+        "uniform_new": 421.0999999999994,
+        "geo_naive": 637.0,
+        "geo_naive_new": 384.0,
+        "shuffled": 624.5,
+        "shuffled_new": 347.5,
+        "transfer": 1437.5,
+        "transfer_new": 773.5
+      },
+      "rank": {
+        "uniform": 0.36470127018974396,
+        "geo_naive": 0.34961580680570803,
+        "shuffled": 0.342755214050494,
+        "transfer": 0.7889681668496158
+      },
+      "unseen_rank": {
+        "uniform": 0.4112304687499994,
+        "geo_naive": 0.375,
+        "shuffled": 0.33935546875,
+        "transfer": 0.75537109375
+      },
+      "precision": 0.6878198567041965,
+      "recall": 0.6985446985446986,
+      "wrong_fraction": 0.31218014329580346,
+      "false_trigger_rate_given_no_share": 0.8641975308641975
+    },
+    "Town07-N-dawn": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1001,
+        "true_pairs": 88,
+        "nominations": 615,
+        "correct": 75,
+        "incorrect": 540,
+        "no_shared_frames": 924,
+        "no_shared_wrong": 526,
+        "no_shared_triggered": 508,
+        "multi_queries": 1184,
+        "queries": 123,
+        "unseen": 80,
+        "uniform": 52.01666666666665,
+        "uniform_new": 34.550000000000004,
+        "geo_naive": 19.0,
+        "geo_naive_new": 17.0,
+        "shuffled": 25.0,
+        "shuffled_new": 8.0,
+        "transfer": 109.0,
+        "transfer_new": 72.0
+      },
+      "rank": {
+        "uniform": 0.42289972899728984,
+        "geo_naive": 0.15447154471544716,
+        "shuffled": 0.2032520325203252,
+        "transfer": 0.8861788617886179
+      },
+      "unseen_rank": {
+        "uniform": 0.43187500000000006,
+        "geo_naive": 0.2125,
+        "shuffled": 0.1,
+        "transfer": 0.9
+      },
+      "precision": 0.12195121951219512,
+      "recall": 0.8522727272727273,
+      "wrong_fraction": 0.8780487804878049,
+      "false_trigger_rate_given_no_share": 0.5497835497835498
+    },
+    "Town07-N-day": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1290,
+        "true_pairs": 97,
+        "nominations": 819,
+        "correct": 41,
+        "incorrect": 778,
+        "no_shared_frames": 1216,
+        "no_shared_wrong": 744,
+        "no_shared_triggered": 689,
+        "multi_queries": 2188,
+        "queries": 144,
+        "unseen": 11,
+        "uniform": 51.98333333333335,
+        "uniform_new": 4.5,
+        "geo_naive": 21.0,
+        "geo_naive_new": 2.0,
+        "shuffled": 107.7,
+        "shuffled_new": 0.0,
+        "transfer": 90.7,
+        "transfer_new": 7.0
+      },
+      "rank": {
+        "uniform": 0.3609953703703705,
+        "geo_naive": 0.14583333333333334,
+        "shuffled": 0.7479166666666667,
+        "transfer": 0.6298611111111111
+      },
+      "unseen_rank": {
+        "uniform": 0.4090909090909091,
+        "geo_naive": 0.18181818181818182,
+        "shuffled": 0.0,
+        "transfer": 0.6363636363636364
+      },
+      "precision": 0.050061050061050064,
+      "recall": 0.422680412371134,
+      "wrong_fraction": 0.9499389499389499,
+      "false_trigger_rate_given_no_share": 0.5666118421052632
+    },
+    "Town07-N-night": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 1764,
+        "true_pairs": 192,
+        "nominations": 1836,
+        "correct": 106,
+        "incorrect": 1730,
+        "no_shared_frames": 1645,
+        "no_shared_wrong": 1622,
+        "no_shared_triggered": 1271,
+        "multi_queries": 5535,
+        "queries": 363,
+        "unseen": 119,
+        "uniform": 98.5250000000001,
+        "uniform_new": 31.404761904761884,
+        "geo_naive": 16.0,
+        "geo_naive_new": 3.0,
+        "shuffled": 109.0,
+        "shuffled_new": 29.0,
+        "transfer": 248.0,
+        "transfer_new": 90.0
+      },
+      "rank": {
+        "uniform": 0.27141873278236944,
+        "geo_naive": 0.0440771349862259,
+        "shuffled": 0.3002754820936639,
+        "transfer": 0.6831955922865014
+      },
+      "unseen_rank": {
+        "uniform": 0.26390556222488976,
+        "geo_naive": 0.025210084033613446,
+        "shuffled": 0.24369747899159663,
+        "transfer": 0.7563025210084033
+      },
+      "precision": 0.05773420479302832,
+      "recall": 0.5520833333333334,
+      "wrong_fraction": 0.9422657952069716,
+      "false_trigger_rate_given_no_share": 0.772644376899696
+    },
+    "Town07-N-rain": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 747,
+        "true_pairs": 10,
+        "nominations": 444,
+        "correct": 10,
+        "incorrect": 434,
+        "no_shared_frames": 737,
+        "no_shared_wrong": 434,
+        "no_shared_triggered": 418,
+        "multi_queries": 866,
+        "queries": 10,
+        "unseen": 2,
+        "uniform": 4.0,
+        "uniform_new": 1.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 1.0,
+        "shuffled_new": 1.0,
+        "transfer": 10.0,
+        "transfer_new": 2.0
+      },
+      "rank": {
+        "uniform": 0.4,
+        "geo_naive": 0.0,
+        "shuffled": 0.1,
+        "transfer": 1.0
+      },
+      "unseen_rank": {
+        "uniform": 0.5,
+        "geo_naive": 0.0,
+        "shuffled": 0.5,
+        "transfer": 1.0
+      },
+      "precision": 0.02252252252252252,
+      "recall": 1.0,
+      "wrong_fraction": 0.9774774774774775,
+      "false_trigger_rate_given_no_share": 0.5671641791044776
+    },
+    "Town07-O-dawn": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 972,
+        "true_pairs": 2825,
+        "nominations": 3212,
+        "correct": 1401,
+        "incorrect": 1811,
+        "multi_queries": 14289,
+        "queries": 5650,
+        "unseen": 2108,
+        "uniform": 763.6619880119855,
+        "uniform_new": 287.00437895437994,
+        "geo_naive": 643.0,
+        "geo_naive_new": 216.0,
+        "shuffled": 442.0,
+        "shuffled_new": 100.0,
+        "transfer": 3786.0,
+        "transfer_new": 1329.0,
+        "no_shared_frames": 131,
+        "no_shared_wrong": 286,
+        "no_shared_triggered": 131
+      },
+      "rank": {
+        "uniform": 0.13516141380743107,
+        "geo_naive": 0.11380530973451328,
+        "shuffled": 0.07823008849557522,
+        "transfer": 0.6700884955752212
+      },
+      "unseen_rank": {
+        "uniform": 0.13615008489296962,
+        "geo_naive": 0.10246679316888045,
+        "shuffled": 0.04743833017077799,
+        "transfer": 0.6304554079696395
+      },
+      "precision": 0.4361768368617684,
+      "recall": 0.495929203539823,
+      "wrong_fraction": 0.5638231631382317,
+      "false_trigger_rate_given_no_share": 1.0
+    },
+    "Town07-O-day": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 972,
+        "true_pairs": 2772,
+        "nominations": 2747,
+        "correct": 1279,
+        "incorrect": 1468,
+        "multi_queries": 15339,
+        "queries": 5544,
+        "unseen": 1408,
+        "uniform": 709.903674103669,
+        "uniform_new": 234.64338439338502,
+        "geo_naive": 739.0,
+        "geo_naive_new": 252.0,
+        "shuffled": 652.0,
+        "shuffled_new": 297.0,
+        "transfer": 3591.0,
+        "transfer_new": 1089.0,
+        "no_shared_frames": 115,
+        "no_shared_wrong": 197,
+        "no_shared_triggered": 115
+      },
+      "rank": {
+        "uniform": 0.12804900326545257,
+        "geo_naive": 0.1332972582972583,
+        "shuffled": 0.1176046176046176,
+        "transfer": 0.6477272727272727
+      },
+      "unseen_rank": {
+        "uniform": 0.16665013096121095,
+        "geo_naive": 0.17897727272727273,
+        "shuffled": 0.2109375,
+        "transfer": 0.7734375
+      },
+      "precision": 0.46559883509282857,
+      "recall": 0.4613997113997114,
+      "wrong_fraction": 0.5344011649071715,
+      "false_trigger_rate_given_no_share": 1.0
+    },
+    "Town07-O-night": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 972,
+        "true_pairs": 5724,
+        "nominations": 2852,
+        "correct": 1221,
+        "incorrect": 1631,
+        "multi_queries": 24546,
+        "queries": 11448,
+        "unseen": 336,
+        "uniform": 928.6505896064656,
+        "uniform_new": 30.715474068415176,
+        "geo_naive": 578.0,
+        "geo_naive_new": 6.0,
+        "shuffled": 32.0,
+        "shuffled_new": 3.0,
+        "transfer": 5350.0,
+        "transfer_new": 255.0
+      },
+      "rank": {
+        "uniform": 0.08111902424934186,
+        "geo_naive": 0.05048916841369672,
+        "shuffled": 0.002795248078266946,
+        "transfer": 0.46733053808525504
+      },
+      "unseen_rank": {
+        "uniform": 0.09141510139409278,
+        "geo_naive": 0.017857142857142856,
+        "shuffled": 0.008928571428571428,
+        "transfer": 0.7589285714285714
+      },
+      "precision": 0.42812061711079946,
+      "recall": 0.21331236897274633,
+      "wrong_fraction": 0.5718793828892006,
+      "false_trigger_rate_given_no_share": null
+    },
+    "Town07-O-rain": {
+      "counts": {
+        "camera_pairs": 6,
+        "simultaneous_pair_frames": 972,
+        "true_pairs": 2280,
+        "nominations": 2646,
+        "correct": 1436,
+        "incorrect": 1210,
+        "multi_queries": 10741,
+        "queries": 4526,
+        "unseen": 1142,
+        "uniform": 796.8045815295848,
+        "uniform_new": 224.9661616161613,
+        "geo_naive": 708.0,
+        "geo_naive_new": 158.0,
+        "shuffled": 380.4917027417027,
+        "shuffled_new": 162.49166666666667,
+        "transfer": 3434.4917027417023,
+        "transfer_new": 825.4916666666667,
+        "no_shared_frames": 121,
+        "no_shared_wrong": 197,
+        "no_shared_triggered": 121
+      },
+      "rank": {
+        "uniform": 0.1760505040940311,
+        "geo_naive": 0.15642951833848873,
+        "shuffled": 0.08406798558146325,
+        "transfer": 0.7588359926517239
+      },
+      "unseen_rank": {
+        "uniform": 0.19699313626634088,
+        "geo_naive": 0.138353765323993,
+        "shuffled": 0.14228692352597783,
+        "transfer": 0.7228473438412143
+      },
+      "precision": 0.5427059712773998,
+      "recall": 0.6298245614035087,
+      "wrong_fraction": 0.45729402872260017,
+      "false_trigger_rate_given_no_share": 1.0
+    },
+    "Town10HD-N-dawn": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 3384,
+        "true_pairs": 448,
+        "nominations": 7718,
+        "correct": 7,
+        "incorrect": 7711,
+        "no_shared_frames": 3220,
+        "no_shared_wrong": 7391,
+        "no_shared_triggered": 3218,
+        "multi_queries": 75452,
+        "queries": 896,
+        "unseen": 0,
+        "uniform": 101.61787533501914,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 367.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": 0.11341280729354815,
+        "geo_naive": 0.0,
+        "shuffled": 0.0,
+        "transfer": 0.4095982142857143
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0009069707178025395,
+      "recall": 0.015625,
+      "wrong_fraction": 0.9990930292821975,
+      "false_trigger_rate_given_no_share": 0.9993788819875776
+    },
+    "Town10HD-N-day": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 3324,
+        "true_pairs": 19,
+        "nominations": 7390,
+        "correct": 17,
+        "incorrect": 7373,
+        "no_shared_frames": 3305,
+        "no_shared_wrong": 7347,
+        "no_shared_triggered": 3298,
+        "multi_queries": 65972,
+        "queries": 38,
+        "unseen": 0,
+        "uniform": 6.641450216450217,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 36.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": 0.17477500569605833,
+        "geo_naive": 0.0,
+        "shuffled": 0.0,
+        "transfer": 0.9473684210526315
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.002300405953991881,
+      "recall": 0.8947368421052632,
+      "wrong_fraction": 0.9976995940460082,
+      "false_trigger_rate_given_no_share": 0.9978819969742814
+    },
+    "Town10HD-N-night": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 2611,
+        "true_pairs": 3,
+        "nominations": 5978,
+        "correct": 1,
+        "incorrect": 5977,
+        "no_shared_frames": 2608,
+        "no_shared_wrong": 5974,
+        "no_shared_triggered": 2560,
+        "multi_queries": 60849,
+        "queries": 5,
+        "unseen": 0,
+        "uniform": 0.47257799671592776,
+        "uniform_new": 0.0,
+        "geo_naive": 0.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 1.0,
+        "shuffled_new": 0.0,
+        "transfer": 2.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": 0.09451559934318556,
+        "geo_naive": 0.0,
+        "shuffled": 0.2,
+        "transfer": 0.4
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.00016728002676480428,
+      "recall": 0.3333333333333333,
+      "wrong_fraction": 0.9998327199732352,
+      "false_trigger_rate_given_no_share": 0.9815950920245399
+    },
+    "Town10HD-N-rain": {
+      "counts": {
+        "camera_pairs": 21,
+        "simultaneous_pair_frames": 3360,
+        "true_pairs": 140,
+        "nominations": 7046,
+        "correct": 4,
+        "incorrect": 7042,
+        "no_shared_frames": 3269,
+        "no_shared_wrong": 6878,
+        "no_shared_triggered": 3239,
+        "multi_queries": 60394,
+        "queries": 280,
+        "unseen": 0,
+        "uniform": 30.789164920047302,
+        "uniform_new": 0.0,
+        "geo_naive": 1.0,
+        "geo_naive_new": 0.0,
+        "shuffled": 0.0,
+        "shuffled_new": 0.0,
+        "transfer": 71.0,
+        "transfer_new": 0.0
+      },
+      "rank": {
+        "uniform": 0.10996130328588322,
+        "geo_naive": 0.0035714285714285713,
+        "shuffled": 0.0,
+        "transfer": 0.25357142857142856
+      },
+      "unseen_rank": {
+        "uniform": null,
+        "geo_naive": null,
+        "shuffled": null,
+        "transfer": null
+      },
+      "precision": 0.0005676979846721544,
+      "recall": 0.02857142857142857,
+      "wrong_fraction": 0.9994323020153278,
+      "false_trigger_rate_given_no_share": 0.9908228816151728
+    },
+    "Town10HD-O-dawn": {
+      "counts": {
+        "camera_pairs": 10,
+        "simultaneous_pair_frames": 1600,
+        "true_pairs": 8916,
+        "nominations": 6524,
+        "correct": 4230,
+        "incorrect": 2294,
+        "multi_queries": 31990,
+        "queries": 17820,
+        "unseen": 5096,
+        "uniform": 1774.1877123693307,
+        "uniform_new": 557.3592346379082,
+        "geo_naive": 2389.0,
+        "geo_naive_new": 802.0,
+        "shuffled": 2761.0,
+        "shuffled_new": 763.0,
+        "transfer": 11201.0,
+        "transfer_new": 3291.0,
+        "no_shared_frames": 26,
+        "no_shared_wrong": 39,
+        "no_shared_triggered": 26
+      },
+      "rank": {
+        "uniform": 0.09956160002072563,
+        "geo_naive": 0.1340628507295174,
+        "shuffled": 0.15493827160493828,
+        "transfer": 0.6285634118967452
+      },
+      "unseen_rank": {
+        "uniform": 0.10937190632612014,
+        "geo_naive": 0.15737833594976453,
+        "shuffled": 0.14972527472527472,
+        "transfer": 0.6458006279434851
+      },
+      "precision": 0.6483752299202943,
+      "recall": 0.47442799461641993,
+      "wrong_fraction": 0.3516247700797057,
+      "false_trigger_rate_given_no_share": 1.0
+    },
+    "Town10HD-O-day": {
+      "counts": {
+        "camera_pairs": 10,
+        "simultaneous_pair_frames": 1620,
+        "true_pairs": 32462,
+        "nominations": 10652,
+        "correct": 6400,
+        "incorrect": 4252,
+        "multi_queries": 85680,
+        "queries": 64924,
+        "unseen": 8342,
+        "uniform": 2469.146118251446,
+        "uniform_new": 287.15326241953096,
+        "geo_naive": 2619.0,
+        "geo_naive_new": 240.0,
+        "shuffled": 9129.0,
+        "shuffled_new": 1450.5,
+        "transfer": 27548.0,
+        "transfer_new": 2286.0
+      },
+      "rank": {
+        "uniform": 0.03803133075983374,
+        "geo_naive": 0.04033947384634342,
+        "shuffled": 0.14061056003943073,
+        "transfer": 0.4243115026800567
+      },
+      "unseen_rank": {
+        "uniform": 0.03442259199466926,
+        "geo_naive": 0.028770079117717572,
+        "shuffled": 0.1738791656677056,
+        "transfer": 0.2740350035962599
+      },
+      "precision": 0.6008261359369133,
+      "recall": 0.19715359497258333,
+      "wrong_fraction": 0.39917386406308675,
+      "false_trigger_rate_given_no_share": null
+    },
+    "Town10HD-O-night": {
+      "counts": {
+        "camera_pairs": 10,
+        "simultaneous_pair_frames": 1620,
+        "true_pairs": 7621,
+        "nominations": 5219,
+        "correct": 3333,
+        "incorrect": 1886,
+        "multi_queries": 26845,
+        "queries": 15230,
+        "unseen": 3604,
+        "uniform": 1907.0823898323974,
+        "uniform_new": 485.59580142079915,
+        "geo_naive": 2263.0,
+        "geo_naive_new": 668.0,
+        "shuffled": 2999.0,
+        "shuffled_new": 584.0,
+        "transfer": 9382.0,
+        "transfer_new": 2076.0,
+        "no_shared_frames": 16,
+        "no_shared_wrong": 25,
+        "no_shared_triggered": 16
+      },
+      "rank": {
+        "uniform": 0.12521880432254742,
+        "geo_naive": 0.14858831254103744,
+        "shuffled": 0.196913985554826,
+        "transfer": 0.6160210111621799
+      },
+      "unseen_rank": {
+        "uniform": 0.13473801371276337,
+        "geo_naive": 0.1853496115427303,
+        "shuffled": 0.16204217536071033,
+        "transfer": 0.5760266370699223
+      },
+      "precision": 0.6386280896723511,
+      "recall": 0.4373441805537331,
+      "wrong_fraction": 0.361371910327649,
+      "false_trigger_rate_given_no_share": 1.0
+    },
+    "Town10HD-O-rain": {
+      "counts": {
+        "camera_pairs": 10,
+        "simultaneous_pair_frames": 1620,
+        "true_pairs": 8037,
+        "nominations": 5147,
+        "correct": 2949,
+        "incorrect": 2198,
+        "multi_queries": 31406,
+        "queries": 16049,
+        "unseen": 7867,
+        "uniform": 1716.178798566411,
+        "uniform_new": 865.9704443432335,
+        "geo_naive": 2393.0,
+        "geo_naive_new": 1203.0,
+        "shuffled": 3491.0,
+        "shuffled_new": 1904.0,
+        "transfer": 8965.0,
+        "transfer_new": 4620.0,
+        "no_shared_frames": 27,
+        "no_shared_wrong": 31,
+        "no_shared_triggered": 27
+      },
+      "rank": {
+        "uniform": 0.1069336904832956,
+        "geo_naive": 0.14910586329366315,
+        "shuffled": 0.2175213408935136,
+        "transfer": 0.5586017820424949
+      },
+      "unseen_rank": {
+        "uniform": 0.11007632443666372,
+        "geo_naive": 0.15291724926909878,
+        "shuffled": 0.2420236430659718,
+        "transfer": 0.5872632515571374
+      },
+      "precision": 0.5729551194870799,
+      "recall": 0.3669279581933557,
+      "wrong_fraction": 0.42704488051292017,
+      "false_trigger_rate_given_no_share": 1.0
+    }
+  },
+  "seconds": 20.777001099981135
+}

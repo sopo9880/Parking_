@@ -61,4 +61,3 @@ if __name__=='__main__':
     dump('trigger.json',stats)
     print(stats['bottom_left__top_left']['raw_val'])
     print(stats['bottom_left__top_left']['val']['all'])
-

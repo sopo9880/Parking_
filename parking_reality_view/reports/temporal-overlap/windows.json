@@ -1,0 +1,2683 @@
+{
+  "n_queries": 2272,
+  "fit_and_predict_s": 2.5722715000156313,
+  "score_s": 1.3053166999889072,
+  "directions": {
+    "bottom_left__top_left": {
+      "1": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 86,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 29,
+              "cold_rate": 0.3372093023255814,
+              "min_over_A": 0.0,
+              "min_over_B": -0.18045112781954886
+            },
+            "B": {
+              "hits": 136,
+              "rate": 0.6181818181818182,
+              "frame_misses": 74,
+              "cold_hits": 29,
+              "cold_rate": 0.3372093023255814,
+              "min_over_A": 0.10650887573964497,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 151,
+              "rate": 0.6863636363636364,
+              "frame_misses": 55,
+              "cold_hits": 56,
+              "cold_rate": 0.6511627906976745,
+              "min_over_A": 0.18796992481203006,
+              "min_over_B": 0.007518796992481203
+            },
+            "D": {
+              "hits": 116,
+              "rate": 0.5272727272727272,
+              "frame_misses": 90,
+              "cold_hits": 33,
+              "cold_rate": 0.38372093023255816,
+              "min_over_A": 0.01744186046511628,
+              "min_over_B": -0.13953488372093023
+            },
+            "E": {
+              "hits": 140,
+              "rate": 0.6363636363636364,
+              "frame_misses": 70,
+              "cold_hits": 33,
+              "cold_rate": 0.38372093023255816,
+              "min_over_A": 0.1301775147928994,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 53,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.0,
+              "min_over_B": -0.16666666666666666
+            },
+            "B": {
+              "hits": 111,
+              "rate": 0.7070063694267515,
+              "frame_misses": 45,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.07407407407407407,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 125,
+              "rate": 0.7961783439490446,
+              "frame_misses": 30,
+              "cold_hits": 44,
+              "cold_rate": 0.8301886792452831,
+              "min_over_A": 0.16666666666666666,
+              "min_over_B": 0.0
+            },
+            "D": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.00847457627118644,
+              "min_over_B": -0.1271186440677966
+            },
+            "E": {
+              "hits": 111,
+              "rate": 0.7070063694267515,
+              "frame_misses": 45,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.07407407407407407,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 121,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.0,
+              "min_over_B": -0.01744186046511628
+            },
+            "B": {
+              "hits": 107,
+              "rate": 0.4863636363636364,
+              "frame_misses": 99,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.005917159763313609,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 151,
+              "rate": 0.6863636363636364,
+              "frame_misses": 55,
+              "cold_hits": 91,
+              "cold_rate": 0.7520661157024794,
+              "min_over_A": 0.18796992481203006,
+              "min_over_B": 0.17293233082706766
+            },
+            "D": {
+              "hits": 116,
+              "rate": 0.5272727272727272,
+              "frame_misses": 90,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.01744186046511628,
+              "min_over_B": 0.0
+            },
+            "E": {
+              "hits": 107,
+              "rate": 0.4863636363636364,
+              "frame_misses": 99,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.005917159763313609,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 89,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.0,
+              "min_over_B": -0.0196078431372549
+            },
+            "B": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 125,
+              "rate": 0.7961783439490446,
+              "frame_misses": 30,
+              "cold_hits": 79,
+              "cold_rate": 0.8876404494382022,
+              "min_over_A": 0.16666666666666666,
+              "min_over_B": 0.14705882352941177
+            },
+            "D": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.00847457627118644,
+              "min_over_B": -0.00847457627118644
+            },
+            "E": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 152,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 85,
+              "cold_rate": 0.5592105263157895,
+              "min_over_A": 0.0,
+              "min_over_B": -0.03550295857988166
+            },
+            "B": {
+              "hits": 110,
+              "rate": 0.5,
+              "frame_misses": 96,
+              "cold_hits": 85,
+              "cold_rate": 0.5592105263157895,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 151,
+              "rate": 0.6863636363636364,
+              "frame_misses": 55,
+              "cold_hits": 113,
+              "cold_rate": 0.743421052631579,
+              "min_over_A": 0.18796992481203006,
+              "min_over_B": 0.16037735849056603
+            },
+            "D": {
+              "hits": 116,
+              "rate": 0.5272727272727272,
+              "frame_misses": 90,
+              "cold_hits": 86,
+              "cold_rate": 0.5657894736842105,
+              "min_over_A": 0.01744186046511628,
+              "min_over_B": -0.01744186046511628
+            },
+            "E": {
+              "hits": 111,
+              "rate": 0.5045454545454545,
+              "frame_misses": 95,
+              "cold_hits": 86,
+              "cold_rate": 0.5657894736842105,
+              "min_over_A": 0.007518796992481203,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 117,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.0,
+              "min_over_B": -0.018518518518518517
+            },
+            "B": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 125,
+              "rate": 0.7961783439490446,
+              "frame_misses": 30,
+              "cold_hits": 101,
+              "cold_rate": 0.8632478632478633,
+              "min_over_A": 0.16666666666666666,
+              "min_over_B": 0.16666666666666666
+            },
+            "D": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.00847457627118644,
+              "min_over_B": -0.00847457627118644
+            },
+            "E": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 186,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 93,
+              "cold_rate": 0.5,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07692307692307693
+            },
+            "B": {
+              "hits": 117,
+              "rate": 0.5318181818181819,
+              "frame_misses": 90,
+              "cold_hits": 93,
+              "cold_rate": 0.5,
+              "min_over_A": 0.015037593984962405,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 151,
+              "rate": 0.6863636363636364,
+              "frame_misses": 55,
+              "cold_hits": 130,
+              "cold_rate": 0.6989247311827957,
+              "min_over_A": 0.18796992481203006,
+              "min_over_B": 0.12735849056603774
+            },
+            "D": {
+              "hits": 116,
+              "rate": 0.5272727272727272,
+              "frame_misses": 90,
+              "cold_hits": 105,
+              "cold_rate": 0.5645161290322581,
+              "min_over_A": 0.01744186046511628,
+              "min_over_B": -0.05813953488372093
+            },
+            "E": {
+              "hits": 129,
+              "rate": 0.5863636363636363,
+              "frame_misses": 78,
+              "cold_hits": 105,
+              "cold_rate": 0.5645161290322581,
+              "min_over_A": 0.09302325581395349,
+              "min_over_B": 0.01744186046511628
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 139,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 80,
+              "cold_rate": 0.5755395683453237,
+              "min_over_A": 0.0,
+              "min_over_B": -0.046296296296296294
+            },
+            "B": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 80,
+              "cold_rate": 0.5755395683453237,
+              "min_over_A": 0.00980392156862745,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 125,
+              "rate": 0.7961783439490446,
+              "frame_misses": 30,
+              "cold_hits": 109,
+              "cold_rate": 0.7841726618705036,
+              "min_over_A": 0.16666666666666666,
+              "min_over_B": 0.152317880794702
+            },
+            "D": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 85,
+              "cold_rate": 0.6115107913669064,
+              "min_over_A": 0.00847457627118644,
+              "min_over_B": -0.03389830508474576
+            },
+            "E": {
+              "hits": 101,
+              "rate": 0.643312101910828,
+              "frame_misses": 54,
+              "cold_hits": 85,
+              "cold_rate": 0.6115107913669064,
+              "min_over_A": 0.05084745762711865,
+              "min_over_B": 0.00847457627118644
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": true,
+        "D": false
+      }
+    },
+    "bottom_right__top_left": {
+      "1": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 86,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 29,
+              "cold_rate": 0.3372093023255814,
+              "min_over_A": 0.0,
+              "min_over_B": -0.18045112781954886
+            },
+            "B": {
+              "hits": 136,
+              "rate": 0.6181818181818182,
+              "frame_misses": 74,
+              "cold_hits": 29,
+              "cold_rate": 0.3372093023255814,
+              "min_over_A": 0.10650887573964497,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 94,
+              "rate": 0.42727272727272725,
+              "frame_misses": 112,
+              "cold_hits": 29,
+              "cold_rate": 0.3372093023255814,
+              "min_over_A": -0.0660377358490566,
+              "min_over_B": -0.21226415094339623
+            },
+            "D": {
+              "hits": 120,
+              "rate": 0.5454545454545454,
+              "frame_misses": 86,
+              "cold_hits": 43,
+              "cold_rate": 0.5,
+              "min_over_A": 0.022556390977443608,
+              "min_over_B": -0.15789473684210525
+            },
+            "E": {
+              "hits": 150,
+              "rate": 0.6818181818181818,
+              "frame_misses": 60,
+              "cold_hits": 43,
+              "cold_rate": 0.5,
+              "min_over_A": 0.1893491124260355,
+              "min_over_B": 0.022556390977443608
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 53,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.0,
+              "min_over_B": -0.16666666666666666
+            },
+            "B": {
+              "hits": 111,
+              "rate": 0.7070063694267515,
+              "frame_misses": 45,
+              "cold_hits": 27,
+              "cold_rate": 0.5094339622641509,
+              "min_over_A": 0.07407407407407407,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 80,
+              "rate": 0.5095541401273885,
+              "frame_misses": 75,
+              "cold_hits": 25,
+              "cold_rate": 0.4716981132075472,
+              "min_over_A": -0.10185185185185185,
+              "min_over_B": -0.20588235294117646
+            },
+            "D": {
+              "hits": 103,
+              "rate": 0.6560509554140127,
+              "frame_misses": 52,
+              "cold_hits": 38,
+              "cold_rate": 0.7169811320754716,
+              "min_over_A": 0.029411764705882353,
+              "min_over_B": -0.13725490196078433
+            },
+            "E": {
+              "hits": 122,
+              "rate": 0.7770700636942676,
+              "frame_misses": 34,
+              "cold_hits": 38,
+              "cold_rate": 0.7169811320754716,
+              "min_over_A": 0.17592592592592593,
+              "min_over_B": 0.029411764705882353
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 121,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.0,
+              "min_over_B": -0.01744186046511628
+            },
+            "B": {
+              "hits": 107,
+              "rate": 0.4863636363636364,
+              "frame_misses": 99,
+              "cold_hits": 63,
+              "cold_rate": 0.5206611570247934,
+              "min_over_A": 0.005917159763313609,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 94,
+              "rate": 0.42727272727272725,
+              "frame_misses": 112,
+              "cold_hits": 62,
+              "cold_rate": 0.512396694214876,
+              "min_over_A": -0.0660377358490566,
+              "min_over_B": -0.08018867924528301
+            },
+            "D": {
+              "hits": 120,
+              "rate": 0.5454545454545454,
+              "frame_misses": 86,
+              "cold_hits": 76,
+              "cold_rate": 0.628099173553719,
+              "min_over_A": 0.022556390977443608,
+              "min_over_B": 0.007518796992481203
+            },
+            "E": {
+              "hits": 120,
+              "rate": 0.5454545454545454,
+              "frame_misses": 86,
+              "cold_hits": 76,
+              "cold_rate": 0.628099173553719,
+              "min_over_A": 0.03759398496240601,
+              "min_over_B": 0.022556390977443608
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 89,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.0,
+              "min_over_B": -0.0196078431372549
+            },
+            "B": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 62,
+              "cold_rate": 0.6966292134831461,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 80,
+              "rate": 0.5095541401273885,
+              "frame_misses": 75,
+              "cold_hits": 57,
+              "cold_rate": 0.6404494382022472,
+              "min_over_A": -0.10185185185185185,
+              "min_over_B": -0.10185185185185185
+            },
+            "D": {
+              "hits": 103,
+              "rate": 0.6560509554140127,
+              "frame_misses": 52,
+              "cold_hits": 73,
+              "cold_rate": 0.8202247191011236,
+              "min_over_A": 0.029411764705882353,
+              "min_over_B": 0.00980392156862745
+            },
+            "E": {
+              "hits": 104,
+              "rate": 0.6624203821656051,
+              "frame_misses": 51,
+              "cold_hits": 73,
+              "cold_rate": 0.8202247191011236,
+              "min_over_A": 0.049019607843137254,
+              "min_over_B": 0.029411764705882353
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 152,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 85,
+              "cold_rate": 0.5592105263157895,
+              "min_over_A": 0.0,
+              "min_over_B": -0.03550295857988166
+            },
+            "B": {
+              "hits": 110,
+              "rate": 0.5,
+              "frame_misses": 96,
+              "cold_hits": 85,
+              "cold_rate": 0.5592105263157895,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 94,
+              "rate": 0.42727272727272725,
+              "frame_misses": 112,
+              "cold_hits": 81,
+              "cold_rate": 0.5328947368421053,
+              "min_over_A": -0.0660377358490566,
+              "min_over_B": -0.09467455621301775
+            },
+            "D": {
+              "hits": 120,
+              "rate": 0.5454545454545454,
+              "frame_misses": 86,
+              "cold_hits": 98,
+              "cold_rate": 0.6447368421052632,
+              "min_over_A": 0.022556390977443608,
+              "min_over_B": 0.022556390977443608
+            },
+            "E": {
+              "hits": 123,
+              "rate": 0.5590909090909091,
+              "frame_misses": 83,
+              "cold_hits": 98,
+              "cold_rate": 0.6447368421052632,
+              "min_over_A": 0.022556390977443608,
+              "min_over_B": 0.022556390977443608
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 117,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.0,
+              "min_over_B": -0.018518518518518517
+            },
+            "B": {
+              "hits": 93,
+              "rate": 0.5923566878980892,
+              "frame_misses": 62,
+              "cold_hits": 80,
+              "cold_rate": 0.6837606837606838,
+              "min_over_A": 0.0,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 80,
+              "rate": 0.5095541401273885,
+              "frame_misses": 75,
+              "cold_hits": 74,
+              "cold_rate": 0.6324786324786325,
+              "min_over_A": -0.10185185185185185,
+              "min_over_B": -0.12037037037037036
+            },
+            "D": {
+              "hits": 103,
+              "rate": 0.6560509554140127,
+              "frame_misses": 52,
+              "cold_hits": 91,
+              "cold_rate": 0.7777777777777778,
+              "min_over_A": 0.029411764705882353,
+              "min_over_B": 0.029411764705882353
+            },
+            "E": {
+              "hits": 104,
+              "rate": 0.6624203821656051,
+              "frame_misses": 51,
+              "cold_hits": 91,
+              "cold_rate": 0.7777777777777778,
+              "min_over_A": 0.029411764705882353,
+              "min_over_B": 0.029411764705882353
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 220,
+          "frames": 205,
+          "empty": 2067,
+          "blocks": 7,
+          "no_motion_before": 186,
+          "policies": {
+            "A": {
+              "hits": 104,
+              "rate": 0.4727272727272727,
+              "frame_misses": 102,
+              "cold_hits": 93,
+              "cold_rate": 0.5,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07692307692307693
+            },
+            "B": {
+              "hits": 117,
+              "rate": 0.5318181818181819,
+              "frame_misses": 90,
+              "cold_hits": 93,
+              "cold_rate": 0.5,
+              "min_over_A": 0.015037593984962405,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 94,
+              "rate": 0.42727272727272725,
+              "frame_misses": 112,
+              "cold_hits": 85,
+              "cold_rate": 0.45698924731182794,
+              "min_over_A": -0.0660377358490566,
+              "min_over_B": -0.13609467455621302
+            },
+            "D": {
+              "hits": 120,
+              "rate": 0.5454545454545454,
+              "frame_misses": 86,
+              "cold_hits": 103,
+              "cold_rate": 0.553763440860215,
+              "min_over_A": 0.022556390977443608,
+              "min_over_B": 0.0
+            },
+            "E": {
+              "hits": 127,
+              "rate": 0.5772727272727273,
+              "frame_misses": 80,
+              "cold_hits": 103,
+              "cold_rate": 0.553763440860215,
+              "min_over_A": 0.03759398496240601,
+              "min_over_B": 0.022556390977443608
+            }
+          }
+        },
+        "strict": {
+          "n": 157,
+          "frames": 155,
+          "empty": 2117,
+          "blocks": 6,
+          "no_motion_before": 139,
+          "policies": {
+            "A": {
+              "hits": 91,
+              "rate": 0.5796178343949044,
+              "frame_misses": 64,
+              "cold_hits": 80,
+              "cold_rate": 0.5755395683453237,
+              "min_over_A": 0.0,
+              "min_over_B": -0.046296296296296294
+            },
+            "B": {
+              "hits": 96,
+              "rate": 0.6114649681528662,
+              "frame_misses": 59,
+              "cold_hits": 80,
+              "cold_rate": 0.5755395683453237,
+              "min_over_A": 0.00980392156862745,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 80,
+              "rate": 0.5095541401273885,
+              "frame_misses": 75,
+              "cold_hits": 71,
+              "cold_rate": 0.5107913669064749,
+              "min_over_A": -0.10185185185185185,
+              "min_over_B": -0.14814814814814814
+            },
+            "D": {
+              "hits": 103,
+              "rate": 0.6560509554140127,
+              "frame_misses": 52,
+              "cold_hits": 89,
+              "cold_rate": 0.6402877697841727,
+              "min_over_A": 0.029411764705882353,
+              "min_over_B": 0.0196078431372549
+            },
+            "E": {
+              "hits": 105,
+              "rate": 0.6687898089171974,
+              "frame_misses": 50,
+              "cold_hits": 89,
+              "cold_rate": 0.6402877697841727,
+              "min_over_A": 0.0392156862745098,
+              "min_over_B": 0.029411764705882353
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": false,
+        "D": false
+      }
+    },
+    "top_left__bottom_left": {
+      "1": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 281,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 167,
+              "cold_rate": 0.594306049822064,
+              "min_over_A": 0.0,
+              "min_over_B": -0.10430247718383312
+            },
+            "B": {
+              "hits": 637,
+              "rate": 0.7230419977298524,
+              "frame_misses": 143,
+              "cold_hits": 167,
+              "cold_rate": 0.594306049822064,
+              "min_over_A": 0.05675675675675676,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 591,
+              "rate": 0.6708286038592508,
+              "frame_misses": 189,
+              "cold_hits": 174,
+              "cold_rate": 0.6192170818505338,
+              "min_over_A": 0.00744047619047619,
+              "min_over_B": -0.08630952380952381
+            },
+            "D": {
+              "hits": 571,
+              "rate": 0.6481271282633371,
+              "frame_misses": 207,
+              "cold_hits": 171,
+              "cold_rate": 0.608540925266904,
+              "min_over_A": 0.008717310087173101,
+              "min_over_B": -0.08717310087173101
+            },
+            "E": {
+              "hits": 641,
+              "rate": 0.7275822928490352,
+              "frame_misses": 139,
+              "cold_hits": 171,
+              "cold_rate": 0.608540925266904,
+              "min_over_A": 0.062162162162162166,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 94,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 36,
+              "cold_rate": 0.3829787234042553,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1686746987951807
+            },
+            "B": {
+              "hits": 258,
+              "rate": 0.6649484536082474,
+              "frame_misses": 93,
+              "cold_hits": 36,
+              "cold_rate": 0.3829787234042553,
+              "min_over_A": 0.06060606060606061,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 230,
+              "rate": 0.5927835051546392,
+              "frame_misses": 120,
+              "cold_hits": 42,
+              "cold_rate": 0.44680851063829785,
+              "min_over_A": 0.020080321285140562,
+              "min_over_B": -0.14859437751004015
+            },
+            "D": {
+              "hits": 218,
+              "rate": 0.5618556701030928,
+              "frame_misses": 133,
+              "cold_hits": 40,
+              "cold_rate": 0.425531914893617,
+              "min_over_A": 0.017094017094017096,
+              "min_over_B": -0.14056224899598393
+            },
+            "E": {
+              "hits": 262,
+              "rate": 0.6752577319587629,
+              "frame_misses": 89,
+              "cold_hits": 40,
+              "cold_rate": 0.425531914893617,
+              "min_over_A": 0.07407407407407407,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 488,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 314,
+              "cold_rate": 0.6434426229508197,
+              "min_over_A": 0.0,
+              "min_over_B": -0.019305019305019305
+            },
+            "B": {
+              "hits": 565,
+              "rate": 0.641316685584563,
+              "frame_misses": 199,
+              "cold_hits": 314,
+              "cold_rate": 0.6434426229508197,
+              "min_over_A": -0.013613861386138614,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 591,
+              "rate": 0.6708286038592508,
+              "frame_misses": 189,
+              "cold_hits": 324,
+              "cold_rate": 0.6639344262295082,
+              "min_over_A": 0.00744047619047619,
+              "min_over_B": 0.0
+            },
+            "D": {
+              "hits": 571,
+              "rate": 0.6481271282633371,
+              "frame_misses": 207,
+              "cold_hits": 318,
+              "cold_rate": 0.6516393442622951,
+              "min_over_A": 0.008717310087173101,
+              "min_over_B": -0.001287001287001287
+            },
+            "E": {
+              "hits": 569,
+              "rate": 0.6458569807037458,
+              "frame_misses": 195,
+              "cold_hits": 318,
+              "cold_rate": 0.6516393442622951,
+              "min_over_A": -0.008663366336633664,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 201,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 101,
+              "cold_rate": 0.5024875621890548,
+              "min_over_A": 0.0,
+              "min_over_B": -0.024930747922437674
+            },
+            "B": {
+              "hits": 210,
+              "rate": 0.5412371134020618,
+              "frame_misses": 140,
+              "cold_hits": 101,
+              "cold_rate": 0.5024875621890548,
+              "min_over_A": -0.008032128514056224,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 230,
+              "rate": 0.5927835051546392,
+              "frame_misses": 120,
+              "cold_hits": 109,
+              "cold_rate": 0.5422885572139303,
+              "min_over_A": 0.020080321285140562,
+              "min_over_B": 0.028112449799196786
+            },
+            "D": {
+              "hits": 218,
+              "rate": 0.5618556701030928,
+              "frame_misses": 133,
+              "cold_hits": 105,
+              "cold_rate": 0.5223880597014925,
+              "min_over_A": 0.017094017094017096,
+              "min_over_B": 0.002849002849002849
+            },
+            "E": {
+              "hits": 214,
+              "rate": 0.5515463917525774,
+              "frame_misses": 136,
+              "cold_hits": 105,
+              "cold_rate": 0.5223880597014925,
+              "min_over_A": 0.008032128514056224,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 517,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 346,
+              "cold_rate": 0.6692456479690522,
+              "min_over_A": 0.0,
+              "min_over_B": -0.024125452352231604
+            },
+            "B": {
+              "hits": 566,
+              "rate": 0.6424517593643587,
+              "frame_misses": 212,
+              "cold_hits": 346,
+              "cold_rate": 0.6692456479690522,
+              "min_over_A": -0.009900990099009901,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 591,
+              "rate": 0.6708286038592508,
+              "frame_misses": 189,
+              "cold_hits": 357,
+              "cold_rate": 0.690522243713733,
+              "min_over_A": 0.00744047619047619,
+              "min_over_B": 0.001488095238095238
+            },
+            "D": {
+              "hits": 571,
+              "rate": 0.6481271282633371,
+              "frame_misses": 207,
+              "cold_hits": 349,
+              "cold_rate": 0.6750483558994197,
+              "min_over_A": 0.008717310087173101,
+              "min_over_B": -0.007237635705669481
+            },
+            "E": {
+              "hits": 569,
+              "rate": 0.6458569807037458,
+              "frame_misses": 209,
+              "cold_hits": 349,
+              "cold_rate": 0.6750483558994197,
+              "min_over_A": -0.006188118811881188,
+              "min_over_B": 0.001488095238095238
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 207,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 122,
+              "cold_rate": 0.5893719806763285,
+              "min_over_A": 0.0,
+              "min_over_B": -0.043478260869565216
+            },
+            "B": {
+              "hits": 212,
+              "rate": 0.5463917525773195,
+              "frame_misses": 139,
+              "cold_hits": 122,
+              "cold_rate": 0.5893719806763285,
+              "min_over_A": -0.003367003367003367,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 230,
+              "rate": 0.5927835051546392,
+              "frame_misses": 120,
+              "cold_hits": 128,
+              "cold_rate": 0.6183574879227053,
+              "min_over_A": 0.020080321285140562,
+              "min_over_B": 0.012048192771084338
+            },
+            "D": {
+              "hits": 218,
+              "rate": 0.5618556701030928,
+              "frame_misses": 133,
+              "cold_hits": 124,
+              "cold_rate": 0.5990338164251208,
+              "min_over_A": 0.017094017094017096,
+              "min_over_B": -0.008152173913043478
+            },
+            "E": {
+              "hits": 214,
+              "rate": 0.5515463917525774,
+              "frame_misses": 137,
+              "cold_hits": 124,
+              "cold_rate": 0.5990338164251208,
+              "min_over_A": 0.003367003367003367,
+              "min_over_B": 0.002849002849002849
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 593,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 374,
+              "cold_rate": 0.6306913996627319,
+              "min_over_A": 0.0,
+              "min_over_B": 0.004054054054054054
+            },
+            "B": {
+              "hits": 545,
+              "rate": 0.6186152099886493,
+              "frame_misses": 227,
+              "cold_hits": 374,
+              "cold_rate": 0.6306913996627319,
+              "min_over_A": -0.02599009900990099,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 591,
+              "rate": 0.6708286038592508,
+              "frame_misses": 189,
+              "cold_hits": 400,
+              "cold_rate": 0.6745362563237775,
+              "min_over_A": 0.00744047619047619,
+              "min_over_B": 0.017857142857142856
+            },
+            "D": {
+              "hits": 571,
+              "rate": 0.6481271282633371,
+              "frame_misses": 207,
+              "cold_hits": 383,
+              "cold_rate": 0.6458684654300169,
+              "min_over_A": 0.008717310087173101,
+              "min_over_B": 0.020833333333333332
+            },
+            "E": {
+              "hits": 554,
+              "rate": 0.6288308740068105,
+              "frame_misses": 220,
+              "cold_hits": 383,
+              "cold_rate": 0.6458684654300169,
+              "min_over_A": -0.01485148514851485,
+              "min_over_B": 0.0037359900373599006
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 262,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 134,
+              "cold_rate": 0.5114503816793893,
+              "min_over_A": 0.0,
+              "min_over_B": 0.002717391304347826
+            },
+            "B": {
+              "hits": 201,
+              "rate": 0.5180412371134021,
+              "frame_misses": 149,
+              "cold_hits": 134,
+              "cold_rate": 0.5114503816793893,
+              "min_over_A": -0.024,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 230,
+              "rate": 0.5927835051546392,
+              "frame_misses": 120,
+              "cold_hits": 152,
+              "cold_rate": 0.5801526717557252,
+              "min_over_A": 0.020080321285140562,
+              "min_over_B": 0.024096385542168676
+            },
+            "D": {
+              "hits": 218,
+              "rate": 0.5618556701030928,
+              "frame_misses": 133,
+              "cold_hits": 142,
+              "cold_rate": 0.5419847328244275,
+              "min_over_A": 0.017094017094017096,
+              "min_over_B": 0.02564102564102564
+            },
+            "E": {
+              "hits": 209,
+              "rate": 0.538659793814433,
+              "frame_misses": 142,
+              "cold_hits": 142,
+              "cold_rate": 0.5419847328244275,
+              "min_over_A": -0.002849002849002849,
+              "min_over_B": 0.005698005698005698
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": false,
+        "D": false
+      }
+    },
+    "bottom_right__bottom_left": {
+      "1": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 281,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 167,
+              "cold_rate": 0.594306049822064,
+              "min_over_A": 0.0,
+              "min_over_B": -0.10430247718383312
+            },
+            "B": {
+              "hits": 637,
+              "rate": 0.7230419977298524,
+              "frame_misses": 143,
+              "cold_hits": 167,
+              "cold_rate": 0.594306049822064,
+              "min_over_A": 0.05675675675675676,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 420,
+              "rate": 0.4767309875141884,
+              "frame_misses": 315,
+              "cold_hits": 149,
+              "cold_rate": 0.5302491103202847,
+              "min_over_A": -0.23513513513513515,
+              "min_over_B": -0.2918918918918919
+            },
+            "D": {
+              "hits": 552,
+              "rate": 0.626560726447219,
+              "frame_misses": 214,
+              "cold_hits": 168,
+              "cold_rate": 0.597864768683274,
+              "min_over_A": -0.023514851485148515,
+              "min_over_B": -0.10810810810810811
+            },
+            "E": {
+              "hits": 638,
+              "rate": 0.7241770715096482,
+              "frame_misses": 141,
+              "cold_hits": 168,
+              "cold_rate": 0.597864768683274,
+              "min_over_A": 0.05810810810810811,
+              "min_over_B": -0.007425742574257425
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 94,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 36,
+              "cold_rate": 0.3829787234042553,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1686746987951807
+            },
+            "B": {
+              "hits": 258,
+              "rate": 0.6649484536082474,
+              "frame_misses": 93,
+              "cold_hits": 36,
+              "cold_rate": 0.3829787234042553,
+              "min_over_A": 0.06060606060606061,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 150,
+              "rate": 0.3865979381443299,
+              "frame_misses": 191,
+              "cold_hits": 33,
+              "cold_rate": 0.35106382978723405,
+              "min_over_A": -0.30976430976430974,
+              "min_over_B": -0.37037037037037035
+            },
+            "D": {
+              "hits": 192,
+              "rate": 0.4948453608247423,
+              "frame_misses": 151,
+              "cold_hits": 32,
+              "cold_rate": 0.3404255319148936,
+              "min_over_A": -0.04533333333333334,
+              "min_over_B": -0.18559556786703602
+            },
+            "E": {
+              "hits": 254,
+              "rate": 0.654639175257732,
+              "frame_misses": 96,
+              "cold_hits": 32,
+              "cold_rate": 0.3404255319148936,
+              "min_over_A": 0.04713804713804714,
+              "min_over_B": -0.016
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 488,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 314,
+              "cold_rate": 0.6434426229508197,
+              "min_over_A": 0.0,
+              "min_over_B": -0.019305019305019305
+            },
+            "B": {
+              "hits": 565,
+              "rate": 0.641316685584563,
+              "frame_misses": 199,
+              "cold_hits": 314,
+              "cold_rate": 0.6434426229508197,
+              "min_over_A": -0.013613861386138614,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 420,
+              "rate": 0.4767309875141884,
+              "frame_misses": 315,
+              "cold_hits": 258,
+              "cold_rate": 0.5286885245901639,
+              "min_over_A": -0.23513513513513515,
+              "min_over_B": -0.24054054054054055
+            },
+            "D": {
+              "hits": 552,
+              "rate": 0.626560726447219,
+              "frame_misses": 214,
+              "cold_hits": 300,
+              "cold_rate": 0.6147540983606558,
+              "min_over_A": -0.023514851485148515,
+              "min_over_B": -0.02574002574002574
+            },
+            "E": {
+              "hits": 551,
+              "rate": 0.6254256526674233,
+              "frame_misses": 204,
+              "cold_hits": 300,
+              "cold_rate": 0.6147540983606558,
+              "min_over_A": -0.034653465346534656,
+              "min_over_B": -0.02103960396039604
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 201,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 101,
+              "cold_rate": 0.5024875621890548,
+              "min_over_A": 0.0,
+              "min_over_B": -0.024930747922437674
+            },
+            "B": {
+              "hits": 210,
+              "rate": 0.5412371134020618,
+              "frame_misses": 140,
+              "cold_hits": 101,
+              "cold_rate": 0.5024875621890548,
+              "min_over_A": -0.008032128514056224,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 150,
+              "rate": 0.3865979381443299,
+              "frame_misses": 191,
+              "cold_hits": 84,
+              "cold_rate": 0.417910447761194,
+              "min_over_A": -0.30976430976430974,
+              "min_over_B": -0.31986531986531985
+            },
+            "D": {
+              "hits": 192,
+              "rate": 0.4948453608247423,
+              "frame_misses": 151,
+              "cold_hits": 86,
+              "cold_rate": 0.42786069651741293,
+              "min_over_A": -0.04533333333333334,
+              "min_over_B": -0.060941828254847646
+            },
+            "E": {
+              "hits": 195,
+              "rate": 0.5025773195876289,
+              "frame_misses": 148,
+              "cold_hits": 86,
+              "cold_rate": 0.42786069651741293,
+              "min_over_A": -0.04040404040404041,
+              "min_over_B": -0.050505050505050504
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 517,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 346,
+              "cold_rate": 0.6692456479690522,
+              "min_over_A": 0.0,
+              "min_over_B": -0.024125452352231604
+            },
+            "B": {
+              "hits": 566,
+              "rate": 0.6424517593643587,
+              "frame_misses": 212,
+              "cold_hits": 346,
+              "cold_rate": 0.6692456479690522,
+              "min_over_A": -0.009900990099009901,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 420,
+              "rate": 0.4767309875141884,
+              "frame_misses": 315,
+              "cold_hits": 265,
+              "cold_rate": 0.5125725338491296,
+              "min_over_A": -0.23513513513513515,
+              "min_over_B": -0.24324324324324326
+            },
+            "D": {
+              "hits": 552,
+              "rate": 0.626560726447219,
+              "frame_misses": 214,
+              "cold_hits": 332,
+              "cold_rate": 0.6421663442940039,
+              "min_over_A": -0.023514851485148515,
+              "min_over_B": -0.030156815440289506
+            },
+            "E": {
+              "hits": 552,
+              "rate": 0.626560726447219,
+              "frame_misses": 219,
+              "cold_hits": 332,
+              "cold_rate": 0.6421663442940039,
+              "min_over_A": -0.028465346534653466,
+              "min_over_B": -0.01891891891891892
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 207,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 122,
+              "cold_rate": 0.5893719806763285,
+              "min_over_A": 0.0,
+              "min_over_B": -0.043478260869565216
+            },
+            "B": {
+              "hits": 212,
+              "rate": 0.5463917525773195,
+              "frame_misses": 139,
+              "cold_hits": 122,
+              "cold_rate": 0.5893719806763285,
+              "min_over_A": -0.003367003367003367,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 150,
+              "rate": 0.3865979381443299,
+              "frame_misses": 191,
+              "cold_hits": 83,
+              "cold_rate": 0.40096618357487923,
+              "min_over_A": -0.30976430976430974,
+              "min_over_B": -0.3063973063973064
+            },
+            "D": {
+              "hits": 192,
+              "rate": 0.4948453608247423,
+              "frame_misses": 151,
+              "cold_hits": 109,
+              "cold_rate": 0.5265700483091788,
+              "min_over_A": -0.04533333333333334,
+              "min_over_B": -0.07880434782608696
+            },
+            "E": {
+              "hits": 199,
+              "rate": 0.5128865979381443,
+              "frame_misses": 147,
+              "cold_hits": 109,
+              "cold_rate": 0.5265700483091788,
+              "min_over_A": -0.04713804713804714,
+              "min_over_B": -0.04377104377104377
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 881,
+          "frames": 673,
+          "empty": 1599,
+          "blocks": 10,
+          "no_motion_before": 593,
+          "policies": {
+            "A": {
+              "hits": 557,
+              "rate": 0.6322360953461975,
+              "frame_misses": 219,
+              "cold_hits": 374,
+              "cold_rate": 0.6306913996627319,
+              "min_over_A": 0.0,
+              "min_over_B": 0.004054054054054054
+            },
+            "B": {
+              "hits": 545,
+              "rate": 0.6186152099886493,
+              "frame_misses": 227,
+              "cold_hits": 374,
+              "cold_rate": 0.6306913996627319,
+              "min_over_A": -0.02599009900990099,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 420,
+              "rate": 0.4767309875141884,
+              "frame_misses": 315,
+              "cold_hits": 297,
+              "cold_rate": 0.5008431703204047,
+              "min_over_A": -0.23513513513513515,
+              "min_over_B": -0.23108108108108108
+            },
+            "D": {
+              "hits": 552,
+              "rate": 0.626560726447219,
+              "frame_misses": 214,
+              "cold_hits": 372,
+              "cold_rate": 0.627318718381113,
+              "min_over_A": -0.023514851485148515,
+              "min_over_B": -0.002702702702702703
+            },
+            "E": {
+              "hits": 543,
+              "rate": 0.6163450624290578,
+              "frame_misses": 223,
+              "cold_hits": 372,
+              "cold_rate": 0.627318718381113,
+              "min_over_A": -0.039603960396039604,
+              "min_over_B": -0.013613861386138614
+            }
+          }
+        },
+        "strict": {
+          "n": 388,
+          "frames": 319,
+          "empty": 1953,
+          "blocks": 8,
+          "no_motion_before": 262,
+          "policies": {
+            "A": {
+              "hits": 205,
+              "rate": 0.5283505154639175,
+              "frame_misses": 145,
+              "cold_hits": 134,
+              "cold_rate": 0.5114503816793893,
+              "min_over_A": 0.0,
+              "min_over_B": 0.002717391304347826
+            },
+            "B": {
+              "hits": 201,
+              "rate": 0.5180412371134021,
+              "frame_misses": 149,
+              "cold_hits": 134,
+              "cold_rate": 0.5114503816793893,
+              "min_over_A": -0.024,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 150,
+              "rate": 0.3865979381443299,
+              "frame_misses": 191,
+              "cold_hits": 109,
+              "cold_rate": 0.41603053435114506,
+              "min_over_A": -0.30976430976430974,
+              "min_over_B": -0.30303030303030304
+            },
+            "D": {
+              "hits": 192,
+              "rate": 0.4948453608247423,
+              "frame_misses": 151,
+              "cold_hits": 127,
+              "cold_rate": 0.4847328244274809,
+              "min_over_A": -0.04533333333333334,
+              "min_over_B": -0.037037037037037035
+            },
+            "E": {
+              "hits": 194,
+              "rate": 0.5,
+              "frame_misses": 152,
+              "cold_hits": 127,
+              "cold_rate": 0.4847328244274809,
+              "min_over_A": -0.050666666666666665,
+              "min_over_B": -0.02666666666666667
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": false,
+        "D": false
+      }
+    },
+    "top_left__bottom_right": {
+      "1": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 430,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.0,
+              "min_over_B": -0.26473859844271413
+            },
+            "B": {
+              "hits": 531,
+              "rate": 0.49533582089552236,
+              "frame_misses": 398,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.2225609756097561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 280,
+              "rate": 0.26119402985074625,
+              "frame_misses": 617,
+              "cold_hits": 91,
+              "cold_rate": 0.2116279069767442,
+              "min_over_A": 0.0009727626459143969,
+              "min_over_B": -0.25695216907675195
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.0,
+              "min_over_B": -0.26473859844271413
+            },
+            "E": {
+              "hits": 531,
+              "rate": 0.49533582089552236,
+              "frame_misses": 398,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.2225609756097561,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 70,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.0,
+              "min_over_B": -0.4226190476190476
+            },
+            "B": {
+              "hits": 112,
+              "rate": 0.49122807017543857,
+              "frame_misses": 107,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.2573099415204678,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 46,
+              "rate": 0.20175438596491227,
+              "frame_misses": 174,
+              "cold_hits": 12,
+              "cold_rate": 0.17142857142857143,
+              "min_over_A": 0.011695906432748537,
+              "min_over_B": -0.3869047619047619
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.0,
+              "min_over_B": -0.4226190476190476
+            },
+            "E": {
+              "hits": 112,
+              "rate": 0.49122807017543857,
+              "frame_misses": 107,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.2573099415204678,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 575,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.0,
+              "min_over_B": -0.12458286985539488
+            },
+            "B": {
+              "hits": 396,
+              "rate": 0.3694029850746269,
+              "frame_misses": 514,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.09857723577235772,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 280,
+              "rate": 0.26119402985074625,
+              "frame_misses": 617,
+              "cold_hits": 144,
+              "cold_rate": 0.25043478260869567,
+              "min_over_A": 0.0009727626459143969,
+              "min_over_B": -0.1167964404894327
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.0,
+              "min_over_B": -0.12458286985539488
+            },
+            "E": {
+              "hits": 396,
+              "rate": 0.3694029850746269,
+              "frame_misses": 514,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.09857723577235772,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 120,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1488095238095238
+            },
+            "B": {
+              "hits": 57,
+              "rate": 0.25,
+              "frame_misses": 164,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 46,
+              "rate": 0.20175438596491227,
+              "frame_misses": 174,
+              "cold_hits": 27,
+              "cold_rate": 0.225,
+              "min_over_A": 0.011695906432748537,
+              "min_over_B": -0.1130952380952381
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1488095238095238
+            },
+            "E": {
+              "hits": 57,
+              "rate": 0.25,
+              "frame_misses": 164,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 608,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.0,
+              "min_over_B": -0.115625
+            },
+            "B": {
+              "hits": 383,
+              "rate": 0.3572761194029851,
+              "frame_misses": 528,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.08841463414634146,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 280,
+              "rate": 0.26119402985074625,
+              "frame_misses": 617,
+              "cold_hits": 151,
+              "cold_rate": 0.24835526315789475,
+              "min_over_A": 0.0009727626459143969,
+              "min_over_B": -0.109375
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.0,
+              "min_over_B": -0.115625
+            },
+            "E": {
+              "hits": 383,
+              "rate": 0.3572761194029851,
+              "frame_misses": 528,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.08841463414634146,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 127,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1130952380952381
+            },
+            "B": {
+              "hits": 53,
+              "rate": 0.2324561403508772,
+              "frame_misses": 168,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 46,
+              "rate": 0.20175438596491227,
+              "frame_misses": 174,
+              "cold_hits": 20,
+              "cold_rate": 0.15748031496062992,
+              "min_over_A": 0.011695906432748537,
+              "min_over_B": -0.07738095238095238
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1130952380952381
+            },
+            "E": {
+              "hits": 53,
+              "rate": 0.2324561403508772,
+              "frame_misses": 168,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 651,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.0,
+              "min_over_B": -0.09203722854188211
+            },
+            "B": {
+              "hits": 359,
+              "rate": 0.33488805970149255,
+              "frame_misses": 547,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.057926829268292686,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 280,
+              "rate": 0.26119402985074625,
+              "frame_misses": 617,
+              "cold_hits": 168,
+              "cold_rate": 0.25806451612903225,
+              "min_over_A": 0.0009727626459143969,
+              "min_over_B": -0.08996897621509824
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.0,
+              "min_over_B": -0.09203722854188211
+            },
+            "E": {
+              "hits": 359,
+              "rate": 0.33488805970149255,
+              "frame_misses": 547,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.057926829268292686,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 153,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07142857142857142
+            },
+            "B": {
+              "hits": 45,
+              "rate": 0.19736842105263158,
+              "frame_misses": 175,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0049261083743842365,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 46,
+              "rate": 0.20175438596491227,
+              "frame_misses": 174,
+              "cold_hits": 24,
+              "cold_rate": 0.1568627450980392,
+              "min_over_A": 0.011695906432748537,
+              "min_over_B": -0.03571428571428571
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07142857142857142
+            },
+            "E": {
+              "hits": 45,
+              "rate": 0.19736842105263158,
+              "frame_misses": 175,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0049261083743842365,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": false,
+        "D": false
+      }
+    },
+    "bottom_left__bottom_right": {
+      "1": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 430,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.0,
+              "min_over_B": -0.26473859844271413
+            },
+            "B": {
+              "hits": 531,
+              "rate": 0.49533582089552236,
+              "frame_misses": 398,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.2225609756097561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 268,
+              "rate": 0.25,
+              "frame_misses": 623,
+              "cold_hits": 84,
+              "cold_rate": 0.19534883720930232,
+              "min_over_A": -0.01861427094105481,
+              "min_over_B": -0.2635416666666667
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.0,
+              "min_over_B": -0.26473859844271413
+            },
+            "E": {
+              "hits": 531,
+              "rate": 0.49533582089552236,
+              "frame_misses": 398,
+              "cold_hits": 90,
+              "cold_rate": 0.20930232558139536,
+              "min_over_A": 0.2225609756097561,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 70,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.0,
+              "min_over_B": -0.4226190476190476
+            },
+            "B": {
+              "hits": 112,
+              "rate": 0.49122807017543857,
+              "frame_misses": 107,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.2573099415204678,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 60,
+              "rate": 0.2631578947368421,
+              "frame_misses": 160,
+              "cold_hits": 13,
+              "cold_rate": 0.18571428571428572,
+              "min_over_A": 0.017543859649122806,
+              "min_over_B": -0.2660098522167488
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.0,
+              "min_over_B": -0.4226190476190476
+            },
+            "E": {
+              "hits": 112,
+              "rate": 0.49122807017543857,
+              "frame_misses": 107,
+              "cold_hits": 11,
+              "cold_rate": 0.15714285714285714,
+              "min_over_A": 0.2573099415204678,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 575,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.0,
+              "min_over_B": -0.12458286985539488
+            },
+            "B": {
+              "hits": 396,
+              "rate": 0.3694029850746269,
+              "frame_misses": 514,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.09857723577235772,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 268,
+              "rate": 0.25,
+              "frame_misses": 623,
+              "cold_hits": 137,
+              "cold_rate": 0.2382608695652174,
+              "min_over_A": -0.01861427094105481,
+              "min_over_B": -0.12926577042399173
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.0,
+              "min_over_B": -0.12458286985539488
+            },
+            "E": {
+              "hits": 396,
+              "rate": 0.3694029850746269,
+              "frame_misses": 514,
+              "cold_hits": 141,
+              "cold_rate": 0.24521739130434783,
+              "min_over_A": 0.09857723577235772,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 120,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1488095238095238
+            },
+            "B": {
+              "hits": 57,
+              "rate": 0.25,
+              "frame_misses": 164,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 60,
+              "rate": 0.2631578947368421,
+              "frame_misses": 160,
+              "cold_hits": 34,
+              "cold_rate": 0.2833333333333333,
+              "min_over_A": 0.017543859649122806,
+              "min_over_B": -0.019704433497536946
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1488095238095238
+            },
+            "E": {
+              "hits": 57,
+              "rate": 0.25,
+              "frame_misses": 164,
+              "cold_hits": 23,
+              "cold_rate": 0.19166666666666668,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 608,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.0,
+              "min_over_B": -0.115625
+            },
+            "B": {
+              "hits": 383,
+              "rate": 0.3572761194029851,
+              "frame_misses": 528,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.08841463414634146,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 268,
+              "rate": 0.25,
+              "frame_misses": 623,
+              "cold_hits": 151,
+              "cold_rate": 0.24835526315789475,
+              "min_over_A": -0.01861427094105481,
+              "min_over_B": -0.12202688728024819
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.0,
+              "min_over_B": -0.115625
+            },
+            "E": {
+              "hits": 383,
+              "rate": 0.3572761194029851,
+              "frame_misses": 528,
+              "cold_hits": 149,
+              "cold_rate": 0.2450657894736842,
+              "min_over_A": 0.08841463414634146,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 127,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1130952380952381
+            },
+            "B": {
+              "hits": 53,
+              "rate": 0.2324561403508772,
+              "frame_misses": 168,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 60,
+              "rate": 0.2631578947368421,
+              "frame_misses": 160,
+              "cold_hits": 34,
+              "cold_rate": 0.2677165354330709,
+              "min_over_A": 0.017543859649122806,
+              "min_over_B": -0.017543859649122806
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.0,
+              "min_over_B": -0.1130952380952381
+            },
+            "E": {
+              "hits": 53,
+              "rate": 0.2324561403508772,
+              "frame_misses": 168,
+              "cold_hits": 19,
+              "cold_rate": 0.14960629921259844,
+              "min_over_A": 0.03508771929824561,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "n": 1072,
+          "frames": 889,
+          "empty": 1383,
+          "blocks": 10,
+          "no_motion_before": 651,
+          "policies": {
+            "A": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.0,
+              "min_over_B": -0.09203722854188211
+            },
+            "B": {
+              "hits": 359,
+              "rate": 0.33488805970149255,
+              "frame_misses": 547,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.057926829268292686,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 268,
+              "rate": 0.25,
+              "frame_misses": 623,
+              "cold_hits": 162,
+              "cold_rate": 0.2488479262672811,
+              "min_over_A": -0.01861427094105481,
+              "min_over_B": -0.11065149948293691
+            },
+            "D": {
+              "hits": 274,
+              "rate": 0.2555970149253731,
+              "frame_misses": 623,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.0,
+              "min_over_B": -0.09203722854188211
+            },
+            "E": {
+              "hits": 359,
+              "rate": 0.33488805970149255,
+              "frame_misses": 547,
+              "cold_hits": 164,
+              "cold_rate": 0.2519201228878648,
+              "min_over_A": 0.057926829268292686,
+              "min_over_B": 0.0
+            }
+          }
+        },
+        "strict": {
+          "n": 228,
+          "frames": 219,
+          "empty": 2053,
+          "blocks": 10,
+          "no_motion_before": 153,
+          "policies": {
+            "A": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07142857142857142
+            },
+            "B": {
+              "hits": 45,
+              "rate": 0.19736842105263158,
+              "frame_misses": 175,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0049261083743842365,
+              "min_over_B": 0.0
+            },
+            "C": {
+              "hits": 60,
+              "rate": 0.2631578947368421,
+              "frame_misses": 160,
+              "cold_hits": 36,
+              "cold_rate": 0.23529411764705882,
+              "min_over_A": 0.017543859649122806,
+              "min_over_B": -0.011695906432748537
+            },
+            "D": {
+              "hits": 40,
+              "rate": 0.17543859649122806,
+              "frame_misses": 180,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0,
+              "min_over_B": -0.07142857142857142
+            },
+            "E": {
+              "hits": 45,
+              "rate": 0.19736842105263158,
+              "frame_misses": 175,
+              "cold_hits": 22,
+              "cold_rate": 0.1437908496732026,
+              "min_over_A": 0.0049261083743842365,
+              "min_over_B": 0.0
+            }
+          }
+        }
+      },
+      "passes": {
+        "C": false,
+        "D": false
+      }
+    }
+  }
+}
