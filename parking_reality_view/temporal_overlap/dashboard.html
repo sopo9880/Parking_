@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Reality View · 세 CCTV의 관측 공백</title>
+<style>
+:root{--ink:#123044;--dim:#536a7a;--teal:#087d70;--ice:#edf5f7;--border:#d9e2e7;--amber:#a95214;--navy:#15394c}
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,"Malgun Gothic",sans-serif;color:var(--ink);margin:auto;background:#f3f6f7;font-variant-numeric:tabular-nums;word-break:keep-all}
+main{max-width:1510px;padding:24px 50px 20px;margin:auto}
+header,nav,.line,footer,.selects{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #c9d6da;padding-bottom:16px}
+.logo{display:flex;align-items:center;gap:13px;color:var(--teal);font-size:15px;font-weight:800;letter-spacing:1.2px}
+.symbol{display:grid;grid-template-columns:8px 8px;gap:3px}.symbol i{height:8px;background:var(--teal)}.symbol i:nth-child(2){background:transparent}
+button,select{font:inherit;font-size:15px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--dim);padding:9px 16px;cursor:pointer;font-weight:650}
+button[aria-pressed=true]{background:var(--navy);color:white}select,button:hover{border-color:#a9c0c6}select{background:white;color:var(--ink)}
+h1{margin:23px 0 3px;font-size:clamp(28px,2.5vw,41px);line-height:1.35;letter-spacing:-1.5px}
+.lede{margin:7px 0 21px;color:var(--dim);font-size:17px}
+.grid,.bodygrid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.bodygrid{grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);margin-top:16px}
+article{border-radius:15px;background:white;border:1px solid var(--border);padding:20px 24px;min-width:0}
+.grid article{padding:15px 24px 16px}
+.grid b{display:block;font-size:36px;line-height:1.38;letter-spacing:-1px;margin:4px 0}
+.grid strong{font-size:16px}
+small,.small{font-size:14px;color:var(--dim)}
+.accent{color:var(--teal)}.warn{color:var(--amber)}.night{color:white;background:var(--navy)}.night b{color:#91edd3}.night small{color:#d1dee5}
+h2{font-size:20px;margin:0;letter-spacing:-.55px}
+.sub{color:var(--dim);margin:3px 0 18px;font-size:14px}
+.row{display:grid;grid-template-columns:121px minmax(50px,1fr) 99px;gap:12px;align-items:center;min-height:44px}
+.row.comparison{grid-template-columns:109px minmax(50px,1fr) 86px 85px}
+.rail{height:15px;background:#edf2f4;border-radius:4px;overflow:hidden}
+.rail i{display:block;height:100%;background:#6a889a;border-radius:4px}
+.rail i.good{background:var(--teal)}.rail i.caution{background:#c27032}
+.row b,.row small{text-align:right}.row span{font-size:15px;font-weight:650}
+.matrix{display:grid;grid-template-columns:58px repeat(3,1fr);gap:6px;align-items:center;text-align:center}
+.matrix>div{min-height:72px;border-radius:9px;display:grid;align-content:center;background:#f1f4f6}
+.matrix b{font-size:21px}.matrix .on{background:var(--teal);color:white}.matrix .on small{color:#d7fff4}
+.matrix>label{color:var(--dim);font-size:14px;font-weight:700}
+.matrix .skip{background:transparent;color:#9babb6}
+.tag{display:inline-block;background:#e7f4ef;color:var(--teal);font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px}
+.note{color:#28495a;border-left:4px solid var(--teal);padding:12px 20px;background:#e2efee;margin:18px 0 12px;border-radius:0 8px 8px 0}
+.note b{color:#095f56}.note.warnbox{border-color:var(--amber);background:#fcf0e4}.note.warnbox b{color:#8f450d}
+footer{justify-content:space-between;color:var(--dim);font-size:13px;margin-top:16px}
+.sep{height:1px;background:var(--border);margin:12px 0}.selects{margin-left:auto} .line{margin-bottom:14px} .line h1{margin:15px 0 0}.line .selects{margin-top:12px}
+table{width:100%;border-collapse:collapse;text-align:right}
+th,td{padding:12px 4px;border-bottom:1px solid var(--border)}
+th{font-size:14px;color:var(--dim);font-weight:600}td{font-size:16px;font-weight:650}
+th:first-child,td:first-child{text-align:left}
+p{margin:10px 0}.detail{font-size:15px;color:var(--dim);margin-top:16px}
+@media(max-width:1080px){main{padding:18px}.bodygrid{grid-template-columns:1fr}button,select{padding:8px}nav{gap:4px}.selects{margin:0}}
+@media(max-width:730px){body{font-size:15px}.grid{grid-template-columns:1fr;gap:7px}main{padding:13px}article,.grid article{padding:15px}.row,.row.comparison{grid-template-columns:80px minmax(22px,1fr) 62px;gap:7px}.row.comparison{grid-template-columns:70px minmax(20px,1fr) 60px 53px}
+.row span,.row b,.row small,td,th{font-size:12px}.matrix b{font-size:16px}.matrix{grid-template-columns:42px repeat(3,1fr)}.matrix small{font-size:12px}
+.grid b{font-size:25px}.line{display:block}.lede{font-size:15px}nav{display:grid;grid-template-columns:1fr 1fr;width:100%}button,select{font-size:14px}.selects label{font-size:13px}.matrix>div{min-height:56px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><div class="symbol"><i></i><i></i><i></i><i></i></div>REALITY VIEW　/　연구 기록</div>
+<nav aria-label="분석 단계">
+<button data-page="0">01　화면 간 위치</button>
+<button data-page="1">02　관측 공백</button>
+<button data-page="2">03　실제 검출</button>
+<button data-page="3">04　공개 자료</button>
+</nav></header>
+<div id="report" aria-live="polite"></div>
+<footer><span>세 CCTV 통합 관측 연구　·　집계 결과만 수록　·　영상 픽셀 및 개별 이동 기록 제외</span><span id="number"></span></footer>
+</main>
+<script>
+const data=__AGGREGATE__;
+const names={top_left:'좌상',bottom_left:'좌하',bottom_right:'우하'};
+const path='bottom_left__top_left';
+const key=k=>k.split('__').map(x=>names[x]).join(' → ');
+const pc=(x,n=1)=>(100*x).toFixed(n)+'%';
+const pp=(x,n=1)=>(x>0?'+':'')+(100*x).toFixed(n)+'%p';
+const num=x=>x.toLocaleString('ko-KR');
+const el=id=>document.getElementById(id);
+const tabs=Array.from(document.querySelectorAll('nav button'));
+const cards=arr=>'<div class="grid">'+arr.map(([label,v,desc,cls],i)=>'<article class="'+(i===0?'night':'')+'"><strong>'+label+'</strong><b class="'+(cls||'')+'">'+v+'</b><small>'+desc+'</small></article>').join('')+'</div>';
+const row=(name,rate,txt,style='',aside='')=>'<div class="row '+(aside?'comparison':'')+'"><span>'+name+'</span><div class="rail"><i class="'+style+'" style="width:'+Math.min(100,rate*100)+'%"></i></div><b>'+txt+'</b>'+(aside?'<small>'+aside+'</small>':'')+'</div>';
+const panel=(title,sub,body)=>'<article><h2>'+title+'</h2><div class="sub">'+sub+'</div>'+body+'</article>';
+const table=(labels,rows)=>'<table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const note=(s,w=false)=>'<div class="note '+(w?'warnbox':'')+'">'+s+'</div>';
+const info=s=>'<p class="detail">'+s+'</p>';
+const intro=(s,sub)=>'<h1>'+s+'</h1><p class="lede">'+sub+'</p>';
+const both=(a,b)=>'<section class="bodygrid">'+a+b+'</section>';
+let pair=path,gap='1';
+function overview(){
+ const d=data.primary,x=d[path],cams=Object.keys(names);
+ const good=Object.values(d).filter(r=>r.pass_direction).length;
+ let m='<div class="matrix"><label>입력 ↓</label>'+cams.map(c=>'<label>'+names[c]+'</label>').join('');
+ for(const a of cams){
+  m+='<label>'+names[a]+'</label>';
+  for(const b of cams){
+   const p=d[a+'__'+b];
+   m+=a===b?'<div class="skip">—</div>':'<div class="'+(p.pass_direction?'on':'')+'"><b>'+pp(p.over_global)+'</b><small>'+(p.pass_direction?'통과':'보류')+'</small></div>'
+  }
+ }
+ return intro('다른 화면으로 움직임의 위치를 좁힐 수 있을까?','20분 30초의 현장 영상에서 세 CCTV의 여섯 방향을 비교했습니다. 두 화면에 동시에 변화가 있는 시각만 채점했습니다.')+
+ cards([['좌하 → 좌상　변화량 포착률',pc(x.transfer),'화면 면적 10%에 들어온 목표 변화량'],['총변화량 기준 대비',pp(x.over_global),'20초 블록 재표집 구간　'+pp(x.lower)+' ~ '+pp(x.upper),'accent'],['사전 조건을 충족한 방향',good+' / 6','양방향으로 통과한 카메라 쌍은 0개','warn']])+
+ both(panel('같은 면적에서 비교한 여섯 방향','막대는 상위 18셀의 포착률입니다. 오른쪽은 입력 화면의 총변화량만 사용한 대조군 대비 차이입니다.',
+ Object.keys(d).map(k=>row(key(k),d[k].transfer,pc(d[k].transfer),d[k].pass_direction?'good':'',pp(d[k].over_global))).join('')+
+ info('좌하 → 좌상은 검증 1,160시점 중 '+x.both+'시점이 동시 활성입니다. 한 차량이 여러 시점에 나타날 수 있습니다.')),
+ panel('예측 방향별 판정','행은 입력 화면, 열은 예측할 화면입니다. 단위는 %p입니다.',m+'</div>'+info('좌상 → 좌하는 보정 p값이 '+d.top_left__bottom_left.p_holm.toFixed(4)+'로 사전에 정한 0.05를 넘었습니다.')))+
+ note('<b>연구 판단</b>　좌하에서 좌상으로 이어지는 위치 단서만 다음 시험에 사용했습니다. 같은 차량이나 같은 지점으로 연결하지 않았습니다.')
+}
+function windows(){
+ const d=data.windows[pair][gap], x=d.all, p=x.policies, s=d.strict.policies, act=data.activity[pair].raw_val.all;
+ const names2=['A　통행 빈도','B　직전 위치','C　타 화면','D　위치 학습','E　직전＋D'];
+ const sel='<div class="selects"><label>방향　<select id="pair">'+Object.keys(data.windows).map(k=>'<option value="'+k+'" '+(pair===k?'selected':'')+'>'+key(k)+'</option>').join('')+'</select></label><label>관측 공백　<select id="gap">'+[1,3,5,10].map(v=>'<option value="'+v+'" '+(gap==v?'selected':'')+'>'+v+'초</option>').join('')+'</select></label></div>';
+ return '<div class="line"><h1>화면이 돌아올 때 먼저 볼 위치</h1>'+sel+'</div><p class="lede">목표 화면의 최근 관측을 가리고 연속된 10% 영역을 골랐습니다. 검출 상자의 이동 중심을 참조한 모의시험입니다.</p>'+
+ cards([['C　다른 화면의 위치 단서',p.C.hits+' / '+x.n,'이동 중심이 창 안에 들어온 횟수'],['B　직전 위치 대비',pp(p.C.rate-p.B.rate),gap+'초 동안 목표 화면 입력 차단',p.C.rate>p.B.rate?'accent':'warn'],['이동 후보가 있던 시점',x.frames+' / 2,272','시각이 겹치지 않는 5 FPS 표본']])+
+ both(panel('창 하나가 포착한 이동 중심',key(pair)+'　·　해당 화면의 전체 이동 후보를 비교합니다.',Object.keys(p).map((k,i)=>row(names2[i],p[k].rate,pc(p[k].rate),k==='C'?'good':'',p[k].hits+'개')).join('')+
+ info('D는 변화 위치에서 이동 중심을 예측합니다. E는 직전 이동이 있으면 B, 없으면 D를 씁니다.')),
+ panel('차단 직전 이동 유무에 따른 차이','각 칸은 포착한 중심 수 / 해당 조건의 전체 수입니다.',
+ table(['직전 이동','B 직전 위치','C 타 화면'],[['없음',p.B.cold_hits+' / '+x.no_motion_before,p.C.cold_hits+' / '+x.no_motion_before],['있음',(p.B.hits-p.B.cold_hits)+' / '+(x.n-x.no_motion_before),(p.C.hits-p.C.cold_hits)+' / '+(x.n-x.no_motion_before)],['연속 이동만¹',s.B.hits+' / '+d.strict.n,s.C.hits+' / '+d.strict.n]])+
+ info('¹ 모든 시점 중 중간 프레임에서도 같은 방향으로 진행한 위치만 남긴 별도 대조입니다.')+info('직전 이동이 없으면 B는 A를 사용합니다. C는 현재까지의 타 화면 변화를 씁니다.')))+
+ note('<b>언제 봐야 할까?</b>　입력 화면이 변한 '+num(act.requests)+'시점 중 '+num(act.requests_without_motion)+'시점에는 목표 화면에 이동 후보가 없었습니다. 움직임이 실제로 검출된 '+num(act.movement)+'시점 중 '+num(act.hits_in_window)+'시점에서만 신호와 창 위치가 함께 맞았습니다.')
+}
+function detection(){
+ const z=data.crop.same_frame,t=data.crop.resources.measured,b=z.B,c=z.C,r=data.field_detail;
+ return intro('중심이 창에 들어와도 차체가 잘립니다','좌하 → 좌상 한 방향에서 1초 공백을 가정했습니다. 같은 원본 패널의 현재와 1초 전 검출로 이동 후보를 만들고 1,137시점을 비교했습니다.')+
+ cards([['C　전체 화면 이동 후보와 대응',c.matched+' / '+c.positions,'직전 위치만 쓴 B보다 '+(c.matched-b.matched)+'개 증가'],['C　전체 검출과 미대응',num(c.unmatched)+' / '+num(c.window_detections),'창 경계 3픽셀 이내 '+data.audit.C.edge_3px+'건 포함','warn'],['C　평균 검출 시간',t.C.mean_ms.toFixed(2)+' ms','전체 화면 '+t.full.mean_ms.toFixed(2)+' ms　·　RTX 5060 Ti']])+
+ both(panel('위치와 실제 검출의 차이','이동 후보 112개 기준입니다. 상자 면적 90% 포함과 검출 대응을 따로 측정했습니다.',
+ table(['탐색 방법','중심 포함','90% 포함','검출 대응','미대응¹'],['A','B','C'].map((k,i)=>[['A 통행 빈도','B 직전 위치','C 타 화면'][i],z[k].center,z[k].cover90,z[k].matched,z[k].unmatched]))+
+ info('¹ 모든 창 검출 중 전체 화면의 어떤 검출과도 일대일로 대응하지 않은 수입니다. 미대응은 오검출로 확정할 수 없습니다.')+
+ info('동일 클래스에서 IoU 0.5 이상으로 대응했습니다. 전체 화면은 960, 창은 320 입력을 사용했습니다.')),
+ panel('추가 대응은 언제 생겼나?','직전 이동 후보가 없는 경우에만 대응이 증가했습니다.',
+ table(['직전 이동','위치 수','B 대응','C 대응'],[['없음',r.absent.positions,r.absent.B,r.absent.C],['있음',r.previous.positions,r.previous.B,r.previous.C]])+
+ info('미대응 '+c.unmatched+'건 중 '+data.audit.C.max_contribution_one_roi+'건이 단일 탐색창 위치에 집중됐습니다. 같은 차체를 반복해 잘랐을 수 있습니다.')))+
+ note('<b>대체 보류</b>　전체 화면 검출과의 일치만으로 어느 쪽이 옳은지 알 수 없습니다. 전체 패널 검출을 유지합니다.',true)
+}
+function independent(){
+ const d=data.car,e=data.extra,z=data.ids.O,n=data.ids.N;
+ return intro('실제 차량 상자와 차량 ID로 확인한 한계','EPFL의 실제 차량 주석으로 탐색창을, Synthehicle의 합성 차량 ID로 동일 차량 연결을 별도로 검증했습니다.')+
+ cards([['타 화면 창의 주석 일치율',pc(d.transfer.hit/d.transfer.n,2),'EPFL 전체 화면은 '+pc(d.full.hit/d.full.n,2)],['전체 화면에서 놓친 주석 중 추가 대응',e.transfer.distinct_recovered_annotations+' / '+(d.full.n-d.full.hit)/5,'원천 화면 5개를 합친 뒤 반복 주석 제거'],['상호 1순위 연결의 오연결 비율',pc(z.wrong_fraction),'Synthehicle 중첩 장면의 연결 후보 기준','warn']])+
+ both(panel('EPFL　·　화면 일부만 탐색한 결과','앞 121시각에서 영역을 정하고 뒤 121시각의 차량 상자 1,874개를 입력 방향별로 평가했습니다.',
+ ['full','detector_prior','motion_prior','transfer'].map((k,i)=>row(['전체 화면','검출 빈도','차분 빈도','타 화면'][i],d[k].hit/d[k].n,pc(d[k].hit/d[k].n,2),k==='transfer'?'caution':'',d[k].hit+'건')).join('')+
+ info('각 주석은 다섯 원천 화면에서 반복돼 분모가 9,370입니다. 정차 차량 주석도 포함하므로 현장 이동 후보 시험과 분모가 다릅니다.')),
+ panel('Synthehicle　·　같은 차량이 없을 때','양쪽에 차가 있으나 실제 공통 차량은 없는 카메라 쌍·시각 중 오연결이 발생한 비율입니다.',
+ row('중첩 장면',z.false_trigger_rate_given_no_share,pc(z.false_trigger_rate_given_no_share),'caution')+
+ row('비중첩 장면',n.false_trigger_rate_given_no_share,pc(n.false_trigger_rate_given_no_share),'caution')+
+ info('두 방향에서 서로 유일한 1순위여도 다른 차량일 수 있습니다. 같은 차가 반드시 있을 때의 후보 순위와 구분해야 합니다.')+
+ info('현대 주차장에서 개별 차량 ID의 정확도는 여전히 미검증입니다.')))+
+ note('<b>운영 판단</b>　이동 관심 영역은 연구용으로만 남깁니다. 실제 차량의 통합, 중복 차감, 입출차 및 수량 갱신에는 사용하지 않습니다.',true)
+}
+function show(k){
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===k?'true':'false'));
+ el('report').innerHTML=[overview,windows,detection,independent][k]();
+ el('number').textContent='0'+(k+1)+' / 04';
+ if(k===1){el('pair').onchange=e=>{pair=e.target.value;show(1)};el('gap').onchange=e=>{gap=e.target.value;show(1)}}
+}
+tabs.forEach((t,k)=>t.onclick=()=>show(k));
+show(0);window.ready=true;
+</script></body></html>
