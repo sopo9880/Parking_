@@ -58,3 +58,5 @@
 - [세 CCTV의 관측 공백 · 다른 화면이 차량 탐색을 도울 수 있는가](temporal-overlap/README.md)
 - [세 CCTV에서 같은 주차 위치를 찾고 중복을 줄일 수 있는가 · 현대 현장과 공개 주차장 대조](clock-geometry/README.md)
 - [세 CCTV의 차량 수와 위치를 함께 검증한 결과 · 현대 원본 재검출 및 공개 주차장 보완 검증](overlap-evidence/README.md)
+
+- [세 화면에서 같은 위치를 찾아 차량을 한 번만 셀 수 있는가 · 정차 배치·다일 변화와 현대 주차장 검증](blind-layout/README.md)

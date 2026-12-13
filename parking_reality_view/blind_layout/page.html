@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; img-src 'none'">
+<title>세 화면에서 본 주차 위치 · 관측 검증</title>
+<style>
+:root{--ink:#142f35;--faint:#4c646d;--hair:#cddcda;--accent:#006d63;--warn:#9b471e;--pale:#e6f3ee;--paper:#f3f6f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}
+button,select{font:inherit;color:inherit}
+button,a,select{touch-action:manipulation}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #bd5615;outline-offset:2px}
+.wrap{width:min(1360px,93%);margin:auto}
+header{background:var(--ink);color:white}
+header .wrap,footer,.flex,.nav,.actions,.boxhead{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header .wrap{height:70px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:18px}
+.mark{display:inline-flex;gap:3px;align-items:end}
+.mark i{display:block;width:5px;height:17px;background:#99dfcb}
+.mark i:nth-child(2){height:26px}
+.mark i:nth-child(3){height:13px}
+.meta{font-size:14px;letter-spacing:.1em;color:#cfe5e6}
+.nav{gap:0;border-bottom:1px solid var(--hair);justify-content:start}
+.nav a{text-decoration:none;padding:19px 24px;border-bottom:3px solid transparent;color:var(--faint);font-size:16px;font-weight:650;white-space:nowrap}
+.nav a:first-child{padding-left:2px}
+.nav a[aria-current=page]{color:var(--accent);border-color:currentColor}
+.nav a:hover{color:var(--ink)}
+.nav a b{font-size:13px;font-family:Consolas,monospace;margin-right:9px}
+main{padding:26px 0 15px}
+.kicker{font-size:14px;letter-spacing:.09em;font-weight:750;color:var(--accent);line-height:22px}
+h1,h2,h3,p,figure{margin:0}
+h1{letter-spacing:-.055em;font-size:clamp(28px,2.47vw,39px);line-height:1.25;margin:8px 0 11px}
+p{line-height:1.6;color:var(--faint);font-size:16px}
+.controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:18px 0 16px;min-height:48px}
+.switch{display:flex;gap:3px;background:#e3eae7;padding:3px;border-radius:8px}
+.switch button{border:none;background:none;color:#415b60;border-radius:6px;font-size:15px;min-height:43px;padding:7px 17px;font-weight:650}
+.switch button:hover{color:var(--accent)}
+.switch button[aria-pressed=true],#next{background:var(--accent);color:white}
+.hint{font-size:14px;color:var(--faint)}
+select{background:white;border:1px solid var(--hair);font-size:15px;padding:9px 25px 9px 14px;min-height:46px;border-radius:7px}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px}
+.panel{background:white;border-radius:12px;border:1px solid var(--hair);padding:25px 27px;min-width:0;min-height:318px}
+h2{font-size:20px;line-height:1.4;letter-spacing:-.03em}
+.panel p,.note{font-size:15px;line-height:1.6;margin-top:14px}
+.panel p strong{color:var(--ink)}
+.boxhead{align-items:baseline;margin-bottom:16px}
+.small{font-size:13px;color:var(--faint)}
+.large{font-size:37px;letter-spacing:-.04em;color:var(--accent);font-weight:750}
+.bars{display:grid;gap:18px;margin-top:22px}
+.line{display:grid;align-items:center;grid-template-columns:minmax(120px,1fr) minmax(80px,1.37fr) auto;column-gap:15px;font-size:16px}
+.line label{font-weight:500}
+.bar{background:#e9eeec;position:relative;border-radius:3px;display:block;height:16px}
+.bar i{background:var(--accent);display:block;height:100%;border-radius:3px}
+.bar.muted i{background:#658189}
+.bar.alert i{background:#ad5629}
+.line b{min-width:75px;text-align:right}
+table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}
+th,td{padding:11px 7px;border-bottom:1px solid #dfebe6}
+th{color:var(--faint);font-size:14px;font-weight:600}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child{font-weight:700;color:var(--accent)}
+th:last-child,td:last-child{padding-right:0}
+tbody tr:last-child td{border:0}
+.em{color:var(--accent);font-weight:bold}
+.warn,td.warn{color:var(--warn)}
+strong{font-weight:700}
+.note{border-left:4px solid var(--accent);background:var(--pale);padding:15px 20px;display:flex;gap:16px;align-items:baseline;font-size:16px}
+.note strong{color:var(--accent);flex:none}
+.dots{display:flex;flex-direction:column;gap:19px;margin:25px 0}
+.dotrow{display:grid;grid-template-columns:54px 1fr 44px;gap:15px;align-items:center}
+.dotrow b{text-align:right}
+.dotrow span{display:grid;grid-template-columns:repeat(24,1fr);gap:4px}
+.dotrow i{background:var(--accent);height:28px;border-radius:2px}
+.dotrow i.skip{background:#edf1f0}
+.days{display:flex;align-items:end;gap:8px;height:165px;margin:19px 0}
+.days div{width:12.5%;text-align:center;font-size:15px}
+.days i{background:var(--accent);display:block;margin:6px auto 0;border-bottom:1px solid #a2b5b2;min-height:1px;width:85%;border-radius:3px 3px 0 0}
+.days span{display:block;color:var(--faint);padding-top:5px;font-size:14px}
+footer{border-top:1px solid var(--hair);padding:12px 0 18px;font-size:13px;color:var(--faint)}
+footer button{border:1px solid var(--hair);border-radius:7px;padding:9px 20px;min-height:45px;background:white;font-size:15px;font-weight:650}
+.actions{gap:7px;flex:none}
+label.select{display:flex;align-items:center;gap:10px;font-size:15px}
+@media(max-width:1050px){
+ .wrap{width:94%}.nav a{padding:16px 11px}.grid{gap:12px}.panel{padding:18px 17px}
+ .line{font-size:14px;grid-template-columns:minmax(80px,1fr) minmax(52px,.85fr) auto;gap:8px}
+ table{font-size:14px}th,td{padding:10px 4px}
+}
+@media(max-width:820px){
+ .grid{grid-template-columns:1fr}.panel{min-height:0}.note{display:block}.note strong{display:block;margin-bottom:5px}
+ header .wrap{height:56px}.brand{font-size:16px}.meta{display:none}.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center}
+ .nav a,.nav a:first-child{font-size:14px;padding:12px 3px;min-height:46px}.nav a b{font-size:11px;margin-right:4px}
+ .nav a:last-child{grid-column:span 2}.wrap{width:92%}
+ main{padding-top:18px}.controls{gap:8px}.switch{display:flex;width:100%}.switch button{flex:1;font-size:14px;min-height:46px;padding:4px 5px}
+ .kicker,.hint,.small{font-size:13px}.panel p,p,.note{font-size:15px}.boxhead{gap:5px;align-items:start;flex-wrap:wrap}
+ .dotrow{grid-template-columns:41px 1fr 25px;gap:8px}.dotrow span{gap:2px}.dotrow i{height:20px}
+ footer{flex-direction:column;align-items:start}.actions{width:100%;justify-content:space-between}
+ .line{grid-template-columns:109px 1fr auto;font-size:14px}.line b{min-width:52px}
+ h2{font-size:18px}.days{gap:3px}.days span{font-size:12px}th{font-size:12px}
+ table{font-size:14px}.panel{padding:17px 15px}h1{font-size:26px}label.select{width:100%;justify-content:space-between}
+}
+@media(max-width:380px){.nav a b{display:none}.line{grid-template-columns:97px 1fr auto}.panel{padding:15px 10px}th,td{padding:9px 2px}.switch button{font-size:13px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>주차장 관측 연구 <span style="font-weight:400;color:#b6d3d3">/ 세 화면의 위치 검증</span></div><div class="meta">PARKING · CROSS-VIEW STUDY</div></div></header>
+<div class="wrap">
+<nav aria-label="비교 화면" class="nav"></nav>
+<main aria-live="polite"><noscript>자바스크립트를 켜거나 내려받은 README.md와 CSV 표를 확인하세요.</noscript></main>
+<footer><span id="origin"></span><div class="actions"><button id="back">← 이전</button><button id="next">다음 →</button></div></footer>
+</div>
+<script id="aggregates" type="application/json">@@METRICS@@</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('aggregates').textContent);
+const views=['현대 현장','교차 확인','위치 오차','수량 대조','반복 제거'];
+const keys=['site','control','projection','counts','support'];
+const viewNames=['좌상','좌하','우하'];
+const stages=['5분 이후 첫 구간','30초 공백 뒤 구간'];
+const q=s=>document.querySelector(s),n=x=>x.toLocaleString('ko-KR'),d=x=>x.toFixed(3);
+const diff=x=>`<span class="${x>0?'warn':'em'}">${x>0?'+':''}${d(x)}</span>`;
+const scope={grid:{two:'2 FPS',five:'5 FPS',exclusive:'겹친 시각 제외'},half:{first:'05:00 – 12:30',last:'13:00 – 20:30'},
+ cut:{all:'두 화면에 보임',uncut:'양쪽 모두 안 잘림',clipped:'한쪽 이상 잘림'},
+ input:{ordinary:'15일',steady:'15일 · 순서 검증',eight:'8일',reduced:'15일 · 축소'},
+ method:{bottom_plane:'하단 중앙 · 단일 평면',bottom_local:'하단 중앙 · 국소 보간',center_plane:'상자 중심 · 단일 평면',center_local:'상자 중심 · 국소 보간'},
+ repeat:{all:'조합별 추가',unseen:'처음 찾은 쌍만'}};
+const factors=[['grid'],['half'],['cut'],['input','method'],['repeat']];
+let tab=0,state={};
+function route(){
+ const a=location.hash.slice(1).split('/');tab=Math.max(0,keys.indexOf(a[0]));
+ state={};factors[tab].forEach((k,i)=>state[k]=Object.hasOwn(scope[k],a[i+1])?a[i+1]:Object.keys(scope[k])[0]);
+ render()
+}
+function step(i){location.hash=keys[(i+views.length)%views.length]}
+function group(k,label){
+ return `<div role="group" class="switch" aria-label="${label}">${Object.entries(scope[k]).map(([v,text])=>`<button type="button" data-option="${k}" data-value="${v}" aria-pressed="${state[k]===v}">${text}</button>`).join('')}</div>`
+}
+function table(labels,rows){return `<table><thead><tr>${labels.map(x=>'<th scope="col">'+x+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>'<td>'+x+'</td>').join('')}</tr>`).join('')}</tbody></table>`}
+function bar(title,x,total,tone='',unit=''){
+ return `<div class="line"><span>${title}</span><span class="bar ${tone}" aria-hidden="true"><i style="width:${100*x/total}%"></i></span><b>${n(x)}${unit||' / '+n(total)}</b></div>`
+}
+const bars=(...v)=>'<div class="bars">'+v.join('')+'</div>';
+function panel(title,unit,content){return `<section class="panel"><div class="boxhead"><h2>${title}</h2><span class="small">${unit}</span></div>${content}</section>`}
+function page(kicker,title,subtitle,controls,left,right,note,from){
+ q('main').innerHTML=`<div class="kicker">0${tab+1} / 05　${kicker}</div><h1>${title}</h1><p>${subtitle}</p><div class="controls">${controls}</div><div class="grid">${left}${right}</div><div class="note"><strong>판단</strong><span>${note}</span></div>`;
+ q('#origin').textContent=from+'　·　현장 픽셀과 개별 차량 로그 미포함';
+}
+function site(){
+ const a=data['field-change'].controls[state.grid],b=data['field-control'].between[state.grid];
+ const nums=Object.values(a.views).map(v=>v.entire.anchors);
+ const dots=nums.map((v,i)=>`<div class="dotrow">${viewNames[i]}<span aria-hidden="true">${Array.from({length:24},(_,k)=>`<i class="${k<v?'':'skip'}"></i>`).join('')}</span><b>${v}</b></div>`).join('');
+ const desc=state.grid==='exclusive'?'5 FPS에서 2 FPS와 겹치는 시각을 제외한 초당 네 시각':'같은 녹화를 표본 시각만 달리하여 비교';
+ const rows=Object.entries(a.pairs).map(([k,z])=>[k.split('-').map(s=>viewNames[s-1]).join(' · '),z.comparisons,z.halves[0].passed,z.halves[1].passed,z.repeated]);
+ page('현대 주차장　/　20분 30초 녹화',`자동 위치 ${nums.reduce((x,y)=>x+y)}곳을 비교해 두 구간 모두 통과한 쌍은 ${a.summary.kept_both}개`,
+ '첫 5분의 반복 위치를 고정하고 이후 두 구간에서 같은 위치끼리 검출 상태가 함께 바뀌는지 확인했습니다.',
+ group('grid','관측 빈도')+'<span class="hint">'+desc+'</span>',
+ panel('자동으로 찾은 반복 위치','한 칸이 한 위치',`<div class="dots">${dots}</div><p>색칠한 칸은 <strong>카메라별 위치 후보 수</strong>를 나타냅니다. 다른 화면과의 중복, 실제 주차면, 같은 차량인지는 확인되지 않았습니다.</p>`),
+ panel('화면 간 위치 조합','단위 · 쌍',table(['카메라','가능','앞 구간','뒤 구간','양쪽'],rows)+
+ `<p>총 <strong>${a.summary.screened}쌍</strong>에 대해 시간 순서를 어긋나게 한 대조보다 강한 후보를 셌습니다. 앞 구간은 05:00~12:30, 뒤 구간은 13:00~20:30입니다.</p>`),
+ '같은 쌍이 두 구간에서 반복되지 않았습니다. 카메라 간 시야가 겹치지 않는다고 결론 내릴 수 없으며 전체 수량 차감은 보류합니다.',
+ '현대 개발 녹화 · YOLOv8m 960 검출 캐시')
+}
+function selfcheck(){
+ const a=data['field-control'].within,which=state.half==='first'?0:1,u=a.pooled.halves[which],total=u.total;
+ const rows=Object.values(a.camera).map((z,i)=>{const v=z.halves[which];return [viewNames[i],v.total,v.both,v.correct_supported,v.other_supported]});
+ page('시간 표본 분리　/　같은 화면 대조',`같은 카메라에서 ${u.correct_supported}곳이 같은 위치로 연결됐습니다`,
+ '매초 0초와 0.5초의 검출 변화로, 나머지 네 시각에서 관측한 후보들을 섞어 놓고 같은 위치를 찾았습니다.',
+ group('half','시간 구간')+'<span class="hint">각 구간 450초 · 후보 순서를 섞은 뒤 평가</span>',
+ panel('전체 자동 위치에서 확인한 근거','분모 · 49곳',bars(bar('양쪽에 변화 신호',u.both,total,'muted'),bar('같은 위치가 1위',u.found_at_one,total),bar('검사 통과 · 맞음',u.correct_supported,total),bar('검사 통과 · 다름',u.other_supported,total,'alert'))+
+ `<p>신호가 양쪽 모두 없던 곳은 ${u.neither}곳, 한쪽만 있었던 곳은 ${u.one}곳입니다. 변화는 검출 흔들림에서도 발생할 수 있습니다.</p>`),
+ panel('카메라별 통과 결과','단위 · 위치',table(['카메라','전체','양쪽 신호','일치','불일치'],rows)+
+ `<p>같은 위치를 <strong>두 구간 모두에서 찾은 곳은 ${a.pooled.correct_both}곳</strong>입니다. 서로 다른 각도에서 같은 차량을 관측하는 문제보다 쉬운 대조입니다.</p>`),
+ '카메라가 같아도 변화 정보가 비거나 불안정했습니다. 여러 날에 걸쳐 같은 위치의 차량이 바뀌는 독립 관측이 필요합니다.','현대 개발 녹화 · 서로 겹치지 않는 표본 시각')
+}
+function projection(){
+ const rows=[['floor_ref','실제 바닥 중심'],['body_mid_ref','실제 차체 중점'],['box_mid_midplane','상자 중심 · 중간 높이'],['box_mid_floor','상자 중심 · 바닥'],['box_bottom','상자 하단 · 바닥']].map(([k,s])=>[s,data.offsets.values[k][state.cut]]);
+ const n=rows[0][1].counts.possible;
+ page('DLP 실제 주차 주석　/　가상 카메라 3대',`정확한 변환을 준 상자 하단의 일치 결과는 ${rows[4][1].counts.recovered} / ${n}쌍`,
+ '같은 차량을 두 각도에서 보며 화면상 어느 지점을 위치로 삼을지 비교했습니다. 실험 장치가 알고 있는 변환을 사후 채점에만 썼습니다.',
+ group('cut','화면 잘림')+'<span class="hint">같은 가시 차량 집합 · 고정된 양방향 위치 조건</span>',
+ panel('동일 차량 쌍의 위치 조건 통과','단위 · 쌍',bars(...rows.map(([s,v],i)=>bar(s,v.counts.recovered,n,i<2?'muted':i>2?'alert':'')))),
+ panel('가상 바닥의 좌표 오차','단위 · 가상 장치의 m',table(['사용한 위치','중앙값','95백분위'],rows.slice(2).map(([s,v])=>[s,d(v.virtual_error_m.p50),d(v.virtual_error_m.p95)]))+
+ `<p>투영한 화면 관측 ${rows[4][1].virtual_error_m.n.toLocaleString('ko-KR')}건을 개별 측정했습니다. 통과 수는 서로 다른 두 화면의 쌍으로 측정했습니다. 차체 높이는 1.6m로 가정했습니다.</p>`),
+ '상자의 아랫변은 카메라 쪽 차체 모서리를 따릅니다. 이 수치는 가상 시야에서 얻은 값으로 현대 현장의 거리 오차를 알려 주지 않습니다.','Dragon Lake Parking · 30장면 · 시뮬레이션')
+}
+
+function counts(){
+ const a=data.counts.scores[state.input],x=a.base,y=a[state.method],u=x.all,v=y.all;
+ const select=`<label class="select">보완 방식 <select aria-label="보완 방식" id="method">${Object.entries(scope.method).map(([k,s])=>`<option value="${k}" ${state.method===k?'selected':''}>${s}</option>`).join('')}</select></label>`;
+ const errs=['total','labeled'].map((k,i)=>[i?'공식 대응만':'모든 후보',d(u[k].mae),d(v[k].mae),diff(v[k].mae-u[k].mae)]);
+ let z=v.changes;
+ page('CNRPark-EXT　/　공개 사진 3장씩',`같은 위치 ${y.previously_unlinked.same}쌍을 더 찾았을 때 수량은 어떻게 달라졌나`,
+ '시간 변화가 비슷한 위치 사이에서 새로운 대응을 시험했습니다. 마지막 8일 중 세 화면을 함께 채점할 수 있었던 '+n(v.total.n)+'묶음을 비교합니다.',
+ group('input','초기 자료')+select,
+ panel('서로 다른 위치 쌍의 판정','세 대 조합 간 중복 제거',table(['공식 위치','시간 변화만','보완 후'],[['같음','same'],['다름','different'],['미확인','unverified']].map(([s,k])=>[s,x.positions[k],y.positions[k]]))+
+ `<p>위치 대응을 보완해 수량이 달라진 묶음은 <strong>${n(z.affected)}개</strong>입니다. 모든 후보를 센 수량 오차는 ${n(z.better)}개에서 줄고 ${n(z.worse)}개에서 늘었습니다.</p>`),
+ panel('공식 점유 수 대비 평균 절대 오차','MAE · 낮을수록 양호',table(['대조 범위','기존','보완 후','차이'],errs)+
+ `<p>‘모든 후보’에는 공식 위치 밖에 있는 차량도 섞여 있습니다. ‘공식 대응만’은 채점할 때 대응이 있는 위치로 좁혀 본 결과입니다.</p><p>총수가 맞은 <strong>${v.total.exact}묶음 중 ${z.wrong_at_exact}묶음</strong>에도 위치 오류가 있었습니다.</p>`),
+ '주차 위치가 같아도 같은 시각 같은 차량인지 알 수 없습니다. 카메라 간 대응 수와 합산 대수의 정확도를 함께 봐야 합니다.',
+ 'CNRPark-EXT · 84조합 중 81개에 평가 묶음 존재 · 촬영 분 차이 5분 이내')
+}
+function repeats(){
+ const all=state.repeat==='all',z=data['paired-boxes'].links[all?'additional':'additional_not_seen_in_any_baseline'],s=z.by_type,a=s.all;
+ const days=data.verification.checks.ordinary.bottom_plane.day_totals;
+ const chart=`<div class="days">${days.map((v,i)=>`<div><b>${v}</b><i aria-hidden="true" style="height:${v*5}px"></i><span>${i+1}일</span></div>`).join('')}</div>`;
+ const w=data.verification.checks.ordinary.bottom_plane;
+ page('CNRPark-EXT　/　표본 중복 점검',`추가 연결 ${z.repeated}회에서 반복 사진과 위치를 빼면 ${a.n}건`,
+ '다른 세 번째 화면을 선택해 같은 두 사진이 여러 번 집계되는 영향을 제거했습니다. 15일 원본 크기에서 하단 중앙과 단일 평면으로 보완한 결과입니다.',
+ group('repeat','중복 구분')+`<span class="hint">${all?'각 조합에서 더해진 연결을 모두 포함':'어떤 기준선 조합에도 없던 사진·위치 연결만 포함'}</span>`,
+ panel('사진 두 장과 위치가 서로 다른 사례','단위 · 건',bars(bar('두 사진에 차량 상자',a.both_matched_cars,a.n),bar('공식 양쪽 점유',s.both_occupied?.n||0,a.n),bar('공식 기록 충돌',s.inconsistent?.n||0,a.n,'alert'))+
+ `<p>사진 쌍만 구분하면 <strong>${z.unique_picture_pairs}쌍</strong>입니다. 두 사진의 분 단위 기록이 같은 사례는 ${a.time_equal_minute}건입니다. 같은 분에도 정확한 촬영 시각은 다를 수 있습니다.</p>`),
+ panel('조합별 추가 51건의 날짜별 분포','전체 고정 · 평가 일차순',chart+`<p>전체의 근거가 <strong>8일 중 ${w.days_with_changes}일, 카메라 ${w.camera_pairs}쌍</strong>에 집중됐습니다. 분모를 바꿔도 이 분포는 전체 51건을 표시합니다.</p>`),
+ '차량 상자는 MetaPKLot 주석과 일대일로 대조했습니다. 서로 다른 화면에서 차량이 보였다는 사실로 그 차량의 동일성을 확정할 수는 없습니다.',
+ '공개 점유 표와 별도 차량 상자 주석 · 같은 사진에 대한 다른 종류의 근거')
+}
+function render(){
+ q('nav').innerHTML=views.map((v,i)=>`<a href="#${keys[i]}" id="tab${i}" ${i===tab?'aria-current="page"':''}><b>0${i+1}</b>${v}</a>`).join('');
+ [site,selfcheck,projection,counts,repeats][tab]();
+ document.title=views[tab]+' · 세 화면의 위치 검증';
+ q('#back').textContent=tab?'← 이전':'← 마지막';q('#next').textContent=tab===4?'처음 →':'다음 →'
+}
+let focusAfter='';
+function update(k,value){
+ if(value===state[k])return;
+ const target={...state,[k]:value};focusAfter=k==='method'?'#method':`button[data-option="${k}"][data-value="${value}"]`;
+ location.hash=[keys[tab],...factors[tab].map(n=>target[n])].join('/')
+}
+q('main').addEventListener('click',e=>{const b=e.target.closest('button[data-option]');if(b)update(b.dataset.option,b.dataset.value)});
+q('main').addEventListener('change',e=>{if(e.target.id==='method')update('method',e.target.value)});
+q('#back').onclick=()=>step(tab-1);q('#next').onclick=()=>step(tab+1);
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowRight')step(tab+1);if(e.key==='ArrowLeft')step(tab-1)
+});
+addEventListener('hashchange',()=>{
+ const old=tab,focusNav=document.activeElement?.matches('.nav a');route();
+ if(old!==tab)window.scrollTo(0,0);
+ if(focusAfter)q(focusAfter)?.focus({preventScroll:true});else if(focusNav)q('#tab'+tab).focus({preventScroll:true});
+ focusAfter=''
+});
+route()
+</script>
+</body>
+</html>
