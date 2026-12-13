@@ -1,5 +1,8 @@
 """Local field observation only. No labels, operator geometry, or detector changes."""
 import os
+import re
+import subprocess
+from collections import Counter
 from pathlib import Path
 import sys
 from time import perf_counter
@@ -50,6 +53,43 @@ def joined(stamps):
     return saved['anchors'],rows,locked,same
 
 
+def expression(numbers):
+    """Keep the FFmpeg expression stack logarithmic without time rounding."""
+    if not numbers or sorted(set(numbers))!=list(numbers):
+        raise ValueError('Require ordered unique frame numbers')
+    if len(numbers)==1:
+        n=numbers[0]
+        if type(n)!=int or n<0:raise ValueError('Invalid frame id')
+        return f'eq(n,{n})'
+    i=len(numbers)//2
+    return '('+expression(numbers[:i])+'+'+expression(numbers[i:])+')'
+
+
+def decode(frames, stamps):
+    chain=f"select='{expression(frames)}',hwdownload,format=p010le,showinfo,format=bgr24"
+    command=['ffmpeg','-nostdin','-v','info','-hwaccel','cuda','-hwaccel_output_format','cuda',
+          '-i',str(base.source()),'-map','0:v:0','-an','-sn','-dn','-vf',chain,
+          '-fps_mode','passthrough','-f','rawvideo','-pix_fmt','bgr24','pipe:1']
+    log=LAB/'decode-balanced-private.log'
+    with log.open('wb') as f,subprocess.Popen(command,stdout=subprocess.PIPE,stderr=f) as pipe:
+        try:
+            size=1920*1080*3
+            for index in frames:
+                data=pipe.stdout.read(size)
+                if len(data)!=size:raise OSError('Incomplete frame, see local log')
+                yield index,np.frombuffer(data,np.uint8).reshape(1080,1920,3)
+            if pipe.stdout.read(1) or pipe.wait():
+                raise OSError('Unexpected frame or decoder failure')
+        finally:
+            if pipe.poll() is None:pipe.kill()
+    txt=log.read_text('utf8',errors='replace')
+    first,second=map(int,re.search(r'config in time_base:\s*(\d+)/(\d+)',txt).groups())
+    rows=re.findall(r'n:\s*(\d+)\s+pts:\s*(-?\d+)\s+pts_time:',txt)
+    if len(rows)!=len(frames) or any(int(n)!=i or abs(int(q)*first/second-stamps[frames[i]])>1.e-6
+                                    for i,(n,q) in enumerate(rows)):
+        raise ValueError('Decoded PTS mismatch')
+
+
 def trial():
     prepare()
     if PART.exists() or STAMP.exists():
@@ -72,30 +112,26 @@ def trial():
     more=[]
     direct=0
     torch.cuda.reset_peak_memory_stats()
-    # The archived decoder writes a diagnostic log. Only redirect that to the new private directory.
-    original=exact.OUT
+    frequency=Counter((c,p) for rec in sealed()['records'] if rec['t']<SPLIT
+                      for c,hits in rec['hits'].items() for p,_ in hits)
     start=perf_counter()
-    try:
-        exact.OUT=LAB
-        for frame,raw in exact.decode(selected,stamps):
-            reduced=[cv.resize(cv.warpPerspective(raw,h,exact.SIZE),(480,270),interpolation=cv.INTER_AREA)
-                     for h in mats]
-            t=perf_counter()
-            det=model.predict(reduced,**exact.PARAMS)
-            alt={str(k):(r.boxes.data[:,:4].cpu().numpy().astype(float)/[480,270,480,270]).tolist()
-                 for k,r in enumerate(det,1)}
-            durations.append((perf_counter()-t)*1e3)
-            r=rows[frame]
-            local={k:compare_local(places[k],r['main'][k],alt[k]) for k in places}
-            assert all(local[k]['direct']==r['hits'][k] for k in places)
-            # The source has no cross-view position correspondence. All panels share a monitor frame.
-            # There is no position budget when no peer can witness a location.
-            sel=decide(local,{},dict.fromkeys(local,0),{})
-            if any(v for k,v in sel.items() if k!='B'):raise ValueError('Unjustified peer')
-            direct+=sum(map(len,r['main'].values()))
-            more.append(dict(frame=frame,pts=float(stamps[frame]),**r,auxiliary=alt,local=local))
-    finally:
-        exact.OUT=original
+    for frame,raw in decode(selected,stamps):
+        reduced=[cv.resize(cv.warpPerspective(raw,h,exact.SIZE),(480,270),interpolation=cv.INTER_AREA)
+                 for h in mats]
+        t=perf_counter()
+        det=model.predict(reduced,**exact.PARAMS)
+        alt={str(k):(r.boxes.data[:,:4].cpu().numpy().astype(float)/[480,270,480,270]).tolist()
+             for k,r in enumerate(det,1)}
+        durations.append((perf_counter()-t)*1e3)
+        r=rows[frame]
+        local={k:compare_local(places[k],r['main'][k],alt[k]) for k in places}
+        assert all(local[k]['direct']==r['hits'][k] for k in places)
+        # The source has no cross-view position correspondence. All panels share a monitor frame.
+        # There is no position budget when no peer can witness a location.
+        sel=decide(local,{},dict.fromkeys(local,0),frequency)
+        if any(v for k,v in sel.items() if k!='B'):raise ValueError('Unjustified peer')
+        direct+=sum(map(len,r['main'].values()))
+        more.append(dict(frame=frame,pts=float(stamps[frame]),**r,auxiliary=alt,local=local))
     wall=perf_counter()-start
     assert len(more)==len(rows) and model.predictor.model.fp16
     stamp=dict(sealed=write(PART,dict(rows=more,positions=places),compact=True),
