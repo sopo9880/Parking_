@@ -32,3 +32,20 @@ class Verify(unittest.TestCase):
 
     def test_crops_must_be_valid(self):
         with self.assertRaises(ValueError):descriptor(np.zeros((9,9),np.uint8),[0,.8,0,.2])
+
+
+class Review(unittest.TestCase):
+    def test_distinct(self):
+        from support_score import collapsed
+        entry=dict(id=1,state='aligned',truth='occupied')
+        self.assertEqual(collapsed([entry,entry]),[entry])
+        with self.assertRaises(ValueError):
+            collapsed([entry,dict(entry,state='opposed')])
+
+    def test_no_votes_is_not_a_pass(self):
+        from support_score import score,gate
+        v=score([dict(id=i,state='aligned' if i<2 else 'opposed',
+                 truth='occupied' if i<2 else 'free') for i in range(3)])
+        self.assertFalse(score([])['ratio_nonincreasing'])
+        self.assertFalse(gate(v,[v]*5+[score([])]*3)['eligible_for_followup_only'])
+        self.assertTrue(gate(v,[v]*6+[score([])]*2)['eligible_for_followup_only'])
