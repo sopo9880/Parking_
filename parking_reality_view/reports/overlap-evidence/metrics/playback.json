@@ -1,0 +1,15 @@
+{
+  "inputs": "efd0a22a52e86ed9e3f1f9c68f87526df4c2df1bf8bd6ea99eff2d7798d0eb5f",
+  "n": 2461,
+  "checks": 7383,
+  "mean_abs_gray": 1.8911323620756624,
+  "max_mean_abs_gray": 2.3346235579842136,
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1040,
+    "duration": "1230.500000",
+    "nb_frames": "2461"
+  },
+  "runtime_s": 41.106589999981225
+}

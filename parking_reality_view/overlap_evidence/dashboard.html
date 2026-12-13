@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<title>세 CCTV · 차량 수와 위치를 함께 검증한 결과</title>
+<style>
+:root{color-scheme:light;--ink:#142d37;--mute:#506775;--line:#dce4e4;--bg:#f2f5f5;--accent:#007465;--green:#008a7a;--warn:#ae4628;--bar:#9baebf;--font:"Pretendard","Malgun Gothic",sans-serif}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font:15px/1.6 var(--font);word-break:keep-all;font-variant-numeric:tabular-nums}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #dc6216;outline-offset:3px}h1,h2,p{margin:0}header{background:#112e38;color:#fff}.frame{margin:auto;max-width:1430px;padding:0 44px}.head{height:81px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand,.hint,.toolbar,.legend,.caption{display:flex;align-items:center;gap:12px}.brand{font-size:17px;font-weight:bold}.logo{width:36px;height:36px;background:#074c50;border-radius:9px;display:grid;place-items:center}.hint{font-weight:500;color:#b9d2d4;font-size:14px}.hint b{font-size:13px;padding:5px 12px;background:#23424b;border-radius:30px;color:#d1ebdf}.tabs{display:flex;gap:31px;overflow:auto;scrollbar-width:thin}.tabs button{padding:3px 2px 14px;color:#c3d5d8;flex-shrink:0;border-bottom:3px solid transparent;font-weight:600}.tabs button[aria-selected=true]{color:#fff;border-color:#58d0ae}.tabs button:hover{color:#8de5cd}.tabs small{opacity:.69;padding-right:6px;font:13px Arial}.intro{display:flex;justify-content:space-between;align-items:center;padding:24px 0 19px;gap:20px}h1{font-size:29px;font-weight:700;letter-spacing:-1.1px;line-height:1.38}p,small{color:var(--mute)}.intro p{margin-top:6px}.pill{background:#e4eeec;border:1px solid #d2e4df;color:#226052;display:inline-flex;align-items:center;padding:6px 15px;font-weight:bold;font-size:13px;border-radius:30px}.cards,.grid{display:grid;gap:16px}.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:16px 0}.card,.box{min-width:0;background:white;border:1px solid var(--line);border-radius:15px}.card{padding:16px 21px 17px;font-size:14px}.card p{font-size:14px;line-height:1.5}.card .num{font:600 34px/1.41 'Segoe UI',var(--font);margin:3px 0 6px;letter-spacing:-1px}.teal{color:var(--accent)}.orange{color:var(--warn)}.box{padding:20px 23px}.box h2{font-size:18px;line-height:1.5;margin-bottom:7px;letter-spacing:-.4px}.box p{font-size:14px}.legend{gap:17px;flex-wrap:wrap;margin:11px 0;line-height:1.25;color:var(--mute);font-size:13px}.legend i,.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}.toolbar{justify-content:space-between}.toolbar h2{margin-bottom:0}.barline{display:grid;grid-template-columns:110px 1fr 74px;gap:12px;align-items:center;font-size:14px;padding:12px 0}.barline b{text-align:right;font:600 17px 'Segoe UI',Arial}.track{background:#edf1f4;border-radius:4px;height:16px;overflow:hidden}.track div{height:100%;border-radius:4px}.bars{margin:12px 0}.stack{display:flex;margin-top:14px;border-radius:5px;overflow:hidden;min-height:22px}.stack span{min-width:2px}.day{display:flex;align-items:end;justify-content:space-around;height:171px;border-top:1px dashed var(--line);border-bottom:1px solid var(--line);background:linear-gradient(to bottom,transparent 49.5%,var(--line) 49.5%,var(--line) 50%,transparent 50%);margin:20px 0 38px}.dbar{display:flex;width:11%;height:100%;gap:4px;align-items:end;position:relative;justify-content:center;padding:0 3px}.dbar .b{position:relative;width:36%;max-width:24px;border-radius:3px 3px 0 0;background:var(--bar)}.dbar .b:nth-child(2){background:var(--green)}.dbar .label{position:absolute;top:104%;font-size:13px;white-space:nowrap;color:var(--mute)}.dbar[aria-pressed=true]{background:rgba(0,150,120,.09)}.dbar[aria-pressed=true] .label{font-weight:700;color:var(--accent)}.call{padding:15px 20px;display:flex;gap:13px;border-left:4px solid var(--accent);background:#e0efeb;border-radius:4px 12px 12px 4px;margin-top:16px;color:#1a493f}.call b{flex:none}.call.warn{background:#f8eae3;border-color:var(--warn);color:#79351d}.scroll{overflow:auto;margin:12px 0 10px}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #e6eced;padding:10px 9px}th{text-align:right;color:var(--mute);font-size:13px;background:#f5f8f8}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:600}td strong{color:var(--accent)}.note{font-size:14px;padding:8px 12px;color:#30525d;border-radius:7px;background:#f5f8f8}.foot{margin:19px 0 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#536e75;font-size:13px}.foot a{color:#285964;font-weight:bold;text-underline-offset:3px;margin-right:14px}.next{background:#12323e;color:#fff;border-radius:8px;padding:9px 17px;font-size:14px}.next:hover{background:#066b60}.wide{grid-column:span 2}.muted{font-size:13px;color:var(--mute)}.detail{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:11px}.detail div{padding:10px 17px;border-radius:9px;background:#f4f7f7}.detail b{font-size:21px;display:block}.sml{font-size:13px}.axis{display:flex;justify-content:space-between;margin-left:122px;margin-right:86px;color:var(--mute);font:12px 'Segoe UI',sans-serif}.legend b{font-weight:600}.tag{opacity:.85;font:13px Arial}
+[aria-labelledby="tab3"] .barline{padding:5px 0}[aria-labelledby="tab3"] .bars{margin:7px 0}[aria-labelledby="tab3"] td{padding:8px 7px}
+@media(max-width:1050px){.frame{padding:0 23px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.pill{display:none}.head{height:66px}.tabs{gap:20px}.hint span{display:none}}
+@media(max-width:640px){.frame{padding:0 15px}.intro{padding:20px 0 14px}h1{font-size:22px}.hint{display:none}.brand{font-size:15px}.tabs button{font-size:14px}.cards,.grid{gap:10px}.grid{margin:10px 0}.card{padding:12px}.card p{font-size:12px}.card .num{font-size:clamp(18px,5.2vw,28px)}.box{padding:16px}.barline{grid-template-columns:83px 1fr 47px;font-size:12px;gap:7px}.barline b{font-size:14px}.axis{margin-left:90px;margin-right:54px}.call{display:block}.call b{display:block}.foot{align-items:start;flex-direction:column}.call,.intro p{font-size:14px}.dbar .label{font-size:11px}.day{height:130px}.detail{grid-template-columns:1fr}.legend{gap:9px}}
+
+.day{margin-left:30px;position:relative}.day:before,.day:after{position:absolute;font-size:12px;left:-29px;color:var(--mute)}.day:before{content:"140";top:-7px}.day:after{content:"70";top:43%}.day .dbar{position:relative}.dbar .na{position:absolute;bottom:8px;width:100%;text-align:center;color:#566974}.switch{display:flex;align-items:center;gap:5px;flex-wrap:wrap;background:#eef3f4;padding:4px;border-radius:10px;width:fit-content;margin:10px 0 11px}.switch button{padding:6px 12px;border-radius:7px;color:#526670;font-weight:bold;font-size:13px}.switch button[aria-pressed=true]{background:#116f69;color:#fff;box-shadow:0 2px 4px #003a3920}
+.ks{margin:9px 0 4px}.ks b{font-size:20px}.mini{font-size:13px;color:var(--mute)}.twin{margin:15px 0 13px;display:grid;gap:10px}.pair{display:grid;grid-template-columns:72px 1fr 68px;gap:11px;align-items:center}.pair>span{color:#213b44;font-weight:600}.pair strong{font:600 16px 'Segoe UI',sans-serif;text-align:right}.lane{position:relative;height:21px;border-radius:5px;background:#edf1f4}.lane div{position:absolute;top:0;height:100%;border-radius:4px}.lane div:last-child{background:var(--accent)}
+.note{line-height:1.6}.tinyTag{display:inline-block;font:600 12px 'Segoe UI',sans-serif;padding:2px 8px;border-radius:9px;background:#f7eee8;color:#983908}.counterExample{display:grid;justify-content:center;padding-top:7px;grid-template-columns:repeat(2,1fr);gap:10px}.counterExample div{padding:9px 14px;background:#f5f8f8;border-radius:10px}.counterExample b{display:block;font-size:30px}.box{padding:17px 22px}.card .num{font-size:32px}.bars{margin:6px 0}.barline{padding:8px 0}td,th{padding:8px}.discrete{text-align:center;font-size:24px;letter-spacing:.8px;line-height:1.6;color:#12695e;background:#eff7f5;font-weight:700;border-radius:9px;padding:7px;margin:9px 0}.scoped{margin-top:7px}
+.view-key{font:700 12px 'Segoe UI',sans-serif;color:#5c7c7a;border-left:3px solid #73b6ab;padding:0 9px;margin-left:10px}.box h2 span{white-space:nowrap}.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duo .stack{margin-top:4px}
+@media(max-width:750px){.card .num{font-size:21px}.switch button{font-size:12px;padding:5px 9px}.box{padding:15px}.pair{grid-template-columns:56px 1fr 51px;gap:9px}.view-key{display:none}.duo{display:block}.discrete{font-size:17px}.call{font-size:14px}.box h2{font-size:16px}.tag{display:none}.detail{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="frame"><div class="head"><div class="brand"><span class="logo"><svg viewBox="0 0 36 36" width="29" height="29" aria-hidden="true"><g fill="none" stroke="#8af1ce" stroke-width="2.7"><path d="M6 27V9h9a6 6 0 0 1 0 12H6M25 9h5v6M23 27h7v-6"/><circle cx="14" cy="15" r="1.7"/></g></svg></span>커넥트 현대 주차장 <span class="tag">/</span> 세 화면의 수량과 위치</div><div class="hint"><span>수동 위치 설정 없음</span><b>연구용 · 운영 미적용</b></div></div>
+<nav aria-label="연구 결과" id="tabs" class="tabs" role="tablist"></nav></div></header>
+<main class="frame"><section id="view" role="tabpanel" tabindex="0"></section>
+<footer class="foot"><div><a href="README.md">보고서</a><a href="comparison.csv">비교표 CSV</a><a href="metrics.json">지표 JSON</a><span>원본 영상과 개별 위치는 포함하지 않습니다.</span></div><button id="next" class="next"></button></footer></main>
+<script>
+const data=__DATA__;
+const $$=id=>document.getElementById(id), f=(n,dec=2)=>n==null?'—':n.toLocaleString('ko-KR',{maximumFractionDigits:dec,minimumFractionDigits:dec}), q=n=>f(n,0), pct=(n,d=1)=>n==null?'—':f(100*n,d)+'%';
+const gray='var(--bar)',teal='var(--green)',orange='#cf6c47',slate='#526e86';
+const tabNames=['현장 위치','수량 변화','중복의 모호성','점유 위치 대조','화면 간 보완','제안 재확인'];
+function intro(a,b,tag){return `<div class="intro"><div><h1>${a}</h1><p>${b}</p></div><div class="pill">${tag}</div></div>`}
+const cards=items=>'<div class="cards">'+items.map(([title,value,desc,cl=''])=>`<div class="card"><p>${title}</p><div class="num ${cl}">${value}</div><p>${desc}</p></div>`).join('')+'</div>';
+const pane=(title,content,wide=false)=>`<article class="box ${wide?'wide':''}"><h2>${title}</h2>${content}</article>`;
+const call=(title,content,warn=false)=>`<div class="call ${warn?'warn':''}"><b>${title}</b><span>${content}</span></div>`;
+const grid=(...args)=>'<div class="grid">'+args.join('')+'</div>';
+const legend=items=>'<div class="legend">'+items.map(([c,s])=>`<span><i style="background:${c}"></i>${s}</span>`).join('')+'</div>';
+const rows=(titles,body)=>`<div class="scroll"><table><thead><tr>${titles.map(t=>'<th>'+t+'</th>').join('')}</tr></thead><tbody>${body.map(row=>'<tr>'+row.map(d=>'<td>'+d+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+function bars(items,top,dec=2){
+ return '<div class="bars">'+items.map(([name,num,c])=>`<div class="barline"><span>${name}</span><div class="track"><div style="background:${c};width:${num/top*100}%"></div></div><b>${f(num,dec)}</b></div>`).join('')+`<div class="axis"><span>0</span><span>${q(top/2)}</span><span>${q(top)}</span></div></div>`}
+function stacks(items){
+ const sum=items.reduce((n,v)=>n+v[0],0);
+ return '<div class="stack">'+items.map(([n,c])=>`<span style="width:${100*n/sum}%;background:${c}"></span>`).join('')+'</div>'+legend(items.map(([n,c,s])=>[c,s+' '+q(n)]))}
+function detail(items){return '<div class="detail">'+items.map(([n,u])=>`<div><b>${n}</b><p>${u}</p></div>`).join('')+'</div>'}
+
+let current=0;const choices={anchor:'bottom20',fps:'5',type:'synchronous',triple:'0',domain:'all',scope:'groups',gap:'not_later'};
+const names=['top_left','bottom_left','bottom_right'],short=['좌상','좌하','우하'];
+const sw=(key,options)=>`<div class="switch" role="group" aria-label="${key}">`+options.map(([v,label])=>`<button data-option="${key}" data-value="${v}" aria-pressed="${choices[key]===v}">${label}</button>`).join('')+'</div>';
+const note=x=>'<div class="note">'+x+'</div>',frac=(x,y)=>q(x)+' / '+q(y);
+const field=()=>{
+ const groups=Object.values(data['anchors-seal'].summary), k=choices.anchor;
+ const totals=data.points.map_only[k], tm=data.points.associations[k].online;
+ const judge=data.stability.by_method[k].online, m=judge.by_support;
+ return intro('같은 자리에 차량이 보이는가','첫 5분의 검출로 위치를 찾고, 이후 15분 30초에 해당하는 기존 사람 기록과 대조했습니다.','현대 주차장 · 동일 영상 개발 평가')+
+ cards([['반복 검출 위치',q(groups.reduce((s,x)=>s+x.locations,0))+'개','5분 이후 다시 관측된 후보 '+q(groups.reduce((s,x)=>s+x.used_after_initialization,0))+'개'],
+ ['기존 기준점과 대응',frac(totals.paired,data.points.in_image),'양쪽 후보가 하나뿐인 대응 '+q(totals.sole)+'곳','teal'],
+ ['현재 검출의 위치 근거',frac(tm.direct,tm.occupied),'사람이 점유를 확인한 시점'],
+ ['반복 위치의 관측 근거',frac(tm.active_site,tm.occupied),'대응 후보가 유일한 경우 '+q(tm.sole_site_active)+'건','teal']])+
+ grid(pane('자동 위치와 기존 기준점의 거리',sw('anchor',[['bottom12','하단 12px'],['bottom20','하단 20px'],['bottom30','하단 30px'],['center20','중심 20px'],['contains','상자 안']])+
+  '<p>480 × 270 기준 · 기존 기준점은 채점에만 사용</p>'+
+  rows(['화면','자동 후보','화면 내 점','대응','유일'],names.map((c,i)=>{let a=totals.panels[c];return [short[i],a.anchors,a.in_frame,`<strong>${a.paired}</strong>`,a.sole]}))+
+  note('기준점 32개 중 1개는 화면 밖입니다. 한 정차 차량도 여러 후보를 만들 수 있습니다.')),
+ pane('초기화 이후 점유가 확인된 34건',
+  stacks([[tm.direct_and_site,teal,'둘 다'],[tm.direct_only,slate,'현재만'],[tm.site_only,'#dbb35b','반복만'],[tm.neither,orange,'둘 다 없음']])+
+  rows(['서로 다른 '+judge.points+'곳','현재 검출','반복 위치'],[['한 번 이상 대응',m.direct.supported_at_least_once,m.active.supported_at_least_once],['모든 표본 대응',m.direct.supported_every_time,m.active.supported_every_time],['지점별 비율 평균',pct(m.direct.macro_support),pct(m.active.macro_support)]])+
+  note('가까운 위치에서 근거를 찾은 횟수입니다. 해당 차량이 그 주차면을 점유했다는 확인은 별도로 필요합니다.')))+
+ call('판정 보류','빈자리 정답이 없어 거짓 점유율을 알 수 없습니다. 현재 검출 위치는 각 화면의 좌표로만 제공합니다.',true)
+};
+const delta=()=>{
+ const r=data.repeatability.cadence[choices.fps], z=r.all[choices.type], v=z.nominal_false_change;
+ const b=r.witness.boxes.u_unchanged_auto_changed,t=data.history.panel;
+ return intro('검출 수와 기록상 고유 수가 같은 방향으로 바뀌었나','10초 간격 124시점 · 화면별 합의 변화와 기존 고유 수 변화를 대조한 진단입니다.','현대 주차장 · 123구간')+
+ cards([['증감 방향 일치',frac(z.changed.nominal_sign,z.changed.n),'정시 검출 합 기준','teal'],['증감량까지 일치',frac(z.changed.nominal_amount,z.changed.n),'증가 3건 · 감소 1건'],['무변화 중 검출 합 변화',frac(v.n,z.unchanged.n),'고유 수가 같았던 구간','orange'],['다른 시각에 순변화 0',frac(v.zero_possible,v.n),'같은 85개 구간 안에서만 비교']])+
+ grid(pane('직전 1초 안에서 표본을 바꾸면', '<div class="toolbar">'+sw('fps',[['2','2 FPS'],['5','5 FPS']])+sw('type',[['synchronous','세 화면 함께'],['independent','화면별로 따로']])+'</div>'+
+  rows(['같은 간격의 차분','고유 수 변함','고유 수 불변¹'],[['구간 수',z.changed.n,v.n],['증가·감소 모두 가능',z.changed.both_signs,v.both_signs],['순변화 0도 가능',z.changed.zero_possible,v.zero_possible],['언제나 기록 방향과 일치',z.changed.reference_sign_all,v.reference_sign_all]])+
+  '<p>¹ 정시 검출 합이 변한 구간만 집계했습니다. 각 화면의 두 끝점은 같은 만큼 앞당기며, 첫 구간의 시작만 0초에 고정합니다.</p>'),
+ pane('미검출 쪽에서도 직전에 위치가 보였는가',
+  '<p>양쪽의 과거 화면을 확인할 수 있는 84개 오변경 구간</p>'+
+  bars([['한쪽에만 존재',b.one_sided,slate],['반대쪽 직전 1초',b.present_any_missing_side,teal],['반대쪽 직전 1장',b.previous_missing_side,teal],['양쪽 직전 모두',b.persistent_around_both,teal]],400,0)+
+  note('상자가 겹치는 위치를 일대일로 대조했습니다. 같은 위치의 다른 차량이나 내부 이동도 포함될 수 있습니다.')))+
+ call('측정 한계','표본에 따라 증감 방향이 뒤집힙니다. 실제 입출차의 정답 시각과 CCTV 간 지연은 확인되지 않았습니다.',true)
+};
+const sets=()=>{
+ const h=data.history,hp=h.human,t=Number(choices.triple);
+ const z=t?[['A','① ②'],['B','① ③'],['C','① ④']]:[['A','① ②'],['B','① ③'],['C','② ③']];
+ return intro('세 화면의 수량이 같아도 다른 배치가 가능하다','각 차량이 어느 화면에 보였는지를 일곱 조합으로 나눠 가능한 대수를 계산했습니다.','가정 실험 · 실제 차량 ID 없음')+
+ cards([['역사 기록 시점',q(h.sample_count)+'개','세 화면 수와 고유 수를 함께 사용'],['가능한 배치 수',hp.full.min+'~'+hp.full.max+'개','시점별로 중간값 '+q(hp.full.median)+'개','orange'],['좌상·우하 비중첩 가정',hp.tree.min+'~'+hp.tree.max+'개','이 조건에서도 유일한 배치 0개'],['최소 불일치',frac(h.collisions.detector_panels.unique.min_incorrect,h.sample_count),'검출 세 숫자만 쓰는 함수의 하한']])+
+ grid(pane('예시에서 세 화면의 중복을 바꿔 보세요',
+  sw('triple',[['0','두 화면씩만 겹침'],['1','한 대가 세 화면에 겹침']])+
+  rows(['가상 화면','보이는 차량 번호','화면 수량'],z.map(a=>[a[0],a[1],2]))+
+  '<p>각 쌍이 공유하는 차량은 1대씩입니다. 두 경우의 화면별 수와 쌍별 중복 수는 각각 같습니다.</p>'),
+ pane('같은 쌍별 중복 수에서 달라지는 고유 수',
+  '<div class="counterExample"><div>화면 합계<b>6대</b></div><div>세 쌍의 교집합 합<b>3대</b></div></div>'+
+  `<div class="discrete" id="example">6 − 3 + ${t} = ${3+t}대</div>`+
+  note(t?'①은 세 화면에 나옵니다. 화면 두 개씩 뺄 때 한 번 더 빠진 차를 다시 더해야 합니다.':'각 차량은 두 화면에만 나옵니다. 세 화면에 함께 보이는 차는 없습니다.')))+
+ call('가정의 범위','위 예시는 산술 검증용입니다. 현장에는 사각지대가 있고 세 화면의 합집합이 기록의 고유 수와 같은 범위인지 확인되지 않았습니다.')
+};
+
+const publicView=()=>{
+ const t=data.public.scored[choices.domain], v=t.scenarios, a=v.learned;
+ const cases=[['위치 합계',v.separate,gray],['자동 연결',a,teal],['연결만 정답',v.oracle_links,slate],['점유만 정답',v.oracle_panel,orange]];
+ return intro('수량이 맞아도 점유 위치가 틀릴 수 있다','공식 위치에 대응된 자동 관측만 남겨, 세 사진의 공식 점유 위치 합집합과 비교했습니다.','CNRPark-EXT · 공개 주차장')+
+ cards([['평가 사진 묶음',q(t.n),'세 화면 조합이 사진을 공유함'],['자동 연결 수량 MAE',f(a.mae,3),'공식 점유 위치 단위','teal'],['수량 일치 중 위치 오류',frac(a.wrong_location_or_grouping_at_exact,a.exact),'누락·오탐·중복·오합병 포함','orange'],['쌍별 수로도 불명확',frac(t.ambiguous_given_overlaps,t.n),'세 화면 공통 위치 수가 필요']])+
+ grid(pane('연결과 점유의 영향을 따로 보면',sw('domain',[['all','전체'],['consistent_labels','점유 일치'],['same_minute','같은 분'],['same_minute_consistent','두 조건']])+
+  bars(cases.map(([label,n,c])=>[label,n.mae,c]),Math.ceil(Math.max(...cases.map(c=>c[1].mae))/2)*2,3)+
+  '<p>절대오차 평균 · 낮을수록 수량이 가깝습니다. 정답을 대입한 두 줄은 원인 분석용입니다.</p>'),
+ pane('수량과 위치의 동시 일치',
+  rows(['채점 방식','수량 일치','위치도 일치'],cases.map(([label,n])=>[label,q(n.exact),q(n.locations_and_multiplicity_correct)]))+
+  note('같은 번호의 위치를 두 번 세거나 다른 번호의 위치를 합치면 위치 일치에서 제외했습니다. 사진 시각 차이는 최대 5분입니다.')))+
+ call('해석','연결을 바로잡아도 다른 화면이 놓친 자리가 남습니다. 수량과 위치를 함께 봐야 중복과 누락이 서로 상쇄된 경우를 찾을 수 있습니다.')
+};
+const peerView=()=>{
+ const p=data.peer.scopes.all,d=data.public.scored.all.terms, c=data.coverage.counts.distinct_images;
+ return intro('한 화면이 놓친 자리를 다른 두 화면이 봤는가','같은 공식 위치 번호가 실제로 점유로 표시되고 해당 화면 검출과도 대응해야 보완 근거로 인정했습니다.','CNRPark-EXT · 3개 화면씩 대조')+
+ cards([['놓친 화면별 점유 위치',q(p.lost),q(p.targets)+'개 화면 · 사진 반복 포함'],['다른 화면에 근거 있음',q(d.peer_covers_missing_view),pct(d.peer_covers_missing_view/p.lost)+'가 상대 화면에서 확인됨','teal'],['자동 연결도 뒷받침',q(p.same_and_positive),'다른 화면의 근거 중 '+pct(p.same_and_positive/d.peer_covers_missing_view),'teal'],['빈 곳에 추가한 제안',q(p.free_extra),'그중 같은 위치의 점유 기록 불일치 '+q(p.free_supported)+'건','orange']])+
+ grid(pane('놓친 점유 위치 '+q(p.lost)+'건의 분류',rows(['상대 화면과의 관계','건수','비율'],[
+  ['다른 화면의 등록 위치에 없음',p.no_peer_patch],['다른 화면은 모두 비어 있음',p.peers_only_vacant],['다른 화면도 검출 누락',p.positive_peer_not_seen],['대상 화면의 자동 위치 없음',p.no_target_anchor],
+  ['올바른 연결 또는 활성 관측 없음',p.no_link_to_positive_peer+p.linked_peer_not_seen],['실제 보완 근거와 자동 연결 일치',p.same_and_positive]
+  ].map(([l,n])=>[l,q(n),pct(n/p.lost)]))),
+  pane('사진을 한 번씩만 세었을 때',detail([[q(c.image_count)+'장','점유 정답이 있는 사진'],[q(c.lost)+'건',q(c.occupied)+'건 중 위치 대응 누락']])+
+   rows(['누락 위치의 관측 근거','건수'],[['중심 검출도 대응 상자도 없음',q(c.no_center_no_eligible_box)],['대표 위치를 찾지 못함',q(c.missing_anchor)],['남은 상자가 기준 미달',q(c.unused_center_below_iou)],['다른 후보에 배정',q(c.eligible_box_taken+c.center_used_elsewhere)]])+
+  '<p>왼쪽은 세 카메라 구성별 집계, 오른쪽은 중복을 뺀 개별 사진별 집계입니다.</p>'))+
+ call('범위','다른 화면에 등록된 위치가 없다는 이유만으로 실제 사각지대라고 판정할 수 없습니다. 공식 주차 위치의 범위만 비교했습니다.')
+};
+const safety=()=>{
+ const s=data.support, v=s[choices.scope][choices.gap], a=v.before,b=v.after, g=s.gate;
+ const net=a.occupied-b.occupied-(a.free-b.free);
+ return intro('다른 카메라의 제안을 현재 화면에서 다시 확인하면','초기 15일 같은 위치의 검출·미검출 장면과 현재 픽셀을 비교했습니다. 이 실험에서 직접 검출 수는 바꾸지 않았습니다.','CNRPark-EXT · 개발 대조')+
+ cards([['맞힌 제안 유지',pct(v.occupied_kept),frac(b.occupied,a.occupied)+'건','teal'],['빈 곳 오제안 감소',pct(1-v.false_kept),q(a.free-b.free)+'건 줄어듦','teal'],['점유·빈자리 오류 합 변화',(net>0?'+':'')+q(net)+'건','두 오류의 비용이 같다는 가정',net>0?'orange':'teal'],['사전 날짜 조건',g.nonworse_days+' / '+s.days.length+'일','6일 이상이 기준 · 채택 보류','orange']])+
+ grid(pane('제안 시각과 중복 집계 조건',sw('gap',[['not_later','이전 또는 같은 분'],['earlier','이전 분'],['equal_minute','같은 분'],['any','모든 시각']])+
+  sw('scope',[['groups','카메라 조합별'],['distinct','같은 사진·위치 한 번']])+
+  rows(['공식 위치 상태','상대 화면만','현재 화면도 지지'],[['점유',q(a.occupied),q(b.occupied)],['빈자리',q(a.free),q(b.free)],['대응 미확인',q(a.unverified),q(b.unverified)],['확인된 제안 중 점유',pct(a.correct_fraction_of_evaluated),pct(b.correct_fraction_of_evaluated)]])+ '<p>대응 미확인 제안은 점유와 빈자리 판정에서 분리했습니다.</p>'),
+ pane('날짜별 결과 · 사전 기준 고정',
+  '<p>이전 또는 같은 분 · 맞힌 제안 100건당 오제안 수</p>'+
+  '<div class="day">'+s.days.map((d,i)=>`<button class="dbar" data-day="${i+1}" aria-label="${i+1}일차" aria-pressed="false"><span class="b" style="height:${100*(d.before.false_per_occupied||0)/1.4}%"></span><span class="b" style="height:${100*(d.after.false_per_occupied||0)/1.4}%"></span>${d.before.occupied ? (d.before.free?'':'<span class="na">0</span>'):'<span class="na">—</span>'}<span class="label">${i+1}일</span></button>`).join('')+'</div>'+
+  legend([[gray,'상대 화면만'],[teal,'현재 화면도 지지']])+'<div id="dayInfo" class="note" aria-live="polite"></div>'))+
+ call('운영 적용 보류','1일차와 6일차는 제안이 없어 통과로 세지 않았습니다. 재확인으로 줄어든 오제안과 함께 사라진 점유 근거까지 고려해야 합니다.',true)
+};
+function selectDay(d){
+ const x=data.support.days[d-1], v=x.before,w=x.after;
+ const text=v.occupied&&w.occupied?('맞힌 제안 '+q(v.occupied)+' → '+q(w.occupied)+'건 · 빈 곳 오제안 '+q(v.free)+' → '+q(w.free)+'건'):'비교 가능한 제안 없음';
+ $$('dayInfo').textContent=d+'일차  ·  '+text;
+ for(const el of document.querySelectorAll('[data-day]'))el.setAttribute('aria-pressed',+el.dataset.day===d);
+}
+const screens=[field,delta,sets,publicView,peerView,safety];
+function openTab(index){
+ current=(index+screens.length)%screens.length;
+ for(const el of $$('tabs').children){
+  const active=Number(el.dataset.i)===current;el.setAttribute('aria-selected',active);el.tabIndex=active?0:-1;
+ }
+ $$('view').innerHTML=screens[current]();
+ $$('view').setAttribute('aria-labelledby','tab'+current);
+ $$('next').textContent=tabNames[(current+1)%screens.length]+'  →';
+ for(const el of document.querySelectorAll('[data-option]'))el.onclick=()=>{
+  choices[el.dataset.option]=el.dataset.value;
+  const prev=scrollY;openTab(current);
+  document.querySelector('[data-option="'+el.dataset.option+'"][data-value="'+el.dataset.value+'"]').focus({preventScroll:true});
+  window.scrollTo(0,prev);
+ };
+ if(current===5){
+  for(const el of document.querySelectorAll('[data-day]'))el.onclick=()=>selectDay(+el.dataset.day);
+  selectDay(4);
+ }
+ location.hash='view-'+(current+1);
+ if(document.activeElement?.parentNode===$$('tabs'))$$('tab'+current).focus({preventScroll:true});
+ $$('tab'+current).scrollIntoView({block:'nearest',inline:'nearest'});window.scrollTo(0,0);
+}
+$$('tabs').innerHTML=tabNames.map((n,i)=>`<button role="tab" id="tab${i}" data-i="${i}" aria-controls="view"><small>0${i+1}</small>${n}</button>`).join('');
+for(const el of $$('tabs').children)el.onclick=()=>openTab(+el.dataset.i);
+$$('next').onclick=()=>openTab(current+1);
+document.addEventListener('keydown',e=>{
+ if(!e.altKey&&!e.ctrlKey&&!e.metaKey&&['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();openTab(current+(e.key==='ArrowRight'?1:-1));}
+});
+function fromHash(){const n=Number(location.hash.split('-')[1]);return n>=1&&n<=screens.length?n-1:0}
+window.addEventListener('hashchange',()=>{const n=fromHash();if(n!==current)openTab(n)});
+openTab(fromHash());
+</script></body></html>

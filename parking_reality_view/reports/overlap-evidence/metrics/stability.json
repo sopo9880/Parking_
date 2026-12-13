@@ -1,0 +1,439 @@
+{
+  "program": "67538a0e1d6638417c45417abc126ade98936ca62359c88d39d7f68288992f4f",
+  "evaluation": "a565d7a2ec4f04d15148e9650b2289b2a00846292726b8ed1607698fc65da21c",
+  "by_method": {
+    "bottom12": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.325
+          },
+          "active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 1,
+            "macro_support": 0.4354166666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.325
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 1,
+            "macro_support": 0.4354166666666667
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.33556547619047616
+          },
+          "active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.45625
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.33556547619047616
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.45625
+          }
+        }
+      }
+    },
+    "bottom20": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 2,
+            "macro_support": 0.6229166666666667
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 3,
+            "macro_support": 0.6854166666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 2,
+            "macro_support": 0.6229166666666667
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 1,
+            "macro_support": 0.4354166666666667
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 3,
+            "macro_support": 0.6802083333333333
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 4,
+            "macro_support": 0.70625
+          },
+          "sole_direct": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 3,
+            "macro_support": 0.6802083333333333
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.45625
+          }
+        }
+      }
+    },
+    "bottom30": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 4,
+            "macro_support": 0.8229166666666666
+          },
+          "active": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 4,
+            "macro_support": 0.8104166666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 2,
+            "macro_support": 0.6041666666666666
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.4604166666666667
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.846875
+          },
+          "active": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.83125
+          },
+          "sole_direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 3,
+            "macro_support": 0.622172619047619
+          },
+          "sole_active": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 3,
+            "macro_support": 0.4875
+          }
+        }
+      }
+    },
+    "center12": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 2,
+            "macro_support": 0.5291666666666667
+          },
+          "active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.5916666666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.5135416666666667
+          },
+          "sole_active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.5916666666666667
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 2,
+            "macro_support": 0.5552083333333333
+          },
+          "active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.58125
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 2,
+            "macro_support": 0.5552083333333333
+          },
+          "sole_active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.58125
+          }
+        }
+      }
+    },
+    "center20": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.6041666666666666
+          },
+          "active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.5916666666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.5197916666666667
+          },
+          "sole_active": {
+            "supported_at_least_once": 3,
+            "supported_every_time": 2,
+            "macro_support": 0.35
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.596875
+          },
+          "active": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 3,
+            "macro_support": 0.58125
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.5194940476190476
+          },
+          "sole_active": {
+            "supported_at_least_once": 3,
+            "supported_every_time": 2,
+            "macro_support": 0.34375
+          }
+        }
+      }
+    },
+    "center30": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.8541666666666666
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 4,
+            "macro_support": 0.7166666666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.4666666666666667
+          },
+          "sole_active": {
+            "supported_at_least_once": 3,
+            "supported_every_time": 3,
+            "macro_support": 0.375
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.846875
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 4,
+            "macro_support": 0.70625
+          },
+          "sole_direct": {
+            "supported_at_least_once": 4,
+            "supported_every_time": 2,
+            "macro_support": 0.4458333333333333
+          },
+          "sole_active": {
+            "supported_at_least_once": 3,
+            "supported_every_time": 3,
+            "macro_support": 0.375
+          }
+        }
+      }
+    },
+    "contains": {
+      "all": {
+        "points": 8,
+        "observations": 45,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.8541666666666666
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 4,
+            "macro_support": 0.7166666666666667
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 1,
+            "macro_support": 0.48854166666666665
+          },
+          "sole_active": {
+            "supported_at_least_once": 2,
+            "supported_every_time": 2,
+            "macro_support": 0.25
+          }
+        }
+      },
+      "online": {
+        "points": 8,
+        "observations": 34,
+        "with_repeats": 5,
+        "by_support": {
+          "direct": {
+            "supported_at_least_once": 7,
+            "supported_every_time": 5,
+            "macro_support": 0.846875
+          },
+          "active": {
+            "supported_at_least_once": 6,
+            "supported_every_time": 4,
+            "macro_support": 0.70625
+          },
+          "sole_direct": {
+            "supported_at_least_once": 5,
+            "supported_every_time": 2,
+            "macro_support": 0.5299107142857142
+          },
+          "sole_active": {
+            "supported_at_least_once": 2,
+            "supported_every_time": 2,
+            "macro_support": 0.25
+          }
+        }
+      }
+    }
+  },
+  "neighborhoods_not_unique": {
+    "one": {
+      "points": 12,
+      "ever_seen": 11,
+      "multiple_indices_used": 0,
+      "any_concurrent": 0,
+      "with_switch": 0,
+      "totals": {
+        "any": 12499,
+        "concurrent": 0,
+        "changes_without_blank": 0,
+        "present_toggles": 881
+      }
+    },
+    "none": {
+      "points": 14,
+      "ever_seen": 0,
+      "multiple_indices_used": 0,
+      "any_concurrent": 0,
+      "with_switch": 0,
+      "totals": {
+        "any": 0,
+        "concurrent": 0,
+        "changes_without_blank": 0,
+        "present_toggles": 0
+      }
+    },
+    "multiple": {
+      "points": 5,
+      "ever_seen": 5,
+      "multiple_indices_used": 5,
+      "any_concurrent": 4,
+      "with_switch": 1,
+      "totals": {
+        "any": 7361,
+        "concurrent": 2757,
+        "changes_without_blank": 4,
+        "present_toggles": 68
+      }
+    }
+  }
+}

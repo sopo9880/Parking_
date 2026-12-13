@@ -1,0 +1,17 @@
+{
+  "program": "f6ac19ffcb32cb8640c686517db0ecd0fbc961f520223416a8fbeea67d761b3e",
+  "source": "4979c501e6bc7a9ded5d74edb166ed51b86d1306ec2b3714a46aae06d8cda9bc",
+  "earlier_days": 15,
+  "proposals": "f66ad829db13c7bb50f9f860659becd5ade0432ffc8f7c1c2cd6dbe04a0e23b4",
+  "distinct_checks": 833,
+  "total": 4923,
+  "resolved_inputs": 241,
+  "states": {
+    "opposed": 1261,
+    "aligned": 3662
+  },
+  "peak_mib": 585.4921875,
+  "extract_wall_s": 20.27245170000242,
+  "check_wall_s": 0.2232539000106044,
+  "sealed": "eceab597ff323581ce3c19c68936da3c13f895f5731391c8ea540301cc9f1eff"
+}

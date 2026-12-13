@@ -1,0 +1,11 @@
+{
+  "optimization_crosschecks": 750,
+  "feasible_aggregates": 248,
+  "cohort_positions": 31,
+  "replayed_frames": 2461,
+  "scheduled_frames": 42,
+  "replayed_public_suggestions": 4923,
+  "chronology_checked": true,
+  "real_vehicle_id_truth": null,
+  "common_observation_boundary": null
+}

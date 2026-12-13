@@ -1,0 +1,53 @@
+{
+  "input": "992799d9b524d269b717b746477f13d1e65e7db92ec48465653327b55f5d4b47",
+  "program": "b207b18f2cdfd2203669a329c9b5e46a5eec87724c7972cabb1c9a1b1ba1b89d",
+  "fitter": "edced7ddcb2660421ea729a14ce871da317e2846b31976f04272610de07ce306",
+  "sealed": "efd0a22a52e86ed9e3f1f9c68f87526df4c2df1bf8bd6ea99eff2d7798d0eb5f",
+  "weights": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "init_s": 7.762116199999582,
+  "inference_grid_hz": 2,
+  "init_length_s": 300.0,
+  "init_n": 600,
+  "online_n": 1861,
+  "summary": {
+    "top_left": {
+      "locations": 15,
+      "initial_observations": 600,
+      "assigned_in_three_blocks": 15,
+      "used_after_initialization": 14,
+      "mean_active": 4.246104245029554,
+      "raw": 8025,
+      "assigned": 7902,
+      "unassigned": 123
+    },
+    "bottom_left": {
+      "locations": 24,
+      "initial_observations": 600,
+      "assigned_in_three_blocks": 24,
+      "used_after_initialization": 23,
+      "mean_active": 11.744223535733477,
+      "raw": 23696,
+      "assigned": 21856,
+      "unassigned": 1840
+    },
+    "bottom_right": {
+      "locations": 10,
+      "initial_observations": 600,
+      "assigned_in_three_blocks": 10,
+      "used_after_initialization": 10,
+      "mean_active": 7.703922622246104,
+      "raw": 17635,
+      "assigned": 14337,
+      "unassigned": 3298
+    }
+  },
+  "update_cpu_ms_p50_p95_p99": [
+    0.1230000052601099,
+    0.2867000293917954,
+    0.3441200125962504
+  ],
+  "ram_peak_mib": 281.9453125,
+  "people_or_tracking_ids": null,
+  "cross_view_identity": null,
+  "physical_map": null
+}

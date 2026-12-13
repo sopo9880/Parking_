@@ -1,0 +1,13 @@
+{
+  "samples": 2461,
+  "camera_observations_checked": 7383,
+  "online_camera_assignments": 5583,
+  "same_as_sealed": true,
+  "before_ready_positions_sent": 0,
+  "initialization_s": 6.754346099973191,
+  "update_ms_p50_p95_p99": [
+    0.16160000814124942,
+    0.3893999964930117,
+    0.4290050070267171
+  ]
+}

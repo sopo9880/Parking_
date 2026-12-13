@@ -1,0 +1,1974 @@
+{
+  "distinct": {
+    "any": {
+      "before": {
+        "proposals": 833,
+        "occupied": 521,
+        "free": 113,
+        "unverified": 199,
+        "correct_fraction_of_evaluated": 0.8217665615141956,
+        "false_per_occupied": 0.21689059500959693,
+        "distinct_evaluated": 634
+      },
+      "after": {
+        "proposals": 603,
+        "occupied": 440,
+        "free": 41,
+        "unverified": 122,
+        "correct_fraction_of_evaluated": 0.9147609147609148,
+        "false_per_occupied": 0.09318181818181819,
+        "distinct_evaluated": 481
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 230,
+          "occupied": 81,
+          "free": 72,
+          "unverified": 77,
+          "correct_fraction_of_evaluated": 0.5294117647058824,
+          "false_per_occupied": 0.8888888888888888,
+          "distinct_evaluated": 153
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 603,
+          "occupied": 440,
+          "free": 41,
+          "unverified": 122,
+          "correct_fraction_of_evaluated": 0.9147609147609148,
+          "false_per_occupied": 0.09318181818181819,
+          "distinct_evaluated": 481
+        }
+      },
+      "occupied_kept": 0.8445297504798465,
+      "false_kept": 0.36283185840707965,
+      "ratio_nonincreasing": true
+    },
+    "not_later": {
+      "before": {
+        "proposals": 590,
+        "occupied": 382,
+        "free": 62,
+        "unverified": 146,
+        "correct_fraction_of_evaluated": 0.8603603603603603,
+        "false_per_occupied": 0.16230366492146597,
+        "distinct_evaluated": 444
+      },
+      "after": {
+        "proposals": 422,
+        "occupied": 314,
+        "free": 29,
+        "unverified": 79,
+        "correct_fraction_of_evaluated": 0.9154518950437318,
+        "false_per_occupied": 0.09235668789808917,
+        "distinct_evaluated": 343
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 168,
+          "occupied": 68,
+          "free": 33,
+          "unverified": 67,
+          "correct_fraction_of_evaluated": 0.6732673267326733,
+          "false_per_occupied": 0.4852941176470588,
+          "distinct_evaluated": 101
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 422,
+          "occupied": 314,
+          "free": 29,
+          "unverified": 79,
+          "correct_fraction_of_evaluated": 0.9154518950437318,
+          "false_per_occupied": 0.09235668789808917,
+          "distinct_evaluated": 343
+        }
+      },
+      "occupied_kept": 0.8219895287958116,
+      "false_kept": 0.46774193548387094,
+      "ratio_nonincreasing": true
+    },
+    "earlier": {
+      "before": {
+        "proposals": 341,
+        "occupied": 212,
+        "free": 48,
+        "unverified": 81,
+        "correct_fraction_of_evaluated": 0.8153846153846154,
+        "false_per_occupied": 0.22641509433962265,
+        "distinct_evaluated": 260
+      },
+      "after": {
+        "proposals": 239,
+        "occupied": 169,
+        "free": 19,
+        "unverified": 51,
+        "correct_fraction_of_evaluated": 0.898936170212766,
+        "false_per_occupied": 0.11242603550295859,
+        "distinct_evaluated": 188
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 102,
+          "occupied": 43,
+          "free": 29,
+          "unverified": 30,
+          "correct_fraction_of_evaluated": 0.5972222222222222,
+          "false_per_occupied": 0.6744186046511628,
+          "distinct_evaluated": 72
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 239,
+          "occupied": 169,
+          "free": 19,
+          "unverified": 51,
+          "correct_fraction_of_evaluated": 0.898936170212766,
+          "false_per_occupied": 0.11242603550295859,
+          "distinct_evaluated": 188
+        }
+      },
+      "occupied_kept": 0.7971698113207547,
+      "false_kept": 0.3958333333333333,
+      "ratio_nonincreasing": true
+    },
+    "equal_minute": {
+      "before": {
+        "proposals": 291,
+        "occupied": 185,
+        "free": 36,
+        "unverified": 70,
+        "correct_fraction_of_evaluated": 0.8371040723981901,
+        "false_per_occupied": 0.1945945945945946,
+        "distinct_evaluated": 221
+      },
+      "after": {
+        "proposals": 213,
+        "occupied": 156,
+        "free": 24,
+        "unverified": 33,
+        "correct_fraction_of_evaluated": 0.8666666666666667,
+        "false_per_occupied": 0.15384615384615385,
+        "distinct_evaluated": 180
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 78,
+          "occupied": 29,
+          "free": 12,
+          "unverified": 37,
+          "correct_fraction_of_evaluated": 0.7073170731707317,
+          "false_per_occupied": 0.41379310344827586,
+          "distinct_evaluated": 41
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 213,
+          "occupied": 156,
+          "free": 24,
+          "unverified": 33,
+          "correct_fraction_of_evaluated": 0.8666666666666667,
+          "false_per_occupied": 0.15384615384615385,
+          "distinct_evaluated": 180
+        }
+      },
+      "occupied_kept": 0.8432432432432433,
+      "false_kept": 0.6666666666666666,
+      "ratio_nonincreasing": true
+    }
+  },
+  "distinct_days": {
+    "1": {
+      "before": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "after": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        }
+      },
+      "occupied_kept": null,
+      "false_kept": null,
+      "ratio_nonincreasing": false
+    },
+    "2": {
+      "before": {
+        "proposals": 95,
+        "occupied": 48,
+        "free": 7,
+        "unverified": 40,
+        "correct_fraction_of_evaluated": 0.8727272727272727,
+        "false_per_occupied": 0.14583333333333334,
+        "distinct_evaluated": 55
+      },
+      "after": {
+        "proposals": 76,
+        "occupied": 48,
+        "free": 1,
+        "unverified": 27,
+        "correct_fraction_of_evaluated": 0.9795918367346939,
+        "false_per_occupied": 0.020833333333333332,
+        "distinct_evaluated": 49
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 19,
+          "occupied": 0,
+          "free": 6,
+          "unverified": 13,
+          "correct_fraction_of_evaluated": 0.0,
+          "false_per_occupied": null,
+          "distinct_evaluated": 6
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 76,
+          "occupied": 48,
+          "free": 1,
+          "unverified": 27,
+          "correct_fraction_of_evaluated": 0.9795918367346939,
+          "false_per_occupied": 0.020833333333333332,
+          "distinct_evaluated": 49
+        }
+      },
+      "occupied_kept": 1.0,
+      "false_kept": 0.14285714285714285,
+      "ratio_nonincreasing": true
+    },
+    "3": {
+      "before": {
+        "proposals": 99,
+        "occupied": 83,
+        "free": 0,
+        "unverified": 16,
+        "correct_fraction_of_evaluated": 1.0,
+        "false_per_occupied": 0.0,
+        "distinct_evaluated": 83
+      },
+      "after": {
+        "proposals": 84,
+        "occupied": 71,
+        "free": 0,
+        "unverified": 13,
+        "correct_fraction_of_evaluated": 1.0,
+        "false_per_occupied": 0.0,
+        "distinct_evaluated": 71
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 15,
+          "occupied": 12,
+          "free": 0,
+          "unverified": 3,
+          "correct_fraction_of_evaluated": 1.0,
+          "false_per_occupied": 0.0,
+          "distinct_evaluated": 12
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 84,
+          "occupied": 71,
+          "free": 0,
+          "unverified": 13,
+          "correct_fraction_of_evaluated": 1.0,
+          "false_per_occupied": 0.0,
+          "distinct_evaluated": 71
+        }
+      },
+      "occupied_kept": 0.8554216867469879,
+      "false_kept": null,
+      "ratio_nonincreasing": true
+    },
+    "4": {
+      "before": {
+        "proposals": 213,
+        "occupied": 161,
+        "free": 26,
+        "unverified": 26,
+        "correct_fraction_of_evaluated": 0.8609625668449198,
+        "false_per_occupied": 0.16149068322981366,
+        "distinct_evaluated": 187
+      },
+      "after": {
+        "proposals": 162,
+        "occupied": 131,
+        "free": 15,
+        "unverified": 16,
+        "correct_fraction_of_evaluated": 0.8972602739726028,
+        "false_per_occupied": 0.11450381679389313,
+        "distinct_evaluated": 146
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 51,
+          "occupied": 30,
+          "free": 11,
+          "unverified": 10,
+          "correct_fraction_of_evaluated": 0.7317073170731707,
+          "false_per_occupied": 0.36666666666666664,
+          "distinct_evaluated": 41
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 162,
+          "occupied": 131,
+          "free": 15,
+          "unverified": 16,
+          "correct_fraction_of_evaluated": 0.8972602739726028,
+          "false_per_occupied": 0.11450381679389313,
+          "distinct_evaluated": 146
+        }
+      },
+      "occupied_kept": 0.8136645962732919,
+      "false_kept": 0.5769230769230769,
+      "ratio_nonincreasing": true
+    },
+    "5": {
+      "before": {
+        "proposals": 119,
+        "occupied": 70,
+        "free": 16,
+        "unverified": 33,
+        "correct_fraction_of_evaluated": 0.813953488372093,
+        "false_per_occupied": 0.22857142857142856,
+        "distinct_evaluated": 86
+      },
+      "after": {
+        "proposals": 74,
+        "occupied": 50,
+        "free": 10,
+        "unverified": 14,
+        "correct_fraction_of_evaluated": 0.8333333333333334,
+        "false_per_occupied": 0.2,
+        "distinct_evaluated": 60
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 45,
+          "occupied": 20,
+          "free": 6,
+          "unverified": 19,
+          "correct_fraction_of_evaluated": 0.7692307692307693,
+          "false_per_occupied": 0.3,
+          "distinct_evaluated": 26
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 74,
+          "occupied": 50,
+          "free": 10,
+          "unverified": 14,
+          "correct_fraction_of_evaluated": 0.8333333333333334,
+          "false_per_occupied": 0.2,
+          "distinct_evaluated": 60
+        }
+      },
+      "occupied_kept": 0.7142857142857143,
+      "false_kept": 0.625,
+      "ratio_nonincreasing": true
+    },
+    "6": {
+      "before": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "after": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        }
+      },
+      "occupied_kept": null,
+      "false_kept": null,
+      "ratio_nonincreasing": false
+    },
+    "7": {
+      "before": {
+        "proposals": 28,
+        "occupied": 15,
+        "free": 7,
+        "unverified": 6,
+        "correct_fraction_of_evaluated": 0.6818181818181818,
+        "false_per_occupied": 0.4666666666666667,
+        "distinct_evaluated": 22
+      },
+      "after": {
+        "proposals": 17,
+        "occupied": 11,
+        "free": 1,
+        "unverified": 5,
+        "correct_fraction_of_evaluated": 0.9166666666666666,
+        "false_per_occupied": 0.09090909090909091,
+        "distinct_evaluated": 12
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 11,
+          "occupied": 4,
+          "free": 6,
+          "unverified": 1,
+          "correct_fraction_of_evaluated": 0.4,
+          "false_per_occupied": 1.5,
+          "distinct_evaluated": 10
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 17,
+          "occupied": 11,
+          "free": 1,
+          "unverified": 5,
+          "correct_fraction_of_evaluated": 0.9166666666666666,
+          "false_per_occupied": 0.09090909090909091,
+          "distinct_evaluated": 12
+        }
+      },
+      "occupied_kept": 0.7333333333333333,
+      "false_kept": 0.14285714285714285,
+      "ratio_nonincreasing": true
+    },
+    "8": {
+      "before": {
+        "proposals": 36,
+        "occupied": 5,
+        "free": 6,
+        "unverified": 25,
+        "correct_fraction_of_evaluated": 0.45454545454545453,
+        "false_per_occupied": 1.2,
+        "distinct_evaluated": 11
+      },
+      "after": {
+        "proposals": 9,
+        "occupied": 3,
+        "free": 2,
+        "unverified": 4,
+        "correct_fraction_of_evaluated": 0.6,
+        "false_per_occupied": 0.6666666666666666,
+        "distinct_evaluated": 5
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 27,
+          "occupied": 2,
+          "free": 4,
+          "unverified": 21,
+          "correct_fraction_of_evaluated": 0.3333333333333333,
+          "false_per_occupied": 2.0,
+          "distinct_evaluated": 6
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 9,
+          "occupied": 3,
+          "free": 2,
+          "unverified": 4,
+          "correct_fraction_of_evaluated": 0.6,
+          "false_per_occupied": 0.6666666666666666,
+          "distinct_evaluated": 5
+        }
+      },
+      "occupied_kept": 0.6,
+      "false_kept": 0.3333333333333333,
+      "ratio_nonincreasing": true
+    }
+  },
+  "leave_one_day_out": {
+    "1": {
+      "before": {
+        "proposals": 3281,
+        "occupied": 2160,
+        "free": 385,
+        "unverified": 736,
+        "correct_fraction_of_evaluated": 0.8487229862475442,
+        "false_per_occupied": 0.17824074074074073,
+        "distinct_evaluated": 444
+      },
+      "after": {
+        "proposals": 2410,
+        "occupied": 1769,
+        "free": 213,
+        "unverified": 428,
+        "correct_fraction_of_evaluated": 0.8925327951564077,
+        "false_per_occupied": 0.12040700960994913,
+        "distinct_evaluated": 343
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 871,
+          "occupied": 391,
+          "free": 172,
+          "unverified": 308,
+          "correct_fraction_of_evaluated": 0.69449378330373,
+          "false_per_occupied": 0.4398976982097187,
+          "distinct_evaluated": 101
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2410,
+          "occupied": 1769,
+          "free": 213,
+          "unverified": 428,
+          "correct_fraction_of_evaluated": 0.8925327951564077,
+          "false_per_occupied": 0.12040700960994913,
+          "distinct_evaluated": 343
+        }
+      },
+      "occupied_kept": 0.8189814814814815,
+      "false_kept": 0.5532467532467532,
+      "ratio_nonincreasing": true
+    },
+    "2": {
+      "before": {
+        "proposals": 2827,
+        "occupied": 1966,
+        "free": 348,
+        "unverified": 513,
+        "correct_fraction_of_evaluated": 0.8496110630942092,
+        "false_per_occupied": 0.1770091556459817,
+        "distinct_evaluated": 389
+      },
+      "after": {
+        "proposals": 2046,
+        "occupied": 1575,
+        "free": 208,
+        "unverified": 263,
+        "correct_fraction_of_evaluated": 0.8833426808749298,
+        "false_per_occupied": 0.13206349206349208,
+        "distinct_evaluated": 294
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 781,
+          "occupied": 391,
+          "free": 140,
+          "unverified": 250,
+          "correct_fraction_of_evaluated": 0.736346516007533,
+          "false_per_occupied": 0.35805626598465473,
+          "distinct_evaluated": 95
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2046,
+          "occupied": 1575,
+          "free": 208,
+          "unverified": 263,
+          "correct_fraction_of_evaluated": 0.8833426808749298,
+          "false_per_occupied": 0.13206349206349208,
+          "distinct_evaluated": 294
+        }
+      },
+      "occupied_kept": 0.801119023397762,
+      "false_kept": 0.5977011494252874,
+      "ratio_nonincreasing": true
+    },
+    "3": {
+      "before": {
+        "proposals": 2755,
+        "occupied": 1726,
+        "free": 385,
+        "unverified": 644,
+        "correct_fraction_of_evaluated": 0.817621980104216,
+        "false_per_occupied": 0.2230590961761298,
+        "distinct_evaluated": 361
+      },
+      "after": {
+        "proposals": 1959,
+        "occupied": 1395,
+        "free": 213,
+        "unverified": 351,
+        "correct_fraction_of_evaluated": 0.8675373134328358,
+        "false_per_occupied": 0.15268817204301074,
+        "distinct_evaluated": 272
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 796,
+          "occupied": 331,
+          "free": 172,
+          "unverified": 293,
+          "correct_fraction_of_evaluated": 0.658051689860835,
+          "false_per_occupied": 0.5196374622356495,
+          "distinct_evaluated": 89
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1959,
+          "occupied": 1395,
+          "free": 213,
+          "unverified": 351,
+          "correct_fraction_of_evaluated": 0.8675373134328358,
+          "false_per_occupied": 0.15268817204301074,
+          "distinct_evaluated": 272
+        }
+      },
+      "occupied_kept": 0.8082271147161066,
+      "false_kept": 0.5532467532467532,
+      "ratio_nonincreasing": true
+    },
+    "4": {
+      "before": {
+        "proposals": 1842,
+        "occupied": 1111,
+        "free": 159,
+        "unverified": 572,
+        "correct_fraction_of_evaluated": 0.8748031496062992,
+        "false_per_occupied": 0.14311431143114312,
+        "distinct_evaluated": 257
+      },
+      "after": {
+        "proposals": 1354,
+        "occupied": 941,
+        "free": 81,
+        "unverified": 332,
+        "correct_fraction_of_evaluated": 0.9207436399217221,
+        "false_per_occupied": 0.08607863974495218,
+        "distinct_evaluated": 197
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 488,
+          "occupied": 170,
+          "free": 78,
+          "unverified": 240,
+          "correct_fraction_of_evaluated": 0.6854838709677419,
+          "false_per_occupied": 0.4588235294117647,
+          "distinct_evaluated": 60
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1354,
+          "occupied": 941,
+          "free": 81,
+          "unverified": 332,
+          "correct_fraction_of_evaluated": 0.9207436399217221,
+          "false_per_occupied": 0.08607863974495218,
+          "distinct_evaluated": 197
+        }
+      },
+      "occupied_kept": 0.846984698469847,
+      "false_kept": 0.5094339622641509,
+      "ratio_nonincreasing": true
+    },
+    "5": {
+      "before": {
+        "proposals": 2598,
+        "occupied": 1740,
+        "free": 299,
+        "unverified": 559,
+        "correct_fraction_of_evaluated": 0.853359489946052,
+        "false_per_occupied": 0.17183908045977012,
+        "distinct_evaluated": 358
+      },
+      "after": {
+        "proposals": 1953,
+        "occupied": 1442,
+        "free": 146,
+        "unverified": 365,
+        "correct_fraction_of_evaluated": 0.9080604534005038,
+        "false_per_occupied": 0.10124826629680998,
+        "distinct_evaluated": 283
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 645,
+          "occupied": 298,
+          "free": 153,
+          "unverified": 194,
+          "correct_fraction_of_evaluated": 0.6607538802660754,
+          "false_per_occupied": 0.5134228187919463,
+          "distinct_evaluated": 75
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1953,
+          "occupied": 1442,
+          "free": 146,
+          "unverified": 365,
+          "correct_fraction_of_evaluated": 0.9080604534005038,
+          "false_per_occupied": 0.10124826629680998,
+          "distinct_evaluated": 283
+        }
+      },
+      "occupied_kept": 0.828735632183908,
+      "false_kept": 0.4882943143812709,
+      "ratio_nonincreasing": true
+    },
+    "6": {
+      "before": {
+        "proposals": 3281,
+        "occupied": 2160,
+        "free": 385,
+        "unverified": 736,
+        "correct_fraction_of_evaluated": 0.8487229862475442,
+        "false_per_occupied": 0.17824074074074073,
+        "distinct_evaluated": 444
+      },
+      "after": {
+        "proposals": 2410,
+        "occupied": 1769,
+        "free": 213,
+        "unverified": 428,
+        "correct_fraction_of_evaluated": 0.8925327951564077,
+        "false_per_occupied": 0.12040700960994913,
+        "distinct_evaluated": 343
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 871,
+          "occupied": 391,
+          "free": 172,
+          "unverified": 308,
+          "correct_fraction_of_evaluated": 0.69449378330373,
+          "false_per_occupied": 0.4398976982097187,
+          "distinct_evaluated": 101
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2410,
+          "occupied": 1769,
+          "free": 213,
+          "unverified": 428,
+          "correct_fraction_of_evaluated": 0.8925327951564077,
+          "false_per_occupied": 0.12040700960994913,
+          "distinct_evaluated": 343
+        }
+      },
+      "occupied_kept": 0.8189814814814815,
+      "false_kept": 0.5532467532467532,
+      "ratio_nonincreasing": true
+    },
+    "7": {
+      "before": {
+        "proposals": 3188,
+        "occupied": 2109,
+        "free": 364,
+        "unverified": 715,
+        "correct_fraction_of_evaluated": 0.8528103517994339,
+        "false_per_occupied": 0.1725936462778568,
+        "distinct_evaluated": 422
+      },
+      "after": {
+        "proposals": 2349,
+        "occupied": 1729,
+        "free": 211,
+        "unverified": 409,
+        "correct_fraction_of_evaluated": 0.8912371134020619,
+        "false_per_occupied": 0.12203585887796414,
+        "distinct_evaluated": 331
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 839,
+          "occupied": 380,
+          "free": 153,
+          "unverified": 306,
+          "correct_fraction_of_evaluated": 0.7129455909943715,
+          "false_per_occupied": 0.4026315789473684,
+          "distinct_evaluated": 91
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2349,
+          "occupied": 1729,
+          "free": 211,
+          "unverified": 409,
+          "correct_fraction_of_evaluated": 0.8912371134020619,
+          "false_per_occupied": 0.12203585887796414,
+          "distinct_evaluated": 331
+        }
+      },
+      "occupied_kept": 0.8198198198198198,
+      "false_kept": 0.5796703296703297,
+      "ratio_nonincreasing": true
+    },
+    "8": {
+      "before": {
+        "proposals": 3195,
+        "occupied": 2148,
+        "free": 370,
+        "unverified": 677,
+        "correct_fraction_of_evaluated": 0.8530579825258141,
+        "false_per_occupied": 0.17225325884543763,
+        "distinct_evaluated": 433
+      },
+      "after": {
+        "proposals": 2389,
+        "occupied": 1763,
+        "free": 206,
+        "unverified": 420,
+        "correct_fraction_of_evaluated": 0.8953783646521076,
+        "false_per_occupied": 0.11684628474191719,
+        "distinct_evaluated": 338
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 806,
+          "occupied": 385,
+          "free": 164,
+          "unverified": 257,
+          "correct_fraction_of_evaluated": 0.7012750455373407,
+          "false_per_occupied": 0.42597402597402595,
+          "distinct_evaluated": 95
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2389,
+          "occupied": 1763,
+          "free": 206,
+          "unverified": 420,
+          "correct_fraction_of_evaluated": 0.8953783646521076,
+          "false_per_occupied": 0.11684628474191719,
+          "distinct_evaluated": 338
+        }
+      },
+      "occupied_kept": 0.8207635009310987,
+      "false_kept": 0.5567567567567567,
+      "ratio_nonincreasing": true
+    }
+  },
+  "locked": "eceab597ff323581ce3c19c68936da3c13f895f5731391c8ea540301cc9f1eff",
+  "program": "ca086af7b5afadfd3345ec9a9b40bbe134d9fc57783fab47572cb51780bd2382",
+  "groups": {
+    "any": {
+      "before": {
+        "proposals": 4923,
+        "occupied": 3125,
+        "free": 732,
+        "unverified": 1066,
+        "correct_fraction_of_evaluated": 0.810215193155302,
+        "false_per_occupied": 0.23424,
+        "distinct_evaluated": 634
+      },
+      "after": {
+        "proposals": 3662,
+        "occupied": 2588,
+        "free": 372,
+        "unverified": 702,
+        "correct_fraction_of_evaluated": 0.8743243243243243,
+        "false_per_occupied": 0.1437403400309119,
+        "distinct_evaluated": 481
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 1261,
+          "occupied": 537,
+          "free": 360,
+          "unverified": 364,
+          "correct_fraction_of_evaluated": 0.5986622073578596,
+          "false_per_occupied": 0.6703910614525139,
+          "distinct_evaluated": 153
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 3662,
+          "occupied": 2588,
+          "free": 372,
+          "unverified": 702,
+          "correct_fraction_of_evaluated": 0.8743243243243243,
+          "false_per_occupied": 0.1437403400309119,
+          "distinct_evaluated": 481
+        }
+      },
+      "occupied_kept": 0.82816,
+      "false_kept": 0.5081967213114754,
+      "ratio_nonincreasing": true
+    },
+    "not_later": {
+      "before": {
+        "proposals": 3281,
+        "occupied": 2160,
+        "free": 385,
+        "unverified": 736,
+        "correct_fraction_of_evaluated": 0.8487229862475442,
+        "false_per_occupied": 0.17824074074074073,
+        "distinct_evaluated": 444
+      },
+      "after": {
+        "proposals": 2410,
+        "occupied": 1769,
+        "free": 213,
+        "unverified": 428,
+        "correct_fraction_of_evaluated": 0.8925327951564077,
+        "false_per_occupied": 0.12040700960994913,
+        "distinct_evaluated": 343
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 871,
+          "occupied": 391,
+          "free": 172,
+          "unverified": 308,
+          "correct_fraction_of_evaluated": 0.69449378330373,
+          "false_per_occupied": 0.4398976982097187,
+          "distinct_evaluated": 101
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 2410,
+          "occupied": 1769,
+          "free": 213,
+          "unverified": 428,
+          "correct_fraction_of_evaluated": 0.8925327951564077,
+          "false_per_occupied": 0.12040700960994913,
+          "distinct_evaluated": 343
+        }
+      },
+      "occupied_kept": 0.8189814814814815,
+      "false_kept": 0.5532467532467532,
+      "ratio_nonincreasing": true
+    },
+    "earlier": {
+      "before": {
+        "proposals": 1798,
+        "occupied": 1232,
+        "free": 200,
+        "unverified": 366,
+        "correct_fraction_of_evaluated": 0.8603351955307262,
+        "false_per_occupied": 0.16233766233766234,
+        "distinct_evaluated": 260
+      },
+      "after": {
+        "proposals": 1342,
+        "occupied": 1000,
+        "free": 79,
+        "unverified": 263,
+        "correct_fraction_of_evaluated": 0.9267840593141798,
+        "false_per_occupied": 0.079,
+        "distinct_evaluated": 188
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 456,
+          "occupied": 232,
+          "free": 121,
+          "unverified": 103,
+          "correct_fraction_of_evaluated": 0.6572237960339944,
+          "false_per_occupied": 0.521551724137931,
+          "distinct_evaluated": 72
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1342,
+          "occupied": 1000,
+          "free": 79,
+          "unverified": 263,
+          "correct_fraction_of_evaluated": 0.9267840593141798,
+          "false_per_occupied": 0.079,
+          "distinct_evaluated": 188
+        }
+      },
+      "occupied_kept": 0.8116883116883117,
+      "false_kept": 0.395,
+      "ratio_nonincreasing": true
+    },
+    "equal_minute": {
+      "before": {
+        "proposals": 1530,
+        "occupied": 948,
+        "free": 207,
+        "unverified": 375,
+        "correct_fraction_of_evaluated": 0.8207792207792208,
+        "false_per_occupied": 0.21835443037974683,
+        "distinct_evaluated": 221
+      },
+      "after": {
+        "proposals": 1103,
+        "occupied": 785,
+        "free": 148,
+        "unverified": 170,
+        "correct_fraction_of_evaluated": 0.8413719185423365,
+        "false_per_occupied": 0.18853503184713377,
+        "distinct_evaluated": 180
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 427,
+          "occupied": 163,
+          "free": 59,
+          "unverified": 205,
+          "correct_fraction_of_evaluated": 0.7342342342342343,
+          "false_per_occupied": 0.3619631901840491,
+          "distinct_evaluated": 41
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1103,
+          "occupied": 785,
+          "free": 148,
+          "unverified": 170,
+          "correct_fraction_of_evaluated": 0.8413719185423365,
+          "false_per_occupied": 0.18853503184713377,
+          "distinct_evaluated": 180
+        }
+      },
+      "occupied_kept": 0.8280590717299579,
+      "false_kept": 0.714975845410628,
+      "ratio_nonincreasing": true
+    }
+  },
+  "missing_triple_proposals": 0,
+  "days": [
+    {
+      "before": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "after": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        }
+      },
+      "occupied_kept": null,
+      "false_kept": null,
+      "ratio_nonincreasing": false
+    },
+    {
+      "before": {
+        "proposals": 454,
+        "occupied": 194,
+        "free": 37,
+        "unverified": 223,
+        "correct_fraction_of_evaluated": 0.8398268398268398,
+        "false_per_occupied": 0.19072164948453607,
+        "distinct_evaluated": 55
+      },
+      "after": {
+        "proposals": 364,
+        "occupied": 194,
+        "free": 5,
+        "unverified": 165,
+        "correct_fraction_of_evaluated": 0.9748743718592965,
+        "false_per_occupied": 0.02577319587628866,
+        "distinct_evaluated": 49
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 90,
+          "occupied": 0,
+          "free": 32,
+          "unverified": 58,
+          "correct_fraction_of_evaluated": 0.0,
+          "false_per_occupied": null,
+          "distinct_evaluated": 6
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 364,
+          "occupied": 194,
+          "free": 5,
+          "unverified": 165,
+          "correct_fraction_of_evaluated": 0.9748743718592965,
+          "false_per_occupied": 0.02577319587628866,
+          "distinct_evaluated": 49
+        }
+      },
+      "occupied_kept": 1.0,
+      "false_kept": 0.13513513513513514,
+      "ratio_nonincreasing": true
+    },
+    {
+      "before": {
+        "proposals": 526,
+        "occupied": 434,
+        "free": 0,
+        "unverified": 92,
+        "correct_fraction_of_evaluated": 1.0,
+        "false_per_occupied": 0.0,
+        "distinct_evaluated": 83
+      },
+      "after": {
+        "proposals": 451,
+        "occupied": 374,
+        "free": 0,
+        "unverified": 77,
+        "correct_fraction_of_evaluated": 1.0,
+        "false_per_occupied": 0.0,
+        "distinct_evaluated": 71
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 75,
+          "occupied": 60,
+          "free": 0,
+          "unverified": 15,
+          "correct_fraction_of_evaluated": 1.0,
+          "false_per_occupied": 0.0,
+          "distinct_evaluated": 12
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 451,
+          "occupied": 374,
+          "free": 0,
+          "unverified": 77,
+          "correct_fraction_of_evaluated": 1.0,
+          "false_per_occupied": 0.0,
+          "distinct_evaluated": 71
+        }
+      },
+      "occupied_kept": 0.8617511520737328,
+      "false_kept": null,
+      "ratio_nonincreasing": true
+    },
+    {
+      "before": {
+        "proposals": 1439,
+        "occupied": 1049,
+        "free": 226,
+        "unverified": 164,
+        "correct_fraction_of_evaluated": 0.8227450980392157,
+        "false_per_occupied": 0.21544327931363202,
+        "distinct_evaluated": 187
+      },
+      "after": {
+        "proposals": 1056,
+        "occupied": 828,
+        "free": 132,
+        "unverified": 96,
+        "correct_fraction_of_evaluated": 0.8625,
+        "false_per_occupied": 0.15942028985507245,
+        "distinct_evaluated": 146
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 383,
+          "occupied": 221,
+          "free": 94,
+          "unverified": 68,
+          "correct_fraction_of_evaluated": 0.7015873015873015,
+          "false_per_occupied": 0.4253393665158371,
+          "distinct_evaluated": 41
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 1056,
+          "occupied": 828,
+          "free": 132,
+          "unverified": 96,
+          "correct_fraction_of_evaluated": 0.8625,
+          "false_per_occupied": 0.15942028985507245,
+          "distinct_evaluated": 146
+        }
+      },
+      "occupied_kept": 0.7893231649189705,
+      "false_kept": 0.584070796460177,
+      "ratio_nonincreasing": true
+    },
+    {
+      "before": {
+        "proposals": 683,
+        "occupied": 420,
+        "free": 86,
+        "unverified": 177,
+        "correct_fraction_of_evaluated": 0.8300395256916996,
+        "false_per_occupied": 0.20476190476190476,
+        "distinct_evaluated": 86
+      },
+      "after": {
+        "proposals": 457,
+        "occupied": 327,
+        "free": 67,
+        "unverified": 63,
+        "correct_fraction_of_evaluated": 0.8299492385786802,
+        "false_per_occupied": 0.20489296636085627,
+        "distinct_evaluated": 60
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 226,
+          "occupied": 93,
+          "free": 19,
+          "unverified": 114,
+          "correct_fraction_of_evaluated": 0.8303571428571429,
+          "false_per_occupied": 0.20430107526881722,
+          "distinct_evaluated": 26
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 457,
+          "occupied": 327,
+          "free": 67,
+          "unverified": 63,
+          "correct_fraction_of_evaluated": 0.8299492385786802,
+          "false_per_occupied": 0.20489296636085627,
+          "distinct_evaluated": 60
+        }
+      },
+      "occupied_kept": 0.7785714285714286,
+      "false_kept": 0.7790697674418605,
+      "ratio_nonincreasing": false
+    },
+    {
+      "before": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "after": {
+        "proposals": 0,
+        "occupied": 0,
+        "free": 0,
+        "unverified": 0,
+        "correct_fraction_of_evaluated": null,
+        "false_per_occupied": null,
+        "distinct_evaluated": 0
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        }
+      },
+      "occupied_kept": null,
+      "false_kept": null,
+      "ratio_nonincreasing": false
+    },
+    {
+      "before": {
+        "proposals": 93,
+        "occupied": 51,
+        "free": 21,
+        "unverified": 21,
+        "correct_fraction_of_evaluated": 0.7083333333333334,
+        "false_per_occupied": 0.4117647058823529,
+        "distinct_evaluated": 22
+      },
+      "after": {
+        "proposals": 61,
+        "occupied": 40,
+        "free": 2,
+        "unverified": 19,
+        "correct_fraction_of_evaluated": 0.9523809523809523,
+        "false_per_occupied": 0.05,
+        "distinct_evaluated": 12
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 32,
+          "occupied": 11,
+          "free": 19,
+          "unverified": 2,
+          "correct_fraction_of_evaluated": 0.36666666666666664,
+          "false_per_occupied": 1.7272727272727273,
+          "distinct_evaluated": 10
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 61,
+          "occupied": 40,
+          "free": 2,
+          "unverified": 19,
+          "correct_fraction_of_evaluated": 0.9523809523809523,
+          "false_per_occupied": 0.05,
+          "distinct_evaluated": 12
+        }
+      },
+      "occupied_kept": 0.7843137254901961,
+      "false_kept": 0.09523809523809523,
+      "ratio_nonincreasing": true
+    },
+    {
+      "before": {
+        "proposals": 86,
+        "occupied": 12,
+        "free": 15,
+        "unverified": 59,
+        "correct_fraction_of_evaluated": 0.4444444444444444,
+        "false_per_occupied": 1.25,
+        "distinct_evaluated": 11
+      },
+      "after": {
+        "proposals": 21,
+        "occupied": 6,
+        "free": 7,
+        "unverified": 8,
+        "correct_fraction_of_evaluated": 0.46153846153846156,
+        "false_per_occupied": 1.1666666666666667,
+        "distinct_evaluated": 5
+      },
+      "by_evidence": {
+        "insufficient": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "opposed": {
+          "proposals": 65,
+          "occupied": 6,
+          "free": 8,
+          "unverified": 51,
+          "correct_fraction_of_evaluated": 0.42857142857142855,
+          "false_per_occupied": 1.3333333333333333,
+          "distinct_evaluated": 6
+        },
+        "tie": {
+          "proposals": 0,
+          "occupied": 0,
+          "free": 0,
+          "unverified": 0,
+          "correct_fraction_of_evaluated": null,
+          "false_per_occupied": null,
+          "distinct_evaluated": 0
+        },
+        "aligned": {
+          "proposals": 21,
+          "occupied": 6,
+          "free": 7,
+          "unverified": 8,
+          "correct_fraction_of_evaluated": 0.46153846153846156,
+          "false_per_occupied": 1.1666666666666667,
+          "distinct_evaluated": 5
+        }
+      },
+      "occupied_kept": 0.5,
+      "false_kept": 0.4666666666666667,
+      "ratio_nonincreasing": true
+    }
+  ],
+  "gate": {
+    "preserve_half": true,
+    "reduce_ratio_quarter": true,
+    "nonworse_days": 5,
+    "six_of_eight": false,
+    "eligible_for_followup_only": false
+  }
+}

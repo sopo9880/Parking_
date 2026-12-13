@@ -1,0 +1,14 @@
+{
+  "field_inputs": "992799d9b524d269b717b746477f13d1e65e7db92ec48465653327b55f5d4b47",
+  "raw": "df84022e7703be7794b47c08ab5c9c46444d2e2c1909081b5786beb0d4d4a9f0",
+  "counts": "095985f30b74df1a5ff13404ab36a591923b9b45a3bce0239cc745b2765de5c2",
+  "site_times": 124,
+  "identical_2_5": true,
+  "code": "ee787c8b963c7f0617d1e3c1a29d3ce8aef0a5d21437042604fbf4700ca18b04",
+  "positions_reconciled": 194995,
+  "public": "62148c4ffc60ff3508403e19a16160d28a2a6080f68ab4807c174813e5fd9579",
+  "public_snapshots": 4572,
+  "vehicle_ids": null,
+  "unique_prediction": null,
+  "facility_total": null
+}

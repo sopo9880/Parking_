@@ -1,0 +1,47 @@
+{
+  "seal": "f66ad829db13c7bb50f9f860659becd5ade0432ffc8f7c1c2cd6dbe04a0e23b4",
+  "program": "1f9024f2cd345f4b92d0dde99c778733b1b75981b1c94350edf7314d2a282cf1",
+  "scopes": {
+    "all": {
+      "targets": 13713,
+      "no_link_to_positive_peer": 5769,
+      "lost": 35226,
+      "no_target_anchor": 3079,
+      "no_peer_patch": 20825,
+      "same_and_positive": 2837,
+      "occupied_extra": 3125,
+      "occupied_supported": 2837,
+      "free_extra": 732,
+      "free_supported": 625,
+      "peers_only_vacant": 156,
+      "positive_peer_not_seen": 2558,
+      "occupied_unregistered": 284,
+      "free_unregistered": 99,
+      "occupied_same_vacant": 4,
+      "linked_peer_not_seen": 2,
+      "free_other_slot": 8
+    },
+    "same_minute": {
+      "targets": 78,
+      "no_peer_patch": 60,
+      "lost": 242,
+      "no_target_anchor": 10,
+      "free_extra": 3,
+      "free_supported": 3,
+      "same_and_positive": 31,
+      "occupied_extra": 32,
+      "occupied_supported": 31,
+      "no_link_to_positive_peer": 105,
+      "positive_peer_not_seen": 36,
+      "occupied_unregistered": 1
+    }
+  },
+  "distinct_per_class_not_additive": {
+    "occupied_supported": 475,
+    "free_supported": 96,
+    "occupied_unregistered": 83,
+    "free_unregistered": 37,
+    "occupied_same_vacant": 1,
+    "free_other_slot": 8
+  }
+}

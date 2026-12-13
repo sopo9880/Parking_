@@ -1,0 +1,43 @@
+{
+  "sealed": "517483945ac05780f897d2711b84b774dd486f22b8be72f905bd7bdad90ff29c",
+  "program": "35f43d4331e0731e66019e02a2b6e7e70314627503b6465c5b0a5189bdc843fe",
+  "parent": "efd0a22a52e86ed9e3f1f9c68f87526df4c2df1bf8bd6ea99eff2d7798d0eb5f",
+  "timing": "7a5b69322d52045dc0836c93f11932356e5746ef88cfd20b49e8c171e840988d",
+  "sha_weights": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "requested": 42,
+  "decoded": 42,
+  "panels": 126,
+  "common": 19,
+  "common_same_count": 19,
+  "common_same_boxes": 19,
+  "pts_matched": 42,
+  "params": {
+    "device": 0,
+    "verbose": false,
+    "imgsz": 960,
+    "conf": 0.25,
+    "iou": 0.6,
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "quantize": 16
+  },
+  "fp16": true,
+  "ultralytics": "8.4.191",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "opencv": "5.0.0",
+  "detector_ms_cold": 5215.88920004433,
+  "subsequent_batch_ms_p50_p95_p99": [
+    30.527599970810115,
+    31.895200023427606,
+    33.89263998251408
+  ],
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "peak_torch_mib": 167.21240234375,
+  "peak_ram_mib": 1860.5078125,
+  "decode_detect_wall_s": 18.297216600039974
+}

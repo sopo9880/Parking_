@@ -1,0 +1,13 @@
+{
+  "sealed": "5dbf27c263cf749a0bcfd3e5ea8e148566ee365faee3fa70b1cd3fd91453d35d",
+  "inputs": "095985f30b74df1a5ff13404ab36a591923b9b45a3bce0239cc745b2765de5c2",
+  "code": "29591f2e4d652e5f7d0718bbabb3c0aa618e45fd86bfec564b19143cccd7c596",
+  "observed_times": 124,
+  "hz": [
+    2,
+    5
+  ],
+  "intervals_with_left_context": 122,
+  "seconds": 0.49252930004149675,
+  "working_peak_mib": 156.578125
+}
