@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>현대 주차장 · 세 화면 위치 근거</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file:; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 'Malgun Gothic',sans-serif;color:#e3ebf5;background:#101924;word-break:keep-all}main{max-width:1520px;padding:18px 26px;margin:auto}h1,p{margin:0}h1{font-size:23px;letter-spacing:-.8px}header,.toolbar,.cluster,.read{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:0 0 14px}.meta{color:#afbfca;font-size:14px}.badge{color:#98e7c2;font-size:13px;padding:5px 11px;background:#153c38;border:1px solid #21594e;border-radius:99px}#stage{margin:auto;display:flex;justify-content:center;position:relative;max-height:66vh;background:#11222c;border-radius:13px;overflow:hidden}video{width:100%;height:auto;max-height:66vh;display:block}#stage canvas{max-height:66vh;width:auto;max-width:100%;display:none}#stage.single canvas{display:block}#stage.single video{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}.read{padding:11px 0 5px}#time{font-family:Consolas,monospace;font-size:18px;color:#f3fafc}input{width:100%;margin:6px 0 11px;accent-color:#57d6b1}button,select{font:inherit;border:1px solid #344355;background:#1e2d40;padding:7px 13px;color:#edf3fa;border-radius:7px;cursor:pointer}#play,button[aria-pressed=true]{background:#70edc4;color:#08382e;font-weight:bold;border-color:#70edc4}button:hover,button:focus-visible,select:focus-visible{outline:2px solid #a7f2e2;outline-offset:2px}.cluster{gap:6px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0 8px}.cards button{padding:12px 13px;text-align:left;font-size:14px;background:#162637;color:#9ab0c6;border:1px solid #314256}.cards b{font-size:16px;padding-right:12px;color:white}.cards span{color:#77eec7}.cards em{font-style:normal;color:#ffcc82}.foot{margin-top:9px;font-size:13px;color:#aabfd2}#error{color:#ffb68b}.tag{color:#7fe4c9}
+@media(max-width:800px){main{padding:12px}h1{font-size:20px}.cards{grid-template-columns:1fr;gap:6px}.toolbar{justify-content:start}button,select{font-size:13px;padding:6px 8px}}
+</style></head><body><main>
+<header><div><h1>현대 주차장 · 세 화면 동시 관측</h1><p class="meta">검출 위치와 자동으로 찾은 반복 위치를 같은 영상 좌표에서 비교합니다.</p></div><span class="badge">연구 PC 전용  ·  외부 공유 금지</span></header>
+<div id="stage"><video id="v" playsinline muted preload="auto" src="positions-private.mp4"></video><canvas width="608" height="706" id="one"></canvas></div>
+<div id="error" role="alert"></div>
+<div class="read"><span id="time"></span><span id="phase" class="tag"></span></div>
+<input type="range" id="at" value="0" step="1" min="0" max="2460" aria-label="영상 시각">
+<div class="toolbar">
+<div class="cluster"><button id="play">재생</button><button data-step="-20">−10초</button><button data-step="-1">−1프레임</button><button data-step="1">+1프레임</button><button data-step="20">+10초</button><button id="start">5분으로</button><select id="speed" aria-label="속도"><option value="0.5">0.5배</option><option value="1" selected>1배</option><option value="2">2배</option><option value="4">4배</option><option value="8">8배</option></select></div>
+<div class="cluster" id="cameras"><button data-cam="-1" aria-pressed="true">세 화면</button><button data-cam="0">좌상</button><button data-cam="1">좌하</button><button data-cam="2">우하</button></div>
+</div>
+<div class="cards" id="cards"></div>
+<p class="foot">스페이스로 재생과 일시정지, ← →로 한 프레임씩 이동합니다. 동그라미는 반복 위치 후보입니다. 검출이 없는 자리는 비었다고 확정할 수 없습니다. 카메라 간 중복과 시설 경계는 미검증입니다.</p>
+</main><script>
+const records=__DATA__;
+const g=id=>document.getElementById(id),v=g('v'),names=['좌상','좌하','우하'];
+const pad=x=>String(x).padStart(2,'0'), format=k=>pad(Math.floor(k/120))+':'+pad(Math.floor(k/2)%60)+'.'+5*(k%2);
+let camera=-1,last=-1;
+function draw(){
+ const k=Math.min(records.length-1,Math.floor(v.currentTime*2+.00001));
+ if(k!==last){
+   g('time').textContent=format(k)+'  /  20:30.0';
+   g('at').value=k;
+   g('phase').textContent=k<600?'처음 5분 수집 중 · 현재 검출만 표시':'반복 위치에 배정된 검출 · 미배정 검출 구분';
+   records[k].forEach(([n,h],i)=>{
+    g('c'+i).innerHTML=`<b>${names[i]} · ${n}개</b>`+(h===null?'위치 후보 수집 중':`<span>반복 ${h}</span> &nbsp; · &nbsp; <em>미배정 ${n-h}</em>`);
+   });last=k;
+ }
+ if(camera>=0 && v.readyState>=2)g('one').getContext('2d').drawImage(v,32+camera*624,198,608,706,0,0,608,706);
+}
+function choose(i){
+ camera=i;g('stage').classList.toggle('single',i>=0);
+ document.querySelectorAll('#cameras button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.cam)===i));
+ draw();
+}
+function seek(k){v.pause();v.currentTime=Math.max(0,Math.min(records.length-1,k))/2;draw()}
+function play(){if(v.paused)v.play().catch(e=>g('error').textContent=e.message);else v.pause()}
+g('play').onclick=play;g('stage').onclick=play;
+g('start').onclick=()=>seek(600);g('speed').onchange=e=>v.playbackRate=Number(e.target.value);
+g('at').oninput=e=>seek(Number(e.target.value));
+document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>seek(last+Number(b.dataset.step)));
+document.querySelectorAll('[data-cam]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.cam)));
+v.onplay=()=>{g('play').textContent='일시정지';tick()};v.onpause=()=>{g('play').textContent='재생';draw()};
+v.onerror=()=>g('error').textContent='같은 폴더의 로컬 MP4를 열 수 없습니다.';
+v.onloadeddata=v.onseeked=draw;
+function tick(){draw();if(!v.paused)requestAnimationFrame(tick)}
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();play()}
+ if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();seek(last+(e.code==='ArrowRight'?1:-1))}
+});
+for(let i=0;i<3;i++){let b=document.createElement('button');b.id='c'+i;b.onclick=()=>choose(i);g('cards').append(b)}
+draw();
+</script></body></html>
