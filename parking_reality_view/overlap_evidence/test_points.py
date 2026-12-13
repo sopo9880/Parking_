@@ -57,4 +57,16 @@ class OrderedTests(unittest.TestCase):
         self.assertEqual(r[1]['center_used_elsewhere'],1)
 
 
-if __name__=='__main__':unittest.main()
+
+class Stability(unittest.TestCase):
+    def test_repeat_not_extra_evidence(self):
+        from stability import equal_weight
+        def obs(loc,yes):
+            return dict(value='OCCUPIED',local=loc,direct=yes,active=yes,sole_direct=yes,sole_active=yes)
+        actual=equal_weight([obs('one',True)]*50+[obs('two',False)])
+        self.assertEqual(actual['by_support']['direct']['macro_support'],.5)
+
+    def test_multiple_anchors(self):
+        from stability import count_changes
+        r=count_changes([{1},{2},{1,2},set(),{1}])
+        self.assertEqual((r['concurrent'],r['present_toggles'],r['changes_without_blank']),(1,2,1))
