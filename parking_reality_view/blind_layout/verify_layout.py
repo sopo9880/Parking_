@@ -152,7 +152,7 @@ def run():
         result[mode]=verify_mode(mode,locked,patches,labels)
         print(mode,result[mode]['bottom_plane'],flush=True)
     assert all(all(set(v[k]['components'])==set(v['base']['components']) for k in v) for v in result.values())
-    save(ROOT/'verification.json',dict(program=code('verify.py'),compared=sha(ROOT/'counts.json'),
+    save(ROOT/'verification.json',dict(program=code('verify_layout.py'),compared=sha(ROOT/'counts.json'),
         total_scored=sum(r['observations'] for m in result.values() for r in m.values()),checks=result))
 
 
