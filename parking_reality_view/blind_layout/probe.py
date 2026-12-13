@@ -78,7 +78,7 @@ def operate(data,rows,predictions):
             links=model['source']['retained']
             assert edge_set(links)==edge_set(predictions['edges'][k]['base'])
             assert edge_set(links+model['additional'])==edge_set(predictions['edges'][k]['bottom_plane'])
-            for row,p in frames[k]:
+            for row,p in frames.get(k, []):
                 now=[by_id[c,row['day'],t] for c,t in zip(row['cameras'],row['minutes'],strict=True)]
                 start=perf_counter()
                 result=snapshot(model,now)
@@ -93,7 +93,8 @@ def operate(data,rows,predictions):
                     assert check(cli,row,p)==n
                     cli_ok=True
         assert cli_ok
-    return dict(modified_combinations=changed,unchanged_control=1,snapshots=len(latencies),
+    return dict(modified_combinations=changed,modified_with_snapshots=sum(k in frames for k in chosen[:-1]),
+                unchanged_control=1,snapshots=len(latencies),
                 matches=len(latencies),initialization_rows_including_reuse=input_count,extra_collapses=uses,
                 jsonl_cli_verified=cli_ok,date_fit_s_sum=sum(date_seconds),geometry_fit_s_sum=sum(extra_seconds),
                 model_bytes_range=[min(disk),max(disk)],
