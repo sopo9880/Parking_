@@ -1,0 +1,200 @@
+{
+  "post_hoc": true,
+  "primary": "C",
+  "reference": "d7568ea116e669068951d201b35f06c78ae7b63717f21ba82a673ce179a6bcfc",
+  "triples": 4571,
+  "views": 81,
+  "total_photo_refs": {
+    "no_match": 20,
+    "found": 265,
+    "outside": 277
+  },
+  "other_days": {
+    "no_link": 4336,
+    "tested": 326,
+    "real": 291,
+    "control": 177.88306531406064,
+    "pairs": 22430,
+    "individual_hits": 11184,
+    "no_other_day": 8,
+    "distinct": 75,
+    "matched_fraction": 0.7733333333333333,
+    "other_day_fraction": 0.5053920061371466
+  },
+  "sides": {
+    "all": {
+      "inclusions": {
+        "outside": 1644,
+        "found": 2992,
+        "no_match": 34
+      },
+      "distinct": {
+        "occupied": 180,
+        "unmapped": 174
+      },
+      "distinct_groups": {
+        "distinct_inputs": 355,
+        "distinct_mapped_codes": 40,
+        "max_reuses": 26,
+        "size": {
+          "1": 354,
+          "2": 1
+        },
+        "minute_spread": {
+          "0": 354,
+          "1": 1
+        }
+      },
+      "car_refs": {
+        "found": 208,
+        "outside": 144,
+        "no_match": 2
+      },
+      "new_groups": {
+        "joined_reference": 281,
+        "formed_new": 4382,
+        "unmapped": 2020,
+        "newly_covered": 1708,
+        "already_seen": 644,
+        "now_mapped": 18,
+        "repeat_within_additions": 10
+      },
+      "pairs": {
+        "count": 68,
+        "same_minute": 10,
+        "primary_peer": 67,
+        "general": {
+          "same": 60,
+          "unverified": 8
+        },
+        "strict": {
+          "same": 60,
+          "unverified": 8
+        }
+      }
+    },
+    "direct": {
+      "inclusions": {
+        "found": 281
+      },
+      "distinct": {
+        "occupied": 56
+      },
+      "distinct_groups": {
+        "distinct_inputs": 0,
+        "distinct_mapped_codes": 0,
+        "max_reuses": 0,
+        "size": {},
+        "minute_spread": {}
+      },
+      "car_refs": {
+        "found": 56
+      },
+      "new_groups": {
+        "joined_reference": 281,
+        "formed_new": 0,
+        "now_mapped": 18
+      },
+      "pairs": {
+        "count": 67,
+        "same_minute": 10,
+        "primary_peer": 67,
+        "general": {
+          "same": 59,
+          "unverified": 8
+        },
+        "strict": {
+          "same": 59,
+          "unverified": 8
+        }
+      }
+    },
+    "both": {
+      "inclusions": {
+        "found": 295
+      },
+      "distinct": {
+        "occupied": 58
+      },
+      "distinct_groups": {
+        "distinct_inputs": 1,
+        "distinct_mapped_codes": 1,
+        "max_reuses": 7,
+        "size": {
+          "2": 1
+        },
+        "minute_spread": {
+          "1": 1
+        }
+      },
+      "car_refs": {
+        "found": 58
+      },
+      "new_groups": {
+        "joined_reference": 281,
+        "formed_new": 7,
+        "newly_covered": 7,
+        "now_mapped": 18
+      },
+      "pairs": {
+        "count": 68,
+        "same_minute": 10,
+        "primary_peer": 67,
+        "general": {
+          "same": 60,
+          "unverified": 8
+        },
+        "strict": {
+          "same": 60,
+          "unverified": 8
+        }
+      }
+    },
+    "both_past": {
+      "inclusions": {
+        "found": 210
+      },
+      "distinct": {
+        "occupied": 35
+      },
+      "distinct_groups": {
+        "distinct_inputs": 1,
+        "distinct_mapped_codes": 1,
+        "max_reuses": 7,
+        "size": {
+          "1": 1
+        },
+        "minute_spread": {
+          "0": 1
+        }
+      },
+      "car_refs": {
+        "found": 35
+      },
+      "new_groups": {
+        "joined_reference": 203,
+        "formed_new": 7,
+        "newly_covered": 7,
+        "now_mapped": 9
+      },
+      "pairs": {
+        "count": 45,
+        "same_minute": 10,
+        "primary_peer": 44,
+        "general": {
+          "same": 42,
+          "unverified": 3
+        },
+        "strict": {
+          "same": 42,
+          "unverified": 3
+        }
+      }
+    }
+  },
+  "code": {
+    "peers.py": "b08099e33607fd457f80bb0f2a03825edb4cbfd06be70368e0d69ff8504a20c1",
+    "PEERS_ko.md": "ffa9cec7dbe2104773e5b177f71009afdd2dceb5b4a56b410dddc7316a0d975f",
+    "../view_witness/cars.py": "4e4e6928878153bb7d5b0fc9fe19a19cb4b8ea721a68e15df3018c89ef74eee8"
+  }
+}

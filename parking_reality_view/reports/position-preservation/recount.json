@@ -1,0 +1,63 @@
+{
+  "image": {
+    "checked": {
+      "cnr_center": 1407,
+      "cnr_full": 1407,
+      "epfl_all": 726,
+      "epfl_file": 649,
+      "ndis_position": 142
+    },
+    "not_position_scored": {
+      "cnr": 13,
+      "ndis": 117
+    },
+    "on_boundary_if_resized": {},
+    "distinct_set_ties": {},
+    "methods": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "comparisons": 17324
+  },
+  "paired": {
+    "checked": {
+      "cnr_center": 1407,
+      "cnr_full": 1407
+    },
+    "not_position_scored": {
+      "cnr": 13
+    },
+    "on_boundary_if_resized": {
+      "center_included": 16
+    },
+    "distinct_set_ties": {
+      "reduced_tp_minus_original_grid": -8,
+      "evaluations_affected": 8
+    },
+    "methods": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "comparisons": 11256
+  },
+  "physical": {
+    "triples": 4571,
+    "policies": 16,
+    "combinations": 73136
+  },
+  "stamps": {
+    "metrics": "b09ff27f3f87b8998762561c964cf1ca62048a71c2c0f303a9d5a1add34d7d2a",
+    "scale": "440271c5860b6086df31f68d83ed7184e45fe0905de5897a6d5768a764d5dc22",
+    "diagnostics": "2e83abe587d5b76419e83a70b469d5a69f8a7e3a8451aa750b58a2c2ea409762",
+    "peers": "7787a2009ae6aea4eaf06d5f8fe237db851e86dd3f02853a97af626609aa5ba2"
+  },
+  "source": {
+    "recount.py": "9c5731e2127cab3e0a9848fe35d2be554d4a55f78ececb94b7dfe7728760e829",
+    "../vehicle_evidence/audit.py": "deb077788880e532eff7da41b921e8400fa1567b8f67b498fb25ed5e6517801e",
+    "peers.py": "b08099e33607fd457f80bb0f2a03825edb4cbfd06be70368e0d69ff8504a20c1"
+  }
+}

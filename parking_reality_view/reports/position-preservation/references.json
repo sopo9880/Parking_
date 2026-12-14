@@ -1,0 +1,26 @@
+{
+  "seal": "d7568ea116e669068951d201b35f06c78ae7b63717f21ba82a673ce179a6bcfc",
+  "dataset_page": "https://www.epfl.ch/labs/cvlab/data/data-multiclass/",
+  "page_car_count": 3553,
+  "archive_rows": 3554,
+  "difference": 1,
+  "splits": {
+    "before": {
+      "rows": 1680,
+      "files": 520,
+      "exact_repeats": 0,
+      "overlap_95_pairs": 0,
+      "extend_past_image": 6
+    },
+    "scored": {
+      "rows": 1874,
+      "files": 649,
+      "exact_repeats": 0,
+      "overlap_95_pairs": 0,
+      "extend_past_image": 11
+    }
+  },
+  "archive_hash": "3cf3ebe9c40762f69071110dffd8b63102fa7ba4254730af3ef66be45c45021d",
+  "cause": null,
+  "adjustments": 0
+}

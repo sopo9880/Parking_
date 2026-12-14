@@ -1,0 +1,5 @@
+﻿rule,car_matches,car_outside,car_unmatched,new_distinct,max_reuses,pairs,same_label,different_label,unknown_label,joined_reference,formed_new,unmapped,newly_covered,already_seen,repeat_within_additions,now_mapped,multiple_codes,free
+all,208,144,2,355,26,68,60,0,8,281,4382,2020,1708,644,10,18,0,0
+direct,56,0,0,0,0,67,59,0,8,281,0,0,0,0,0,18,0,0
+both,58,0,0,1,7,68,60,0,8,281,7,0,7,0,0,18,0,0
+both_past,35,0,0,1,7,45,42,0,3,203,7,0,7,0,0,9,0,0

@@ -1,0 +1,8 @@
+﻿input,scope,n,same_after_mask,affected,added_equal_budget,hit_C,hit_D,c_better,c_worse
+native,cnr_center,1407,1389,18,275,256,260,0,4
+native,cnr_full,1407,1394,13,263,244,248,0,4
+native,epfl_all,726,726,0,83,4,5,0,1
+native,epfl_file,649,649,0,83,4,5,0,1
+native,ndis_position,142,142,0,145,139,135,4,0
+paired_360,cnr_center,1407,1371,36,892,859,858,9,7
+paired_360,cnr_full,1407,1379,28,878,844,842,10,7
