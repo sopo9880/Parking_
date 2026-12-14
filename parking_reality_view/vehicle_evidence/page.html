@@ -93,7 +93,7 @@ label.select{display:flex;align-items:center;gap:10px;font-size:15px}
  .grid{grid-template-columns:1fr}.panel{min-height:0}.note{display:block}.note strong{display:block;margin-bottom:5px}
  header .wrap{height:56px}.brand{font-size:16px}.meta{display:none}.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center}
  .nav a,.nav a:first-child{font-size:14px;padding:12px 3px;min-height:46px}.nav a b{font-size:11px;margin-right:4px}
- .nav a:last-child{grid-column:span 2}.wrap{width:92%}
+ .nav a:last-child{grid-column:auto}.wrap{width:92%}
  main{padding-top:18px}.controls{gap:8px}.switch{display:flex;width:100%}.switch button{flex:1;font-size:14px;min-height:46px;padding:4px 5px}
  .kicker,.hint,.small{font-size:13px}.panel p,p,.note{font-size:15px}.boxhead{gap:5px;align-items:start;flex-wrap:wrap}
  footer{flex-direction:column;align-items:start}.actions{width:100%;justify-content:space-between}
@@ -106,8 +106,9 @@ label.select{display:flex;align-items:center;gap:10px;font-size:15px}
 .line b{white-space:nowrap}
 @media(min-width:1000px) and (min-height:800px){.nav a{padding-top:16px;padding-bottom:15px}.panel{min-height:301px;padding:22px 24px}th,td{padding:9px 6px}}
 @media(max-width:680px){.line{column-gap:8px;grid-template-columns:102px minmax(36px,1fr) auto}.line b{min-width:44px}
-.nav a:last-child{grid-column:span 2}.switch button{padding:6px 3px;font-size:13px}.grid{gap:12px}}
+.nav a:last-child{grid-column:auto}.switch button{padding:6px 3px;font-size:13px}.grid{gap:12px}}
 @media(max-width:380px){.line{grid-template-columns:94px minmax(30px,1fr) auto}.wrap{width:94%}.switch button{font-size:12px}th,td{padding:9px 1px}}
+.nav a{padding-right:17px;padding-left:17px}@media(max-width:1060px){.nav a{padding-right:10px;padding-left:10px}}@media(max-width:860px){.nav a{padding-right:3px;padding-left:3px}}
 </style>
 </head>
 <body>
@@ -124,9 +125,9 @@ const data=JSON.parse(document.getElementById('aggregates').textContent);
 
 
 const q=(s)=>document.querySelector(s),n=x=>x.toLocaleString('ko-KR'),fmt=x=>x.toFixed(3),pct=x=>x==null?'—':(x*100).toFixed(1)+'%';
-const views=['원본 검출','합계와 위치','차량 구분','오차의 원인','정렬 대조'];
-const keys=['photo','joint','pairs','causes','exact'];
-const factors=[['images'],['scene'],['scene','method'],['scene','method'],['images','method']];
+const views=['원본 검출','합계와 위치','차량 구분','오차의 원인','정렬 대조','오차 분포'];
+const keys=['photo','joint','pairs','causes','exact','cost'];
+const factors=[['images'],['scene'],['scene','method'],['scene','method'],['images','method'],[]];
 const scope={images:{overall:'전체 259장',train:'주간 112장',validation:'야간 30장',test:'야간 117장'},
 scene:{annotated:'위치 142장',train:'주간 112장',validation:'야간 30장'},method:{common:'공통 시야',fullbox:'전체 상자'}};
 const singles=['native','long864','long480'], methods=['native','sum3','fullbox','common'];
@@ -154,7 +155,7 @@ function bar(title,x,total,tone='',label=n(x)+' / '+n(total)){
 const bars=(...v)=>'<div class="bars">'+v.join('')+'</div>';
 function panel(title,unit,content){return `<section class="panel"><div class="boxhead"><h2>${title}</h2><span class="small">${unit}</span></div>${content}</section>`}
 function page(kicker,title,subtitle,controls,left,right,note,from){
- q('main').innerHTML=`<div class="kicker">0${tab+1} / 05　${kicker}</div><h1>${title}</h1><p>${subtitle}</p><div class="controls">${controls}</div><div class="grid">${left}${right}</div><div class="note"><strong>판단</strong><span>${note}</span></div>`;
+ q('main').innerHTML=`<div class="kicker">0${tab+1} / 06　${kicker}</div><h1>${title}</h1><p>${subtitle}</p><div class="controls">${controls}</div><div class="grid">${left}${right}</div><div class="note"><strong>판단</strong><span>${note}</span></div>`;
  q('#origin').textContent=from+'　·　개별 사진·차량 로그 미포함';
 }
 
@@ -166,7 +167,7 @@ function photo(){
  table(['입력','MAE','RMSE','일치'],singles.map(k=>[label[k],fmt(counts[k].mae),fmt(counts[k].rmse),counts[k].exact+'장']))+
  `<p>모든 입력에서 같은 검출 모델과 960 설정을 유지했습니다. 원본은 가로 2,400픽셀입니다.</p>`);
  const right=s.labeled?
- panel('실제 표시된 차량의 위치',`주석 ${n(pos.native.truth)}대 · ${s.labeled}장`,
+ panel('차량별 상자 일치도',`주석 ${n(pos.native.truth)}대 · ${s.labeled}장`,
  table(['입력','정밀도','재현율','F1'],singles.map(k=>[label[k],pct(pos[k].precision),pct(pos[k].recall),pct(pos[k].f1)]))+
  `<p>원본에서 작은 차량의 재현율은 <strong>${pct(pos.native.small_recall)}</strong>, 큰 차량은 <strong>${pct(pos.native.large_recall)}</strong>입니다. 영상 속 상자의 겹침 비율로 비교했습니다.</p>`):
  panel('위치 성능은 미검증','야간 수량 전용 자료',
@@ -217,7 +218,7 @@ function causes(){
  bar('다른 차량 통합',a.collapsed,max,'alert','−'+n(a.collapsed)))+
  `<p>표시 ${n(a.displayed)}대 − 실제 주석 ${n(a.truth)}대 = <strong>${gap>0?'+':''}${n(gap)}대</strong></p>`);
  const right=panel('세 화면이 새로 보여 준 차량','같은 주석이 보이는 입력',
- table(['검출과 차량 주석이 대응한 범위','차량 수'],[['원본과 세 조각 모두',n(d.native_and_crops)],['원본에서만',n(d.native_only)],['세 조각에서만',n(d.crops_only)],['양쪽 모두 대응 실패',n(d.neither)]])+
+ table(['검출과 차량 주석이 대응한 범위','차량 수'],[['원본과 분할 양쪽',n(d.native_and_crops)],['원본에서만',n(d.native_only)],['분할에서만',n(d.crops_only)],['양쪽 모두 대응 실패',n(d.neither)]])+
  `<p>주석을 기준으로 중복을 완벽히 제거해도 세 조각에서 직접 찾은 차량은 <strong>${pct(a.covered)}</strong>입니다.</p>`);
  page('수량 오차 분석　/　합산의 한계',`세 조각 어디에도 대응하지 못한 주석은 ${hero(n(a.missed)+'건')}입니다`,
  '한 사진에서 같은 차량이 여러 화면에 보여도 주석은 한 번만 셌습니다. 사진들을 더한 수는 서로 다른 실차 대수를 뜻하지 않습니다.',
@@ -240,11 +241,33 @@ function exact(){
  '같은 사진 속 조각에는 카메라 간 시차와 실제 시점 차이가 없습니다. 이 결과로 현대 주차장의 세 CCTV를 하나의 좌표계로 합치지 않습니다.',origin);
 }
 
+
+function cost(){
+ const obj=data.post.object_outcomes, groups=Object.entries(data.post.absolute_by_prefix)
+   .sort((a,b)=>b[1].absolute_saved-a[1].absolute_saved);
+ const total=groups.reduce((s,[k,v])=>s+v.absolute_saved,0), top=groups.slice(0,2).reduce((s,[k,v])=>s+v.absolute_saved,0);
+ const s=groups.slice(0,2).map(([k])=>k).join(' · ');
+ const all=Object.values(data.cameras);
+ const count=all.filter(v=>v.f1.common>v.f1.native).length;
+ const left=panel('어떤 차량을 더 찾았나','같은 사진의 같은 주석 비교',
+ table(['구분','원본만','결합만','둘 다 놓침'],['small','medium','large','edge'].map((k,i)=>
+ [['작은 차량','중간 차량','큰 차량','가장자리'][i],n(obj[k].only_native),n(obj[k].only_common),n(obj[k].neither)]))+
+ `<p>차량 크기는 영상 상자 기준입니다. 가장자리 차량은 크기별 행에도 포함됩니다.</p>`);
+ const right=panel('절대오차 합이 줄어든 폭','원본에서 결합 결과를 뺀 값',
+ bars(...groups.slice(0,2).map(([k,v])=>bar('그룹 '+k,v.absolute_saved,total,'',n(v.absolute_saved)+'대분')),
+ bar('나머지 다섯',total-top,total,'muted',n(total-top)+'대분'))+
+ `<p>공통 시야 방식의 위치 F1이 원본보다 높았던 그룹은 <strong>${count} / ${groups.length}개</strong>였습니다. 사진 수와 주석 수가 그룹마다 다릅니다.</p>`);
+ page('사후 진단　/　개선의 편중',`두 그룹에 절대오차 순감소 ${hero(n(total)+'대분 중 '+n(top)+'대분')}이 집중됐습니다`,
+ '평균 오차만 보면 드러나지 않는 차이입니다. 촬영 그룹은 공식 사진 파일명의 앞 번호로 나눴습니다.',
+ hints('공통 시야와 원본 단독 비교　 ·　차량 크기 142장　 ·　수량 오차 259장'),left,right,
+ '작은 차량에서 얻은 이득이 큰 차량과 가장자리에서는 이어지지 않았습니다. 화면마다 결과를 보고 설정을 바꾸지 않았습니다.',origin);
+}
+
 function render(){
  q('nav').innerHTML=views.map((v,i)=>`<a href="#${keys[i]}" id="tab${i}" ${i===tab?'aria-current="page"':''}><b>0${i+1}</b>${v}</a>`).join('');
- [photo,joint,pairs,causes,exact][tab]();
+ [photo,joint,pairs,causes,exact,cost][tab]();
  document.title=views[tab]+' · 세 화면의 차량 수와 위치 검증';
- q('#back').textContent=tab?'← 이전':'← 마지막';q('#next').textContent=tab===4?'처음 →':'다음 →'
+ q('#back').textContent=tab?'← 이전':'← 마지막';q('#next').textContent=tab===5?'처음 →':'다음 →'
 }
 let focusAfter='';
 function update(k,value){

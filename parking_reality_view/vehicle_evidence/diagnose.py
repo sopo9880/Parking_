@@ -14,7 +14,7 @@ from verify import open_seal
 
 def known_registration(receipt, height):
     m = transforms(receipt, height)
-    return dict(cycle_ok=True, cycle_max_px=0., sizes=[tuple(p[2:]) for p in receipt],
+    return dict(cycle_ok=True, cycle_max_px=0., sizes=[list(p[2:]) for p in receipt],
                 pairs=[dict(pair=pair, reason='pass', matrix=np.linalg.inv(m[pair[0]]) @ m[pair[1]])
                        for pair in PAIRS])
 

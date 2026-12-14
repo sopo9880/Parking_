@@ -1,0 +1,11 @@
+{
+  "seal": "faedcef86bb039159b99f5742b3da57c4ea2d75711a081ba3d691b76701f6027",
+  "checked": {
+    "photos": 259,
+    "location_images": 852,
+    "matched_boxes": 13551,
+    "pair_labels_recounted": 4129,
+    "count_cells": 30,
+    "full_source_count_checks": 1554
+  }
+}

@@ -38,7 +38,11 @@ def publish():
     write_json(REPORT/'metrics.json', source)
     write_json(REPORT/'diagnostic.json',diag)
 
-    browser = dict(splits=metrics, known=diag['exact_registration'])
+    extra = read_json(ROOT/'failures.json')
+    write_json(REPORT/'failures.json', extra)
+    write_json(REPORT/'audit.json', read_json(ROOT/'audit.json'))
+    table('visibility', [dict(group=k,**v) for k,v in extra['object_outcomes'].items()])
+    browser = dict(splits=metrics, known=diag['exact_registration'], post=extra, cameras=diag['prefixes'])
     template = (CODE/'page.html').read_text('utf8')
     if template.count('@@METRICS@@') != 1:
         raise ValueError('Template')

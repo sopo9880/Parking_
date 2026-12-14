@@ -8,14 +8,14 @@ import subprocess
 ROOT=Path(__file__).resolve().parents[1]/'reports'/'vehicle-evidence'
 URL=(ROOT/'index.html').as_uri()
 W,H=1440,900
-TABS=('photo','joint','pairs','causes','exact')
+TABS=('photo','joint','pairs','causes','exact','cost')
 WIDTHS=[(W,H),(390,844),(320,740),(844,390)]
 INFO=json.loads((ROOT/'metrics.json').read_bytes())
 
 
 def check(page,i):
     page.locator(f'#tab{i}[aria-current=page]').wait_for()
-    assert page.locator('.kicker').text_content().startswith(f'0{i+1} / 05')
+    assert page.locator('.kicker').text_content().startswith(f'0{i+1} / 06')
     v=page.evaluate('''() => [innerWidth,document.documentElement.scrollWidth,
         document.documentElement.scrollHeight,document.querySelector("footer").getBoundingClientRect().bottom,
         [...document.querySelectorAll(".panel,.grid,.switch,table,.nav,button,main,h1")].filter(
@@ -27,7 +27,7 @@ def check(page,i):
     assert all(t not in content for t in ('NaN','undefined','[object Object]','null','Infinity','@@'))
     sel=page.evaluate('()=>state')
     main=page.locator('h1').inner_text()
-    s=INFO['splits'][sel.get('images') or sel.get('scene')]
+    s=INFO['splits'][sel.get('images') or sel.get('scene','overall')]
     if i==0:
         assert f"{s['counts']['native']['exact']} / {s['n']}장" in main
         for name in ('native','long864','long480'):
@@ -45,6 +45,13 @@ def check(page,i):
         else:
             assert f"{a['missed']:,}건" in main
             assert f"{a['displayed']-a['truth']:,}대" in content
+    elif i==5:
+        g=json.loads((ROOT/'diagnostic.json').read_bytes())['prefixes']
+        v=json.loads((ROOT/'failures.json').read_bytes())['absolute_by_prefix']
+        saved=sorted((x['absolute_saved'] for x in v.values()),reverse=True)
+        better=sum(x['f1']['common']>x['f1']['native'] for x in g.values())
+        assert f"{sum(saved)}대분 중 {sum(saved[:2])}대분" in main
+        assert f"{better} / {len(g)}개" in content
     else:
         g=json.loads((ROOT/'diagnostic.json').read_bytes())['exact_registration'][sel['images']]
         assert f"{s['counts'][sel['method']]['mae']:.3f} → {g['counts'][sel['method']]['mae']:.3f}대" in main
@@ -105,7 +112,7 @@ def run(check_only):
             page.locator('#next').click()
             check(page,0)
             page.keyboard.press('ArrowLeft')
-            check(page,4)
+            check(page,5)
             page.go_back()
             check(page,0)
             page.goto(URL+'#invalid/unknown')

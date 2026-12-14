@@ -1,0 +1,9 @@
+﻿group,total,both,only_native,only_common,neither,crop_evidence_missing,missed_in_both_inputs
+all,3302,2111,173,341,677,826,667
+uncut,2457,1484,124,278,571,685,569
+edge,548,236,69,45,198,264,198
+small,1213,535,39,236,403,433,401
+cut,845,627,49,63,106,141,98
+interior,2754,1875,104,296,479,562,469
+medium,1703,1344,70,87,202,267,199
+large,386,232,64,18,72,126,67

@@ -61,3 +61,4 @@
 
 - [세 화면에서 같은 위치를 찾아 차량을 한 번만 셀 수 있는가 · 정차 배치·다일 변화와 현대 주차장 검증](blind-layout/README.md)
 - [세 CCTV에서 놓친 차량을 다른 화면으로 보완할 수 있는가 · 실제 후보와 수량 선택의 한계](view-witness/README.md)
+- [세 화면의 수량과 차량별 위치 검증 · NDISPark 원본과 겹침 대조](vehicle-evidence/README.md)
