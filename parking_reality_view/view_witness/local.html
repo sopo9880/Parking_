@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>세 CCTV · 위치별 재확인</title>
+<style>
+:root{color-scheme:dark;--base:#0c171e;--layer:#152730;--ink:#eff6f4;--gray:#acbdc8;--accent:#70f2ba;--amber:#ffcc62;--border:#36505b}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px;width:min(1760px,100%);background:var(--base);color:var(--ink);font:16px/1.55 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--accent);touch-action:manipulation}
+button{border:1px solid #55707b;background:var(--layer);padding:9px 15px;border-radius:6px;min-height:44px}
+button[aria-pressed=true],button:hover{color:#102619;background:var(--accent);border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1{margin:0 0 4px;font-size:clamp(21px,2.5vw,34px)}h2{font-size:19px;margin:0}
+p{margin:5px 0 12px;color:var(--gray)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.row>div{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.clock{font:600 clamp(22px,4vw,40px)/1.1 Consolas,monospace;color:var(--accent)}
+#track{width:100%;margin:10px 0 12px;height:28px}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+article{min-width:0}
+.over{background:#000;position:relative;padding:0;border:0;width:100%;display:block;aspect-ratio:16/9;border-radius:0}
+.over img,.over svg{width:100%;height:100%;position:absolute;inset:0}
+rect{stroke:#64ffc2;stroke-width:2;fill:none;filter:drop-shadow(1px 1px 1px #111)}
+rect.hint{stroke:var(--amber);stroke-width:5;stroke-dasharray:14 6}
+.hideDirect rect.primary,.hideHint rect.hint,.hideHint .marker{display:none}
+.bar{background:var(--layer);padding:10px 13px;color:var(--gray);font-size:15px}
+.bar b{font-size:17px;color:var(--ink)} .gold{color:var(--amber)} .green{color:var(--accent)}
+.zoom{grid-template-columns:1fr}.zoom article{width:min(100%,1050px);margin:auto}
+#detail{border-top:1px solid var(--border);padding-top:15px}
+.strip{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin:5px 0}
+figure{margin:0;background:var(--layer);padding:6px;text-align:center;border:2px solid transparent;font-size:14px}
+figure img,figure .blank{width:100%;aspect-ratio:1;display:block;margin:6px auto;background:var(--base)}
+figure.middle{border-color:var(--amber)}figure .flag{display:block;color:var(--gray);font-size:13px}
+figure.hit .flag{color:var(--accent)}figure.middle .flag{color:var(--amber)}
+#options button{font-size:15px;padding:7px 12px}
+aside{border-top:1px solid var(--border);margin-top:18px;padding-top:13px;font-size:14px;color:var(--gray)}
+@media(max-width:930px){.panels{grid-template-columns:1fr}.strip{grid-template-columns:repeat(5,minmax(0,1fr))}body{padding:14px}.bar{font-size:13px}}
+@media(max-width:540px){.strip{grid-template-columns:repeat(3,1fr)}button{font-size:14px;padding:7px 12px}.clock{font-size:25px}}
+</style>
+<header class="row"><section><h1>세 CCTV에서 다시 확인할 위치</h1>
+<p>연구 PC 전용 · 5분 이후 10초 간격 표본 · 위치 단서만 표시</p></section>
+<div><span id="index"></span><strong class="clock" id="time"></strong></div></header>
+<main>
+<nav class="row"><div><button id="prev" aria-label="이전 표본">← 이전</button><button id="play">재생</button><button id="next" aria-label="다음 표본">다음 →</button><button id="seek">다음 보조 표시</button></div>
+<div><button id="det" aria-pressed="true">기본 상자</button><button id="aux" aria-pressed="true">보조 상자</button><button id="all">세 화면 보기</button></div></nav>
+<input id="track" aria-label="표본 시각" type="range" min="0" max="93" step="1" value="0">
+<div class="row"><h2 id="summary" aria-live="polite"></h2><div><span class="green">― 기본 검출</span> <span class="gold">┄ 보조 후보</span> · 화면을 누르면 확대합니다.</div></div>
+<section id="panels" class="panels"></section>
+<section id="detail"><div class="row"><h2>같은 위치의 앞뒤 장면</h2><div id="options"></div></div>
+<p id="explain"></p><div id="strip" class="strip"></div></section>
+</main>
+<aside>정지 표본을 2초마다 넘깁니다. ← → 키로 한 표본씩, 스페이스바로 재생합니다. 아래 흑백 장면은 216×122 캐시의 같은 영역으로, 앞뒤에 기본 상자가 같은 반복 위치에 배정됐는지 표시합니다. 현재는 보조 상자만 발견한 시각입니다. 이후 장면은 진단용이며, 재등장이나 동일 차량의 정답은 없습니다. 시설 전체 수량은 표시하지 않습니다. 이 파일을 외부에 공유하지 마세요.</aside>
+<script id="data" type="application/json">@@SAMPLES@@</script>
+<script>
+const rows=JSON.parse(document.getElementById('data').textContent), names=['좌상','좌하','우하'], $=id=>document.getElementById(id);
+let idx=0,zoom=-1,running=null,focusExtra=0;
+function timecode(s){return [Math.floor(s/60),s%60].map(i=>String(i).padStart(2,'0')).join(':')}
+function items(){return rows[idx].panels.flatMap((p,k)=>p.extra.map((r,i)=>({...r,c:k,n:i})))}
+function rect(b,cl){return '<rect class="'+cl+'" x="'+b[0]*864+'" y="'+b[1]*486+'" width="'+(b[2]-b[0])*864+'" height="'+(b[3]-b[1])*486+'"/>'}
+function marker(q,k,n){
+ const chosen=items()[focusExtra],on=chosen&&chosen.c===k&&chosen.n===n;
+ const a=Math.min(842,Math.max(22,q.box[0]*864)),b=Math.min(465,Math.max(21,q.box[1]*486));
+ return rect(q.box,'hint')+'<g class="marker" transform="translate('+a+' '+b+')"><circle r="'+(on?19:15)+'" fill="'+(on?'#ffcc62':'#19252e')+'" stroke="#ffcc62" stroke-width="2"/><text x="0" y="8" text-anchor="middle" font-size="23" font-weight="700" fill="'+(on?'#0c171e':'#ffcc62')+'">'+(n+1)+'</text></g>'
+}
+function showStrip(){
+ const list=items(), current=list[focusExtra];
+ $('options').innerHTML=list.map((r,k)=>'<button data-item="'+k+'" aria-pressed="'+(k===focusExtra)+'">'+names[r.c]+' '+(r.n+1)+'</button>').join('');
+ $('strip').innerHTML='';
+ if(!current){$('explain').textContent='이 시점에는 별도로 검토할 보조 상자가 없습니다. 다음 보조 표시로 이동할 수 있습니다.';return}
+ const points=current.samples,times=['−0.8초','−0.6초','−0.4초','−0.2초','현재','+0.2초','+0.4초','+0.6초','+0.8초'];
+ const status=q=>q.filter(x=>x&&x.hit).length+' / '+q.filter(Boolean).length;
+ $('explain').textContent=names[current.c]+' 화면의 기본 검출 배정 횟수 · 이전 '+status(points.slice(0,4))+'회 · 이후 '+status(points.slice(5))+'회';
+ $('strip').innerHTML=points.map((q,i)=>'<figure class="'+(i===4?'middle':q&&q.hit?'hit':'')+'"><figcaption>'+times[i]+'</figcaption>'+(q?'<img alt="시간순 위치 비교" src="'+q.img+'">':'<span class="blank"></span>')+'<span class="flag">'+(!q?'범위 밖':i===4?'보조만':q.hit?'기본 배정':'미배정')+'</span></figure>').join('');
+}
+function show(){
+ const sample=rows[idx],count=items().length;
+ $('track').value=idx;$('index').textContent=(idx+1)+' / '+rows.length;$('time').textContent=timecode(sample.s);
+ $('summary').textContent=count?'보조 표시 '+count+'곳 · 수량 반영 보류':'보조 표시 없음';
+ const pan=$('panels');
+ pan.classList.toggle('zoom',zoom!==-1);
+ pan.innerHTML=sample.panels.map((q,k)=>'<article '+(zoom!==-1&&zoom!==k?'hidden':'')+'><div class="row bar"><b>'+names[k]+'</b><span>기본 '+q.direct.length+'　<span class="gold">보조 '+q.extra.length+'</span></span></div><button class="over" data-view="'+k+'" aria-label="'+names[k]+' CCTV 확대 또는 축소"><img alt="보정 패널" src="'+q.img+'"><svg viewBox="0 0 864 486">'+q.direct.map(b=>rect(b,'primary')).join('')+q.extra.map((r,i)=>marker(r,k,i)).join('')+'</svg></button></article>').join('');
+ showStrip();
+}
+function pause(){clearInterval(running);running=null;$('play').textContent='재생'}
+function setIndex(i){idx=Math.min(rows.length-1,Math.max(0,i));focusExtra=0;if(zoom!==-1&&items().length){const candidate=items().findIndex(x=>x.c===zoom);if(candidate<0)zoom=-1;else focusExtra=candidate}show()}
+function move(i){pause();setIndex(i)}
+$('track').oninput=e=>move(+e.target.value);$('next').onclick=()=>move(idx+1);$('prev').onclick=()=>move(idx-1);
+$('seek').onclick=()=>{for(let n=1;n<=rows.length;n++){let i=(idx+n)%rows.length;if(rows[i].panels.some(q=>q.extra.length)){zoom=-1;move(i);break}}};
+$('play').onclick=()=>{if(running){pause();return}if(idx===rows.length-1)setIndex(0);$('play').textContent='일시정지';running=setInterval(()=>{setIndex(idx+1);if(idx===rows.length-1)pause()},2000)};
+$('all').onclick=()=>{zoom=-1;show()};
+$('options').onclick=e=>{let button=e.target.closest('button');if(!button)return;pause();focusExtra=+button.dataset.item;if(zoom!==-1)zoom=items()[focusExtra].c;show()};
+$('panels').onclick=e=>{const button=e.target.closest('[data-view]');if(!button)return;pause();zoom=zoom===-1?+button.dataset.view:-1;const first=items().findIndex(x=>x.c===zoom);if(first>=0)focusExtra=first;show()};
+for(const [id,cl] of [['det','hideDirect'],['aux','hideHint']])$(id).onclick=()=>$(id).setAttribute('aria-pressed',String(!$('panels').classList.toggle(cl)));
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||(e.code==='Space'&&e.target.tagName==='BUTTON'))return;if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();move(idx+(e.code==='ArrowRight'?1:-1))}else if(e.code==='Space'){e.preventDefault();$('play').click()}});
+show();
+</script>
+</html>
