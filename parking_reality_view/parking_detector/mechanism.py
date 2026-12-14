@@ -130,7 +130,7 @@ def size_audit():
     all_sizes=[]
     for row in source:
         box=np.asarray(row['boxes'],float).reshape(-1,4)
-        all_sizes.extend(np.sqrt(np.prod(box[:,2:]-box[:,:2],axis=1))*864/1280  # pklot.py requires 1280x720)
+        all_sizes.extend(np.sqrt(np.prod(box[:,2:]-box[:,:2],axis=1))*864/1280)  # pklot.py requires 1280x720
     return counts(all_sizes)
 
 

@@ -34,13 +34,21 @@ def run(stage):
             raise ValueError('Must freeze all arms first')
         for name in ['detector_score','transfer_score','retention','evidence','recount']:
             call(name+'.py')
+    if stage=='scale':
+        for m in ('G','H','I'):
+            call('adapt_scale.py',m)
+        for m in ('G','H','I','A','B_NMS','E','F'):
+            call('scale_predict.py',m)
+        call('scale_freeze.py')
     if stage=='release':
         call('aggregate.py')
+        call('scale_score.py')
+        call('mechanism.py')
         call('build_page.py')
 
 
 if __name__=='__main__':
-    choices=['inputs','train','predict','grade']
+    choices=['inputs','train','predict','grade','scale']
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage',choices=choices+['all','release'])
     arg=parser.parse_args()
