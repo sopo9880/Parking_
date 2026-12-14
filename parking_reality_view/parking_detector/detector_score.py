@@ -1,5 +1,6 @@
 """Evaluate fixed detections against public references. Run only after freeze.py has sealed all methods."""
 from settings_local import (STORE,BASE,METHODS,np,save,read,checked,sha,hashes)
+from head_control import PANEL
 from capture import files
 from freeze import verify as verify_lock,records,LOCK,tick
 from scoring import audit,report,rate
@@ -9,7 +10,7 @@ import json
 from pklot import load as split_data,subset_targets,metadata
 
 REF='old'
-CONTROLS=(*METHODS,'car')
+CONTROLS=(*PANEL,'car')
 NAME='public-result.json'
 
 
@@ -85,12 +86,12 @@ def data():
     per_image=defaultdict(list)
     held=defaultdict(Counter)
     details=[]
-    for pair in zip(*(records(m,'public') for m in METHODS),strict=True):
+    for pair in zip(*(records(m,'public') for m in PANEL),strict=True):
         meta=pair[0][0]
         assert all(r==meta for r,v in pair)
         ds=meta['source']
         key=meta['key']
-        full={m:np.array(z['det'][0],float).reshape(-1,6) for m,(_,z) in zip(METHODS,pair,strict=True)}
+        full={m:np.array(z['det'][0],float).reshape(-1,6) for m,(_,z) in zip(PANEL,pair,strict=True)}
         full['car']=full['A'][full['A'][:,5]==2]
         if not ds.startswith('pk'):
             a=full['A']
@@ -174,7 +175,7 @@ def grade():
     assert (grouped['cnr'][REF]['n'],grouped['cnr'][REF]['reference'],grouped['cnr'][REF]['tp'])==(1407,35999,32015)
     assert grouped['epfl'][REF]['reference']==1874 and grouped['ndis'][REF]['tp']==2284
     extras=save(STORE/'per-image-private.json',rows)
-    score=dict(parent=sha(LOCK),code=hashes('public_score.py','scoring.py'),metrics=grouped,
+    score=dict(parent=sha(LOCK),code=hashes('detector_score.py','scoring.py'),metrics=grouped,
                public_units=units,archive_check=old,proof=proof,decisions=gates(grouped),private=extras)
     save(STORE/NAME,score,True)
     for k in ['pk_time','pk_camera','cnr','ndis','epfl']:

@@ -1,5 +1,7 @@
 """Join native CNR observations to the fixed, previously learned map. No target annotations."""
-from settings_local import BASE,STORE,save,read,checked,sha,hashes,np,METHODS
+from settings_local import BASE,STORE,save,read,checked,sha,hashes,np
+from head_control import PANEL as METHODS,verify_head
+from quality import confirm
 from direct import restore,paths,SOURCES
 from capture import files
 from time import perf_counter
@@ -36,7 +38,9 @@ def receipt():
 
 
 def verify():
+    verify_head()
     lock=read(LOCK)
+    assert lock["low_resolution"]==confirm()
     for m in METHODS:
         for source in SOURCES:
             restore(m,source)
@@ -55,6 +59,8 @@ def freeze():
     for method in METHODS:
         for source in SOURCES:
             restore(method,source)
+    verify_head()
+    quality=confirm()
     parent_detector()
     raw,prior,loc,_,graphs,table,dates=archives()
     views={c:np.asarray(p).reshape(-1,4) for c,p in loc.items()}
@@ -83,9 +89,9 @@ def freeze():
         out[m]=rows
         info[m]=dict(photos=len(active),triples=len(rows),elapsed_seconds=perf_counter()-t)
         print('Applied fixed map',m,info[m],flush=True)
-    lock=dict(direct=receipt(),prior=prior,map_code=hashes(*MAP_CODE),summary=info,
+    lock=dict(low_resolution=quality,direct=receipt(),prior=prior,map_code=hashes(*MAP_CODE),summary=info,
               triple=save(BUNDLE,out))
-    print('Sealed seven direct methods and map outputs',save(LOCK,lock,True))
+    print('Sealed main, diagnostic and map outputs',save(LOCK,lock,True))
     verify()
 
 

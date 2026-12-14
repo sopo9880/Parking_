@@ -3,7 +3,7 @@ from settings_local import STORE,sha,save,read,hashes,np
 from collections import Counter,defaultdict
 from freeze import records,verify,LOCK
 from quality import confirm,ADAPTED,SELECT,files_for
-from public_score import pklot_refs
+from detector_score import pklot_refs
 from scoring import report,audit,rate
 
 

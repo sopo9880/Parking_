@@ -1,6 +1,7 @@
 """Post-lock diagnostics: collisions, site count coverage, and real multi-view position transfer."""
 from collections import Counter,defaultdict
-from settings_local import BASE,STORE,read,sha,save,hashes,np,METHODS
+from settings_local import BASE,STORE,read,sha,save,hashes,np
+from head_control import PANEL as METHODS
 from freeze import verify,records,BUNDLE,LOCK,archives,lookup
 from scoring import difference,paired
 from capture import files
