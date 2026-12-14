@@ -49,10 +49,17 @@ class YOLODirect:
             self.model,path=adapted(method)
             self.keys=[0]
             assert self.model.names=={0:'vehicle'}
+        self.params=YOLO_PARAMS.copy()
+        if method=='B':
+            # The 8.3 checkpoint's YAML selects one-to-one. 8.4.191 initializes its property
+            # before backend setup, which otherwise reports False until the first forward.
+            assert self.model.model.yaml['end2end'] and hasattr(self.model.model.model[-1],'one2one_cv2')
+            self.model.model.end2end=True
+            self.params['nms']=False
         endtoend=bool(getattr(self.model.model,'end2end',False))
         assert endtoend==(method=='B')
         self.shapes=Counter()
-        self.spec=dict(names=[self.model.names[k] for k in self.keys],parameters=YOLO_PARAMS,classes=self.keys,
+        self.spec=dict(names=[self.model.names[k] for k in self.keys],parameters=self.params,classes=self.keys,
                        n_params=sum(p.numel() for p in self.model.model.parameters()),end_to_end=endtoend,
                        weight_sha=sha(path),bytes=path.stat().st_size,precision='fp16')
         def record(_,args):
@@ -61,7 +68,8 @@ class YOLODirect:
         self.record=self.model.model.model[0].register_forward_pre_hook(record)
 
     def __call__(self,images,car_only):
-        out=self.model.predict(images if len(images)>1 else images[0],classes=self.keys,**YOLO_PARAMS)
+        out=self.model.predict(images if len(images)>1 else images[0],classes=self.keys,**self.params)
+        assert bool(self.model.predictor.model.end2end)==self.spec['end_to_end']
         assert self.model.predictor.model.fp16
         result=[]
         for x in out:
