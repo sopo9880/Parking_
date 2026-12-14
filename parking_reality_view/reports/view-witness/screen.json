@@ -1,0 +1,36 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1440,
+    "height": 900,
+    "duration": "54.000000",
+    "nb_frames": "648",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "edge": "159.0.4402.55",
+  "screen_sizes": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      740
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "checks": 84,
+  "tabs": 6,
+  "separate_screens": 12,
+  "network_requests": 0,
+  "errors": 0
+}

@@ -60,3 +60,4 @@
 - [세 CCTV의 차량 수와 위치를 함께 검증한 결과 · 현대 원본 재검출 및 공개 주차장 보완 검증](overlap-evidence/README.md)
 
 - [세 화면에서 같은 위치를 찾아 차량을 한 번만 셀 수 있는가 · 정차 배치·다일 변화와 현대 주차장 검증](blind-layout/README.md)
+- [세 CCTV에서 놓친 차량을 다른 화면으로 보완할 수 있는가 · 실제 후보와 수량 선택의 한계](view-witness/README.md)
