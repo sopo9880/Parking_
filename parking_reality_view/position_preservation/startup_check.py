@@ -28,12 +28,16 @@ def run():
     new = [detect(model, im, False) for im in views]
     equal = [np.array_equal(np.array(x).reshape(-1, 6), y)
              for x, (y, _) in zip(first['crops'], new, strict=True)]
+    hot = [detect(model, im, False) for im in views]
+    hot_equal = [np.array_equal(np.array(x).reshape(-1, 6), y)
+                 for x, (y, _) in zip(first['crops'], hot, strict=True)]
     result = dict(original_ms=first['timings'], replay_ms=[t for _, t in new],
+                  hot_ms=[t for _, t in hot], identical_hot=hot_equal,
                   identical_coordinates_scores_and_labels=equal,
                   counts=[len(x) for x in first['crops']])
-    write_json(LAB/'startup.json', result)
+    write_json(LAB/'startup-hot.json', result)
     print(result)
-    if not all(equal):
+    if not all(equal+hot_equal):
         raise ValueError('First frame mismatch, do not silently overwrite the original')
 
 
