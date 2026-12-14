@@ -8,7 +8,7 @@ from time import perf_counter
 import sys
 import json
 
-sys.path.insert(0,str(BASE/'position_preservation'))
+sys.path.insert(1,str(BASE/'position_preservation'))
 from project import parent_detector
 from decisions import archives,lookup,tick
 from parking_infer import observe
