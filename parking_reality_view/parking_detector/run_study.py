@@ -40,15 +40,21 @@ def run(stage):
         for m in ('G','H','I','A','B_NMS','E','F'):
             call('scale_predict.py',m)
         call('scale_freeze.py')
+    if stage=='temporal':
+        for m in ['A','B_NMS','I','seal']:
+            call('temporal.py',m)
     if stage=='release':
         call('aggregate.py')
         call('scale_score.py')
         call('mechanism.py')
+        call('map_audit.py')
+        call('public_conditions.py')
+        call('temporal_score.py')
         call('build_page.py')
 
 
 if __name__=='__main__':
-    choices=['inputs','train','predict','grade','scale']
+    choices=['inputs','train','predict','grade','scale','temporal']
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage',choices=choices+['all','release'])
     arg=parser.parse_args()
