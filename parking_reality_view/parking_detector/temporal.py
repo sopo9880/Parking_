@@ -11,13 +11,43 @@ import sys
 import argparse
 import json
 
-ROOT=STORE/'temporal'
+ROOT=STORE/'temporal-stream'
 ARMS=('A','B_NMS','I')
 SCOPES=('site','epfl')
 MODES=('S','U','W')
 LOCK=ROOT/'seal.json'
 CODE=('TEMPORAL_ko.md','temporal.py','direct.py','scale_predict.py','capture.py','settings_local.py',
       '../view_witness/site_run.py','../overlap_evidence/anchors.py')
+
+
+def stream_video(sr,frames,stamps):
+    import re
+    import subprocess
+    # FFmpeg 9 reads the filter from disk. A list of 2484 frame numbers exceeds CreateProcess limits.
+    filter_file=ROOT/'schedule-private.txt'
+    chain=f"select='{sr.expression(frames)}',hwdownload,format=p010le,showinfo,format=bgr24"
+    filter_file.write_text(chain,encoding='ascii')
+    command=['ffmpeg','-nostdin','-v','info','-hwaccel','cuda','-hwaccel_output_format','cuda',
+          '-i',str(sr.base.source()),'-map','0:v:0','-an','-sn','-dn','-/vf',str(filter_file),
+          '-fps_mode','passthrough','-f','rawvideo','-pix_fmt','bgr24','pipe:1']
+    log=ROOT/'decode-balanced-private.log'
+    with log.open('wb') as f,subprocess.Popen(command,stdout=subprocess.PIPE,stderr=f) as pipe:
+        try:
+            size=1920*1080*3
+            for index in frames:
+                data=pipe.stdout.read(size)
+                if len(data)!=size:raise OSError('Incomplete frame, see local log')
+                yield index,np.frombuffer(data,np.uint8).reshape(1080,1920,3)
+            if pipe.stdout.read(1) or pipe.wait():
+                raise OSError('Unexpected frame or decoder failure')
+        finally:
+            if pipe.poll() is None:pipe.kill()
+    txt=log.read_text('utf8',errors='replace')
+    first,second=map(int,re.search(r'config in time_base:\s*(\d+)/(\d+)',txt).groups())
+    rows=re.findall(r'n:\s*(\d+)\s+pts:\s*(-?\d+)\s+pts_time:',txt)
+    if len(rows)!=len(frames) or any(int(n)!=i or abs(int(q)*first/second-stamps[frames[i]])>1.e-6
+                                    for i,(n,q) in enumerate(rows)):
+        raise ValueError('Decoded PTS mismatch')
 
 
 def site():
@@ -34,7 +64,7 @@ def site():
     assert len(plan)==2484
     mats=sr.exact.projection(sr.read(sr.base.GRID)['monitor_grid']['grid_xy'],1920,1080)
     assert len(mats)==3 and tuple(sr.exact.SIZE)==(864,486)
-    for i,raw in sr.decode(plan,pts):
+    for i,raw in stream_video(sr,plan,pts):
         images=[cv.warpPerspective(raw,h,(864,486)) for h in mats]
         if i in by_key:
             assert [pixel_id(p) for p in images]==by_key[i]['pixel']
@@ -247,4 +277,4 @@ if __name__=='__main__':
         torch.set_num_threads(2)
         with torch.inference_mode():
             model,spec=detector(m)
-            for s in reversed(SCOPES):run(m,s,model,spec)
+            for s in SCOPES:run(m,s,model,spec)
