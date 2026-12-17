@@ -1,0 +1,186 @@
+{
+  "code": "463fae2425a72a5c6d26c50640b7ab3513c2d2b239c0ce1e0d6752dcdc6a8a77",
+  "links": {
+    "B_proposed": 23674,
+    "B_right": 21715,
+    "B_unknown": 1768,
+    "B_wrong": 191,
+    "C_proposed": 23650,
+    "C_right": 21704,
+    "C_unknown": 1757,
+    "C_wrong": 189,
+    "Y_proposed": 23658,
+    "Y_right": 21695,
+    "Y_unknown": 1772,
+    "Y_wrong": 191,
+    "excluded_long_gap": 72,
+    "invalid_annotations": 0,
+    "no_annotation_window": 14,
+    "opportunities": 22025,
+    "truth": 29482,
+    "windows": 1262
+  },
+  "metrics": "2dcc7bb1692af6b94e04795b7518d98cb9b4d1f670481541b48fb75ec4e694bf",
+  "points": {
+    "cnr": {
+      "negative": {
+        "other": {
+          "after_1e6": 15583341451,
+          "before_1e6": 15566504077,
+          "gained": 63,
+          "lost": 35,
+          "n": 17469
+        },
+        "outside": {
+          "after_1e6": 96753369,
+          "before_1e6": 97068302,
+          "gained": 3,
+          "lost": 0,
+          "n": 109
+        },
+        "own": {
+          "after_1e6": 52596543,
+          "before_1e6": 52885918,
+          "gained": 1,
+          "lost": 0,
+          "n": 64
+        },
+        "unmarked": {
+          "after_1e6": 2195067035,
+          "before_1e6": 2192990851,
+          "gained": 11,
+          "lost": 8,
+          "n": 2495
+        }
+      },
+      "positive": {
+        "other": {
+          "after_1e6": 6797889,
+          "before_1e6": 6736450,
+          "gained": 0,
+          "lost": 1,
+          "n": 11
+        },
+        "outside": {
+          "after_1e6": 47525595,
+          "before_1e6": 47750386,
+          "gained": 0,
+          "lost": 0,
+          "n": 54
+        },
+        "own": {
+          "after_1e6": 24187194438,
+          "before_1e6": 24196940301,
+          "gained": 122,
+          "lost": 84,
+          "n": 27102
+        },
+        "unmarked": {
+          "after_1e6": 369700894,
+          "before_1e6": 371861709,
+          "gained": 1,
+          "lost": 2,
+          "n": 462
+        }
+      }
+    },
+    "ndis": {
+      "negative": {
+        "other": {
+          "after_1e6": 1129336516,
+          "before_1e6": 1126959101,
+          "gained": 5,
+          "lost": 9,
+          "n": 1354
+        },
+        "own": {
+          "after_1e6": 1975199,
+          "before_1e6": 2027960,
+          "gained": 0,
+          "lost": 0,
+          "n": 3
+        },
+        "unmarked": {
+          "after_1e6": 124218901,
+          "before_1e6": 123780390,
+          "gained": 2,
+          "lost": 1,
+          "n": 147
+        }
+      },
+      "positive": {
+        "other": {
+          "after_1e6": 4110314,
+          "before_1e6": 4289440,
+          "gained": 0,
+          "lost": 0,
+          "n": 8
+        },
+        "own": {
+          "after_1e6": 1549656447,
+          "before_1e6": 1547824469,
+          "gained": 18,
+          "lost": 9,
+          "n": 1860
+        },
+        "unmarked": {
+          "after_1e6": 33074834,
+          "before_1e6": 33166603,
+          "gained": 0,
+          "lost": 1,
+          "n": 45
+        }
+      }
+    },
+    "pk_camera": {
+      "negative": {
+        "other": {
+          "after_1e6": 3656129208,
+          "before_1e6": 3657327654,
+          "gained": 4,
+          "lost": 5,
+          "n": 4057
+        },
+        "own": {
+          "after_1e6": 2327768,
+          "before_1e6": 2409314,
+          "gained": 0,
+          "lost": 1,
+          "n": 3
+        },
+        "unmarked": {
+          "after_1e6": 146030488,
+          "before_1e6": 146045370,
+          "gained": 0,
+          "lost": 2,
+          "n": 167
+        }
+      },
+      "positive": {
+        "own": {
+          "after_1e6": 4695777208,
+          "before_1e6": 4703947829,
+          "gained": 12,
+          "lost": 11,
+          "n": 5239
+        },
+        "unmarked": {
+          "after_1e6": 13940076,
+          "before_1e6": 13820679,
+          "gained": 0,
+          "lost": 0,
+          "n": 17
+        }
+      }
+    }
+  },
+  "receipt": {
+    "cnr": "3ea5584e37031c047cace768656c2e92f854f25d3f873d9e8277322cc5e2d366",
+    "code": "b2d0519b2f1ed5553991fce6ee48f8910a6f10fad601fd6ce410bec59518d3a8",
+    "links": "de5a0de9218cd2644a8292dcbc3d94fbb724b0bcfae53eb165d3e60a7205377e",
+    "longer": 72,
+    "match": "fec3e7e52cf1cc98eafa328867fc6508a79b5dcc30109ac29719f71c17160b7b",
+    "n": 1276,
+    "plan": "426c1c50fa31ad3be551726ad19ff802a286ed3fee5228cb8915f95f5b139688"
+  }
+}

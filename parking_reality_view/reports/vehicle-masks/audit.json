@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "bipartite": 104040,
+    "images_full": 1663,
+    "images_stats": 1805,
+    "missing": 13,
+    "neg_fallback": 9920,
+    "panel_values": 5478,
+    "panels": 498,
+    "tables": 34680,
+    "values": 450840,
+    "votes": 37414,
+    "zoom_fallback": 264
+  },
+  "metrics": "2dcc7bb1692af6b94e04795b7518d98cb9b4d1f670481541b48fb75ec4e694bf",
+  "mismatches": 0,
+  "script": "504663eb850127c58060c0937acb8e5097f8742e932ecf7bca565d8ec95f22ea"
+}

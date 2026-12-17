@@ -1,0 +1,44 @@
+{
+  "allocated_peak_B": 679024640,
+  "cli": "1dcf4d7f0c75104bf9f8b9d5d0885123dd465a4083b6face3edd8c4f35959662",
+  "results": {
+    "C": {
+      "below_500_ms": 0,
+      "n": 24,
+      "p50_ms": 782.7910500345752,
+      "p95_ms": 835.5435649980791,
+      "parity": {
+        "changed_below_99": 1,
+        "identical_boxes": 72,
+        "identical_masks": 664,
+        "observations": 669,
+        "panels": 72
+      }
+    },
+    "H": {
+      "below_500_ms": 24,
+      "n": 24,
+      "p50_ms": 94.9184000492096,
+      "p95_ms": 99.76057498715818,
+      "parity": {
+        "identical_boxes": 72,
+        "identical_masks": 739,
+        "observations": 739,
+        "panels": 72
+      }
+    },
+    "Y": {
+      "below_500_ms": 24,
+      "n": 24,
+      "p50_ms": 65.03175001125783,
+      "p95_ms": 77.94975502765736,
+      "parity": {
+        "identical_boxes": 72,
+        "identical_masks": 669,
+        "observations": 669,
+        "panels": 72
+      }
+    }
+  },
+  "source": "1fea0db8f83b388952604cffbfbf17422a8ba09fd91921c74bbaafe86aa64a62"
+}
