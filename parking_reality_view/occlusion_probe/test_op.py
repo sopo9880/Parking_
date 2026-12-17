@@ -128,6 +128,19 @@ class Geometry(unittest.TestCase):
         with self.assertRaises(ValueError):
             boxes([rect(1,3,2,4,np.nan)])
 
+    def test_legacy_end_of_line(self):
+        from op_replay import original
+        for kind in ("settings_local","capture","scale_predict","pklot","direct"):
+            x=b"first\nsecond\n"
+            expected=b"first\r\nsecond\r\n" if kind=="direct" else b"first\nsecond\r\n"
+            self.assertEqual(original(x,kind),expected)
+            self.assertEqual(original(x.replace(b"\n",b"\r\n"),kind),expected)
+            self.assertNotEqual(original(x.replace(b"first",b"edited"),kind),expected)
+        with self.assertRaises(ValueError):
+            original(x,"op_predict")
+        with self.assertRaises(ValueError):
+            original(b"broken\rrecord\n","pklot")
+
 
 if __name__ == "__main__":
     unittest.main()
