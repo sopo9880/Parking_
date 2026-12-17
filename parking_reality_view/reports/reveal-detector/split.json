@@ -1,0 +1,150 @@
+{
+  "cameras": {
+    "cnr-camera-1": {
+      "dates": 23,
+      "eligible": 238,
+      "excluded": 0,
+      "images": 452,
+      "test": 238,
+      "test_days": 13
+    },
+    "cnr-camera-2": {
+      "dates": 23,
+      "eligible": 241,
+      "excluded": 0,
+      "images": 457,
+      "test": 241,
+      "test_days": 13
+    },
+    "cnr-camera-3": {
+      "dates": 23,
+      "eligible": 240,
+      "excluded": 0,
+      "images": 450,
+      "test": 240,
+      "test_days": 13
+    },
+    "cnr-camera-4": {
+      "dates": 23,
+      "eligible": 239,
+      "excluded": 0,
+      "images": 449,
+      "test": 239,
+      "test_days": 13
+    },
+    "cnr-camera-5": {
+      "dates": 23,
+      "eligible": 242,
+      "excluded": 0,
+      "images": 454,
+      "test": 242,
+      "test_days": 13
+    },
+    "cnr-camera-6": {
+      "dates": 22,
+      "eligible": 190,
+      "excluded": 0,
+      "images": 389,
+      "test": 190,
+      "test_days": 12
+    },
+    "cnr-camera-7": {
+      "dates": 21,
+      "eligible": 182,
+      "excluded": 0,
+      "images": 393,
+      "test": 182,
+      "test_days": 11
+    },
+    "cnr-camera-8": {
+      "dates": 23,
+      "eligible": 233,
+      "excluded": 0,
+      "images": 447,
+      "test": 233,
+      "test_days": 13
+    },
+    "cnr-camera-9": {
+      "dates": 23,
+      "eligible": 242,
+      "excluded": 0,
+      "images": 450,
+      "test": 242,
+      "test_days": 13
+    },
+    "pucpr": {
+      "dates": 37,
+      "eligible": 954,
+      "excluded": 232,
+      "images": 4156,
+      "test": 722,
+      "test_days": 8
+    },
+    "ufpr04": {
+      "dates": 29,
+      "eligible": 603,
+      "excluded": 216,
+      "images": 2754,
+      "test": 387,
+      "test_days": 6
+    },
+    "ufpr05": {
+      "dates": 30,
+      "eligible": 3059,
+      "excluded": 465,
+      "images": 3399,
+      "test": 2594,
+      "test_days": 28
+    }
+  },
+  "code": {
+    "PROTOCOL_ko.md": "9ab6f4f17cfd85001c1edbc973e832fd4cce01323ed1500e7d607d3165187d5a",
+    "common.py": "5a750c4523b3ad055d1413ecae1167110fe0149926a5ce7352791c6e96cd9dec",
+    "inputs.py": "965feac8233750d7f42c78143ecd740933aabed0a1ffefba952bafe47692f9f2"
+  },
+  "hash": {
+    "cnr-camera-1": "48f329fd052527eae808d8f2054de00f66607f92ce607314ab090147986a8898",
+    "cnr-camera-2": "17637623a19913a07f1356a9d95b9c762f5438b2139ef10c44c190d8b4fe8975",
+    "cnr-camera-3": "699f79f0eacd929c669fad64d2f55b4ba0a660863e594dad1e33bd14f7096ee7",
+    "cnr-camera-4": "4c5793635f16abf98ce6e060e021c40b71ef590da8cbad76be47f84c3fd00de2",
+    "cnr-camera-5": "5c3651afaac755d81ddf470c0e91ada835c1d966d30225412f8c556434c304cc",
+    "cnr-camera-6": "b89f349a2c940f3dac3a52d1593f0087763c71b977fc059e9e49af8fcb33e195",
+    "cnr-camera-7": "8f98a5a0ea4e04d64c61ab3345f257d1668151a7e6c0cfa226af25c7017072bf",
+    "cnr-camera-8": "6493debb1f82b3bdd11513395df42b001d10020bc643f043817005b50e05fa79",
+    "cnr-camera-9": "fa899c3cfbc404b2f315e97f49b21a67b89d697eb550fdbd171e7add7916809a",
+    "pucpr": "1a08a39c53e2c8eed19a54edd4e2d91135e8632e859786b5c26b829774127f4c",
+    "ufpr04": "6a3831bb5af85685942cd4a018e3dcef1ccca2043f870f8f7d6f2b571308e977",
+    "ufpr05": "7cc6a531574713226c71f4ed73a92b740ce051d78268e66c8a40b14e20478dee"
+  },
+  "overlap": 0,
+  "prior": 3006,
+  "roster": "3ed885c4c2ba66f729a65491a8ac46b923ce0208de4bd8937f74170fcb7a13bf",
+  "splits": {
+    "dev": {
+      "by_source": {
+        "pucpr": 165,
+        "ufpr04": 104
+      },
+      "images": 273,
+      "pairs": 269
+    },
+    "test": {
+      "by_source": {
+        "cnr": 2047,
+        "pucpr": 722,
+        "ufpr04": 387,
+        "ufpr05": 2594
+      },
+      "images": 6332,
+      "pairs": 5750
+    },
+    "train": {
+      "by_source": {
+        "pucpr": 384,
+        "ufpr04": 384
+      },
+      "images": 1532,
+      "pairs": 768
+    }
+  }
+}
