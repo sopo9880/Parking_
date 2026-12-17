@@ -1,0 +1,77 @@
+{
+  "echo": {
+    "first": 2,
+    "peaks": 8,
+    "pooled": 2,
+    "rival": 0,
+    "second": 2,
+    "verdicts": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "votes": 28,
+    "weight": 7195
+  },
+  "jump": {
+    "first": 2,
+    "peaks": 355,
+    "pooled": 2,
+    "rival": 7195,
+    "second": 8,
+    "verdicts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "votes": 0,
+    "weight": 0
+  },
+  "silent": {
+    "first": 2,
+    "peaks": 355,
+    "pooled": 2,
+    "rival": 0,
+    "second": 0,
+    "verdicts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "votes": 0,
+    "weight": 0
+  },
+  "sparse": {
+    "first": 2,
+    "peaks": 0,
+    "pooled": 2,
+    "rival": 0,
+    "second": 2,
+    "verdicts": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "votes": 10,
+    "weight": 5454
+  },
+  "steady": {
+    "first": 2,
+    "peaks": 0,
+    "pooled": 2,
+    "rival": 0,
+    "second": 2,
+    "verdicts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "votes": 28,
+    "weight": 7195
+  }
+}
