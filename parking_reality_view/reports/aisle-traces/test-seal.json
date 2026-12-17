@@ -1,0 +1,1404 @@
+{
+  "code": {
+    "aisle_traces/PROTOCOL_ko.md": "cca6566c5ba4cbde1916e2019c876e9613f82f590385bb4a8dc97b7ced5b0e53",
+    "aisle_traces/aisles.py": "d12d719d906882cb8260ef52e3c6a12620dc3ae1f6a9eb41750bbfcc601dce3f",
+    "aisle_traces/config_at.py": "9dfe8937161fb8effbbff56d6a19950233d1e7da2bf8af2870c9ef2257fe495f",
+    "aisle_traces/judge_at.py": "d7428bb22965bbbb07283285db997222964d96f10fab468dced3b8838e46acdb",
+    "aisle_traces/measure_at.py": "246e913c59b16033a6a0ab697d6db925e4ae98e79665b60e3afdb243cdaba1f2",
+    "aisle_traces/predict_at.py": "ad2aab66fe3a45b4279a62135b255eaf4b43008c786126ae5796da21b49b3fb3",
+    "local_metric/data_lm.py": "a1b0cfda667502d0ba572c01bb26f66cdfdd4e72574f630c4fd27e8862e759eb",
+    "local_metric/metric.py": "f88b3c97ee2f363b1592a646cc83c84c3c1800cfd6b0983471e6003cddaaf595",
+    "local_metric/scene_lm.py": "e105a589bb92d4581673d97cd5eed30e48af102e7efdae8050a1b8c8d8770b26",
+    "motion_sign/corpus.py": "a76b6e1c0eca7b3e29a5e772ec370b42d7e8090a83d57cdbfff9477a5673eeba",
+    "motion_sign/motion.py": "44581015fbdd436a3c6279c53ae7ba007c10b1426468750935aeb29c841fbd51",
+    "motion_sign/sources.py": "c7fec51e2094ff5e10d4e6df9074fbd60533db7f582b9689c77c3a5c214cd60d",
+    "row_completion/PROTOCOL_ko.md": "628d97cfea81278e8818bf2e67ef115be72049ac7adcfba17c21defd9cf1469b",
+    "row_completion/audit_rc.py": "46a8c1fa282fc8ee3f82feeec3de01518cec6ea9d0266f221f066e88dd554a70",
+    "row_completion/decision_rc.py": "a6eaa57f6d5cea390f3f77a1598d965ddb90952b0b829afc7d7c1711f74dfd21",
+    "row_completion/measure_rc.py": "fe14cbb45bec114f97d608291fdc120fb92c0e32b03830bc509c96efc2a6efa0",
+    "row_completion/predict.py": "059246e8f83ad7c2b4c525759c45fc7f63719192e3172607b5cd452fea312fc7",
+    "row_completion/rows.py": "b6e383f30eb1550def58aa0dc4afca81bfd2ca9d2c85155138b7155b29ba3717",
+    "row_completion/settings.py": "09687ddddd908ca04b1f7570010528bee68a7703c77ca9201cfdaf2954745fcc"
+  },
+  "scenes": {
+    "3": {
+      "B": {
+        "arrays": "ba7ecf6281cdadc8a1581919acd071d3bbb2138d4be1413ad08edb5f907aff11",
+        "observations": {
+          "120": 138314,
+          "30": 34691
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1916,
+                "J": 1391,
+                "K": 2075,
+                "T": 1391
+              },
+              "30": {
+                "D": 548,
+                "J": 423,
+                "K": 675,
+                "T": 423
+              }
+            },
+            "marks": 107
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1311,
+                "J": 1131,
+                "K": 2005,
+                "T": 1131
+              },
+              "30": {
+                "D": 368,
+                "J": 338,
+                "K": 658,
+                "T": 338
+              }
+            },
+            "marks": 107
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1893,
+                "J": 1390,
+                "K": 2075,
+                "T": 1390
+              },
+              "30": {
+                "D": 546,
+                "J": 421,
+                "K": 674,
+                "T": 421
+              }
+            },
+            "marks": 241
+          }
+        },
+        "sensor_hash": "5bff17d01db1c9f6083c869c36299d45a89681de4c6ee2d0cd232740ef4c509b",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "9b6ad28f3e78a3c127c0e883bb8f80b89cd3f8b0155bb1b1373dae7aa3aa759a",
+        "observations": {
+          "120": 138314,
+          "30": 34691
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1888,
+                "J": 1384,
+                "K": 2082,
+                "T": 1384
+              },
+              "30": {
+                "D": 563,
+                "J": 428,
+                "K": 679,
+                "T": 428
+              }
+            },
+            "marks": 107
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1343,
+                "J": 1140,
+                "K": 2000,
+                "T": 1140
+              },
+              "30": {
+                "D": 388,
+                "J": 352,
+                "K": 657,
+                "T": 352
+              }
+            },
+            "marks": 107
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1915,
+                "J": 1403,
+                "K": 2088,
+                "T": 1403
+              },
+              "30": {
+                "D": 571,
+                "J": 432,
+                "K": 680,
+                "T": 432
+              }
+            },
+            "marks": 241
+          }
+        },
+        "sensor_hash": "4731721fd66d964604990cebe72966b2779f58d3ec58ed181886e4445ef0e119",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "158056391d57d41679c0a0282dc4edaf53d0a44b4fd06054033599fd2e58ed70",
+        "observations": {
+          "120": 138314,
+          "30": 34691
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1885,
+                "J": 1394,
+                "K": 2070,
+                "T": 1394
+              },
+              "30": {
+                "D": 568,
+                "J": 433,
+                "K": 681,
+                "T": 433
+              }
+            },
+            "marks": 107
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1398,
+                "J": 1157,
+                "K": 2005,
+                "T": 1157
+              },
+              "30": {
+                "D": 410,
+                "J": 362,
+                "K": 665,
+                "T": 362
+              }
+            },
+            "marks": 107
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1895,
+                "J": 1398,
+                "K": 2076,
+                "T": 1398
+              },
+              "30": {
+                "D": 568,
+                "J": 434,
+                "K": 681,
+                "T": 434
+              }
+            },
+            "marks": 241
+          }
+        },
+        "sensor_hash": "e61cde0166faf92763e056ba9be5ecc172fe176206788a71d3132c0456175e91",
+        "ticks": 600
+      }
+    },
+    "4": {
+      "B": {
+        "arrays": "c69c75b3102482e1e979571636a07bcecd9e299364b32aa4a1d60ed43637535d",
+        "observations": {
+          "120": 135856,
+          "30": 33922
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1507,
+                "J": 1197,
+                "K": 1855,
+                "T": 1197
+              },
+              "30": {
+                "D": 512,
+                "J": 380,
+                "K": 634,
+                "T": 380
+              }
+            },
+            "marks": 117
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1088,
+                "J": 986,
+                "K": 1736,
+                "T": 986
+              },
+              "30": {
+                "D": 334,
+                "J": 308,
+                "K": 576,
+                "T": 308
+              }
+            },
+            "marks": 117
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1509,
+                "J": 1198,
+                "K": 1857,
+                "T": 1198
+              },
+              "30": {
+                "D": 522,
+                "J": 383,
+                "K": 635,
+                "T": 383
+              }
+            },
+            "marks": 234
+          }
+        },
+        "sensor_hash": "595615a144346d921b6f091abdab3d1592ed3e8ed6adafdd5f7410e1954d06fe",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "d3477e365742af8222898af456feda543eaa3c228b1094cf05ed87750e72ef7a",
+        "observations": {
+          "120": 135856,
+          "30": 33922
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1511,
+                "J": 1212,
+                "K": 1847,
+                "T": 1212
+              },
+              "30": {
+                "D": 486,
+                "J": 380,
+                "K": 631,
+                "T": 380
+              }
+            },
+            "marks": 117
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1128,
+                "J": 999,
+                "K": 1763,
+                "T": 999
+              },
+              "30": {
+                "D": 350,
+                "J": 321,
+                "K": 583,
+                "T": 321
+              }
+            },
+            "marks": 117
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1551,
+                "J": 1218,
+                "K": 1856,
+                "T": 1218
+              },
+              "30": {
+                "D": 521,
+                "J": 385,
+                "K": 635,
+                "T": 385
+              }
+            },
+            "marks": 234
+          }
+        },
+        "sensor_hash": "3c0683d6505977a09917d7797a22ed8c575980c4e75d65dad3fb264409d4d777",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "e484a241fd28ff655ab4d51773a59444476d0f3b6d58b2d5c64c2155819d3095",
+        "observations": {
+          "120": 135856,
+          "30": 33922
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1553,
+                "J": 1199,
+                "K": 1853,
+                "T": 1199
+              },
+              "30": {
+                "D": 547,
+                "J": 386,
+                "K": 624,
+                "T": 386
+              }
+            },
+            "marks": 117
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1150,
+                "J": 1006,
+                "K": 1757,
+                "T": 1006
+              },
+              "30": {
+                "D": 351,
+                "J": 320,
+                "K": 580,
+                "T": 320
+              }
+            },
+            "marks": 117
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1558,
+                "J": 1212,
+                "K": 1862,
+                "T": 1212
+              },
+              "30": {
+                "D": 547,
+                "J": 388,
+                "K": 630,
+                "T": 388
+              }
+            },
+            "marks": 234
+          }
+        },
+        "sensor_hash": "4bab05bd71de7fe7a441b3b9565d574fe61eae762afef7c22a9d34254a41d600",
+        "ticks": 600
+      }
+    },
+    "5": {
+      "B": {
+        "arrays": "fd6b227baf3a240e85672b91becee4fd9142ef100e633dd8485612744060242e",
+        "observations": {
+          "120": 131447,
+          "30": 33318
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1453,
+                "J": 1367,
+                "K": 2193,
+                "T": 1367
+              },
+              "30": {
+                "D": 466,
+                "J": 459,
+                "K": 846,
+                "T": 459
+              }
+            },
+            "marks": 96
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1216,
+                "J": 1189,
+                "K": 2060,
+                "T": 1189
+              },
+              "30": {
+                "D": 370,
+                "J": 370,
+                "K": 777,
+                "T": 370
+              }
+            },
+            "marks": 96
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1442,
+                "J": 1367,
+                "K": 2191,
+                "T": 1367
+              },
+              "30": {
+                "D": 471,
+                "J": 464,
+                "K": 845,
+                "T": 464
+              }
+            },
+            "marks": 232
+          }
+        },
+        "sensor_hash": "c200267a473d4026d3e3bdec1947e8cb4fdd47213f3b798af46c534911beec28",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "dba929b8942069ea56791dace8e6fb3c1e04647a2c276f601103d6bf93c199b0",
+        "observations": {
+          "120": 131447,
+          "30": 33318
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1470,
+                "J": 1366,
+                "K": 2192,
+                "T": 1366
+              },
+              "30": {
+                "D": 460,
+                "J": 458,
+                "K": 841,
+                "T": 458
+              }
+            },
+            "marks": 96
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1221,
+                "J": 1179,
+                "K": 2065,
+                "T": 1179
+              },
+              "30": {
+                "D": 370,
+                "J": 370,
+                "K": 771,
+                "T": 370
+              }
+            },
+            "marks": 96
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1454,
+                "J": 1363,
+                "K": 2189,
+                "T": 1363
+              },
+              "30": {
+                "D": 458,
+                "J": 457,
+                "K": 841,
+                "T": 457
+              }
+            },
+            "marks": 232
+          }
+        },
+        "sensor_hash": "632327b1b0e186c1a50832d690187c4a3e85090bef8821a1aae7ea4f606e4a49",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "9a5b9d92d2313fb519b167eeb1d6d796b2276c8de56deb3f9d626224468a1f5c",
+        "observations": {
+          "120": 131447,
+          "30": 33318
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1495,
+                "J": 1378,
+                "K": 2210,
+                "T": 1378
+              },
+              "30": {
+                "D": 472,
+                "J": 467,
+                "K": 850,
+                "T": 467
+              }
+            },
+            "marks": 96
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1225,
+                "J": 1188,
+                "K": 2079,
+                "T": 1188
+              },
+              "30": {
+                "D": 373,
+                "J": 373,
+                "K": 778,
+                "T": 373
+              }
+            },
+            "marks": 96
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1443,
+                "J": 1368,
+                "K": 2199,
+                "T": 1368
+              },
+              "30": {
+                "D": 464,
+                "J": 460,
+                "K": 849,
+                "T": 460
+              }
+            },
+            "marks": 232
+          }
+        },
+        "sensor_hash": "7a2ec8bc7b4b1ccc11ed25990c18cddc4bfa1e96f8b99d46ea55048e374769d9",
+        "ticks": 600
+      }
+    },
+    "6": {
+      "B": {
+        "arrays": "4d8b33d8be0aaa92e580b9ae772423ac5d86fbd45ae51ccc98ed13dfacbee7cb",
+        "observations": {
+          "120": 145638,
+          "30": 36175
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1176,
+                "J": 1094,
+                "K": 1896,
+                "T": 1094
+              },
+              "30": {
+                "D": 168,
+                "J": 137,
+                "K": 346,
+                "T": 137
+              }
+            },
+            "marks": 114
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 908,
+                "J": 878,
+                "K": 1778,
+                "T": 878
+              },
+              "30": {
+                "D": 133,
+                "J": 124,
+                "K": 327,
+                "T": 124
+              }
+            },
+            "marks": 114
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1172,
+                "J": 1089,
+                "K": 1891,
+                "T": 1089
+              },
+              "30": {
+                "D": 168,
+                "J": 136,
+                "K": 346,
+                "T": 136
+              }
+            },
+            "marks": 252
+          }
+        },
+        "sensor_hash": "48e12fcc376ec5cce8a91ff2f4b9cc712801dace876eba54994bae9c10b83898",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "28f14552c42644be26c0cf6ee36242efd963f076eddcc8a4a0ab6608e3ee6d06",
+        "observations": {
+          "120": 145638,
+          "30": 36175
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1173,
+                "J": 1092,
+                "K": 1882,
+                "T": 1092
+              },
+              "30": {
+                "D": 175,
+                "J": 141,
+                "K": 342,
+                "T": 141
+              }
+            },
+            "marks": 114
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 945,
+                "J": 897,
+                "K": 1771,
+                "T": 897
+              },
+              "30": {
+                "D": 160,
+                "J": 133,
+                "K": 324,
+                "T": 133
+              }
+            },
+            "marks": 114
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1187,
+                "J": 1101,
+                "K": 1880,
+                "T": 1101
+              },
+              "30": {
+                "D": 179,
+                "J": 143,
+                "K": 342,
+                "T": 143
+              }
+            },
+            "marks": 252
+          }
+        },
+        "sensor_hash": "3f8f0b2b6a59ce6d0afd885950c0535b9eb4d79a34b195c43e23f53ce1c48d0e",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "6f32fc6e7d4b7226598637d9ce39609f692d6b2f46f1c306ccedd41750503941",
+        "observations": {
+          "120": 145638,
+          "30": 36175
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1191,
+                "J": 1103,
+                "K": 1886,
+                "T": 1103
+              },
+              "30": {
+                "D": 176,
+                "J": 143,
+                "K": 343,
+                "T": 143
+              }
+            },
+            "marks": 114
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 941,
+                "J": 898,
+                "K": 1764,
+                "T": 898
+              },
+              "30": {
+                "D": 147,
+                "J": 131,
+                "K": 327,
+                "T": 131
+              }
+            },
+            "marks": 114
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1192,
+                "J": 1104,
+                "K": 1887,
+                "T": 1104
+              },
+              "30": {
+                "D": 177,
+                "J": 144,
+                "K": 342,
+                "T": 144
+              }
+            },
+            "marks": 252
+          }
+        },
+        "sensor_hash": "4c5c4e939c0e2a19ed505b0fe587d3687694232d75bac0f398b5671297935a32",
+        "ticks": 600
+      }
+    },
+    "7": {
+      "B": {
+        "arrays": "9022dd9138925f7dcbecc92a6e98692719544efb6968eb134d3da21b7d2fda63",
+        "observations": {
+          "120": 173985,
+          "30": 43859
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1190,
+                "J": 1070,
+                "K": 1652,
+                "T": 1070
+              },
+              "30": {
+                "D": 558,
+                "J": 475,
+                "K": 729,
+                "T": 475
+              }
+            },
+            "marks": 137
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 890,
+                "J": 890,
+                "K": 1565,
+                "T": 890
+              },
+              "30": {
+                "D": 385,
+                "J": 385,
+                "K": 697,
+                "T": 385
+              }
+            },
+            "marks": 137
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1204,
+                "J": 1081,
+                "K": 1655,
+                "T": 1081
+              },
+              "30": {
+                "D": 561,
+                "J": 476,
+                "K": 729,
+                "T": 476
+              }
+            },
+            "marks": 306
+          }
+        },
+        "sensor_hash": "1b8617ba19096ef38445c18c2671bf1c9b63bd78dad47af86fe195fe12c1efe4",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "75eae45129beeaf88588bdba8027575b4bb7fdbd6291a07fc53377a3f28cd3c5",
+        "observations": {
+          "120": 173985,
+          "30": 43859
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1307,
+                "J": 1087,
+                "K": 1679,
+                "T": 1087
+              },
+              "30": {
+                "D": 587,
+                "J": 478,
+                "K": 737,
+                "T": 478
+              }
+            },
+            "marks": 137
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 936,
+                "J": 925,
+                "K": 1570,
+                "T": 925
+              },
+              "30": {
+                "D": 426,
+                "J": 415,
+                "K": 703,
+                "T": 415
+              }
+            },
+            "marks": 137
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1279,
+                "J": 1096,
+                "K": 1684,
+                "T": 1096
+              },
+              "30": {
+                "D": 570,
+                "J": 480,
+                "K": 738,
+                "T": 480
+              }
+            },
+            "marks": 306
+          }
+        },
+        "sensor_hash": "230011dbe9c1241d6929d8bb65717ec2326fa69c62fbc13a3480b6f2adcb7a40",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "6f86b7703481eeb56e190857c02bd26bf585b52e1d7973b09752ec1b8df49dee",
+        "observations": {
+          "120": 173985,
+          "30": 43859
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1263,
+                "J": 1080,
+                "K": 1665,
+                "T": 1080
+              },
+              "30": {
+                "D": 591,
+                "J": 480,
+                "K": 730,
+                "T": 480
+              }
+            },
+            "marks": 137
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 942,
+                "J": 930,
+                "K": 1575,
+                "T": 930
+              },
+              "30": {
+                "D": 425,
+                "J": 413,
+                "K": 700,
+                "T": 413
+              }
+            },
+            "marks": 137
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1272,
+                "J": 1086,
+                "K": 1665,
+                "T": 1086
+              },
+              "30": {
+                "D": 590,
+                "J": 484,
+                "K": 731,
+                "T": 484
+              }
+            },
+            "marks": 306
+          }
+        },
+        "sensor_hash": "0d39a77c0eea200eb103a8373a6f4e3a36e023cbb57aa3edb94eef4f1ae92222",
+        "ticks": 600
+      }
+    },
+    "8": {
+      "B": {
+        "arrays": "741603dc4c22a51a7d6c3b7d62487b09ec5970857ef892511621349cd4fc99fa",
+        "observations": {
+          "120": 161870,
+          "30": 40602
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1842,
+                "J": 1414,
+                "K": 2668,
+                "T": 1414
+              },
+              "30": {
+                "D": 416,
+                "J": 383,
+                "K": 813,
+                "T": 383
+              }
+            },
+            "marks": 116
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1101,
+                "J": 1045,
+                "K": 2347,
+                "T": 1045
+              },
+              "30": {
+                "D": 276,
+                "J": 276,
+                "K": 701,
+                "T": 276
+              }
+            },
+            "marks": 116
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1811,
+                "J": 1405,
+                "K": 2649,
+                "T": 1405
+              },
+              "30": {
+                "D": 415,
+                "J": 382,
+                "K": 799,
+                "T": 382
+              }
+            },
+            "marks": 283
+          }
+        },
+        "sensor_hash": "1d3f4b986d8a05dbc4d4b86e1c3cdab9299377954abd71965fccf1ac3359d0fe",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "ce7ccb998b6004ab0356650d6e77b0a0165ba1de569614bf0bf7819b9e8993d4",
+        "observations": {
+          "120": 161870,
+          "30": 40602
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1921,
+                "J": 1436,
+                "K": 2694,
+                "T": 1436
+              },
+              "30": {
+                "D": 433,
+                "J": 397,
+                "K": 837,
+                "T": 397
+              }
+            },
+            "marks": 116
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1193,
+                "J": 1077,
+                "K": 2423,
+                "T": 1077
+              },
+              "30": {
+                "D": 310,
+                "J": 281,
+                "K": 721,
+                "T": 281
+              }
+            },
+            "marks": 116
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1908,
+                "J": 1425,
+                "K": 2687,
+                "T": 1425
+              },
+              "30": {
+                "D": 434,
+                "J": 393,
+                "K": 835,
+                "T": 393
+              }
+            },
+            "marks": 283
+          }
+        },
+        "sensor_hash": "b3b3f9e79d82d318229e0bd900252bd668598b45681802eaf8cd4797c7e284d0",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "ed021e2a8511afb390483c27506147da4f8e64ab04c1c747c3d5c9b1edd10ae7",
+        "observations": {
+          "120": 161870,
+          "30": 40602
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1943,
+                "J": 1442,
+                "K": 2709,
+                "T": 1442
+              },
+              "30": {
+                "D": 442,
+                "J": 401,
+                "K": 844,
+                "T": 401
+              }
+            },
+            "marks": 116
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1202,
+                "J": 1086,
+                "K": 2430,
+                "T": 1086
+              },
+              "30": {
+                "D": 325,
+                "J": 289,
+                "K": 732,
+                "T": 289
+              }
+            },
+            "marks": 116
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1911,
+                "J": 1423,
+                "K": 2704,
+                "T": 1423
+              },
+              "30": {
+                "D": 433,
+                "J": 393,
+                "K": 840,
+                "T": 393
+              }
+            },
+            "marks": 283
+          }
+        },
+        "sensor_hash": "695a7f25f67ec59e5b7ed0fd0a60bd7c6155b4fbeb92786716a0357078b2936b",
+        "ticks": 600
+      }
+    },
+    "9": {
+      "B": {
+        "arrays": "177a69c16b055867e2e20cc92dfb718e925aab52578aa64509c0a58172e13c32",
+        "observations": {
+          "120": 128528,
+          "30": 31743
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1712,
+                "J": 1216,
+                "K": 2264,
+                "T": 1216
+              },
+              "30": {
+                "D": 74,
+                "J": 74,
+                "K": 176,
+                "T": 74
+              }
+            },
+            "marks": 99
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1005,
+                "J": 880,
+                "K": 2046,
+                "T": 880
+              },
+              "30": {
+                "D": 62,
+                "J": 62,
+                "K": 164,
+                "T": 62
+              }
+            },
+            "marks": 99
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1675,
+                "J": 1221,
+                "K": 2274,
+                "T": 1221
+              },
+              "30": {
+                "D": 73,
+                "J": 73,
+                "K": 177,
+                "T": 73
+              }
+            },
+            "marks": 222
+          }
+        },
+        "sensor_hash": "22c9575cd124004b2ef639c8723d1e14955b545c0907d7ef179e7a1b1d4fc92f",
+        "ticks": 600
+      },
+      "C": {
+        "arrays": "9a23fbd68e0e7468ec3cba7f7b2e9972f202cc9dbdcac6978cf8d6b6a28f4735",
+        "observations": {
+          "120": 128528,
+          "30": 31743
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1720,
+                "J": 1214,
+                "K": 2262,
+                "T": 1214
+              },
+              "30": {
+                "D": 72,
+                "J": 72,
+                "K": 178,
+                "T": 72
+              }
+            },
+            "marks": 99
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 978,
+                "J": 881,
+                "K": 2020,
+                "T": 881
+              },
+              "30": {
+                "D": 62,
+                "J": 62,
+                "K": 169,
+                "T": 62
+              }
+            },
+            "marks": 99
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1747,
+                "J": 1233,
+                "K": 2268,
+                "T": 1233
+              },
+              "30": {
+                "D": 74,
+                "J": 74,
+                "K": 180,
+                "T": 74
+              }
+            },
+            "marks": 222
+          }
+        },
+        "sensor_hash": "dcaedabc83be8629208ff041c134de3e19c2bb4e0c106e931c65c566cba2f60e",
+        "ticks": 600
+      },
+      "N": {
+        "arrays": "ca0b2082830bff37a7b7f7fa96f5d2db9bbbf885e43cf471fd04f28bc9a7e625",
+        "observations": {
+          "120": 128528,
+          "30": 31743
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1668,
+                "J": 1201,
+                "K": 2257,
+                "T": 1201
+              },
+              "30": {
+                "D": 73,
+                "J": 73,
+                "K": 179,
+                "T": 73
+              }
+            },
+            "marks": 99
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1027,
+                "J": 873,
+                "K": 2023,
+                "T": 873
+              },
+              "30": {
+                "D": 62,
+                "J": 62,
+                "K": 165,
+                "T": 62
+              }
+            },
+            "marks": 99
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1703,
+                "J": 1221,
+                "K": 2265,
+                "T": 1221
+              },
+              "30": {
+                "D": 74,
+                "J": 74,
+                "K": 180,
+                "T": 74
+              }
+            },
+            "marks": 222
+          }
+        },
+        "sensor_hash": "1c1c9bab1ee0b7d22a97bb21239c2348fe3c9aa80e62484bff4c0812769edb10",
+        "ticks": 600
+      }
+    }
+  }
+}
