@@ -1,0 +1,46 @@
+{
+  "ground_truth": null,
+  "joined": false,
+  "labeling": "unverified",
+  "panels": 3,
+  "seen": 78204,
+  "streams": {
+    "center": {
+      "flagged": 649,
+      "paired": 40,
+      "proposed": 40,
+      "tracks": 2792,
+      "uncertain": 3192
+    },
+    "double": {
+      "flagged": 720,
+      "paired": 10,
+      "proposed": 35,
+      "tracks": 4777,
+      "uncertain": 5034
+    },
+    "foot": {
+      "flagged": 694,
+      "paired": 18,
+      "proposed": 44,
+      "tracks": 3169,
+      "uncertain": 5220
+    },
+    "half": {
+      "flagged": 438,
+      "paired": 7,
+      "proposed": 26,
+      "tracks": 1817,
+      "uncertain": 2836
+    },
+    "reflected": {
+      "flagged": 649,
+      "paired": 40,
+      "proposed": 40,
+      "tracks": 2792,
+      "uncertain": 3192
+    }
+  },
+  "ticks_per_panel": 2901,
+  "unique_count": null
+}
