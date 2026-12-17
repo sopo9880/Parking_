@@ -1,0 +1,94 @@
+{
+  "base": "6f33e0979fdc2991e2533a3b4667ca913c96b5cc",
+  "code": {
+    "PROTOCOL_ko.md": "f07a2cadd1b46c2a65b4fffd12ec5a039c78e6d15f058d5df379503fa4abc8bf",
+    "prepare.py": "3b8ddc445a2a4e67d3137d3585ccb22c284e03750947e7f39b85ec639c822e8e",
+    "records.py": "51db638d2f8f49425557e8d7fb566c7caa639b4f293d5b9ea38c1c766045f634"
+  },
+  "digests_checked_per_field": 10192,
+  "extra": "2ef66677c587e73119eab82b62d4d6eeee8f268575a135b2500a24b4dd8568a2",
+  "extra_selection": {
+    "cnr-camera-1": {
+      "eligible": 40,
+      "excluded": 0,
+      "frames": 42,
+      "kept": 40
+    },
+    "ufpr05": {
+      "eligible": 306,
+      "excluded": 46,
+      "frames": 284,
+      "kept": 260
+    }
+  },
+  "repeated_bytes": 0,
+  "repeated_frames": 0,
+  "repeated_pixels": 0,
+  "split": {
+    "dev": {
+      "by_camera": {
+        "pucpr": 167,
+        "ufpr04": 106
+      },
+      "days": 4,
+      "frames": 273,
+      "not_adjacent": 0,
+      "pairs": 269
+    },
+    "extra": {
+      "by_camera": {
+        "cnr-camera-1": 42,
+        "ufpr05": 284
+      },
+      "days": 4,
+      "frames": 326,
+      "not_adjacent": 0,
+      "pairs": 300
+    },
+    "test": {
+      "by_camera": {
+        "cnr-camera-1": 251,
+        "cnr-camera-2": 254,
+        "cnr-camera-3": 253,
+        "cnr-camera-4": 252,
+        "cnr-camera-5": 255,
+        "cnr-camera-6": 202,
+        "cnr-camera-7": 193,
+        "cnr-camera-8": 251,
+        "cnr-camera-9": 255,
+        "pucpr": 834,
+        "ufpr04": 483,
+        "ufpr05": 2849
+      },
+      "days": 55,
+      "frames": 6332,
+      "pairs": 5750
+    },
+    "train": {
+      "by_camera": {
+        "pucpr": 768,
+        "ufpr04": 764
+      },
+      "days": 46,
+      "frames": 1532,
+      "pairs": 768
+    },
+    "x": {
+      "by_camera": {
+        "cnr-camera-1": 159,
+        "cnr-camera-2": 203,
+        "cnr-camera-3": 197,
+        "cnr-camera-4": 197,
+        "cnr-camera-5": 199,
+        "cnr-camera-6": 187,
+        "cnr-camera-7": 200,
+        "cnr-camera-8": 192,
+        "cnr-camera-9": 195
+      },
+      "days": 10,
+      "frames": 1729,
+      "not_adjacent": 0,
+      "pairs": 1630
+    }
+  }
+}

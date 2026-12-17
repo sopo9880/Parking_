@@ -1,0 +1,25 @@
+{
+  "boxes": 136911,
+  "code": {
+    "PROTOCOL_ko.md": "f07a2cadd1b46c2a65b4fffd12ec5a039c78e6d15f058d5df379503fa4abc8bf",
+    "prepare.py": "3b8ddc445a2a4e67d3137d3585ccb22c284e03750947e7f39b85ec639c822e8e",
+    "records.py": "51db638d2f8f49425557e8d7fb566c7caa639b4f293d5b9ea38c1c766045f634"
+  },
+  "env": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "python": "3.12.10",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191"
+  },
+  "images": 1532,
+  "init": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "private": "a6a751c4dfe46577ae8115d00e2997653641bca96c86ef5af8a3e4fd41562c60",
+  "recipe": "caea9915a714f02c45f1bc8504de47c093accee842327f562173d21d929b7714",
+  "sources": "4fa00fb4ad3f5be4a1b6bc2bc7323861f96ee2924131e6c7c7c67724e22122dd",
+  "stage": "train",
+  "weights": "b4c66de2c89f70e86fc7b3122c0c54d5a3f6817a7fc5a67dadfa1b16217abc63"
+}
