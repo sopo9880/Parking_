@@ -1,0 +1,240 @@
+{
+  "cameras": {
+    "cnr-camera-1": {
+      "counts": {
+        "gt": 33,
+        "hit": 15,
+        "linked_proposals": 3061,
+        "max_linked": 23,
+        "pred": 33,
+        "windows": 151,
+        "with_false": 16,
+        "with_proposal": 29,
+        "with_reference": 31,
+        "without_reference_false": 13
+      },
+      "false": {
+        "not_paired": 1,
+        "same_id": 16,
+        "uncovered_end": 1
+      },
+      "miss": {
+        "no_detection": 9,
+        "not_linked": 1,
+        "one_way": 3,
+        "silent": 5
+      }
+    },
+    "cnr-camera-2": {
+      "counts": {
+        "gt": 21,
+        "hit": 1,
+        "linked_proposals": 1871,
+        "max_linked": 14,
+        "pred": 2,
+        "windows": 193,
+        "with_false": 1,
+        "with_proposal": 2,
+        "with_reference": 17,
+        "without_reference_false": 1
+      },
+      "false": {
+        "same_id": 1
+      },
+      "miss": {
+        "no_detection": 7,
+        "one_way": 4,
+        "silent": 9
+      }
+    },
+    "cnr-camera-3": {
+      "counts": {
+        "gt": 29,
+        "hit": 9,
+        "linked_proposals": 3383,
+        "max_linked": 28,
+        "pred": 20,
+        "windows": 187,
+        "with_false": 9,
+        "with_proposal": 17,
+        "with_reference": 27,
+        "without_reference_false": 8
+      },
+      "false": {
+        "same_id": 11
+      },
+      "miss": {
+        "no_detection": 1,
+        "one_way": 3,
+        "silent": 16
+      }
+    },
+    "cnr-camera-4": {
+      "counts": {
+        "gt": 32,
+        "hit": 9,
+        "linked_proposals": 4736,
+        "max_linked": 29,
+        "pred": 25,
+        "windows": 187,
+        "with_false": 14,
+        "with_proposal": 20,
+        "with_reference": 31,
+        "without_reference_false": 11
+      },
+      "false": {
+        "not_paired": 1,
+        "same_id": 15
+      },
+      "miss": {
+        "no_detection": 3,
+        "one_way": 5,
+        "silent": 15
+      }
+    },
+    "cnr-camera-5": {
+      "counts": {
+        "gt": 43,
+        "hit": 13,
+        "linked_proposals": 5617,
+        "max_linked": 38,
+        "pred": 48,
+        "windows": 189,
+        "with_false": 25,
+        "with_proposal": 35,
+        "with_reference": 37,
+        "without_reference_false": 17
+      },
+      "false": {
+        "same_id": 35
+      },
+      "miss": {
+        "no_detection": 5,
+        "one_way": 8,
+        "silent": 17
+      }
+    },
+    "cnr-camera-6": {
+      "counts": {
+        "gt": 32,
+        "hit": 14,
+        "linked_proposals": 5406,
+        "max_linked": 32,
+        "pred": 45,
+        "windows": 176,
+        "with_false": 23,
+        "with_proposal": 33,
+        "with_reference": 29,
+        "without_reference_false": 23
+      },
+      "false": {
+        "not_paired": 2,
+        "same_id": 29
+      },
+      "miss": {
+        "one_way": 6,
+        "silent": 12
+      }
+    },
+    "cnr-camera-7": {
+      "counts": {
+        "gt": 54,
+        "hit": 19,
+        "linked_proposals": 5271,
+        "max_linked": 44,
+        "pred": 57,
+        "windows": 190,
+        "with_false": 26,
+        "with_proposal": 41,
+        "with_reference": 45,
+        "without_reference_false": 26
+      },
+      "false": {
+        "only_gone": 1,
+        "same_id": 37
+      },
+      "miss": {
+        "no_detection": 10,
+        "one_way": 5,
+        "silent": 20
+      }
+    },
+    "cnr-camera-8": {
+      "counts": {
+        "gt": 42,
+        "hit": 23,
+        "linked_proposals": 5463,
+        "max_linked": 37,
+        "pred": 58,
+        "windows": 172,
+        "with_false": 24,
+        "with_proposal": 40,
+        "with_reference": 36,
+        "without_reference_false": 21
+      },
+      "false": {
+        "not_paired": 1,
+        "same_id": 34
+      },
+      "miss": {
+        "no_detection": 5,
+        "one_way": 3,
+        "silent": 11
+      }
+    },
+    "cnr-camera-9": {
+      "counts": {
+        "gt": 29,
+        "hit": 18,
+        "linked_proposals": 4312,
+        "max_linked": 26,
+        "pred": 48,
+        "windows": 185,
+        "with_false": 19,
+        "with_proposal": 35,
+        "with_reference": 26,
+        "without_reference_false": 27
+      },
+      "false": {
+        "not_paired": 1,
+        "same_id": 28,
+        "uncovered_end": 1
+      },
+      "miss": {
+        "no_detection": 3,
+        "one_way": 3,
+        "silent": 5
+      }
+    }
+  },
+  "code": {
+    "failure.py": "08cd46818a740151cde84e178d473c413b5dd3f71f0a1481000b209e329fa40f"
+  },
+  "inputs": "32a6e9d24254f458c84c00912706327d5a3ca9435191b3973abe7a4949d74a0f",
+  "total": {
+    "counts": {
+      "gt": 315,
+      "hit": 121,
+      "linked_proposals": 39120,
+      "max_linked": 271,
+      "pred": 336,
+      "windows": 1630,
+      "with_false": 157,
+      "with_proposal": 252,
+      "with_reference": 279,
+      "without_reference_false": 147
+    },
+    "false": {
+      "not_paired": 6,
+      "only_gone": 1,
+      "same_id": 206,
+      "uncovered_end": 2
+    },
+    "miss": {
+      "no_detection": 43,
+      "not_linked": 1,
+      "one_way": 40,
+      "silent": 110
+    }
+  }
+}
