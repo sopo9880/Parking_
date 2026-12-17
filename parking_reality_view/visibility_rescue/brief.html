@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>세 CCTV, 한 대의 차이 · VR01</title>
+<style>
+:root{--ink:#122b3b;--muted:#526774;--teal:#00735f;--rust:#ac4522;--paper:#f5f4ef;--line:#d6ddda;--pale:#dfefe7;--orange:#fae9df}
+*{box-sizing:border-box}
+body{margin:0;background:#d8dfdf;color:var(--ink);font:clamp(15px,1.2vw,22px)/1.55 "Segoe UI","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+main{max-width:1920px;margin:auto;min-height:min(56.25vw,1080px);background:var(--paper);padding:2.2em 3.3em 1.5em;display:flex;flex-direction:column}
+header,footer,.line,.keys{display:flex;justify-content:space-between;align-items:center;gap:.7em}
+header{border-bottom:1px solid var(--line);padding-bottom:1.15em;letter-spacing:.015em}
+.brand{font-size:.9em;display:flex;align-items:center;gap:.8em;font-weight:700}
+.logo{display:inline-flex;align-items:end;gap:.18em;height:1.4em}
+.logo i{width:.35em;height:100%;background:var(--teal);border-radius:.12em}
+.logo i:first-child{height:68%}.logo i:last-child{height:84%;background:var(--rust)}
+label,.small,footer,.muted{color:var(--muted);font-size:.88em}
+#view{flex:1;display:flex;flex-direction:column;justify-content:center;padding:1.25em 0 1.35em;gap:1.15em}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.052em;line-height:1.3}h1{font-size:2.85em}h2{font-size:2em}h3{font-size:1.17em;line-height:1.4;letter-spacing:-.035em}
+.lede{font-size:1.08em;color:var(--muted);margin-top:.6em}
+.tag{display:inline-block;background:var(--pale);padding:.28em .82em;color:var(--teal);border-radius:2em;font-size:.85em;font-weight:700}
+.tag.warn{background:var(--orange);color:var(--rust)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.05em}
+.grid.two{grid-template-columns:1fr 1fr}.grid.hero{grid-template-columns:1.26fr 1fr;align-items:center;gap:1.6em}
+.box,.ink{background:white;padding:1.35em 1.55em;border:1px solid var(--line);border-radius:1.1em;display:flex;flex-direction:column;gap:.7em;justify-content:center}
+.ink{background:var(--ink);color:white;border-color:var(--ink)}
+.ink .small,.ink .muted{color:#c2d4e0}.ink .green{color:#91f2c7}
+.ink .row{display:flex;justify-content:space-between;align-items:center;padding:.6em 0;gap:1em;border-bottom:1px solid #47606d}
+.ink .row:last-child{border-bottom:0}
+.ink b,.num{font-weight:700;line-height:1.1;letter-spacing:-.04em;font-size:2.25em}
+.green{color:var(--teal)}.red{color:var(--rust)}.big{font-size:3.65em;font-weight:700;letter-spacing:-.06em;line-height:1.24}
+.note{padding:.93em 1.25em;border-left:.34em solid var(--teal);background:var(--pale);line-height:1.55;border-radius:0 .6em .6em 0}
+.note.warn{border-color:var(--rust);background:var(--orange)}
+.section{display:flex;gap:.85em;flex-direction:column}
+.num small,.big small{font-size:.44em;letter-spacing:0;font-weight:500}
+button{font:inherit;cursor:pointer;background:transparent;color:inherit;border:1px solid #b7c4c7;border-radius:.55em;padding:.36em .84em;font-weight:600}
+button:focus-visible{outline:3px solid #ab4a1c;outline-offset:3px}button:hover{background:#e3eae6}button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.tabs{display:flex;gap:.4em;font-size:.88em;flex-wrap:wrap}
+footer{padding-top:1.06em;border-top:1px solid var(--line)}
+#steps{display:flex;gap:.32em}
+#steps button{font-size:.9em;border-radius:50%;width:2.2em;height:2.2em;padding:0;border:none}
+#steps button[aria-pressed=false]{background:#e4e8e4}
+.track{height:.61em;background:#e0e8e6;border-radius:2em;overflow:hidden}
+.track div{background:var(--teal);height:100%;border-radius:2em}
+.track div.bad{background:var(--rust)}.track div.ref{background:#698394}
+.bar{display:flex;flex-direction:column;gap:.25em}.bar strong{font-size:1.07em}
+table{border-collapse:collapse;width:100%;font-size:1.02em}
+td,th{text-align:right;padding:.72em .66em;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-size:.88em}
+td:first-child,th:first-child{text-align:left}
+tr.highlight td{color:var(--teal);font-weight:bold;background:#eaf4f0}
+figure{margin:0}.sketch{background:#ecf3f0;border-radius:.8em}
+svg{display:block;max-height:14em;width:100%}svg text{font:600 17px "Segoe UI","Malgun Gothic",sans-serif;fill:var(--ink)}
+.figurelabel{font-size:.8em;color:var(--muted);text-align:center;padding:.15em .5em .75em}
+.compact{gap:.55em}.number{font-size:2.3em;color:var(--teal);font-weight:700}
+@media(max-width:1050px){
+main{padding:1.5em 1.7em}h1{font-size:2.3em}h2{font-size:1.72em}.grid.hero{gap:1em}.ink b,.num{font-size:1.9em}.line{flex-wrap:wrap}.box,.ink{padding:1em}
+}
+@media(max-width:780px){
+main{min-height:100svh;padding:1.15em}.grid,.grid.two,.grid.hero{grid-template-columns:1fr}header{gap:.3em}.brand{font-size:.83em}header .muted{display:none}
+h1{font-size:2.1em}h2{font-size:1.63em}.lede{font-size:1em}.ink b{font-size:1.65em}
+#view{justify-content:start}.tabtitle{display:none}footer{justify-content:center;flex-wrap:wrap}footer>span{display:none}
+td,th{font-size:.83em;padding:.55em .4em}.wide{display:none}.keys{gap:.35em}
+#steps{gap:.2em}#steps button{width:1.95em;height:1.95em}.keys button{padding:.45em .7em}
+table{font-size:.98em}h3{font-size:1.11em}
+}
+</style>
+<main>
+<header>
+<div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>세 CCTV의 차량 수와 위치 <span class="muted">/ VR01</span></div>
+<strong id="section"></strong><div class="muted">주차면 수동 지정 없음 · 집계 자료</div>
+</header>
+<article id="view" aria-live="polite"></article>
+<footer>
+<span>← → 이동 · 위쪽 선택 버튼으로 비교</span>
+<nav id="steps" aria-label="보고서 화면"></nav>
+<div class="keys"><button id="back" aria-label="이전 화면">← 이전</button><button id="next" aria-label="다음 화면">다음 →</button></div>
+</footer>
+</main>
+<script>
+"use strict";
+const D=__METRICS__;
+const $=s=>document.getElementById(s),n=v=>v.toLocaleString("ko-KR"),q=v=>v.toFixed(3);
+const sections=["연구 결론","위치 판정","실제 세 화면","시간 대조","공개 사진","카메라 중복","다음 검증"];
+let step=0,mode="";
+const note=(s,bad=false)=>'<div class="note '+(bad?"warn":"")+'">'+s+'</div>';
+const title=(t,s)=>'<div><h2>'+t+'</h2><p class="lede">'+s+'</p></div>';
+const card=(label,value,text)=>'<div class="box"><h3>'+label+'</h3><div class="num">'+value+'</div><div class="small">'+text+'</div></div>';
+const bar=(label,v,max,col="",value=n(v))=>'<div class="bar"><div class="line"><span>'+label+'</span><strong>'+value+'</strong></div><div class="track"><div class="'+col+'" style="width:'+(100*v/max)+'%"></div></div></div>';
+function tabs(items,active,label){return '<div class="line"><div class="tabs">'+Object.entries(items).map(([k,t])=>'<button data-mode="'+k+'" aria-pressed="'+(active===k)+'">'+t+'</button>').join("")+'</div><span class="muted tabtitle">'+label+'</span></div>'}
+function page(){
+const f=D.field, h=f.hold, near=f.review, r=D.review.hold, z=D.sensitivity.R;
+switch(step){
+case 0:
+return `<div class="grid hero">
+<div class="section"><div><span class="tag warn">현장 자동 적용 보류</span></div>
+<h1>한 대를 더 세면<br>위치도 맞을까요?</h1>
+<p class="lede">가려진 차로 보이는 후보를 따로 세면 세 화면의 대수를 모두 맞힌 시각이 생깁니다. 그 후보가 다른 차라는 증거는 부족했습니다.</p>
+<div class="small">같은 모니터의 세 화면 · 10초 간격 · 뒤 94시각</div></div>
+<div class="ink"><div class="small">세 화면 수량 동시 일치 / 94시각</div>
+<div class="row"><span>기준 U</span><b>${h.U.triple}</b></div>
+<div class="row"><span>주 후보 T</span><b>${h.T.triple}</b></div>
+<div class="row"><span>가림 후보 N <small>· 사후 탐색</small></span><b class="green">${h.N.triple}</b></div></div></div>
+${note("현장에서 따로 확인한 점유 위치는 세 방법 모두 <b>"+near.U.near20+"/45</b>건이 맞았습니다. 시설 전체의 고유 차량 수는 검증하지 못했습니다.")}`;
+case 1:
+return `${title("큰 상자 안에 보이는 후보가 문제였습니다","두 검출기가 같은 위치를 제안해도 한 차량의 일부분일 수 있습니다.")}
+<div class="grid two">
+<figure class="sketch"><svg viewBox="0 0 550 255" role="img" aria-label="기존의 큰 차량 상자 안에 두 번째 작은 후보가 포함된 설명 그림">
+<rect x="40" y="23" width="442" height="196" fill="#dae8ec" stroke="#294864" stroke-width="3" rx="5"/>
+<text x="56" y="50">기준 U</text>
+<rect x="58" y="66" width="295" height="136" fill="#c1e6d6" stroke="#00735f" stroke-width="3" rx="5"/>
+<text x="73" y="97">이미 대응한 위치</text>
+<rect x="281" y="100" width="183" height="96" fill="#ffe2cb" stroke="#ac4522" stroke-width="3" stroke-dasharray="9 5" rx="5"/>
+<text x="307" y="154">다른 차량일까?</text>
+</svg><div class="figurelabel">원리 설명용 가상 상자 · 실제 차량 위치가 아닙니다.</div></figure>
+<div class="section"><div class="box"><h3>주 후보 T · 중복 방지</h3><p>기존 상자에 작은 쪽 면적의 70% 이상이 들어가면 원칙적으로 추가하지 않습니다.</p></div>
+<div class="box"><h3>보충 실험 N · 가림 가설</h3><p>기준 상자에 이미 대응이 있고 두 검출기가 다른 작은 위치에도 합의하면 추가합니다.</p></div></div></div>
+${note("첫 화면에서 기본 상자와 덜 겹쳐 보인 후보 <b>"+D.review.first.hold[0]+"개 중 "+D.review.first.hold[1]+"개</b>가 실제로는 포함 비율 규칙에 걸렸습니다. 두 검출기는 같은 계열입니다.")}`;
+case 2:{
+const a=mode||"hold",z=f[a],x=z.U,y=z.N;
+return `${title("수량이 맞은 횟수와 오변경이 모두 늘었습니다","각 패널의 과거 수량 기록과 대조했습니다. 한 화면의 과소와 다른 화면의 과대가 상쇄될 수 있습니다.")}
+${tabs({hold:"뒤 94시각",dev:"앞 30시각",all:"전체 124시각"},a,"오차 합·오변경은 작을수록 좋습니다.")}
+<div class="box"><table><thead><tr><th>방법</th><th class="wide">첫 화면 오차 합</th><th>전체 오차 합</th><th>세 화면 일치</th><th class="wide">합계만 일치</th><th>오변경</th></tr></thead>
+<tbody>${Object.entries({U:"기준 U",T:"주 후보 T",N:"가림 N",L:"문턱 완화 L"}).map(([s,l])=>`<tr class="${s==="N"?"highlight":""}"><td>${l}</td><td class="wide">${z[s].panels[0].ae}</td><td>${z[s].pooled.ae}</td><td>${z[s].triple} / ${x.times}</td><td class="wide">${z[s].total_only}</td><td>${z[s].pooled.spurious} / ${x.pooled.steps-x.pooled.changed}</td></tr>`).join("")}</tbody></table>
+<div class="small">오변경: 과거 기록이 그대로인데 예측 대수가 바뀐 경우입니다. 합계만 일치는 세 화면이 각각 맞은 경우를 뺐습니다.</div></div>
+${note("가림 N에서 첫 화면 오차 합은 <b>"+x.panels[0].ae+" → "+y.panels[0].ae+"</b>로 줄었습니다. 불변 구간의 오변경은 <b>"+x.pooled.spurious+" → "+y.pooled.spurious+"</b>로 늘었습니다.",true)}`}
+case 3:
+return `${title("표시할 시각을 바꿔도 결과가 비슷했습니다","같은 후보가 10초 동안 세 번 이상 보이면 대수를 확정하지 않고 ‘현재 또는 한 대 더’로 검토합니다.")}
+<div class="grid two">
+<div class="box"><h3>한 대 차이를 검토할 수 있었던 횟수</h3>
+${bar("반복 신호",r.R.correctable,41,"",r.R.correctable+" / "+r.R.reviewed)}
+${bar("47시각 미룬 신호",r.R_shift.correctable,41,"ref",r.R_shift.correctable+" / "+r.R_shift.reviewed)}
+${bar("다음 패널로 옮긴 신호",r.R_panel.correctable,41,"ref",r.R_panel.correctable+" / "+r.R_panel.reviewed)}
+</div><div class="ink"><div>표시 시각을 옮겨도 비슷하거나 나은 경우</div>
+<div class="big green">${z.correctable.no_worse}<small> / 93개 이동</small></div>
+<div class="small">같은 첫 화면에서 시각만 돌려 비교했습니다. 검토 범위에 정답이 들어왔다는 뜻이지 자동으로 정답을 골랐다는 뜻은 아닙니다.</div></div></div>
+${note("이번 신호는 언제 틀리는지보다 <b>어느 화면이 자주 한 대씩 모자라는지</b>를 알려줬을 가능성이 큽니다.")}`;
+case 4:{
+const a=mode||"pk",z=D.image[a],b=a==="epfl"?"U":"S", c=a==="epfl"?"T":"J",x=z[b],y=z[c], comparison=a==="epfl"?"연속 영상":"단일 사진";
+return `${title("상자를 더 찾는 것과 위치를 전부 맞히는 것은 다릅니다","공개 주석과 차량 상자를 한 번씩만 대응했습니다. 겹침 비율 0.50 이상이면 위치 적중으로 봅니다.")}
+${tabs({pk:"PKLot 360장",cnr:"CNR 1,407장",ndis:"NDISPark 142장",epfl:"EPFL 649장"},a,comparison+" · "+b+" → "+c)}
+<div class="grid">${card("위치 F1",q(x.f1)+" → "+q(y.f1),"정밀도와 재현율을 함께 본 값입니다. 클수록 좋습니다.")}
+${card("화면당 평균 절대오차",q(x.mae)+" → "+q(y.mae),"화면마다 실제 대수와 얼마나 달랐는지 나타냅니다.")}
+${card("대수와 모든 위치 일치",n(x.joint)+" → "+n(y.joint),n(x.n)+"개 중 누락과 추가가 없던 화면 수입니다.")}</div>
+<div class="box compact"><div class="line"><strong>기준 대비 위치 적중 순증</strong><strong class="green">+${n(y.tp-x.tp)}건</strong></div>
+<div class="line"><span>주석과 대응하지 못한 예측 순증</span><strong class="red">+${n(y.extra-x.extra)}건</strong></div></div>
+${note(a==="pk"?"이전 1,152장과 중복되지 않는 360장입니다. 비교 카메라 3개 모두 F1은 올랐지만 전체 동시 일치 수는 그대로였습니다.":"주석이 있는 화면·영역만 평가했습니다. 같은 장소의 반복 사진은 독립 시행이 아닙니다.")}`}
+case 5:{
+const a=mode||"all",z=D.graph[a],x=z.S,y=z.J;
+return `${title("세 카메라를 합치자 전체 오차가 커졌습니다","공식 점유 위치 번호의 합집합과 비교했습니다. 첫 15일로 만든 위치 연결을 유지하고 뒤 8일을 봤습니다.")}
+${tabs({all:"전체 4,571묶음",same:"같은 분 26묶음",lag:"1~5분 차이 4,545묶음"},a,"공개 CNR 주차장 · 촬영 동시성 미보장")}
+<div class="grid two"><div class="box"><h3>전체 출력의 수량 오차 · MAE</h3>
+${bar("기준 S",x.mae,20,"ref",q(x.mae))}${bar("보완 J",y.mae,20,"bad",q(y.mae))}</div>
+<div class="box"><h3>대수와 위치 동시 일치</h3><div class="num">${x.joint} → ${y.joint} <small>/ ${n(x.n)}</small></div>
+<div>미확인 중복 차감 ${n(x.unverified_collapse)} → ${n(y.unverified_collapse)}건</div></div></div>
+${note("공식 위치와 연결된 묶음만 고르면 MAE가 <b>"+q(x.mapped_mae)+" → "+q(y.mapped_mae)+"</b>입니다. 어떤 위치가 공식 평가 대상인지 정답을 알아야 하는 사후 진단입니다.",true)}`}
+case 6:
+return `${title("다음 촬영에서는 ‘누락’과 ‘같은 차’를 구별합니다","실제 차량 수를 검증하려면 모델을 바꾸기 전에 세 종류의 독립 기록이 필요합니다.")}
+<div class="grid"><div class="box"><div class="number">01</div><h3>가림과 화면 경계</h3><p>차량 일부만 보일 때의 포함 기준을 정합니다. 두 명이 따로 표시한 차량과 빈 곳을 비교합니다.</p></div>
+<div class="box"><div class="number">02</div><h3>같은 순간의 세 화면</h3><p>촬영 시각 차이를 재고 같은 차량이 겹쳐 보이는지 확인합니다. 연결이 애매하면 보류합니다.</p></div>
+<div class="box"><div class="number">03</div><h3>사각까지 센 기준 대수</h3><p>시설을 별도로 계수해 보이는 차량 수와 구분합니다. 새 날짜를 마지막 검증에만 씁니다.</p></div></div>
+${note("<b>운영 모델은 그대로 유지합니다.</b> 이 시연은 익명 집계와 원리 설명용 그림으로 만들었습니다. 실제 CCTV 화면과 차량별 위치는 포함하지 않았습니다.")}`;
+}}
+function show(i){step=(i+sections.length)%sections.length; mode="";render();window.scrollTo(0,0)}
+function render(){
+$("section").textContent="0"+(step+1)+"  /  "+sections[step];
+$("steps").innerHTML=sections.map((s,i)=>`<button data-step="${i}" aria-label="${s}" aria-pressed="${step===i}">${i+1}</button>`).join("");
+$("view").innerHTML=page();
+document.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>show(+b.dataset.step));
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render()});
+}
+$("back").onclick=()=>show(step-1);$("next").onclick=()=>show(step+1);
+window.onkeydown=e=>{if(e.key==="ArrowLeft")show(step-1);if(e.key==="ArrowRight")show(step+1)};
+show(0);
+</script>
+</html>
