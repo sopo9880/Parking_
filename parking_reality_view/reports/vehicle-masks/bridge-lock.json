@@ -1,0 +1,22 @@
+{
+  "code": {
+    "BRIDGE_ko.md": "21e63680dcbd023e1508e67884f4b11afdba19d580058cbba3312d8194462155",
+    "bridge.py": "34b9ea8f406b6f9b9528bf54743d9a23817e89aad3adfd87798ab404e7457017",
+    "data.py": "11b94e9517d7d1b2bee9fb5c3c98858921f8b6b2de83af8968d2bd0297bca75b",
+    "inference.py": "90944b1bb8dd0a8fd85d183d229bbb1feca7c66af72a37152cf6591850dc1182",
+    "public_replay.py": "30ffbdd76db92f17b78c1f26d41e8728ec8451e752e6a6c1ad3be8213d064227",
+    "registry.py": "8bc5bc9dc47f19cdfdf5f7c61be2a473420947f2e7dc6ded8894176c631deeb2",
+    "single.py": "1dcf4d7f0c75104bf9f8b9d5d0885123dd465a4083b6face3edd8c4f35959662"
+  },
+  "duplicates": 0,
+  "images": "56adf6bfb584ae82b0afc871a358b8ba8e4a95ddec891064b77f986eed93e3a2",
+  "n": 512,
+  "originals": {
+    "pucpr": "1a08a39c53e2c8eed19a54edd4e2d91135e8632e859786b5c26b829774127f4c",
+    "ufpr04": "6a3831bb5af85685942cd4a018e3dcef1ccca2043f870f8f7d6f2b571308e977"
+  },
+  "plan": "426c1c50fa31ad3be551726ad19ff802a286ed3fee5228cb8915f95f5b139688",
+  "previous": "1ad9df9210f059f8999f00e42ef7902ab3c9b7be09d216087f3e2e8e757f5b45",
+  "previous_overlap": 0,
+  "rows": "403db3b8e71f2eabe830bb2dcb994372a713c4f1d0434b3b04012efc6e08410c"
+}
