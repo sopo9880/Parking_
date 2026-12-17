@@ -1,0 +1,52 @@
+{
+  "code": "1a5984df8490a013fd2acb3127b194b03e9fdb8caa1bda5a01e703101529bd18",
+  "config": "69d2105de7b6a003062e0732a174723662f00b1a58947173019c55161d96a2f8",
+  "detail": "98a7219bd1bd28e16d92f709bb6702cdbd8b5d074358ba0bf07c6ad703e3a919",
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "python": "3.12.10",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191"
+  },
+  "max_gap": 12,
+  "model": "ac0e594c52eba7c8a776ca7e4c5ef501aad084710e810727f2ece6fd31a5c0ae",
+  "panels": [
+    {
+      "appearance": 2,
+      "disappearance": 3,
+      "frames": 166,
+      "intervals": 165,
+      "observed": 618,
+      "supplemental": 1
+    },
+    {
+      "appearance": 26,
+      "disappearance": 33,
+      "frames": 166,
+      "intervals": 165,
+      "observed": 1756,
+      "supplemental": 5
+    },
+    {
+      "appearance": 1,
+      "disappearance": 2,
+      "frames": 166,
+      "intervals": 165,
+      "observed": 1302,
+      "supplemental": 1
+    }
+  ],
+  "timing": {
+    "first": 112.21950000617653,
+    "le500": 165,
+    "max_ms": 177.04099998809397,
+    "n": 165,
+    "p50_ms": 67.74860003497452,
+    "p95_ms": 119.55329999327653,
+    "peak_allocated_mib": 106.4228515625
+  }
+}

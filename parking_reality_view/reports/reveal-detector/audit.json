@@ -1,0 +1,20 @@
+{
+  "algorithm": "sparse-maximum-cardinality",
+  "checks": {
+    "aggregate_fields": 1624,
+    "fields": 421008,
+    "graphs": 210504,
+    "identities": 232952,
+    "stress": 384,
+    "tables": 105252,
+    "valid": 5704,
+    "windows": 5750
+  },
+  "code": "243b9cb084d0aabe5038b159f4911e30a526ee7d0a771b8ade5a4b9e6d69792e",
+  "differences": 0,
+  "metrics": "0007119085394495f6bcf54d8cf2f07884cdd9931639cf8ce32b3aaa8913e557",
+  "source": {
+    "cars": 298159,
+    "frames": 6332
+  }
+}
