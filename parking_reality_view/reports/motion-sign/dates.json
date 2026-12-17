@@ -1,0 +1,218 @@
+{
+  "bytes": 563786,
+  "doi": "10.5061/dryad.tht76hf5b",
+  "files": [
+    {
+      "bytes": 9767,
+      "date": "2020-06-20",
+      "file": "DJI_0001_scene.json",
+      "md5": "55744422ce23bb3f7a3d951352121060",
+      "sha256": "fca68b8b0c75b6932fdbd7d10c1d2707f55d98761d5e663d98b47590525523af"
+    },
+    {
+      "bytes": 10427,
+      "date": "2020-06-20",
+      "file": "DJI_0002_scene.json",
+      "md5": "c37be2f1f06998290b9e0ea952c8fc30",
+      "sha256": "abf69912381d96079b2e30b46e29d859e072f5df1d1fa2761c235ca81f3c6208"
+    },
+    {
+      "bytes": 16279,
+      "date": "2020-06-20",
+      "file": "DJI_0003_scene.json",
+      "md5": "1d8653f1992cf9813c5934ba13dc41a5",
+      "sha256": "152e76f7684b14df70016b41a2b81cd30a0e2aad9fd5c393303e73727e867a2e"
+    },
+    {
+      "bytes": 18039,
+      "date": "2020-06-20",
+      "file": "DJI_0004_scene.json",
+      "md5": "73b3589dafceda90b98ccc5810c3dcf3",
+      "sha256": "99dbeca8d06de612f742895bd4a58b1c2d1ace850fe9fea8d4ecad2ce8576048"
+    },
+    {
+      "bytes": 16763,
+      "date": "2020-06-20",
+      "file": "DJI_0005_scene.json",
+      "md5": "e0163145caf4cf67d55c9c194d976a27",
+      "sha256": "14b9d9677d45792d21be28a89d5d7d0a011dcd56f90831867704cfe9bbd5b81f"
+    },
+    {
+      "bytes": 19403,
+      "date": "2020-06-20",
+      "file": "DJI_0006_scene.json",
+      "md5": "43397aa7ef17bc91a05a18d90b27bc59",
+      "sha256": "38f7ebfc44236a4dead4d17dd1753e5d08ec6ee9f56fdab14f4fe6d30eaf9f77"
+    },
+    {
+      "bytes": 20943,
+      "date": "2020-06-20",
+      "file": "DJI_0007_scene.json",
+      "md5": "eb770d1654c7e26b8039e7abfaa243d6",
+      "sha256": "b4a7eed3e7aa40a38c66b89f856d3900c32c8f905feecfdacfe330f8629b413b"
+    },
+    {
+      "bytes": 21119,
+      "date": "2020-06-20",
+      "file": "DJI_0008_scene.json",
+      "md5": "794ffe391d40bf360fe4e8a47b1f5346",
+      "sha256": "a824659af380b709b33c6955758ec856974d8fc81b21cd01255b4b19912b6dc9"
+    },
+    {
+      "bytes": 18303,
+      "date": "2020-06-20",
+      "file": "DJI_0009_scene.json",
+      "md5": "529f6f13a1b72ea580e1c88f8b2668ab",
+      "sha256": "aade1ccc8930fc5a0f525ea1cbecfc62b056f45bfafed4885037f3d09539f0b9"
+    },
+    {
+      "bytes": 14563,
+      "date": "2020-06-20",
+      "file": "DJI_0010_scene.json",
+      "md5": "a560e9044ddd2b7f4a5671e2ed6a241b",
+      "sha256": "7622e55b1b90a68babe9f3612d816abe3493df81fc3723f543f26a11e265edbb"
+    },
+    {
+      "bytes": 16499,
+      "date": "2020-06-20",
+      "file": "DJI_0011_scene.json",
+      "md5": "8880f9f0f999a5bf6ebd599a850ee1ae",
+      "sha256": "fd382977de823a7a78b43236230117bd84030855d34e873a1739c573a069d920"
+    },
+    {
+      "bytes": 15311,
+      "date": "2020-08-08",
+      "file": "DJI_0012_scene.json",
+      "md5": "0b0190f53cb60b0c5be91806e4554fac",
+      "sha256": "b2fe6d5d95762abcbd7c2796fb8c0158ba0ce0385ebf58bca07f16943c49d55c"
+    },
+    {
+      "bytes": 14299,
+      "date": "2020-08-08",
+      "file": "DJI_0013_scene.json",
+      "md5": "5c8746f41dc46ae74a476701ba6e3c29",
+      "sha256": "99c169519245c423af272937403f2a2c43fe0283a18fc6f0c14a5b1285ac368c"
+    },
+    {
+      "bytes": 16367,
+      "date": "2020-08-08",
+      "file": "DJI_0014_scene.json",
+      "md5": "ab652061309c0239de32e63054dc2ee6",
+      "sha256": "385585486ee0b48b6405f3753c36330ce1a465e6056989473255295cae4c8a3a"
+    },
+    {
+      "bytes": 18831,
+      "date": "2020-08-08",
+      "file": "DJI_0015_scene.json",
+      "md5": "1e1ff882b6d70c747a3eda3ee5404df2",
+      "sha256": "a441c14431e6bcdb9ed79db2f3992d493ec7a3fbe2ce239991dbc5c30c8ebd7a"
+    },
+    {
+      "bytes": 18435,
+      "date": "2020-08-08",
+      "file": "DJI_0016_scene.json",
+      "md5": "f74ff89fc535a241932db47cce7793ad",
+      "sha256": "30619c6becd3f286f6f02d16a8a17bcbd5eaee81988221702b6a15832ef9c35f"
+    },
+    {
+      "bytes": 18699,
+      "date": "2020-08-08",
+      "file": "DJI_0017_scene.json",
+      "md5": "897a69f4bd842615b668ee4e3aca3af2",
+      "sha256": "2fdf2a84850b9362d1456055d129d2dd5d4e334dd0a0255965e377db5a8f43fd"
+    },
+    {
+      "bytes": 15091,
+      "date": "2020-08-08",
+      "file": "DJI_0018_scene.json",
+      "md5": "993729f75fa86faecd7c89f566dbca0b",
+      "sha256": "07f452a1dd6c0bf349695eabf71c170bc045ae552ad003f282c4896f1d4e5f07"
+    },
+    {
+      "bytes": 17511,
+      "date": "2020-08-08",
+      "file": "DJI_0019_scene.json",
+      "md5": "c96234938627479f8b8ad94ac479ade7",
+      "sha256": "35a2137a64bdbbb8ff369bbe9a7d06e933457c1febf0c8b2d50e67848df6b32a"
+    },
+    {
+      "bytes": 17995,
+      "date": "2020-08-08",
+      "file": "DJI_0020_scene.json",
+      "md5": "c9f9db1e74035e8582181fb9a0b339e9",
+      "sha256": "bcf492a8ccdaaba7c54c6f69024df33a875dec1adbd183a1fb9bf6ea102f5a0e"
+    },
+    {
+      "bytes": 13903,
+      "date": "2020-08-08",
+      "file": "DJI_0021_scene.json",
+      "md5": "10d3bf1263a1e53b752d48222246bafd",
+      "sha256": "2afe4794db44e61be55302d950bf69aaf287f6630548d4884c14ad194b0b566a"
+    },
+    {
+      "bytes": 21251,
+      "date": "2020-08-08",
+      "file": "DJI_0022_scene.json",
+      "md5": "a4fdc354653cca7d5471ce769a4d3ee7",
+      "sha256": "37e52c6edced103dc7d3760fa4ba0d0792c36c9d352f3221b2c57a882b9d09a7"
+    },
+    {
+      "bytes": 24595,
+      "date": "2020-08-08",
+      "file": "DJI_0023_scene.json",
+      "md5": "c3b455d2c30b81ffd49c0d032b1c97fe",
+      "sha256": "a0236d2a526503be1dc06e4eef191581f3289f8366de7ee30a4253f7961ce68a"
+    },
+    {
+      "bytes": 25431,
+      "date": "2020-08-08",
+      "file": "DJI_0024_scene.json",
+      "md5": "0c5826c9412b1d2ce89b1f0bab4ff89b",
+      "sha256": "130ba9cf812028fc83e802895c8e19c4e258b39a2bd513e524822b7c3265b431"
+    },
+    {
+      "bytes": 25123,
+      "date": "2020-08-08",
+      "file": "DJI_0025_scene.json",
+      "md5": "15b58b9656bc79f6a8ed2acc2ebcffed",
+      "sha256": "42c8e8002ce76d859fbe63986fa6ecc77d6cb91bd01af8071f5aecd581204269"
+    },
+    {
+      "bytes": 24903,
+      "date": "2020-08-08",
+      "file": "DJI_0026_scene.json",
+      "md5": "a0796df5eb63c9632f68f966e9ccf14c",
+      "sha256": "da68c1ef4694a136c5c20153e3ec7cfc6a5ef296f1390aefb12758454d3a29c5"
+    },
+    {
+      "bytes": 22439,
+      "date": "2020-08-08",
+      "file": "DJI_0027_scene.json",
+      "md5": "a78516303bf54c7ea9c62a7778f97b0f",
+      "sha256": "8e9cac7c890d791a8df802d0919601950801a06720deb101d57fe893aaefd460"
+    },
+    {
+      "bytes": 24111,
+      "date": "2020-08-08",
+      "file": "DJI_0028_scene.json",
+      "md5": "6d595672df7ecb40b3abe14a50028eb0",
+      "sha256": "4e3409b6aa7638b8eb826dbb294901b333e9c169dd733170571ff9503cac7f94"
+    },
+    {
+      "bytes": 24375,
+      "date": "2020-08-08",
+      "file": "DJI_0029_scene.json",
+      "md5": "d1cc824a86de209e9d66d81dbc72767c",
+      "sha256": "99ddeb06a91dd332d9b36cdb5f47e8137d90c4c350664fa225dbd8868816db26"
+    },
+    {
+      "bytes": 23011,
+      "date": "2020-08-08",
+      "file": "DJI_0030_scene.json",
+      "md5": "ffa776c5f5159357b519aae26316b097",
+      "sha256": "4da1a5751ed155ea0a7e7f73dec039d5259fbb8d1bf777767c3ee32077d0a9e6"
+    }
+  ],
+  "license": "CC0-1.0",
+  "source": "https://zenodo.org/api/records/10084683"
+}
