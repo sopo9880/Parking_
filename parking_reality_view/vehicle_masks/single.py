@@ -3,6 +3,7 @@
 The command has no network route for images, no raw video export, and no integration with production.
 """
 import argparse
+import hashlib
 import os
 from time import perf_counter
 from pathlib import Path
@@ -56,11 +57,13 @@ def check_image(path, output, method):
     require(not output.resolve().is_relative_to(HERE.parent.parent), 'keep individual outputs outside Git')
     require(not output.exists(), 'choose a new output file')
     require(path.is_file(), 'local image required')
-    frame = cv2.imdecode(np.frombuffer(path.read_bytes(),np.uint8),cv2.IMREAD_COLOR)
+    raw = path.read_bytes()
+    frame = cv2.imdecode(np.frombuffer(raw,np.uint8),cv2.IMREAD_COLOR)
     require(frame is not None, 'image decode failed')
     model = Single(method == 'C')
     boxes, masks = model(frame, method)
-    save(output, dict(method=method, width=frame.shape[1], height=frame.shape[0],
+    save(output, dict(method=method, image_sha256=hashlib.sha256(raw).hexdigest(),
+                      width=frame.shape[1], height=frame.shape[0],
                       boxes=boxes, masks=masks))
     print('private output:', len(boxes), 'observations,', sum(k[2]==0 for k in masks), 'empty masks')
 

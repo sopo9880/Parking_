@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>VM01 · 내 PC에서 윤곽 확인</title>
+<style>
+*{box-sizing:border-box}body{background:#eef2ec;color:#132e31;margin:0;font:16px/1.6 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all}
+main{max-width:1280px;margin:auto;padding:2rem 4vw}header,.controls,.action{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:clamp(1.5rem,4vw,2.3rem);margin:0;letter-spacing:-.06em}p{margin:.5em 0 1em}.controls{background:white;border-radius:1em;padding:1.2em;margin:1rem 0}
+.controls>label{min-width:0;flex:1 1 14rem;font-weight:bold}input[type=file]{display:block;width:100%;font-size:.85rem}button,select,input::file-selector-button{padding:.55em .8em;border:1px solid #26685e;color:#125f4c;border-radius:.6em;background:#f3faf5;cursor:pointer;font:inherit}
+button:hover,input::file-selector-button:hover{background:#e5f3e8}select{max-width:100%}button.primary{background:#006854;color:white}button[disabled],input[disabled]{opacity:.6;cursor:default}
+b{color:#006854}output{display:block;margin:.8em 0;font-weight:bold}.surface{background:#193b3e;min-height:15rem;display:flex;align-items:center;justify-content:center;position:relative;border-radius:.8em;overflow:hidden}
+canvas{display:block;max-width:100%;max-height:72vh;width:auto;height:auto}canvas[hidden]{display:none}.surface span{color:white;text-align:center;padding:1rem}
+.action{margin:1em 0;gap:1em}.action label{display:flex;align-items:center;gap:.4em;min-width:0}input[type=range]{max-width:32vw;accent-color:#006854}small{display:block;color:#4b6261}select{padding:.35rem}
+</style></head>
+<body>
+<main>
+<header><h1>VM01 · 차량별 윤곽 확인</h1><b>로컬 전용 · 외부 전송 없음</b></header>
+<p>원본 사진과 이 사진을 <code>single.py</code>로 실행한 JSON을 선택하세요. 전체 또는 한 관측의 경계를 확인할 수 있습니다.</p>
+<div class="controls">
+<label>1. 원본 PNG / JPEG<input type="file" id="photo" accept=".jpg,.jpeg,.png"></label>
+<label>2. 로컬 예측 JSON<input type="file" id="json" accept=".json"></label>
+<button class="primary" id="apply">윤곽 표시</button><button id="clear">지우기</button>
+</div>
+<output id="status" role="status">사진과 예측 파일이 아직 열리지 않았습니다.</output>
+<div class="surface"><span id="empty">원본 및 예측을 이 기기에서만 읽습니다.</span><canvas hidden id="image" aria-label="선택한 원본 사진과 예측된 차량 윤곽"></canvas></div>
+<div class="action"><label>관측<select id="pick"><option value="-1">전체</option></select></label>
+<label>불투명도<input type="range" min="0" max="100" id="alpha" value="45"></label>
+<label><input type="checkbox" id="boxes" checked>상자</label><label><input type="checkbox" id="ids" checked>번호</label></div>
+<small>번호는 한 장 안에서만 유효한 검출 순서입니다. 실제 차량 ID·위치 정답·여러 카메라의 중복 여부를 뜻하지 않습니다. 공유 컴퓨터에서는 확인한 뒤 지우기를 누르세요.</small>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), cv=$('image'), ctx=cv.getContext('2d');
+let model=null,request=0;
+function must(v,msg){if(!v)throw Error(msg)}
+function reset(files){
+ request++;if(model)model.photo.close();model=null;cv.width=1;cv.height=1;cv.hidden=true;$('empty').hidden=false;
+ $('pick').replaceChildren(new Option('전체','-1'));$('apply').disabled=false;
+ if(files){$('photo').value='';$('json').value=''}
+ $('status').textContent='사진과 예측 파일이 아직 열리지 않았습니다.'
+}
+function paint(){
+ if(!model)return;
+ let sel=Number($('pick').value),alpha=Number($('alpha').value)/100;
+ ctx.globalAlpha=1;ctx.drawImage(model.photo,0,0);const unit=Math.max(1,cv.width/1000);
+ for(const [i,m] of model.list.entries()){
+  if(sel!==-1&&i!==sel)continue;
+  ctx.globalAlpha=alpha;if(m.surface)ctx.drawImage(m.surface,m.x,m.y);ctx.globalAlpha=1;
+  const [l,t,r,b]=m.box;ctx.strokeStyle=m.color;ctx.lineWidth=1.6*unit;
+  if($('boxes').checked)ctx.strokeRect(l,t,r-l,b-t);
+  if($('ids').checked){ctx.font='bold '+(14*unit)+'px sans-serif';let x=Math.min(l,cv.width-32*unit),y=Math.max(18*unit,t);
+   ctx.fillStyle='#142e31';ctx.fillRect(x,y-18*unit,31*unit,18*unit);ctx.fillStyle=m.color;ctx.fillText(String(i+1),x+3*unit,y-4*unit)}
+ }
+}
+async function unpack(s,len){
+ const data=Uint8Array.from(atob(s),x=>x.charCodeAt(0)), stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate')).getReader();
+ const out=new Uint8Array(len);let used=0;
+ try{while(true){let p=await stream.read();if(p.done)break;must(used+p.value.length<=len,'마스크 길이 초과');out.set(p.value,used);used+=p.value.length}}
+ finally{await stream.cancel()}
+ must(used===len,'마스크 복원 실패');return out
+}
+async function load(){
+ reset(false);const seq=request;let img;
+ try{
+  const pic=$('photo').files[0], jf=$('json').files[0];must(pic&&jf,'사진과 예측 JSON을 모두 선택하세요.');
+  $('status').textContent='파일과 픽셀을 확인 중입니다.';$('apply').disabled=true;
+  must(pic.size<32*1024*1024 && jf.size<32*1024*1024 && ['image/png','image/jpeg'].includes(pic.type),'32 MiB 미만의 PNG 또는 JPEG와 JSON이 필요합니다.');
+  const r=JSON.parse(await jf.text());
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await pic.arrayBuffer()))).map(x=>x.toString(16).padStart(2,'0')).join('');
+  must(hash===r.image_sha256,'다른 사진으로 만든 결과입니다. 원본과 일치하는 JSON을 선택하세요.');
+  must(['Y','H','C'].includes(r.method)&&r.masks.length===r.boxes.length&&r.masks.length<=300,'출력 형식이 다릅니다.');
+  img=await createImageBitmap(pic);must(img.width===r.width&&img.height===r.height&&img.width*img.height<=16777216,'화면 크기 또는 회전 정보가 다릅니다.');
+  let total=0;const list=[];
+  for(const [i,[x,y,w,h,s]] of r.masks.entries()){
+   must(request===seq,'중단');total+=w*h;
+   must([x,y,w,h].every(n=>Number.isSafeInteger(n)&&n>=0)&&x+w<=img.width&&y+h<=img.height&&total<=50331648,'비정상 마스크 크기입니다.');
+   const box=r.boxes[i];must(box.length===4&&box.every(Number.isFinite),'잘못된 상자입니다.');
+   const color=['#5effc1','#ffd469','#85cfff','#ff93da','#e4ff88','#ff9788'][i%6];let surface=null;
+   if(w*h){
+    const data=await unpack(s,Math.ceil(w*h/8));surface=document.createElement('canvas');surface.width=w;surface.height=h;
+    const c=surface.getContext('2d');c.fillStyle=color;
+    const buf=c.createImageData(w,h);
+    const rgb=[1,3,5].map(k=>parseInt(color.slice(k,k+2),16));
+    for(let j=0;j<w*h;j++){if(data[j>>3]&(128>>(j&7))){let z=j*4;buf.data[z]=rgb[0];buf.data[z+1]=rgb[1];buf.data[z+2]=rgb[2];buf.data[z+3]=255}}
+    c.putImageData(buf,0,0)
+   }
+   list.push({x,y,surface,color,box});
+  }
+  must(request===seq,'중단');model={photo:img,list};cv.width=img.width;cv.height=img.height;cv.hidden=false;$('empty').hidden=true;
+  list.forEach((m,i)=>$('pick').add(new Option(String(i+1)+(m.surface?'':' · 빈 마스크'),String(i))));
+  $('status').textContent=r.method+' 방식 · 관측 '+list.length+'건 · 빈 마스크 '+list.filter(a=>!a.surface).length+'건';paint()
+ }catch(e){if(img&&(!model||model.photo!==img))img.close();if(request===seq)$('status').textContent='열지 못했습니다. '+e.message}
+ finally{if(request===seq)$('apply').disabled=false}
+}
+$('apply').onclick=load;$('clear').onclick=()=>reset(true);
+for(const id of ['photo','json'])$(id).onchange=()=>reset(false);
+for(const id of ['pick','alpha','boxes','ids'])$(id).oninput=paint;
+</script>
+</body></html>
