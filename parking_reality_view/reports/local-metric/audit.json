@@ -1,0 +1,21 @@
+{
+  "dev": {
+    "actions": 72,
+    "geometry": 48,
+    "points": 1330905,
+    "reference": 45,
+    "streams": 4,
+    "windows": 661
+  },
+  "mismatches": 0,
+  "ordered_draws": 729,
+  "paired_intervals": 3,
+  "test": {
+    "actions": 432,
+    "geometry": 288,
+    "points": 15106984,
+    "reference": 165,
+    "streams": 24,
+    "windows": 14260
+  }
+}

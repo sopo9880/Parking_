@@ -1,0 +1,467 @@
+{
+  "counts": {
+    "A": {
+      "far": {
+        "exact": 224,
+        "high": 27,
+        "hit": 225,
+        "lost": 1,
+        "low": 24,
+        "n": 276,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 4926,
+        "high": 839,
+        "hit": 4902,
+        "lost": 130,
+        "low": 1117,
+        "n": 6858,
+        "recovered": 154,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 2399,
+        "high": 532,
+        "hit": 2364,
+        "lost": 190,
+        "low": 665,
+        "n": 3561,
+        "recovered": 225,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 7549,
+        "high": 1398,
+        "hit": 7491,
+        "lost": 321,
+        "low": 1806,
+        "n": 10695,
+        "recovered": 379,
+        "unavailable": 0
+      }
+    },
+    "B": {
+      "far": {
+        "exact": 73,
+        "high": 0,
+        "hit": 71,
+        "lost": 12,
+        "low": 205,
+        "n": 276,
+        "recovered": 14,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 1819,
+        "high": 0,
+        "hit": 2021,
+        "lost": 541,
+        "low": 4837,
+        "n": 6858,
+        "recovered": 339,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 964,
+        "high": 0,
+        "hit": 1419,
+        "lost": 755,
+        "low": 2142,
+        "n": 3561,
+        "recovered": 300,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 2856,
+        "high": 0,
+        "hit": 3511,
+        "lost": 1308,
+        "low": 7184,
+        "n": 10695,
+        "recovered": 653,
+        "unavailable": 0
+      }
+    },
+    "E": {
+      "far": {
+        "exact": 276,
+        "high": 0,
+        "hit": 276,
+        "lost": 0,
+        "low": 0,
+        "n": 276,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 6858,
+        "high": 3,
+        "hit": 6807,
+        "lost": 0,
+        "low": 48,
+        "n": 6858,
+        "recovered": 51,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 3561,
+        "high": 3,
+        "hit": 3360,
+        "lost": 0,
+        "low": 198,
+        "n": 3561,
+        "recovered": 201,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 10695,
+        "high": 6,
+        "hit": 10443,
+        "lost": 0,
+        "low": 246,
+        "n": 10695,
+        "recovered": 252,
+        "unavailable": 0
+      }
+    },
+    "G": {
+      "far": {
+        "exact": 276,
+        "high": 0,
+        "hit": 276,
+        "lost": 0,
+        "low": 0,
+        "n": 276,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 6858,
+        "high": 0,
+        "hit": 6858,
+        "lost": 0,
+        "low": 0,
+        "n": 6858,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 3561,
+        "high": 24,
+        "hit": 3529,
+        "lost": 0,
+        "low": 8,
+        "n": 3561,
+        "recovered": 32,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 10695,
+        "high": 24,
+        "hit": 10663,
+        "lost": 0,
+        "low": 8,
+        "n": 10695,
+        "recovered": 32,
+        "unavailable": 0
+      }
+    },
+    "H": {
+      "far": {
+        "exact": 276,
+        "high": 1,
+        "hit": 275,
+        "lost": 0,
+        "low": 0,
+        "n": 276,
+        "recovered": 1,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 6801,
+        "high": 49,
+        "hit": 6786,
+        "lost": 9,
+        "low": 23,
+        "n": 6858,
+        "recovered": 24,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 3531,
+        "high": 62,
+        "hit": 3442,
+        "lost": 9,
+        "low": 57,
+        "n": 3561,
+        "recovered": 98,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 10608,
+        "high": 112,
+        "hit": 10503,
+        "lost": 18,
+        "low": 80,
+        "n": 10695,
+        "recovered": 123,
+        "unavailable": 0
+      }
+    },
+    "L": {
+      "far": {
+        "exact": 276,
+        "high": 0,
+        "hit": 276,
+        "lost": 0,
+        "low": 0,
+        "n": 276,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 6849,
+        "high": 0,
+        "hit": 6823,
+        "lost": 1,
+        "low": 35,
+        "n": 6858,
+        "recovered": 27,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 3554,
+        "high": 6,
+        "hit": 3487,
+        "lost": 2,
+        "low": 68,
+        "n": 3561,
+        "recovered": 69,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 10679,
+        "high": 6,
+        "hit": 10586,
+        "lost": 3,
+        "low": 103,
+        "n": 10695,
+        "recovered": 96,
+        "unavailable": 0
+      }
+    },
+    "P": {
+      "far": {
+        "exact": 276,
+        "high": 0,
+        "hit": 276,
+        "lost": 0,
+        "low": 0,
+        "n": 276,
+        "recovered": 0,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 6858,
+        "high": 0,
+        "hit": 6847,
+        "lost": 0,
+        "low": 11,
+        "n": 6858,
+        "recovered": 11,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 3561,
+        "high": 7,
+        "hit": 3505,
+        "lost": 0,
+        "low": 49,
+        "n": 3561,
+        "recovered": 56,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 10695,
+        "high": 7,
+        "hit": 10628,
+        "lost": 0,
+        "low": 60,
+        "n": 10695,
+        "recovered": 67,
+        "unavailable": 0
+      }
+    },
+    "S": {
+      "far": {
+        "exact": 186,
+        "high": 60,
+        "hit": 187,
+        "lost": 4,
+        "low": 29,
+        "n": 276,
+        "recovered": 3,
+        "unavailable": 0
+      },
+      "medium": {
+        "exact": 4936,
+        "high": 1273,
+        "hit": 4876,
+        "lost": 88,
+        "low": 709,
+        "n": 6858,
+        "recovered": 148,
+        "unavailable": 0
+      },
+      "near": {
+        "exact": 2410,
+        "high": 747,
+        "hit": 2355,
+        "lost": 127,
+        "low": 459,
+        "n": 3561,
+        "recovered": 182,
+        "unavailable": 0
+      },
+      "new": {
+        "exact": 7532,
+        "high": 2080,
+        "hit": 7418,
+        "lost": 219,
+        "low": 1197,
+        "n": 10695,
+        "recovered": 333,
+        "unavailable": 0
+      }
+    }
+  },
+  "joint": {
+    "A": 15,
+    "P": 3152,
+    "both": 7476,
+    "neither": 52
+  },
+  "macro": {
+    "A": 0.6719878226759245,
+    "B": 0.3087738256969925,
+    "E": 0.97298831260925,
+    "G": 0.996568617094452,
+    "H": 0.9814477963937671,
+    "L": 0.9863520166734474,
+    "P": 0.9908029901292873,
+    "S": 0.6926730636391085
+  },
+  "scenes": {
+    "15": {
+      "macro_sum": {
+        "A": 25.22716226804662,
+        "B": 12.664245989362088,
+        "E": 32.18491811262334,
+        "G": 32.82012288786483,
+        "H": 32.87440779367774,
+        "L": 32.71805521869189,
+        "P": 32.81214460883391,
+        "S": 23.255658160403243
+      },
+      "scope": {
+        "before": 33,
+        "eligible": 640,
+        "opportunities": 701,
+        "tracks": 33
+      }
+    },
+    "17": {
+      "macro_sum": {
+        "A": 12.697613308351727,
+        "B": 6.001598402297941,
+        "E": 17.95630613535737,
+        "G": 17.967058823529413,
+        "H": 17.973333333333333,
+        "L": 17.942231237322517,
+        "P": 17.936755793226382,
+        "S": 12.969638034172036
+      },
+      "scope": {
+        "before": 18,
+        "eligible": 337,
+        "opportunities": 390,
+        "tracks": 18
+      }
+    },
+    "19": {
+      "macro_sum": {
+        "A": 15.02113153253504,
+        "B": 5.484303725262978,
+        "E": 22.45926240332013,
+        "G": 22.843567251461987,
+        "H": 22.21548607181035,
+        "L": 22.204634869731077,
+        "P": 22.80040715588254,
+        "S": 15.864560220743016
+      },
+      "scope": {
+        "before": 23,
+        "eligible": 428,
+        "opportunities": 464,
+        "tracks": 23
+      }
+    },
+    "24": {
+      "macro_sum": {
+        "A": 21.330639519224665,
+        "B": 10.368609485645827,
+        "E": 34.22920629917803,
+        "G": 35.87501748337662,
+        "H": 34.530647935462405,
+        "L": 35.35413418056054,
+        "P": 35.30444721420691,
+        "S": 22.489823696687434
+      },
+      "scope": {
+        "before": 36,
+        "eligible": 816,
+        "opportunities": 910,
+        "tracks": 36
+      }
+    },
+    "25": {
+      "macro_sum": {
+        "A": 21.354371395524637,
+        "B": 15.461924719949904,
+        "E": 32.203294574767405,
+        "G": 32.97281639928699,
+        "H": 32.688752084655896,
+        "L": 32.91547789387579,
+        "P": 32.884056262643476,
+        "S": 22.665268114336364
+      },
+      "scope": {
+        "before": 33,
+        "eligible": 736,
+        "opportunities": 805,
+        "tracks": 33
+      }
+    },
+    "28": {
+      "macro_sum": {
+        "A": 20.622975299252243,
+        "B": 3.437189523060962,
+        "E": 29.293990556153986,
+        "G": 29.92778791182037,
+        "H": 29.507841557182,
+        "L": 29.504365484324595,
+        "P": 29.671106257573506,
+        "S": 22.587491783223687
+      },
+      "scope": {
+        "before": 30,
+        "eligible": 608,
+        "opportunities": 666,
+        "tracks": 30
+      }
+    }
+  },
+  "supplement": true
+}

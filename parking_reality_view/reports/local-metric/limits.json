@@ -1,0 +1,81 @@
+{
+  "conditions": {
+    "C": {
+      "B": {
+        "bound": 5,
+        "high": 0.7809244242305956,
+        "low": 0.5760179508446309,
+        "matches": 5,
+        "median_error": 0.18549468485001686,
+        "outside": 6,
+        "scenes": 6
+      },
+      "C": {
+        "bound": 0,
+        "high": 0.3258020656632196,
+        "low": 0.2873737236848966,
+        "matches": 6,
+        "median_error": 0.14529235317623282,
+        "outside": 0,
+        "scenes": 6
+      },
+      "N": {
+        "bound": 2,
+        "high": 0.5257210159988658,
+        "low": 0.428126644002089,
+        "matches": 4,
+        "median_error": 0.09830630196243156,
+        "outside": 0,
+        "scenes": 6
+      },
+      "X": {
+        "bound": 0,
+        "high": 0.5762933717714244,
+        "low": 0.4347457719427502,
+        "matches": 4,
+        "median_error": 0.10082003732476055,
+        "outside": 2,
+        "scenes": 6
+      }
+    },
+    "P": {
+      "B": {
+        "bound": 5,
+        "high": 0.7778663037937563,
+        "low": 0.5556247790319743,
+        "matches": 5,
+        "median_error": 0.1608162815438504,
+        "outside": 6,
+        "scenes": 6
+      },
+      "C": {
+        "bound": 0,
+        "high": 0.32674540703270066,
+        "low": 0.2903574252703215,
+        "matches": 6,
+        "median_error": 0.15917955672822515,
+        "outside": 0,
+        "scenes": 6
+      },
+      "N": {
+        "bound": 2,
+        "high": 0.5217071620372674,
+        "low": 0.41645227459147094,
+        "matches": 4,
+        "median_error": 0.09388280221558493,
+        "outside": 0,
+        "scenes": 6
+      },
+      "X": {
+        "bound": 0,
+        "high": 0.5812004741227743,
+        "low": 0.4297813138829752,
+        "matches": 5,
+        "median_error": 0.09819400876569959,
+        "outside": 1,
+        "scenes": 6
+      }
+    }
+  },
+  "exploratory": true
+}
