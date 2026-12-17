@@ -1,0 +1,73 @@
+{
+  "code": {
+    "local_metric/data_lm.py": "a1b0cfda667502d0ba572c01bb26f66cdfdd4e72574f630c4fd27e8862e759eb",
+    "local_metric/metric.py": "f88b3c97ee2f363b1592a646cc83c84c3c1800cfd6b0983471e6003cddaaf595",
+    "local_metric/scene_lm.py": "e105a589bb92d4581673d97cd5eed30e48af102e7efdae8050a1b8c8d8770b26",
+    "motion_sign/corpus.py": "a76b6e1c0eca7b3e29a5e772ec370b42d7e8090a83d57cdbfff9477a5673eeba",
+    "motion_sign/sources.py": "c7fec51e2094ff5e10d4e6df9074fbd60533db7f582b9689c77c3a5c214cd60d",
+    "row_completion/PROTOCOL_ko.md": "628d97cfea81278e8818bf2e67ef115be72049ac7adcfba17c21defd9cf1469b",
+    "row_completion/decision_rc.py": "a6eaa57f6d5cea390f3f77a1598d965ddb90952b0b829afc7d7c1711f74dfd21",
+    "row_completion/measure_rc.py": "fe14cbb45bec114f97d608291fdc120fb92c0e32b03830bc509c96efc2a6efa0",
+    "row_completion/predict.py": "059246e8f83ad7c2b4c525759c45fc7f63719192e3172607b5cd452fea312fc7",
+    "row_completion/rows.py": "b6e383f30eb1550def58aa0dc4afca81bfd2ca9d2c85155138b7155b29ba3717",
+    "row_completion/settings.py": "09687ddddd908ca04b1f7570010528bee68a7703c77ca9201cfdaf2954745fcc"
+  },
+  "scenes": {
+    "1": {
+      "A": {
+        "arrays": "6079d3a99b22161106d2a68f3af66fa5e9b663d0ebe33178eeec1105ab385a2d",
+        "samples": {
+          "base": 85,
+          "bias": 85,
+          "clean": 167,
+          "few": 5,
+          "half": 45,
+          "severe": 85,
+          "sparse": 14
+        }
+      }
+    },
+    "2": {
+      "A": {
+        "arrays": "46808a77d294b9446ddd48c7a0a1b14be4d4b9258ff78dc538579a892461653e",
+        "samples": {
+          "base": 79,
+          "bias": 79,
+          "clean": 170,
+          "few": 5,
+          "half": 38,
+          "severe": 79,
+          "sparse": 18
+        }
+      }
+    },
+    "10": {
+      "A": {
+        "arrays": "250d50fc0b6fb730e0de7f6151f5a90e0f1bb8c407ae841b40cc9d68995a4671",
+        "samples": {
+          "base": 121,
+          "bias": 121,
+          "clean": 246,
+          "few": 5,
+          "half": 58,
+          "severe": 121,
+          "sparse": 32
+        }
+      }
+    },
+    "11": {
+      "A": {
+        "arrays": "5f2771bcd8b2333bca502867ea278621f845c788c339ae805143bef212f8fd15",
+        "samples": {
+          "base": 114,
+          "bias": 114,
+          "clean": 247,
+          "few": 5,
+          "half": 62,
+          "severe": 114,
+          "sparse": 26
+        }
+      }
+    }
+  }
+}

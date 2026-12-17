@@ -1,0 +1,66 @@
+{
+  "audit": {
+    "changed_targets": 0,
+    "kept_F": 140,
+    "kept_R": 243,
+    "kept_V": 227,
+    "methods": 168,
+    "mismatches": 0,
+    "quads": 2340,
+    "sensors": 28,
+    "suggestions": 6526,
+    "views": 4
+  },
+  "distinct_reference_cells": {
+    "F": {
+      "samples": 229,
+      "two_views_or_times": 51,
+      "unique": 162
+    },
+    "F265": {
+      "samples": 241,
+      "two_views_or_times": 59,
+      "unique": 164
+    },
+    "F285": {
+      "samples": 229,
+      "two_views_or_times": 55,
+      "unique": 160
+    },
+    "M": {
+      "samples": 71,
+      "two_views_or_times": 8,
+      "unique": 63
+    },
+    "R": {
+      "samples": 245,
+      "two_views_or_times": 58,
+      "unique": 168
+    },
+    "V": {
+      "samples": 230,
+      "two_views_or_times": 51,
+      "unique": 164
+    },
+    "natural": {
+      "samples": 793,
+      "two_views_or_times": 219,
+      "unique": 332
+    },
+    "real_R": {
+      "samples": 27,
+      "two_views_or_times": 9,
+      "unique": 17
+    },
+    "real_V": {
+      "samples": 22,
+      "two_views_or_times": 6,
+      "unique": 15
+    },
+    "target": {
+      "samples": 1132,
+      "two_views_or_times": 342,
+      "unique": 362
+    }
+  }
+}
