@@ -159,6 +159,32 @@ class Intervention(unittest.TestCase):
         image(out,ref,15,10,dict(stats=stat),Counter())
         audit_field(out,15,10,dict(site=field(out,(10,15))),Counter())
 
+    def test_randomized_two_scorers(self):
+        rng=np.random.default_rng(33157)
+        checks=Counter()
+        for j in range(512):
+            W,H=72,56
+            boxes=[]; raw=[]; alt=[]; items=[]
+            for _ in range(j%9):
+                x,y=map(int,rng.integers(0,[W-26,H-22]))
+                r,t=(rng.integers(7,[26,22])+[x,y]).tolist()
+                if rng.random()<.9:
+                    items.append(dict(bbox=[x,y,r-x,t-y],segmentation=[[x,y,r,y,r,t,x,t]]))
+                if rng.random()<.9:
+                    b=np.clip(np.float64([x,y,r,t])+rng.normal(0,.8,size=4),0,[W,H,W,H])
+                    boxes.append(b.tolist())
+                    m=np.zeros((H,W),np.uint8)
+                    m[y:t,x:r]=1
+                    raw.append(np.roll(m,+1,axis=1))
+                    alt.append(np.roll(m,-1,axis=0))
+            data=fake(boxes,raw,zoom=alt)
+            ref=dict(zone=[0,0,W-11,H-6],items=items)
+            x,y=list(score(data,ref,(H,W)))
+            image(data,ref,W,H,dict(stats=x[1],full=y[1]),checks)
+            audit_field(data,W,H,dict(site=field(data,(H,W))),checks)
+        self.assertEqual(checks['values'],133120)
+        self.assertEqual(checks['panel_values'],5632)
+
     def test_cluster_bootstrap(self):
         d = {str(i):table() for i in range(4)}
         for i, v in enumerate(d.values()):
