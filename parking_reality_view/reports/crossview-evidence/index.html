@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>CE01 · 같은 차를 두 번 셌을까?</title>
+<style>
+:root{--ink:#112b39;--muted:#506876;--green:#057860;--aqua:#39d6b6;--gold:#f7bb52;--red:#bd4333;--blue:#204eee;--line:#d9e3e9;--paper:#f4f7f7;--signal:#fd6449}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Noto Sans KR",Arial,sans-serif;word-break:keep-all;line-height:1.45;font-size:clamp(16px,1.43vw,24px);font-variant-numeric:tabular-nums}
+main{max-width:1740px;min-height:100vh;margin:auto;padding:2.6vh 5vw 2vh;display:flex;flex-direction:column}
+header,nav,footer,.line,.tabs,.legend{display:flex;align-items:center;gap:.78em;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}
+header{padding-bottom:1.75vh;border-bottom:1px solid #cdd8dd;font-size:.82em}
+.lab{display:flex;gap:.75em;align-items:center;font:700 1em/1.2 "Segoe UI",sans-serif;color:var(--ink);letter-spacing:.08em}
+.logo{display:inline-grid;grid-template-columns:repeat(3,1fr);gap:4px;align-items:end;height:1.65em}
+.logo i{width:.39em;height:1.25em;background:var(--blue);transform:skew(-12deg)}
+.logo i:nth-child(2){height:1.65em}.logo i:nth-child(3){height:.85em}
+button{display:inline-flex;align-items:center;justify-content:center;min-height:2em;cursor:pointer;font:inherit;font-weight:700;color:var(--muted);background:none;border:1px solid transparent;border-radius:8px;padding:.34em .62em}
+button[aria-pressed=true],button:hover{color:white;background:var(--ink)}
+button:focus-visible{outline:solid 3px var(--blue);outline-offset:3px}
+nav{gap:.12em}.tabs{gap:.25em;font-size:.78em}.tabs button{background:#eef2f3;color:var(--ink)}.tabs button[aria-pressed=true]{background:var(--blue);color:#fff}
+article{flex:1;display:flex;flex-direction:column;justify-content:center}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,3.36vw,60px);line-height:1.21;letter-spacing:-.065em;font-weight:750}
+h2{font-size:1.13em;letter-spacing:-.045em;line-height:1.34}
+.preface{margin:2.4vh 0 2.5vh}
+.eyebrow{font:700 .78em/1.4 "Segoe UI","Malgun Gothic",sans-serif;color:var(--blue);letter-spacing:.06em;margin-bottom:.65em}
+.intro{color:var(--muted);margin-top:.6em;letter-spacing:-.02em}
+.layout{display:grid;grid-template-columns:1.45fr 1fr;gap:1.05em;min-height:39vh}
+.equal{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:1.05em;padding:1.45em;display:flex;flex-direction:column;justify-content:space-between;gap:.88em;min-width:0}
+.dark{background:var(--ink);color:white;border:none}.dark .small,.dark .note{color:#c2d4dc}
+.note,.small{font-size:.83em;color:var(--muted);line-height:1.57}
+.small{font-size:.76em;font-weight:650}
+.num{font:750 clamp(45px,5.76vw,100px)/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:-.045em;white-space:nowrap}
+.mid{font:750 clamp(32px,3.9vw,69px)/1.13 "Segoe UI",Arial,sans-serif;letter-spacing:-.04em}
+.arrow{font-size:.74em;font-weight:400;padding:0 .18em;vertical-align:.07em}
+.teal{color:var(--green)}.bright{color:var(--aqua)}.gold{color:var(--gold)}.red{color:var(--red)}.blue{color:var(--blue)}
+.legend{font-size:.76em;gap:1.2em;color:var(--muted)}.dot{display:inline-block;vertical-align:middle;background:var(--aqua);height:.7em;width:.7em;border-radius:50%;margin-right:.35em}
+.bar{border-radius:.42em;overflow:hidden;display:flex;height:2em;background:#eef3f4;align-items:stretch;margin:.25em 0}
+.bar span{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--ink);min-width:0;overflow:hidden}
+.bar .full{background:var(--aqua)}.bar .untested{background:repeating-linear-gradient(128deg,#fbd281 0,#fbd281 8px,#ffdda1 8px,#ffdda1 13px)}
+.bar .err{background:#ff9079}.bar .obs{background:var(--ink);color:white}.bar .neutral{background:#a9bec9}
+.trend{display:grid;grid-template-columns:4.5em 1fr 3.4em;align-items:center;gap:.7em}
+.trend .bar{height:.85em}.trend b{text-align:right}
+.notice{display:flex;gap:1em;border-left:4px solid var(--blue);padding:.32em .8em;font-size:.92em;font-weight:650;margin:2.5vh 0}
+footer{border-top:1px solid #cdd8dd;padding-top:1.6vh;font-size:.78em;color:var(--muted)}
+.action{border-color:#9eafb8}.next{background:var(--ink);color:#fff}.buttons{display:flex;gap:.36em}
+.strip{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin-top:.5em;align-items:end;height:2.1em}
+.strip i{background:#dce7ea;height:14%;border-radius:3px}.strip i.on{height:98%;background:var(--blue)}
+.schematic{width:100%;max-height:18vh;display:block;margin:.15em auto}
+.marker{display:inline-flex;background:#fef0da;color:#77480b;font-size:.72em;border-radius:2em;padding:.3em .75em;font-weight:700}
+.huge{font:700 1.78em/1.25 "Segoe UI","Malgun Gothic",sans-serif;letter-spacing:-.055em}
+.metric{border-top:1px solid var(--line);padding-top:.55em}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:.95em}
+th,td{padding:.45em 0;border-bottom:1px solid var(--line);font-weight:700}
+th:first-child,td:first-child{text-align:left}th{font-size:.8em;color:var(--muted)}
+.cell{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.cell i{height:.77em;border-radius:3px}
+.nowrap{white-space:nowrap}
+@media(max-width:1050px){main{padding:1.3em 3vw}.card{padding:1.15em}.layout{gap:.7em}.three{grid-template-columns:repeat(3,minmax(0,1fr))}header{gap:1em}.preface{margin:1.7em 0}.num{font-size:5.1vw}}
+@media(max-width:760px){.layout,.three{grid-template-columns:1fr}.num{font-size:3em}.preface{margin:1.3em 0}.notice{margin:1.3em 0}.card{padding:1.2em}.intro{font-size:.94em}.line{gap:.6em}header{padding-bottom:.7em}.small{font-size:.84em}.note{font-size:.9em}nav{justify-content:space-between;width:100%}nav button{padding:.45em .4em}.tabs button{padding:.55em .6em}.schematic{max-height:165px}footer{padding-bottom:.8em}.action{padding:.55em 1em}.buttons{margin-left:auto}.trend{grid-template-columns:4em 1fr 3.2em}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="lab"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span> PARKING RESEARCH &nbsp; / &nbsp; CE01</div>
+<nav id="nav" aria-label="장면 선택"></nav>
+</header>
+<article id="stage" aria-live="polite"></article>
+<footer>
+<span>CE01 &nbsp; · &nbsp; 비식별 집계와 합성 예시 &nbsp; / &nbsp; 원본 CCTV 미포함</span>
+<div class="buttons"><button class="action" id="prev">← 이전</button><button class="action next" id="next">다음 →</button></div>
+</footer>
+</main>
+<script type="application/json" id="stats">{"joint":[18,64,11,11],"field":[[0.9345717578919843,0.2150691495603479,0.011585689653016207],[0.7954349353824464,0.40998767324676844,0.07980972540467379],[0.40726394346670336,0.13803224162355598,0.03047017115045525]],"links":[20,23,52],"boxes":[507,524,72,74],"debits":[3324,1336,3977],"errors":["12.772","10.991","3.797","4.160"],"table":[["12.772",0,18],["10.991",23,64],["12.694",3,18],["12.722",0,18]]}</script>
+<script>
+"use strict";
+const d=JSON.parse(document.querySelector("#stats").textContent);
+const names=["결론","원리","현장","위치","차감","검산","후속"];
+const $=s=>document.querySelector(s);
+let pageNo=0, state=0;
+const arrow='<span class="arrow">→</span>';
+const fact=(q)=>Number(q).toLocaleString("en-US");
+const bar=(n,m=0,k=0,total=n+m+k)=>'<div class="bar">'+[[n,"full"],[m,"err"],[k,"untested"]].map(([v,c])=>v?'<span class="'+c+'" style="width:'+100*v/total+'%">'+fact(v)+'</span>':"").join("")+'</div>';
+const note=(v)=>'<p class="note">'+v+'</p>';
+const meta=(v)=>'<span class="small">'+v+'</span>';
+const card=(v,theme="")=>'<section class="card '+theme+'">'+v+'</section>';
+const head=v=>'<h2>'+v+'</h2>';
+const headline=(a,b,color="bright")=>'<div class="num">'+a+arrow+'<span class="'+color+'">'+b+'</span></div>';
+const choose=(l)=>'<div class="tabs">'+l.map((s,i)=>'<button data-step="'+i+'" aria-pressed="'+(state===i)+'">'+s+'</button>').join('')+'</div>';
+const line=(a,b)=>'<div class="line">'+a+b+'</div>';
+const row=(label,v,cls)=>'<div class="trend">'+meta(label)+'<div class="bar"><span class="'+cls+'" style="width:'+v*100+'%"></span></div><b>'+v.toFixed(3)+'</b></div>';
+function title(eyebrow,h,sub,body,focus,kind=""){
+ return '<div class="preface"><div class="eyebrow">0'+(pageNo+1)+' / 07 &nbsp; '+eyebrow+'</div><h1>'+h+'</h1><div class="intro">'+sub+'</div></div><div class="layout '+kind+'">'+body+'</div><div class="notice">'+focus+'</div>';
+}
+function verdict(){
+ const [t,x,a,b] = d.joint;
+ const n=state===0?[t,x]:[a,b];
+ return title("결론 &nbsp; / &nbsp; 공개 주차장", "같은 차를 두 번 셌을까?",
+ "세 화면에서 대수와 위치가 함께 맞은 사례가 늘었습니다. 무엇을 뺐는지 되짚어 봤습니다.",
+ card(line(head("동시 일치"),choose(["전체","미확인 차감 없는 사례"]))+
+ '<div>'+meta('기존 T · 기하 확인')+bar(a,0,n[0]-a,x)+'</div>'+
+ '<div>'+meta('새 후보 X · 외관 변화 추가')+bar(b,0,n[1]-b,x)+'</div>'+
+ '<div class="legend"><span><i class="dot"></i>미확인 차감 없음</span><span><i class="dot" style="background:#f7bb52"></i>미확인 차감 포함</span></div>')+
+ card(meta(state?'미확인 차감이 없었던 동시 일치':'대수·위치 동시 일치')+headline(n[0],n[1],state?'bright':'gold')+
+ head(state?'미확인 차감이 없으면 동률입니다.':'겉으로는 '+(x-t)+'건 늘었습니다.')+
+ note('세 화면씩 총 4,571묶음을 비교했습니다. 주석 없는 영역에서 같은 차인지는 별도 문제입니다.'),'dark'),
+ '새로 맞은 '+(x-t)+'건은 모두 미확인 차감만으로 생겼습니다. 현장에서는 한 대도 자동으로 빼지 않았습니다.');
+}
+function car(x,y,color,rotate){
+ return '<g transform="translate('+x+' '+y+') rotate('+rotate+')"><rect x="-17" y="-36" width="34" height="72" rx="10" fill="'+color+'"/><path fill="#1e3847" d="M-13-18 Q0-26 13-18 L10-8 H-10 Z M-11 12 H11 L13 22 Q0 27-13 22 Z"/><path stroke="white" stroke-width="3" stroke-linecap="round" d="M-11-29h6 M5-29h6"/></g>';
+}
+function frame(c){
+ const cur=state===1||state===2;
+ let colors=["#9bacb9",cur&&c!=2?"#fac267":"#3157ea","#c0d3da"];
+ if(c===1)colors.reverse();
+ let cars=colors.map((v,i)=>car(57+i*76,68,v,c===1?170:c===2?12:-12)).join("");
+ return '<svg class="schematic" viewBox="0 0 266 138" role="img" aria-label="합성 주차 장면"><rect width="266" height="138" rx="12" fill="#183746"/><path d="M95 17V121M171 17V121" stroke="#53717f" stroke-width="2"/>'+cars+'<rect x="100" y="25" width="66" height="86" rx="5" stroke="'+(cur&&c!=2?'#ffc657':'#a8eedd')+'" fill="none" stroke-width="2" stroke-dasharray="5 4"/></svg>';
+}
+function example(){
+ return title('합성 예시 &nbsp; / &nbsp; 실제 차량 아님','상자 수가 같아도 외관은 바뀔 수 있습니다',
+ line('같은 화면 안에서 전후를 비교한 뒤, 세 화면의 변화 시점을 대조합니다.',choose(["변화 전","변화 후","시간 기록"])),
+ ["A","B","C"].map((label,i)=>card(line(head('화면 '+label),meta('표시 차량 3대'))+frame(i)+
+ (state===2?'<div><div class="strip">'+Array.from({length:12},(_,j)=>'<i class="'+((i<2?[1,4,9]:[3,7]).includes(j)?'on':'')+'"></i>').join("")+'</div>'+meta('시간 순서 → · 높은 막대가 큰 변화')+'</div>':
+ note(i===2?'가운데 영역의 외관은 그대로입니다.':curText(state))))).join(""),
+ "A와 B의 변화가 동시에 보인다고 같은 차는 아닙니다. 가림이나 비슷한 시간에 움직인 다른 차일 수도 있습니다.", "three");
+}
+function curText(s){return s===0?'가운데 영역에 파란 차가 보입니다.':'가운데가 노란 차로 바뀌었습니다.'}
+function field(){
+ const p=d.field[state], names=["좌하 · 우하","좌상 · 좌하","좌상 · 우하"];
+ return title("현장 &nbsp; / &nbsp; 세 화면의 시차와 위치","가장 강한 신호도 후반에는 약해졌습니다",
+ "48칸씩 자동 분할한 뒤 1초 간격의 변화량을 비교했습니다. 아래는 5 Hz에서 개발 구간 최고점의 추적값입니다.",
+ card(choose(names)+row("개발",p[0],"obs")+row("후반",p[1],"full")+
+ note(["유사한 차순위와의 차이는 "+p[2].toFixed(3)+"입니다. 사전 최소 간격 0.060보다 작습니다.","개발 구간의 양쪽 절반에서 안정된 고유 위치를 얻지 못했습니다.","개발 구간의 최고 상관부터 최소 기준 0.500에 이르지 못했습니다."][state]))+
+ card(meta("두 주기에 걸쳐 살아남은 화면 쌍")+'<div class="num">0 <span class="bright">/ 3</span></div>'+head("현장 중복 차감 보류")+
+ note("두 시점 모두 같은 위치와 시차로 확인했습니다. 가장 높은 값은 설명용으로만 추적했습니다."),"dark"),
+ "촬영 시각의 동기화와 차량의 동일성은 확인되지 않았습니다. 겹치는 영역이 없다는 뜻도 아닙니다.");
+}
+function places(){
+ const [a,b,c]=d.links;
+ let squares=Array.from({length:a+b+c},(_,j)=>'<i style="background:'+(j<a?'#39d6b6':j<a+b?'#ff9079':'#f6cc80')+'"></i>').join('');
+ return title("공개 주차장 &nbsp; / &nbsp; 위치표와 자동차 상자","양쪽에 차가 있어도 서로 다른 곳일 수 있습니다",
+ "9대 중 3대씩 조합했습니다. 처음 15일로 위치를 연결한 뒤, 이후 8일과 공식 주석으로 확인했습니다.",
+ card(line(head("새로 연결한 위치 "+(a+b+c)+"쌍"),meta("한 칸 = 한 위치 쌍"))+'<div class="cell">'+squares+'</div>'+
+ '<div class="legend"><span><i class="dot"></i>같음 '+a+'</span><span><i class="dot" style="background:#ff9079"></i>다름 '+b+'</span><span><i class="dot" style="background:#f6cc80"></i>미확인 '+c+'</span></div>')+
+ card(meta("서로 다른 곳인데 양쪽 모두 차량 상자와 일치")+'<div class="mid">'+d.boxes[0]+' <span class="gold">/ '+d.boxes[1]+'건</span></div>'+head("차량을 찾는 것과 같은 차를 알아보는 것은 다릅니다.")+
+ note("같은 사진 쌍과 위치를 여러 카메라 조합이 공유해도 한 번만 센 관측입니다."),"dark"),
+ "같은 분에 찍힌 서로 다른 위치의 관측만 남겨도 "+d.boxes[3]+"건 중 "+d.boxes[2]+"건에서 두 화면 모두 자동차가 검출됐습니다.");
+}
+function deductions(){
+ const [a,b,c]=d.debits, n=a+b+c;
+ return title("검산 &nbsp; / &nbsp; 주석 점유 기준","수량 오차가 줄어든 이유를 나눠 봤습니다",
+ "공식 위치표의 점유 합집합과 비교했습니다. 화면의 모든 자동차가 공식 위치표 안에 있는 것은 아닙니다.",
+ card(head("X가 T보다 더 뺀 "+fact(n)+"건")+bar(a,b,c)+
+ '<div class="legend"><span><i class="dot"></i>같은 위치</span><span><i class="dot" style="background:#ff9079"></i>다른 위치</span><span><i class="dot" style="background:#f6cc80"></i>미확인</span></div>'+
+ note("같은 위치인 것으로 확인된 차감은 "+(100*a/n).toFixed(1)+"%입니다. 차감 수에는 여러 시각과 조합이 반복됩니다."))+
+ card(meta("평균 절대오차 · 대 / 묶음 · 작을수록 좋음")+head("전체 출력")+'<div class="mid">'+d.errors[0]+arrow+'<span class="bright">'+d.errors[1]+'</span></div>'+head("공식 위치와 대응한 출력만")+'<div class="mid">'+d.errors[2]+arrow+'<span class="gold">'+d.errors[3]+'</span></div>',"dark"),
+ "전체 오차는 줄었지만 공식 위치와 대응한 범위의 오차는 커졌습니다. 누락과 과다 집계가 서로 가려질 수 있습니다.");
+}
+function gates(){
+ return title("대조 &nbsp; / &nbsp; 판정을 바꾸지 않는 진단","날짜를 어긋나게 해도 전체 오차는 줄었습니다",
+ "뒤쪽 카메라의 날짜만 바꾼 N은 새로운 정답 연결이 하나도 없었습니다. 오차 하나로 방법을 고를 수 없는 이유입니다.",
+ card(head("세 화면 묶음 4,571개")+'<table><thead><tr><th>방법</th><th>전체 오차</th><th>오연결</th><th>동시 일치</th></tr></thead><tbody>'+["기존 T","외관 X","날짜 이동 N","기하 확인 G"].map((name,i)=>'<tr><td>'+name+'</td>'+d.table[i].map(v=>'<td>'+v+'</td>').join("")+'</tr>').join("")+'</tbody></table>'+note("전체 오차는 평균 절대오차(대), 오연결은 서로 다른 위치를 이은 쌍 수입니다."))+
+ card(meta("사전 조건 8개 중 통과")+'<div class="num">5 <span class="gold">/ 8</span></div>'+head("세 조건을 충족하지 못했습니다.")+
+ note("오연결, 서로 다른 위치 차감, 미확인 차감이 모두 늘었습니다. 기존 방식을 교체하지 않습니다."),"dark"),
+ "추가 기하 확인 G는 새 연결 2쌍 모두 같은 위치였지만 대수와 위치가 동시에 맞은 횟수는 늘지 않았습니다.");
+}
+function next(){
+ return title("다음 검증 &nbsp; / &nbsp; 수동 주차면 설정 없이","지금 필요한 것은 대수를 더 빼는 규칙이 아닙니다",
+ "현재 확보한 근거와, 실제 시설 내 차량 수를 확인하는 데 필요한 기준을 구분했습니다.",
+ card(meta("01 · 화면 안의 차량")+'<div class="mid teal">6 / 94</div>'+head("세 화면 대수 동시 일치")+note("기존 화면별 대수 기록과의 비교입니다. 검수자 두 명의 72화면 서식은 각각 비어 있습니다."))+
+ card(meta("02 · 화면 간 위치")+'<div class="mid blue">39 / 45</div>'+head("기록된 양성 위치 근처 검출")+note("같은 화면의 제한된 양성 표본입니다. 검출되지 않은 차량까지 포함한 전체 위치 정확도가 아닙니다."))+
+ card(meta("03 · 시설 고유 대수")+'<div class="huge bright">아직 미확인</div>'+head("시각과 동일 차량 대조 필요")+note("촬영 시각이 맞는 세 원본을 확보한 뒤 같은 차·다른 차·판단 불가를 독립적으로 확인해야 합니다."),"dark"),
+ "현장 원본이나 차량 식별 정보는 공개하지 않았습니다. 시연은 숫자 집계와 직접 그린 예시만으로 구성했습니다.","three");
+}
+const screens=[verdict,example,field,places,deductions,gates,next];
+function show(n=0,s=0){
+ pageNo=(n+screens.length)%screens.length;state=s;
+ $("#nav").innerHTML=names.map((v,i)=>'<button aria-pressed="'+(i===pageNo)+'" data-page="'+i+'">'+v+'</button>').join("");
+ $("#stage").innerHTML=screens[pageNo]();
+ $("#next").textContent=pageNo===screens.length-1?"처음으로 ↺":"다음 →";
+}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button");if(!t)return;
+ if(t.dataset.page!==undefined){show(+t.dataset.page);window.scrollTo(0,0)}
+ else if(t.dataset.step!==undefined)show(pageNo,+t.dataset.step);
+ else if(t.id==="prev"||t.id==="next"){show(pageNo+(t.id==="prev"?-1:1));window.scrollTo(0,0)}
+});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){show(pageNo+(e.key==="ArrowRight"?1:-1));window.scrollTo(0,0)}});
+show();
+</script>
+</body>
+</html>
