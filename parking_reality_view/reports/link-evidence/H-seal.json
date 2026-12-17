@@ -1,0 +1,19 @@
+{
+  "code": {
+    "WITNESS_ko.md": "c06239bbedda7dc354585f99437a6a8b2434c03bc188545cb96ae17ed112a39f",
+    "witness.py": "44964b4e74b9241ee7a1ce9dab9cf67cabaac923ef662dc65e280525cd15c5cc"
+  },
+  "images": 2055,
+  "private": "fa5d03be3a4ecf13ec3157f5fcf75ff9485b7d1d2f3807f513424eb01a1918ef",
+  "source": "82772be3eff5877deee2af0a8fafc1e9ea5c71b7edf9692e22880cedf8956033",
+  "usage": {
+    "computed": 648,
+    "reused": 1407
+  },
+  "vm": {
+    "n": 1818,
+    "plan": "426c1c50fa31ad3be551726ad19ff802a286ed3fee5228cb8915f95f5b139688",
+    "rows": "e56dc1d9546f2e6aaf49d0b1dc6b4785cd27d92f06dc999c24a0f0ac0e313bab"
+  },
+  "weights": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5"
+}
