@@ -1,0 +1,2106 @@
+{
+  "1": {
+    "A": {
+      "base_120": {
+        "positions": {
+          "D": {
+            "hit": 76,
+            "lane": 0,
+            "natural": 14,
+            "outside": 3,
+            "pred": 79
+          },
+          "H": {
+            "hit": 69,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 69
+          },
+          "J": {
+            "hit": 70,
+            "lane": 2,
+            "natural": 14,
+            "outside": 5,
+            "pred": 75
+          },
+          "K": {
+            "hit": 75,
+            "lane": 0,
+            "natural": 13,
+            "outside": 3,
+            "pred": 78
+          },
+          "R": {
+            "hit": 76,
+            "lane": 2,
+            "natural": 14,
+            "outside": 6,
+            "pred": 82
+          },
+          "T": {
+            "hit": 76,
+            "lane": 0,
+            "natural": 14,
+            "outside": 3,
+            "pred": 79
+          },
+          "V": {
+            "hit": 69,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 69
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 1,
+            "empty": 1,
+            "evidence": 274,
+            "road": 137
+          },
+          "J": {
+            "cell": 22,
+            "empty": 0,
+            "evidence": 274,
+            "road": 13
+          },
+          "K": {
+            "cell": 4,
+            "empty": 3,
+            "evidence": 427,
+            "road": 155
+          },
+          "T": {
+            "cell": 1,
+            "empty": 1,
+            "evidence": 274,
+            "road": 137
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 280
+        }
+      },
+      "base_30": {
+        "positions": {
+          "D": {
+            "hit": 76,
+            "lane": 2,
+            "natural": 14,
+            "outside": 6,
+            "pred": 82
+          },
+          "H": {
+            "hit": 69,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 69
+          },
+          "J": {
+            "hit": 72,
+            "lane": 2,
+            "natural": 14,
+            "outside": 6,
+            "pred": 78
+          },
+          "K": {
+            "hit": 75,
+            "lane": 2,
+            "natural": 13,
+            "outside": 6,
+            "pred": 81
+          },
+          "R": {
+            "hit": 76,
+            "lane": 2,
+            "natural": 14,
+            "outside": 6,
+            "pred": 82
+          },
+          "T": {
+            "hit": 76,
+            "lane": 2,
+            "natural": 14,
+            "outside": 6,
+            "pred": 82
+          },
+          "V": {
+            "hit": 69,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 69
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 122,
+            "road": 96
+          },
+          "J": {
+            "cell": 17,
+            "empty": 0,
+            "evidence": 122,
+            "road": 6
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 181,
+            "road": 114
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 122,
+            "road": 96
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 280
+        }
+      },
+      "bias_120": {
+        "positions": {
+          "D": {
+            "hit": 74,
+            "lane": 0,
+            "natural": 14,
+            "outside": 1,
+            "pred": 75
+          },
+          "H": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 67
+          },
+          "J": {
+            "hit": 62,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 65
+          },
+          "K": {
+            "hit": 73,
+            "lane": 0,
+            "natural": 13,
+            "outside": 0,
+            "pred": 73
+          },
+          "R": {
+            "hit": 74,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 77
+          },
+          "T": {
+            "hit": 74,
+            "lane": 0,
+            "natural": 14,
+            "outside": 1,
+            "pred": 75
+          },
+          "V": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 67
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 247,
+            "road": 154
+          },
+          "J": {
+            "cell": 41,
+            "empty": 0,
+            "evidence": 247,
+            "road": 13
+          },
+          "K": {
+            "cell": 4,
+            "empty": 3,
+            "evidence": 414,
+            "road": 182
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 247,
+            "road": 154
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 280
+        }
+      },
+      "bias_30": {
+        "positions": {
+          "D": {
+            "hit": 74,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 77
+          },
+          "H": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 67
+          },
+          "J": {
+            "hit": 65,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 68
+          },
+          "K": {
+            "hit": 73,
+            "lane": 1,
+            "natural": 13,
+            "outside": 3,
+            "pred": 76
+          },
+          "R": {
+            "hit": 74,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 77
+          },
+          "T": {
+            "hit": 74,
+            "lane": 1,
+            "natural": 14,
+            "outside": 3,
+            "pred": 77
+          },
+          "V": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 0,
+            "pred": 67
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 116,
+            "road": 114
+          },
+          "J": {
+            "cell": 32,
+            "empty": 0,
+            "evidence": 116,
+            "road": 5
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 175,
+            "road": 140
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 116,
+            "road": 114
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 280
+        }
+      },
+      "clean_120": {
+        "positions": {
+          "D": {
+            "hit": 19,
+            "lane": 2,
+            "natural": 19,
+            "outside": 8,
+            "pred": 27
+          },
+          "H": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 2,
+            "pred": 21
+          },
+          "J": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "K": {
+            "hit": 17,
+            "lane": 2,
+            "natural": 17,
+            "outside": 7,
+            "pred": 24
+          },
+          "R": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "T": {
+            "hit": 19,
+            "lane": 2,
+            "natural": 19,
+            "outside": 8,
+            "pred": 27
+          },
+          "V": {
+            "hit": 20,
+            "lane": 0,
+            "natural": 20,
+            "outside": 2,
+            "pred": 22
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 1,
+            "empty": 1,
+            "evidence": 276,
+            "road": 135
+          },
+          "J": {
+            "cell": 22,
+            "empty": 0,
+            "evidence": 276,
+            "road": 13
+          },
+          "K": {
+            "cell": 4,
+            "empty": 3,
+            "evidence": 427,
+            "road": 154
+          },
+          "T": {
+            "cell": 1,
+            "empty": 1,
+            "evidence": 276,
+            "road": 135
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 198
+        }
+      },
+      "clean_30": {
+        "positions": {
+          "D": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "H": {
+            "hit": 20,
+            "lane": 0,
+            "natural": 20,
+            "outside": 2,
+            "pred": 22
+          },
+          "J": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "K": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "R": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "T": {
+            "hit": 20,
+            "lane": 5,
+            "natural": 20,
+            "outside": 15,
+            "pred": 35
+          },
+          "V": {
+            "hit": 20,
+            "lane": 0,
+            "natural": 20,
+            "outside": 2,
+            "pred": 22
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 122,
+            "road": 95
+          },
+          "J": {
+            "cell": 16,
+            "empty": 0,
+            "evidence": 122,
+            "road": 6
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 181,
+            "road": 113
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 122,
+            "road": 95
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 198,
+          "natural": 198,
+          "road": 666,
+          "target": 198
+        }
+      }
+    }
+  },
+  "10": {
+    "A": {
+      "base_120": {
+        "positions": {
+          "D": {
+            "hit": 66,
+            "lane": 4,
+            "natural": 2,
+            "outside": 12,
+            "pred": 99
+          },
+          "H": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 87
+          },
+          "J": {
+            "hit": 44,
+            "lane": 5,
+            "natural": 2,
+            "outside": 14,
+            "pred": 72
+          },
+          "K": {
+            "hit": 66,
+            "lane": 3,
+            "natural": 2,
+            "outside": 11,
+            "pred": 96
+          },
+          "R": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 102
+          },
+          "T": {
+            "hit": 66,
+            "lane": 4,
+            "natural": 2,
+            "outside": 12,
+            "pred": 99
+          },
+          "V": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 699,
+            "road": 189
+          },
+          "J": {
+            "cell": 83,
+            "empty": 5,
+            "evidence": 595,
+            "road": 25
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 1128,
+            "road": 236
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 595,
+            "road": 189
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 138,
+          "road": 666,
+          "target": 251
+        }
+      },
+      "base_30": {
+        "positions": {
+          "D": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 102
+          },
+          "H": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 87
+          },
+          "J": {
+            "hit": 53,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 84
+          },
+          "K": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 102
+          },
+          "R": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 102
+          },
+          "T": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 102
+          },
+          "V": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 152,
+            "road": 118
+          },
+          "J": {
+            "cell": 47,
+            "empty": 2,
+            "evidence": 137,
+            "road": 4
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 314,
+            "road": 160
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 137,
+            "road": 118
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 138,
+          "road": 666,
+          "target": 251
+        }
+      },
+      "bias_120": {
+        "positions": {
+          "D": {
+            "hit": 66,
+            "lane": 4,
+            "natural": 2,
+            "outside": 12,
+            "pred": 98
+          },
+          "H": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 86
+          },
+          "J": {
+            "hit": 37,
+            "lane": 4,
+            "natural": 2,
+            "outside": 9,
+            "pred": 58
+          },
+          "K": {
+            "hit": 66,
+            "lane": 3,
+            "natural": 2,
+            "outside": 11,
+            "pred": 95
+          },
+          "R": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 101
+          },
+          "T": {
+            "hit": 66,
+            "lane": 4,
+            "natural": 2,
+            "outside": 12,
+            "pred": 98
+          },
+          "V": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 86
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 549,
+            "road": 192
+          },
+          "J": {
+            "cell": 95,
+            "empty": 5,
+            "evidence": 504,
+            "road": 14
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 1034,
+            "road": 244
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 504,
+            "road": 191
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 138,
+          "road": 666,
+          "target": 251
+        }
+      },
+      "bias_30": {
+        "positions": {
+          "D": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 101
+          },
+          "H": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 86
+          },
+          "J": {
+            "hit": 52,
+            "lane": 4,
+            "natural": 2,
+            "outside": 12,
+            "pred": 79
+          },
+          "K": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 101
+          },
+          "R": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 101
+          },
+          "T": {
+            "hit": 66,
+            "lane": 5,
+            "natural": 2,
+            "outside": 15,
+            "pred": 101
+          },
+          "V": {
+            "hit": 65,
+            "lane": 0,
+            "natural": 1,
+            "outside": 2,
+            "pred": 86
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 134,
+            "road": 133
+          },
+          "J": {
+            "cell": 49,
+            "empty": 2,
+            "evidence": 122,
+            "road": 10
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 281,
+            "road": 167
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 122,
+            "road": 132
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 138,
+          "road": 666,
+          "target": 251
+        }
+      },
+      "clean_120": {
+        "positions": {
+          "D": {
+            "hit": 3,
+            "lane": 4,
+            "natural": 3,
+            "outside": 10,
+            "pred": 15
+          },
+          "H": {
+            "hit": 2,
+            "lane": 0,
+            "natural": 2,
+            "outside": 0,
+            "pred": 2
+          },
+          "J": {
+            "hit": 3,
+            "lane": 7,
+            "natural": 3,
+            "outside": 14,
+            "pred": 18
+          },
+          "K": {
+            "hit": 3,
+            "lane": 3,
+            "natural": 3,
+            "outside": 9,
+            "pred": 14
+          },
+          "R": {
+            "hit": 3,
+            "lane": 8,
+            "natural": 3,
+            "outside": 18,
+            "pred": 23
+          },
+          "T": {
+            "hit": 3,
+            "lane": 4,
+            "natural": 3,
+            "outside": 10,
+            "pred": 15
+          },
+          "V": {
+            "hit": 2,
+            "lane": 0,
+            "natural": 2,
+            "outside": 0,
+            "pred": 2
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 696,
+            "road": 188
+          },
+          "J": {
+            "cell": 84,
+            "empty": 5,
+            "evidence": 591,
+            "road": 25
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 1128,
+            "road": 236
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 591,
+            "road": 188
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 139,
+          "road": 666,
+          "target": 139
+        }
+      },
+      "clean_30": {
+        "positions": {
+          "D": {
+            "hit": 3,
+            "lane": 8,
+            "natural": 3,
+            "outside": 18,
+            "pred": 23
+          },
+          "H": {
+            "hit": 2,
+            "lane": 0,
+            "natural": 2,
+            "outside": 0,
+            "pred": 2
+          },
+          "J": {
+            "hit": 3,
+            "lane": 7,
+            "natural": 3,
+            "outside": 15,
+            "pred": 20
+          },
+          "K": {
+            "hit": 3,
+            "lane": 8,
+            "natural": 3,
+            "outside": 18,
+            "pred": 23
+          },
+          "R": {
+            "hit": 3,
+            "lane": 8,
+            "natural": 3,
+            "outside": 18,
+            "pred": 23
+          },
+          "T": {
+            "hit": 3,
+            "lane": 8,
+            "natural": 3,
+            "outside": 18,
+            "pred": 23
+          },
+          "V": {
+            "hit": 2,
+            "lane": 0,
+            "natural": 2,
+            "outside": 0,
+            "pred": 2
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 150,
+            "road": 118
+          },
+          "J": {
+            "cell": 47,
+            "empty": 2,
+            "evidence": 135,
+            "road": 4
+          },
+          "K": {
+            "cell": 2,
+            "empty": 1,
+            "evidence": 314,
+            "road": 159
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 135,
+            "road": 118
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 139,
+          "natural": 139,
+          "road": 666,
+          "target": 139
+        }
+      }
+    }
+  },
+  "11": {
+    "A": {
+      "base_120": {
+        "positions": {
+          "D": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 49,
+            "pred": 92
+          },
+          "H": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 43,
+            "pred": 84
+          },
+          "J": {
+            "hit": 25,
+            "lane": 3,
+            "natural": 0,
+            "outside": 42,
+            "pred": 68
+          },
+          "K": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 47,
+            "pred": 90
+          },
+          "R": {
+            "hit": 36,
+            "lane": 3,
+            "natural": 0,
+            "outside": 59,
+            "pred": 102
+          },
+          "T": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 49,
+            "pred": 92
+          },
+          "V": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 1041,
+            "road": 175
+          },
+          "J": {
+            "cell": 81,
+            "empty": 34,
+            "evidence": 871,
+            "road": 12
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 1574,
+            "road": 203
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 871,
+            "road": 175
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 263,
+          "road": 666,
+          "target": 316
+        }
+      },
+      "base_30": {
+        "positions": {
+          "D": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "H": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          },
+          "J": {
+            "hit": 35,
+            "lane": 3,
+            "natural": 0,
+            "outside": 51,
+            "pred": 90
+          },
+          "K": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "R": {
+            "hit": 36,
+            "lane": 3,
+            "natural": 0,
+            "outside": 59,
+            "pred": 102
+          },
+          "T": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "V": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 187,
+            "road": 30
+          },
+          "J": {
+            "cell": 10,
+            "empty": 1,
+            "evidence": 187,
+            "road": 0
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 390,
+            "road": 54
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 187,
+            "road": 30
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 263,
+          "road": 666,
+          "target": 316
+        }
+      },
+      "bias_120": {
+        "positions": {
+          "D": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 48,
+            "pred": 91
+          },
+          "H": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 42,
+            "pred": 83
+          },
+          "J": {
+            "hit": 25,
+            "lane": 3,
+            "natural": 0,
+            "outside": 38,
+            "pred": 64
+          },
+          "K": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 47,
+            "pred": 90
+          },
+          "R": {
+            "hit": 36,
+            "lane": 3,
+            "natural": 0,
+            "outside": 59,
+            "pred": 102
+          },
+          "T": {
+            "hit": 36,
+            "lane": 0,
+            "natural": 0,
+            "outside": 48,
+            "pred": 91
+          },
+          "V": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 870,
+            "road": 176
+          },
+          "J": {
+            "cell": 81,
+            "empty": 33,
+            "evidence": 770,
+            "road": 16
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 1483,
+            "road": 206
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 770,
+            "road": 176
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 263,
+          "road": 666,
+          "target": 316
+        }
+      },
+      "bias_30": {
+        "positions": {
+          "D": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "H": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          },
+          "J": {
+            "hit": 35,
+            "lane": 3,
+            "natural": 0,
+            "outside": 50,
+            "pred": 89
+          },
+          "K": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "R": {
+            "hit": 36,
+            "lane": 3,
+            "natural": 0,
+            "outside": 59,
+            "pred": 102
+          },
+          "T": {
+            "hit": 36,
+            "lane": 2,
+            "natural": 0,
+            "outside": 57,
+            "pred": 100
+          },
+          "V": {
+            "hit": 35,
+            "lane": 0,
+            "natural": 0,
+            "outside": 46,
+            "pred": 87
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 165,
+            "road": 33
+          },
+          "J": {
+            "cell": 15,
+            "empty": 6,
+            "evidence": 165,
+            "road": 0
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 345,
+            "road": 64
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 165,
+            "road": 33
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 263,
+          "road": 666,
+          "target": 316
+        }
+      },
+      "clean_120": {
+        "positions": {
+          "D": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 7,
+            "pred": 7
+          },
+          "H": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 3,
+            "pred": 3
+          },
+          "J": {
+            "hit": 0,
+            "lane": 5,
+            "natural": 0,
+            "outside": 24,
+            "pred": 24
+          },
+          "K": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 7,
+            "pred": 7
+          },
+          "R": {
+            "hit": 0,
+            "lane": 5,
+            "natural": 0,
+            "outside": 26,
+            "pred": 26
+          },
+          "T": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 7,
+            "pred": 7
+          },
+          "V": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 6,
+            "pred": 6
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 1043,
+            "road": 175
+          },
+          "J": {
+            "cell": 82,
+            "empty": 34,
+            "evidence": 871,
+            "road": 11
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 1568,
+            "road": 203
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 871,
+            "road": 175
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 262,
+          "road": 666,
+          "target": 262
+        }
+      },
+      "clean_30": {
+        "positions": {
+          "D": {
+            "hit": 0,
+            "lane": 4,
+            "natural": 0,
+            "outside": 21,
+            "pred": 21
+          },
+          "H": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 6,
+            "pred": 6
+          },
+          "J": {
+            "hit": 0,
+            "lane": 5,
+            "natural": 0,
+            "outside": 25,
+            "pred": 25
+          },
+          "K": {
+            "hit": 0,
+            "lane": 4,
+            "natural": 0,
+            "outside": 21,
+            "pred": 21
+          },
+          "R": {
+            "hit": 0,
+            "lane": 5,
+            "natural": 0,
+            "outside": 26,
+            "pred": 26
+          },
+          "T": {
+            "hit": 0,
+            "lane": 4,
+            "natural": 0,
+            "outside": 21,
+            "pred": 21
+          },
+          "V": {
+            "hit": 0,
+            "lane": 0,
+            "natural": 0,
+            "outside": 6,
+            "pred": 6
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 187,
+            "road": 30
+          },
+          "J": {
+            "cell": 9,
+            "empty": 1,
+            "evidence": 187,
+            "road": 0
+          },
+          "K": {
+            "cell": 2,
+            "empty": 0,
+            "evidence": 388,
+            "road": 53
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 187,
+            "road": 30
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 263,
+          "natural": 262,
+          "road": 666,
+          "target": 262
+        }
+      }
+    }
+  },
+  "2": {
+    "A": {
+      "base_120": {
+        "positions": {
+          "D": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 3,
+            "pred": 70
+          },
+          "H": {
+            "hit": 61,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 62
+          },
+          "J": {
+            "hit": 62,
+            "lane": 4,
+            "natural": 10,
+            "outside": 11,
+            "pred": 73
+          },
+          "K": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 3,
+            "pred": 70
+          },
+          "R": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "T": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 3,
+            "pred": 70
+          },
+          "V": {
+            "hit": 61,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 62
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 172,
+            "road": 100
+          },
+          "J": {
+            "cell": 19,
+            "empty": 3,
+            "evidence": 172,
+            "road": 8
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 227,
+            "road": 115
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 172,
+            "road": 100
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 285
+        }
+      },
+      "base_30": {
+        "positions": {
+          "D": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "H": {
+            "hit": 61,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 62
+          },
+          "J": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "K": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "R": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "T": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "V": {
+            "hit": 61,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 62
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 27,
+            "road": 4
+          },
+          "J": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 27,
+            "road": 0
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 36,
+            "road": 8
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 27,
+            "road": 4
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 285
+        }
+      },
+      "bias_120": {
+        "positions": {
+          "D": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 2,
+            "pred": 69
+          },
+          "H": {
+            "hit": 60,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 61
+          },
+          "J": {
+            "hit": 53,
+            "lane": 4,
+            "natural": 10,
+            "outside": 12,
+            "pred": 65
+          },
+          "K": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 2,
+            "pred": 69
+          },
+          "R": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "T": {
+            "hit": 67,
+            "lane": 0,
+            "natural": 11,
+            "outside": 2,
+            "pred": 69
+          },
+          "V": {
+            "hit": 60,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 61
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 158,
+            "road": 122
+          },
+          "J": {
+            "cell": 33,
+            "empty": 3,
+            "evidence": 158,
+            "road": 12
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 224,
+            "road": 150
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 158,
+            "road": 122
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 285
+        }
+      },
+      "bias_30": {
+        "positions": {
+          "D": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "H": {
+            "hit": 60,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 61
+          },
+          "J": {
+            "hit": 59,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 71
+          },
+          "K": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "R": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "T": {
+            "hit": 67,
+            "lane": 4,
+            "natural": 11,
+            "outside": 12,
+            "pred": 79
+          },
+          "V": {
+            "hit": 60,
+            "lane": 0,
+            "natural": 10,
+            "outside": 1,
+            "pred": 61
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 25,
+            "road": 24
+          },
+          "J": {
+            "cell": 6,
+            "empty": 0,
+            "evidence": 25,
+            "road": 0
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 36,
+            "road": 38
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 25,
+            "road": 24
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 285
+        }
+      },
+      "clean_120": {
+        "positions": {
+          "D": {
+            "hit": 19,
+            "lane": 1,
+            "natural": 19,
+            "outside": 6,
+            "pred": 25
+          },
+          "H": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 4,
+            "pred": 23
+          },
+          "J": {
+            "hit": 16,
+            "lane": 5,
+            "natural": 16,
+            "outside": 14,
+            "pred": 30
+          },
+          "K": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 4,
+            "pred": 23
+          },
+          "R": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "T": {
+            "hit": 19,
+            "lane": 1,
+            "natural": 19,
+            "outside": 6,
+            "pred": 25
+          },
+          "V": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 4,
+            "pred": 23
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 173,
+            "road": 95
+          },
+          "J": {
+            "cell": 20,
+            "empty": 3,
+            "evidence": 173,
+            "road": 9
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 227,
+            "road": 111
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 173,
+            "road": 95
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 194
+        }
+      },
+      "clean_30": {
+        "positions": {
+          "D": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "H": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 4,
+            "pred": 23
+          },
+          "J": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "K": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "R": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "T": {
+            "hit": 19,
+            "lane": 5,
+            "natural": 19,
+            "outside": 15,
+            "pred": 34
+          },
+          "V": {
+            "hit": 19,
+            "lane": 0,
+            "natural": 19,
+            "outside": 4,
+            "pred": 23
+          }
+        },
+        "routes": {
+          "D": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 26,
+            "road": 0
+          },
+          "J": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 26,
+            "road": 0
+          },
+          "K": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 36,
+            "road": 3
+          },
+          "T": {
+            "cell": 0,
+            "empty": 0,
+            "evidence": 26,
+            "road": 0
+          }
+        },
+        "scope": {
+          "calibrated": 1,
+          "cell": 364,
+          "empty": 194,
+          "natural": 194,
+          "road": 666,
+          "target": 194
+        }
+      }
+    }
+  }
+}

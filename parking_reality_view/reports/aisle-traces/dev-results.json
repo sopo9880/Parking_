@@ -1,0 +1,867 @@
+{
+  "decision": null,
+  "leave": {
+    "1": {
+      "lane_reduction": 0,
+      "road_delta": 0.20970970970970973
+    },
+    "10": {
+      "lane_reduction": 0,
+      "road_delta": 0.1896896896896897
+    },
+    "11": {
+      "lane_reduction": 0,
+      "road_delta": 0.19019019019019018
+    },
+    "2": {
+      "lane_reduction": 0,
+      "road_delta": 0.22572572572572575
+    }
+  },
+  "main": null,
+  "pooled": {
+    "base_120": {
+      "positions": {
+        "D": {
+          "f1": 0.3328804347826087,
+          "hit": 245,
+          "lane": 4,
+          "lane_rate": 0.011764705882352941,
+          "natural": 27,
+          "outside": 67,
+          "pred": 340,
+          "recall": 0.21643109540636044
+        },
+        "H": {
+          "f1": 0.3207810320781032,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 46,
+          "pred": 302,
+          "recall": 0.20318021201413428
+        },
+        "J": {
+          "f1": 0.2830985915492958,
+          "hit": 201,
+          "lane": 14,
+          "lane_rate": 0.04861111111111111,
+          "natural": 26,
+          "outside": 72,
+          "pred": 288,
+          "recall": 0.1775618374558304
+        },
+        "K": {
+          "f1": 0.3328785811732606,
+          "hit": 244,
+          "lane": 3,
+          "lane_rate": 0.008982035928143712,
+          "natural": 26,
+          "outside": 64,
+          "pred": 334,
+          "recall": 0.21554770318021202
+        },
+        "R": {
+          "f1": 0.3273213092852371,
+          "hit": 245,
+          "lane": 14,
+          "lane_rate": 0.038356164383561646,
+          "natural": 27,
+          "outside": 92,
+          "pred": 365,
+          "recall": 0.21643109540636044
+        },
+        "T": {
+          "f1": 0.3328804347826087,
+          "hit": 245,
+          "lane": 4,
+          "lane_rate": 0.011764705882352941,
+          "natural": 27,
+          "outside": 67,
+          "pred": 340,
+          "recall": 0.21643109540636044
+        },
+        "V": {
+          "f1": 0.3201113430758525,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 305,
+          "recall": 0.20318021201413428
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 1,
+          "coverage": 0.2256006006006006,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 2186,
+          "intrusion": 0.0006868131868131869,
+          "road": 601
+        },
+        "J": {
+          "cell": 205,
+          "coverage": 0.02177177177177177,
+          "empty": 42,
+          "empty_rate": 0.05289672544080604,
+          "evidence": 1912,
+          "intrusion": 0.1407967032967033,
+          "road": 58
+        },
+        "K": {
+          "cell": 8,
+          "coverage": 0.2661411411411411,
+          "empty": 4,
+          "empty_rate": 0.005037783375314861,
+          "evidence": 3356,
+          "intrusion": 0.005494505494505495,
+          "road": 709
+        },
+        "T": {
+          "cell": 1,
+          "coverage": 0.2256006006006006,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 1912,
+          "intrusion": 0.0006868131868131869,
+          "road": 601
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 1132
+      }
+    },
+    "base_30": {
+      "positions": {
+        "D": {
+          "f1": 0.3277591973244147,
+          "hit": 245,
+          "lane": 13,
+          "lane_rate": 0.03581267217630854,
+          "natural": 27,
+          "outside": 90,
+          "pred": 363,
+          "recall": 0.21643109540636044
+        },
+        "H": {
+          "f1": 0.3201113430758525,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 305,
+          "recall": 0.20318021201413428
+        },
+        "J": {
+          "f1": 0.3103212576896787,
+          "hit": 227,
+          "lane": 14,
+          "lane_rate": 0.04229607250755287,
+          "natural": 27,
+          "outside": 84,
+          "pred": 331,
+          "recall": 0.20053003533568906
+        },
+        "K": {
+          "f1": 0.32663989290495316,
+          "hit": 244,
+          "lane": 13,
+          "lane_rate": 0.03591160220994475,
+          "natural": 26,
+          "outside": 90,
+          "pred": 362,
+          "recall": 0.21554770318021202
+        },
+        "R": {
+          "f1": 0.3273213092852371,
+          "hit": 245,
+          "lane": 14,
+          "lane_rate": 0.038356164383561646,
+          "natural": 27,
+          "outside": 92,
+          "pred": 365,
+          "recall": 0.21643109540636044
+        },
+        "T": {
+          "f1": 0.3277591973244147,
+          "hit": 245,
+          "lane": 13,
+          "lane_rate": 0.03581267217630854,
+          "natural": 27,
+          "outside": 90,
+          "pred": 363,
+          "recall": 0.21643109540636044
+        },
+        "V": {
+          "f1": 0.3201113430758525,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 305,
+          "recall": 0.20318021201413428
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 0,
+          "coverage": 0.09309309309309309,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 488,
+          "intrusion": 0.0,
+          "road": 248
+        },
+        "J": {
+          "cell": 74,
+          "coverage": 0.0037537537537537537,
+          "empty": 3,
+          "empty_rate": 0.003778337531486146,
+          "evidence": 473,
+          "intrusion": 0.050824175824175824,
+          "road": 10
+        },
+        "K": {
+          "cell": 6,
+          "coverage": 0.12612612612612611,
+          "empty": 2,
+          "empty_rate": 0.0025188916876574307,
+          "evidence": 921,
+          "intrusion": 0.004120879120879121,
+          "road": 336
+        },
+        "T": {
+          "cell": 0,
+          "coverage": 0.09309309309309309,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 473,
+          "intrusion": 0.0,
+          "road": 248
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 1132
+      }
+    },
+    "bias_120": {
+      "positions": {
+        "D": {
+          "f1": 0.331740614334471,
+          "hit": 243,
+          "lane": 4,
+          "lane_rate": 0.012012012012012012,
+          "natural": 27,
+          "outside": 63,
+          "pred": 333,
+          "recall": 0.2146643109540636
+        },
+        "H": {
+          "f1": 0.317704688593422,
+          "hit": 227,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 45,
+          "pred": 297,
+          "recall": 0.20053003533568906
+        },
+        "J": {
+          "f1": 0.25578034682080925,
+          "hit": 177,
+          "lane": 12,
+          "lane_rate": 0.047619047619047616,
+          "natural": 26,
+          "outside": 62,
+          "pred": 252,
+          "recall": 0.15636042402826855
+        },
+        "K": {
+          "f1": 0.3317340644276902,
+          "hit": 242,
+          "lane": 3,
+          "lane_rate": 0.009174311926605505,
+          "natural": 26,
+          "outside": 60,
+          "pred": 327,
+          "recall": 0.2137809187279152
+        },
+        "R": {
+          "f1": 0.32595573440643866,
+          "hit": 243,
+          "lane": 13,
+          "lane_rate": 0.036211699164345405,
+          "natural": 27,
+          "outside": 89,
+          "pred": 359,
+          "recall": 0.2146643109540636
+        },
+        "T": {
+          "f1": 0.331740614334471,
+          "hit": 243,
+          "lane": 4,
+          "lane_rate": 0.012012012012012012,
+          "natural": 27,
+          "outside": 63,
+          "pred": 333,
+          "recall": 0.2146643109540636
+        },
+        "V": {
+          "f1": 0.316817864619679,
+          "hit": 227,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 301,
+          "recall": 0.20053003533568906
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 0,
+          "coverage": 0.24174174174174173,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 1824,
+          "intrusion": 0.0,
+          "road": 644
+        },
+        "J": {
+          "cell": 250,
+          "coverage": 0.020645645645645645,
+          "empty": 41,
+          "empty_rate": 0.05163727959697733,
+          "evidence": 1679,
+          "intrusion": 0.1717032967032967,
+          "road": 55
+        },
+        "K": {
+          "cell": 8,
+          "coverage": 0.29354354354354356,
+          "empty": 4,
+          "empty_rate": 0.005037783375314861,
+          "evidence": 3155,
+          "intrusion": 0.005494505494505495,
+          "road": 782
+        },
+        "T": {
+          "cell": 0,
+          "coverage": 0.24136636636636635,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 1679,
+          "intrusion": 0.0,
+          "road": 643
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 1132
+      }
+    },
+    "bias_30": {
+      "positions": {
+        "D": {
+          "f1": 0.32639355271994624,
+          "hit": 243,
+          "lane": 12,
+          "lane_rate": 0.03361344537815126,
+          "natural": 27,
+          "outside": 87,
+          "pred": 357,
+          "recall": 0.2146643109540636
+        },
+        "H": {
+          "f1": 0.316817864619679,
+          "hit": 227,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 301,
+          "recall": 0.20053003533568906
+        },
+        "J": {
+          "f1": 0.29325920778318276,
+          "hit": 211,
+          "lane": 12,
+          "lane_rate": 0.03908794788273615,
+          "natural": 27,
+          "outside": 77,
+          "pred": 307,
+          "recall": 0.18639575971731448
+        },
+        "K": {
+          "f1": 0.32526881720430106,
+          "hit": 242,
+          "lane": 12,
+          "lane_rate": 0.033707865168539325,
+          "natural": 26,
+          "outside": 87,
+          "pred": 356,
+          "recall": 0.2137809187279152
+        },
+        "R": {
+          "f1": 0.32595573440643866,
+          "hit": 243,
+          "lane": 13,
+          "lane_rate": 0.036211699164345405,
+          "natural": 27,
+          "outside": 89,
+          "pred": 359,
+          "recall": 0.2146643109540636
+        },
+        "T": {
+          "f1": 0.32639355271994624,
+          "hit": 243,
+          "lane": 12,
+          "lane_rate": 0.03361344537815126,
+          "natural": 27,
+          "outside": 87,
+          "pred": 357,
+          "recall": 0.2146643109540636
+        },
+        "V": {
+          "f1": 0.316817864619679,
+          "hit": 227,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 301,
+          "recall": 0.20053003533568906
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 0,
+          "coverage": 0.11411411411411411,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 440,
+          "intrusion": 0.0,
+          "road": 304
+        },
+        "J": {
+          "cell": 102,
+          "coverage": 0.00563063063063063,
+          "empty": 8,
+          "empty_rate": 0.010075566750629723,
+          "evidence": 428,
+          "intrusion": 0.07005494505494506,
+          "road": 15
+        },
+        "K": {
+          "cell": 6,
+          "coverage": 0.15352852852852852,
+          "empty": 2,
+          "empty_rate": 0.0025188916876574307,
+          "evidence": 837,
+          "intrusion": 0.004120879120879121,
+          "road": 409
+        },
+        "T": {
+          "cell": 0,
+          "coverage": 0.11373873873873874,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 428,
+          "intrusion": 0.0,
+          "road": 303
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 1132
+      }
+    },
+    "clean_120": {
+      "positions": {
+        "D": {
+          "f1": 0.09457900807381776,
+          "hit": 41,
+          "lane": 7,
+          "lane_rate": 0.0945945945945946,
+          "natural": 41,
+          "outside": 31,
+          "pred": 74,
+          "recall": 0.05170239596469105
+        },
+        "H": {
+          "f1": 0.09501187648456057,
+          "hit": 40,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 40,
+          "outside": 9,
+          "pred": 49,
+          "recall": 0.05044136191677175
+        },
+        "J": {
+          "f1": 0.08666666666666667,
+          "hit": 39,
+          "lane": 22,
+          "lane_rate": 0.205607476635514,
+          "natural": 39,
+          "outside": 67,
+          "pred": 107,
+          "recall": 0.04918032786885246
+        },
+        "K": {
+          "f1": 0.09059233449477352,
+          "hit": 39,
+          "lane": 5,
+          "lane_rate": 0.07352941176470588,
+          "natural": 39,
+          "outside": 27,
+          "pred": 68,
+          "recall": 0.04918032786885246
+        },
+        "R": {
+          "f1": 0.09220636663007684,
+          "hit": 42,
+          "lane": 23,
+          "lane_rate": 0.19491525423728814,
+          "natural": 42,
+          "outside": 74,
+          "pred": 118,
+          "recall": 0.05296343001261034
+        },
+        "T": {
+          "f1": 0.09457900807381776,
+          "hit": 41,
+          "lane": 7,
+          "lane_rate": 0.0945945945945946,
+          "natural": 41,
+          "outside": 31,
+          "pred": 74,
+          "recall": 0.05170239596469105
+        },
+        "V": {
+          "f1": 0.09692671394799054,
+          "hit": 41,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 41,
+          "outside": 12,
+          "pred": 53,
+          "recall": 0.05170239596469105
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 1,
+          "coverage": 0.2225975975975976,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 2188,
+          "intrusion": 0.0006868131868131869,
+          "road": 593
+        },
+        "J": {
+          "cell": 208,
+          "coverage": 0.02177177177177177,
+          "empty": 42,
+          "empty_rate": 0.05289672544080604,
+          "evidence": 1911,
+          "intrusion": 0.14285714285714285,
+          "road": 58
+        },
+        "K": {
+          "cell": 8,
+          "coverage": 0.26426426426426425,
+          "empty": 4,
+          "empty_rate": 0.005037783375314861,
+          "evidence": 3350,
+          "intrusion": 0.005494505494505495,
+          "road": 704
+        },
+        "T": {
+          "cell": 1,
+          "coverage": 0.2225975975975976,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 1911,
+          "intrusion": 0.0006868131868131869,
+          "road": 593
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 793
+      }
+    },
+    "clean_30": {
+      "positions": {
+        "D": {
+          "f1": 0.09271523178807947,
+          "hit": 42,
+          "lane": 22,
+          "lane_rate": 0.19469026548672566,
+          "natural": 42,
+          "outside": 69,
+          "pred": 113,
+          "recall": 0.05296343001261034
+        },
+        "H": {
+          "f1": 0.09692671394799054,
+          "hit": 41,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 41,
+          "outside": 12,
+          "pred": 53,
+          "recall": 0.05170239596469105
+        },
+        "J": {
+          "f1": 0.0926130099228225,
+          "hit": 42,
+          "lane": 22,
+          "lane_rate": 0.19298245614035087,
+          "natural": 42,
+          "outside": 70,
+          "pred": 114,
+          "recall": 0.05296343001261034
+        },
+        "K": {
+          "f1": 0.09060773480662983,
+          "hit": 41,
+          "lane": 22,
+          "lane_rate": 0.19642857142857142,
+          "natural": 41,
+          "outside": 69,
+          "pred": 112,
+          "recall": 0.05170239596469105
+        },
+        "R": {
+          "f1": 0.09220636663007684,
+          "hit": 42,
+          "lane": 23,
+          "lane_rate": 0.19491525423728814,
+          "natural": 42,
+          "outside": 74,
+          "pred": 118,
+          "recall": 0.05296343001261034
+        },
+        "T": {
+          "f1": 0.09271523178807947,
+          "hit": 42,
+          "lane": 22,
+          "lane_rate": 0.19469026548672566,
+          "natural": 42,
+          "outside": 69,
+          "pred": 113,
+          "recall": 0.05296343001261034
+        },
+        "V": {
+          "f1": 0.09692671394799054,
+          "hit": 41,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 41,
+          "outside": 12,
+          "pred": 53,
+          "recall": 0.05170239596469105
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 0,
+          "coverage": 0.09121621621621621,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 485,
+          "intrusion": 0.0,
+          "road": 243
+        },
+        "J": {
+          "cell": 72,
+          "coverage": 0.0037537537537537537,
+          "empty": 3,
+          "empty_rate": 0.003778337531486146,
+          "evidence": 470,
+          "intrusion": 0.04945054945054945,
+          "road": 10
+        },
+        "K": {
+          "cell": 6,
+          "coverage": 0.12312312312312312,
+          "empty": 2,
+          "empty_rate": 0.0025188916876574307,
+          "evidence": 919,
+          "intrusion": 0.004120879120879121,
+          "road": 328
+        },
+        "T": {
+          "cell": 0,
+          "coverage": 0.09121621621621621,
+          "empty": 0,
+          "empty_rate": 0.0,
+          "evidence": 470,
+          "intrusion": 0.0,
+          "road": 243
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 793
+      }
+    }
+  },
+  "secondary": null,
+  "views": {
+    "A": {
+      "positions": {
+        "D": {
+          "f1": 0.3328804347826087,
+          "hit": 245,
+          "lane": 4,
+          "lane_rate": 0.011764705882352941,
+          "natural": 27,
+          "outside": 67,
+          "pred": 340,
+          "recall": 0.21643109540636044
+        },
+        "H": {
+          "f1": 0.3207810320781032,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 46,
+          "pred": 302,
+          "recall": 0.20318021201413428
+        },
+        "J": {
+          "f1": 0.2830985915492958,
+          "hit": 201,
+          "lane": 14,
+          "lane_rate": 0.04861111111111111,
+          "natural": 26,
+          "outside": 72,
+          "pred": 288,
+          "recall": 0.1775618374558304
+        },
+        "K": {
+          "f1": 0.3328785811732606,
+          "hit": 244,
+          "lane": 3,
+          "lane_rate": 0.008982035928143712,
+          "natural": 26,
+          "outside": 64,
+          "pred": 334,
+          "recall": 0.21554770318021202
+        },
+        "R": {
+          "f1": 0.3273213092852371,
+          "hit": 245,
+          "lane": 14,
+          "lane_rate": 0.038356164383561646,
+          "natural": 27,
+          "outside": 92,
+          "pred": 365,
+          "recall": 0.21643109540636044
+        },
+        "T": {
+          "f1": 0.3328804347826087,
+          "hit": 245,
+          "lane": 4,
+          "lane_rate": 0.011764705882352941,
+          "natural": 27,
+          "outside": 67,
+          "pred": 340,
+          "recall": 0.21643109540636044
+        },
+        "V": {
+          "f1": 0.3201113430758525,
+          "hit": 230,
+          "lane": 0,
+          "lane_rate": 0.0,
+          "natural": 22,
+          "outside": 49,
+          "pred": 305,
+          "recall": 0.20318021201413428
+        }
+      },
+      "routes": {
+        "D": {
+          "cell": 1,
+          "coverage": 0.2256006006006006,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 2186,
+          "intrusion": 0.0006868131868131869,
+          "road": 601
+        },
+        "J": {
+          "cell": 205,
+          "coverage": 0.02177177177177177,
+          "empty": 42,
+          "empty_rate": 0.05289672544080604,
+          "evidence": 1912,
+          "intrusion": 0.1407967032967033,
+          "road": 58
+        },
+        "K": {
+          "cell": 8,
+          "coverage": 0.2661411411411411,
+          "empty": 4,
+          "empty_rate": 0.005037783375314861,
+          "evidence": 3356,
+          "intrusion": 0.005494505494505495,
+          "road": 709
+        },
+        "T": {
+          "cell": 1,
+          "coverage": 0.2256006006006006,
+          "empty": 1,
+          "empty_rate": 0.0012594458438287153,
+          "evidence": 1912,
+          "intrusion": 0.0006868131868131869,
+          "road": 601
+        }
+      },
+      "scope": {
+        "calibrated": 4,
+        "cell": 1456,
+        "empty": 794,
+        "natural": 793,
+        "road": 2664,
+        "target": 1132
+      }
+    }
+  }
+}

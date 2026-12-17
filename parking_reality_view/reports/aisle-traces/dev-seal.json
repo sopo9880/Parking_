@@ -1,0 +1,293 @@
+{
+  "code": {
+    "aisle_traces/PROTOCOL_ko.md": "cca6566c5ba4cbde1916e2019c876e9613f82f590385bb4a8dc97b7ced5b0e53",
+    "aisle_traces/aisles.py": "d12d719d906882cb8260ef52e3c6a12620dc3ae1f6a9eb41750bbfcc601dce3f",
+    "aisle_traces/config_at.py": "9dfe8937161fb8effbbff56d6a19950233d1e7da2bf8af2870c9ef2257fe495f",
+    "aisle_traces/judge_at.py": "d7428bb22965bbbb07283285db997222964d96f10fab468dced3b8838e46acdb",
+    "aisle_traces/measure_at.py": "246e913c59b16033a6a0ab697d6db925e4ae98e79665b60e3afdb243cdaba1f2",
+    "aisle_traces/predict_at.py": "ad2aab66fe3a45b4279a62135b255eaf4b43008c786126ae5796da21b49b3fb3",
+    "local_metric/data_lm.py": "a1b0cfda667502d0ba572c01bb26f66cdfdd4e72574f630c4fd27e8862e759eb",
+    "local_metric/metric.py": "f88b3c97ee2f363b1592a646cc83c84c3c1800cfd6b0983471e6003cddaaf595",
+    "local_metric/scene_lm.py": "e105a589bb92d4581673d97cd5eed30e48af102e7efdae8050a1b8c8d8770b26",
+    "motion_sign/corpus.py": "a76b6e1c0eca7b3e29a5e772ec370b42d7e8090a83d57cdbfff9477a5673eeba",
+    "motion_sign/motion.py": "44581015fbdd436a3c6279c53ae7ba007c10b1426468750935aeb29c841fbd51",
+    "motion_sign/sources.py": "c7fec51e2094ff5e10d4e6df9074fbd60533db7f582b9689c77c3a5c214cd60d",
+    "row_completion/PROTOCOL_ko.md": "628d97cfea81278e8818bf2e67ef115be72049ac7adcfba17c21defd9cf1469b",
+    "row_completion/audit_rc.py": "46a8c1fa282fc8ee3f82feeec3de01518cec6ea9d0266f221f066e88dd554a70",
+    "row_completion/decision_rc.py": "a6eaa57f6d5cea390f3f77a1598d965ddb90952b0b829afc7d7c1711f74dfd21",
+    "row_completion/measure_rc.py": "fe14cbb45bec114f97d608291fdc120fb92c0e32b03830bc509c96efc2a6efa0",
+    "row_completion/predict.py": "059246e8f83ad7c2b4c525759c45fc7f63719192e3172607b5cd452fea312fc7",
+    "row_completion/rows.py": "b6e383f30eb1550def58aa0dc4afca81bfd2ca9d2c85155138b7155b29ba3717",
+    "row_completion/settings.py": "09687ddddd908ca04b1f7570010528bee68a7703c77ca9201cfdaf2954745fcc"
+  },
+  "scenes": {
+    "1": {
+      "A": {
+        "arrays": "0564b52389b7a127bc70fe2b75b76b9cebc193e4426275684aa2a9ca8e298c11",
+        "observations": {
+          "120": 95881,
+          "30": 24022
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 274,
+                "J": 274,
+                "K": 427,
+                "T": 274
+              },
+              "30": {
+                "D": 122,
+                "J": 122,
+                "K": 181,
+                "T": 122
+              }
+            },
+            "marks": 85
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 247,
+                "J": 247,
+                "K": 414,
+                "T": 247
+              },
+              "30": {
+                "D": 116,
+                "J": 116,
+                "K": 175,
+                "T": 116
+              }
+            },
+            "marks": 85
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 276,
+                "J": 276,
+                "K": 427,
+                "T": 276
+              },
+              "30": {
+                "D": 122,
+                "J": 122,
+                "K": 181,
+                "T": 122
+              }
+            },
+            "marks": 167
+          }
+        },
+        "sensor_hash": "697f353b8272178d4dd923169ba07ad0727fa3b8b1f79f9d373b90bc9f2aed93",
+        "ticks": 600
+      }
+    },
+    "10": {
+      "A": {
+        "arrays": "5af98fc98898fdabace2e1eba18276728519b6bfadf8904f185fa213e14a1ec3",
+        "observations": {
+          "120": 139865,
+          "30": 35094
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 699,
+                "J": 595,
+                "K": 1128,
+                "T": 595
+              },
+              "30": {
+                "D": 152,
+                "J": 137,
+                "K": 314,
+                "T": 137
+              }
+            },
+            "marks": 121
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 549,
+                "J": 504,
+                "K": 1034,
+                "T": 504
+              },
+              "30": {
+                "D": 134,
+                "J": 122,
+                "K": 281,
+                "T": 122
+              }
+            },
+            "marks": 121
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 696,
+                "J": 591,
+                "K": 1128,
+                "T": 591
+              },
+              "30": {
+                "D": 150,
+                "J": 135,
+                "K": 314,
+                "T": 135
+              }
+            },
+            "marks": 246
+          }
+        },
+        "sensor_hash": "0207801af01893aaeba32b88a171855b613ceba6829f279734cd1cbfbd272d7c",
+        "ticks": 600
+      }
+    },
+    "11": {
+      "A": {
+        "arrays": "829595ec1a87dbba339deceb3ba446bb3b80d2075aaa117dd7c2f5a7248571e7",
+        "observations": {
+          "120": 140861,
+          "30": 35391
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1041,
+                "J": 871,
+                "K": 1574,
+                "T": 871
+              },
+              "30": {
+                "D": 187,
+                "J": 187,
+                "K": 390,
+                "T": 187
+              }
+            },
+            "marks": 114
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 870,
+                "J": 770,
+                "K": 1483,
+                "T": 770
+              },
+              "30": {
+                "D": 165,
+                "J": 165,
+                "K": 345,
+                "T": 165
+              }
+            },
+            "marks": 114
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 1043,
+                "J": 871,
+                "K": 1568,
+                "T": 871
+              },
+              "30": {
+                "D": 187,
+                "J": 187,
+                "K": 388,
+                "T": 187
+              }
+            },
+            "marks": 247
+          }
+        },
+        "sensor_hash": "953ef537eb3a24c361285e178234409b4d039e0d8d042499519af1c5516e5686",
+        "ticks": 600
+      }
+    },
+    "2": {
+      "A": {
+        "arrays": "4009dfb7a0b389e962aef87b39ced450e37215d3e6cc0bf10df411c256c93aac",
+        "observations": {
+          "120": 97570,
+          "30": 24388
+        },
+        "samples": {
+          "base": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 172,
+                "J": 172,
+                "K": 227,
+                "T": 172
+              },
+              "30": {
+                "D": 27,
+                "J": 27,
+                "K": 36,
+                "T": 27
+              }
+            },
+            "marks": 79
+          },
+          "bias": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 158,
+                "J": 158,
+                "K": 224,
+                "T": 158
+              },
+              "30": {
+                "D": 25,
+                "J": 25,
+                "K": 36,
+                "T": 25
+              }
+            },
+            "marks": 79
+          },
+          "clean": {
+            "calibrated": true,
+            "counts": {
+              "120": {
+                "D": 173,
+                "J": 173,
+                "K": 227,
+                "T": 173
+              },
+              "30": {
+                "D": 26,
+                "J": 26,
+                "K": 36,
+                "T": 26
+              }
+            },
+            "marks": 170
+          }
+        },
+        "sensor_hash": "e32c2630aed191fd84a18e8b7e250f725fc864c238e7f979f8fa2d81a8c884a8",
+        "ticks": 600
+      }
+    }
+  }
+}
