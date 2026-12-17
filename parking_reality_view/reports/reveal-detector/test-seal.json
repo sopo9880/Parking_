@@ -1,0 +1,13 @@
+{
+  "config": "bd587eabc28db1a5fee60739d58a5d89d895e7e121104a37a8bbcbd1f5f883d4",
+  "decisions": "f7c1de06690ed478ef1be083d6e0063091dda0c489feae517042570b5fe913fc",
+  "groups": {
+    "cnr": 2047,
+    "pucpr": 722,
+    "ufpr04": 387,
+    "ufpr05": 2594
+  },
+  "n": 5750,
+  "outputs": "6b7f4cd669b3d3c6f8ed3c0fabcecd697ac1561568e7f653749fe1800f1b3299",
+  "samples": 384
+}
