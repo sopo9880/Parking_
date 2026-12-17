@@ -1,6 +1,7 @@
 """Post-seal panel count, shift, historic positive-point and visible-car scoring."""
 from collections import Counter, defaultdict
 from io import BytesIO
+from itertools import combinations
 from zipfile import ZipFile
 import sys
 
@@ -119,6 +120,7 @@ def public(split, truth):
     scores = defaultdict(lambda: defaultdict(Counter))
     arms = ARMS if split == "late" else ARMS[:-1]
     unique = set()
+    frames = defaultdict(lambda: defaultdict(dict))
     for row in sequence.results(split):
         key = row["key"]
         assert key not in unique
@@ -129,6 +131,7 @@ def public(split, truth):
             hits = int(paired(observed, gt, .50).sum())
             n, m = len(observed), len(gt)
             is_joint = hits == n == m
+            frames[s][row["grid"]][row["scene"]] = (key in truth, bool(m), n == m, is_joint)
             if s == "S":
                 baseline = is_joint
             item = dict(n=1, pred=n, truth=m, tp=hits, exact=int(n == m), abs_error=abs(n-m),
@@ -140,7 +143,20 @@ def public(split, truth):
                           "view_"+str(int(row["scene"])+1)):
                 scores[s][group].update(item)
     assert len(unique) == 726
-    return {s: {k: public_total(v) for k, v in sorted(scores[s].items())} for s in arms}
+    results = {}
+    for s in arms:
+        results[s] = {k: public_total(v) for k, v in sorted(scores[s].items())}
+        triples = defaultdict(Counter)
+        for panels in frames[s].values():
+            assert len(panels) == 6
+            for group in combinations(panels.values(), 3):
+                files, positive, exact, joint = (all(column) for column in zip(*group))
+                for k, keep in (("all", True), ("files", files), ("positive", positive)):
+                    if keep:
+                        triples[k].update(n=1, exact=int(exact), joint=int(joint))
+        assert triples["all"]["n"] == 2420
+        results[s]["triples"] = dict(triples)
+    return results
 
 
 def score():

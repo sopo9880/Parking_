@@ -6,12 +6,21 @@ import sys
 
 from localio import BASE, read, restore, sha, encode
 import places
-from connections import METHODS, edges
+import neighbours
+from connections import METHODS as PRIMARY, edges
+
+METHODS = PRIMARY + ("T", "TN")
 
 
 def verified():
     assert restore(places.SEAL, [places.MODEL], places.config())
+    assert restore(neighbours.SEAL, [neighbours.MODEL], neighbours.config())
     data = read(places.MODEL)
+    extra = read(neighbours.MODEL)
+    for name in ("models", "estimates"):
+        for k in (data[name] if name == "models" else range(len(data[name]))):
+            data[name][k].update(extra[name][k])
+    data["reasons"] = extra["reasons"]
     original, positions, frames, robust = places.load_inputs()
     assert len(original) == 4073
     sys.path.insert(0, str(BASE / "clock_geometry"))
@@ -117,18 +126,22 @@ def score():
                                                      ("higher_mapped", "mapped_mae", float.__gt__),
                                                      ("more_locations", "exact_locations", int.__gt__),
                                                      ("fewer_locations", "exact_locations", int.__lt__))}))
-    r, b, n = (results[q] for q in "RBN")
+    r = results["R"]
     assert r["links"] == dict(n=175, same=123, different=0, unknown=52)
-    checks = dict(wrong_links=b["links"]["different"] <= r["links"]["different"],
-                  wrong_merge=b["all"]["collapsed_different"] <= r["all"]["collapsed_different"],
-                  extra_links=b["links"]["same"] > r["links"]["same"],
-                  negative=b["added"]["same"] > n["added"]["same"],
-                  location=b["all"]["exact_locations"] > r["all"]["exact_locations"],
-                  count=b["all"]["mae"] < r["all"]["mae"])
+    gates = {}
+    for candidate, negative in (("B", "N"), ("T", "TN")):
+        b, n = results[candidate], results[negative]
+        checks = dict(wrong_links=b["links"]["different"] <= r["links"]["different"],
+                      wrong_merge=b["all"]["collapsed_different"] <= r["all"]["collapsed_different"],
+                      extra_links=b["links"]["same"] > r["links"]["same"],
+                      negative=b["added"]["same"] > n["added"]["same"],
+                      location=b["all"]["exact_locations"] > r["all"]["exact_locations"],
+                      count=b["all"]["mae"] < r["all"]["mae"])
+        gates[candidate] = dict(checks=checks, passed=all(checks.values()))
     fit = list(data["pairs"].values())
     seal = read(places.SEAL)
     return dict(configurations=len(graphs), observed=len(per_configuration), bundles=len(frames["table"]),
-                rated=len(table["R"]), images_used_once_count=len(seen), annotated_pairs=sum(
+                rated=len(table["R"]), distinct_images=len(seen), annotated_pairs=sum(
                     len(patches[c].keys() & patches[d].keys()) for c, d in combinations(places.VIEWS, 2)),
                 patches=sum(map(len, patches.values())), mapped=sum(map(len, mapping.values())),
                 strict=sum(map(len, strict.values())),
@@ -136,13 +149,13 @@ def score():
                 fit_frames=2653, test_frames=1420, pairs=len(fit),
                 paired_range_by_split=[[min(r["paired"][i] for r in fit), max(r["paired"][i] for r in fit)]
                                        for i in range(2)],
-                proposed={m: sum(row["proposed"][m] for row in fit) for m in METHODS[1:]},
+                proposed={m: sum(row["proposed"][m] for row in fit) for m in PRIMARY[1:]},
                 fit_seconds=seal["training_s"], total_seconds=seal["elapsed_s"], seal=sha(places.SEAL),
-                methods=results, checks=checks, candidate_pass=all(checks.values()))
+                methods=results, gates=gates, guard_reasons=data["reasons"], guard_seal=sha(neighbours.SEAL))
 
 
 if __name__ == "__main__":
     result = score()
     print(encode({k: (v["links"], v["added_strict"], v["all"], v["configurations"])
                   for k, v in result["methods"].items()}, True))
-    print(result["checks"])
+    print(result["gates"])

@@ -1,0 +1,30 @@
+{
+  "metrics": "05b7ccf6c46f3d348d577f1da95e15d4bbe1bc16bce2a497aac57f070635f315",
+  "implementation": {
+    "audit.py": "e115f327bb5961cfe563e9fc3241fd3fd4517161783cfc3dccd964d711350f6e",
+    "audit_places.py": "d40d5eda08615265296ccf678b7cfad8c43228a15df767a31001ab1154b93472",
+    "audit_times.py": "05ce9ec33fddc17037e566fb1ebfc72e3c6c18810b0f29f8b45423df37ea10a0"
+  },
+  "places": {
+    "frames": 4572,
+    "graphs": 84,
+    "branches": 7,
+    "predicted_counts": 32004,
+    "scored_counts": 31997,
+    "terms_per_branch": 18,
+    "link_tables": 35
+  },
+  "site": {
+    "panel_counts": 1860,
+    "transitions": 1845,
+    "point_checks": 675,
+    "grids": 36915,
+    "diagnostic_choices": 4464
+  },
+  "epfl": {
+    "panels": 6534,
+    "triples": 21780,
+    "files": 1169
+  },
+  "mismatches": 0
+}
