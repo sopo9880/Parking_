@@ -1,0 +1,34 @@
+{
+  "field": {
+    "csv_times": 124,
+    "scheduled": 2461,
+    "area_ticks": 7383,
+    "arm_splits": 16,
+    "rotated": 651,
+    "points": {
+      "frames": 42,
+      "checks": 810
+    },
+    "mismatches": 0
+  },
+  "epfl": {
+    "labeled": 649,
+    "camera_triples": 1798,
+    "sparse_matches": 7788,
+    "mismatches": 0
+  },
+  "distinct": {
+    "prior": 1512,
+    "new": 72,
+    "shared_id_path_sha_or_pixel": 0,
+    "mismatches": 0
+  },
+  "public": {
+    "originals": 132,
+    "labeled": 124,
+    "labeled_steps": 2604,
+    "sparse_matches": 32340,
+    "secondary_included": 1092,
+    "mismatches": 0
+  }
+}

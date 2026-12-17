@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>CM01 · 같은 곳에 보이는 차, 한 대 더 셀까?</title>
+<style>
+*{box-sizing:border-box}
+:root{--sand:#f6f4ee;--ink:#132f35;--fade:#49656b;--sea:#007366;--tint:#d7efe8;--warn:#a04416;--mist:#e4eae6;--gold:#f0b266;--line:#ccd8d5}
+html{font-size:clamp(15px,1.25vw,22px);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-variant-numeric:tabular-nums;background:var(--sand)}
+body{margin:auto;max-width:1840px;padding:1.65rem 3.35rem 1.25rem;line-height:1.48;letter-spacing:-.026em;word-break:keep-all;overflow-wrap:anywhere}
+header,footer,.line,.labels,.controls,.between{display:flex;align-items:center;justify-content:space-between;gap:.7rem}
+header{padding-bottom:.85rem;border-bottom:1px solid var(--line)}
+.brand{font-size:.85rem;font-weight:700;color:var(--sea);display:flex;align-items:center;gap:.6rem}
+.ic{display:inline-grid;grid-template-columns:repeat(3,.26rem);gap:.12rem;align-items:end;height:1.24rem}
+.ic i{background:var(--sea);height:100%}.ic i:nth-child(2){height:55%}.ic i:last-child{height:80%}
+.tag,.index,small{color:var(--fade);font-size:.8rem;letter-spacing:0}
+.tag{border:1px solid var(--line);border-radius:99px;padding:.23rem .68rem}
+h1,h2,h3,p{margin:0}h1{font-size:2.06rem;letter-spacing:-.062em;line-height:1.28;margin:.25rem 0 .45rem}h2{font-size:1.35rem;line-height:1.38}h3{font-size:1.08rem}
+.top{margin:1.15rem 0 1.1rem}.intro{color:var(--fade);font-size:1.04rem}.chap{font-size:.79rem;color:var(--sea);font-weight:700;letter-spacing:.035em}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}.tri{grid-template-columns:repeat(3,minmax(0,1fr))}.wide{grid-template-columns:1.5fr 1fr}
+.box{background:#fff;border:1px solid var(--line);padding:1.25rem 1.4rem;border-radius:.82rem}
+.deep{background:var(--ink);border-color:var(--ink);color:#fff}.deep small,.deep .muted{color:#c4d7d5}
+.nc{background:var(--tint);border-color:#abd4c9}
+.big{font-size:2.7rem;font-weight:800;letter-spacing:-.057em;line-height:1.36;margin:.22rem 0}.xl{font-size:3.35rem;line-height:1.24}.dl{color:var(--gold)}
+.green{color:var(--sea)}.bad{color:var(--warn)}.muted{font-size:.9rem;color:var(--fade)}.m{margin-top:1rem}.s{margin-top:.55rem}.separate{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.note{margin-top:1rem;padding:.85rem 1.12rem;background:var(--tint);border-left:.26rem solid var(--sea);font-size:1rem;border-radius:.1rem .62rem .62rem .1rem}
+.call{font-size:1.14rem}.no{color:var(--warn);background:#ffeddb;border-color:var(--gold)}
+table{width:100%;border-collapse:collapse;line-height:1.38;font-variant-numeric:tabular-nums;font-size:.95rem}
+th,td{text-align:right;padding:.46rem .62rem;border-bottom:1px solid var(--mist)}th:first-child,td:first-child{text-align:left}
+tr:last-child td{border:0}th{color:var(--fade);font-size:.8rem;font-weight:600;background:var(--sand)}
+tr.focus td{color:var(--sea);font-weight:700;background:var(--tint)}.strip{padding:.55rem .85rem}
+footer{border-top:1px solid var(--line);margin-top:1.05rem;padding-top:.9rem}button{cursor:pointer;background:transparent;color:var(--ink);font:inherit;font-size:.83rem;font-weight:700;padding:.44rem .86rem;border:1px solid var(--line);border-radius:99px}
+nav,.modes{display:flex;flex-wrap:wrap;gap:.3rem}button:hover{background:#e8ede7}button[aria-pressed=true],#next{background:var(--ink);color:white;border-color:var(--ink)}button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#view{min-height:33.15rem}.meter{display:flex;background:var(--mist);height:.65rem;border-radius:99px;overflow:hidden}.meter i{background:var(--sea)}.meter i:nth-child(2){background:var(--gold)}.meter i:nth-child(3){background:#bbc8c8}
+.stroke{display:flex;gap:.5rem;align-items:center;font-size:.9rem;margin-top:.88rem}.stroke label{width:4.9rem}.stroke b{text-align:right;min-width:2.6rem}.stroke .meter{flex:1}.stroke .base i{background:#859d9f}.stroke .neg i{background:var(--gold)}
+.av{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--fade);font-weight:bold}
+.road{position:relative;overflow:hidden;height:11.7rem;background:#19373c;color:white;border-radius:.75rem;padding:.7rem}
+.road .outline{position:absolute;left:9%;top:22%;width:82%;height:61%;border:2px solid #bcd7db;border-radius:.42rem}
+.road .little{position:absolute;left:58%;top:25.5%;width:29%;height:53%;border:3px dashed var(--gold);background:#ffc86620;display:grid;place-items:center;font-size:1.5rem;font-weight:bold;color:var(--gold)}
+.road .smallcopy{position:absolute;left:15%;top:42%;font-size:1.05rem}.road .under{position:absolute;bottom:.23rem;left:9%;font-size:.73rem;color:#c9e4e1}
+.road .a2{border-style:solid;background:#97f3ce26;border-color:#87e4d0;color:#b3ffed}
+.road .a0{opacity:.42}.stepnum{color:#ace7dc;font-size:.79rem}.tape{display:grid;grid-template-columns:repeat(24,1fr);gap:.16rem;margin-top:.5rem}.tape i{height:.62rem;border-radius:.08rem;background:#d2dede}.tape i.live{background:#168574}.tape i.now{outline:2px solid var(--ink);outline-offset:1px}.tape i.second{background:var(--gold)}
+input[type=range]{margin:.78rem 0 .2rem;width:100%;accent-color:var(--sea);cursor:pointer}
+.fn{font-size:.78rem;color:var(--fade);margin-top:.5rem}
+@media(min-width:1200px)and(min-height:695px){body{display:flex;flex-direction:column;min-height:100vh}#view{flex:1}}
+@media(max-width:1199px){body{padding:1.3rem 2rem}#view{min-height:auto}nav button{padding:.38rem .55rem}}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.tag{display:none}footer,.between{align-items:flex-start;flex-direction:column}.controls{width:100%}#view{min-height:auto}h1{font-size:1.8rem}.box{padding:1rem}body{padding:1.15rem}.intro{font-size:1rem}.wide{grid-template-columns:1fr}}
+@media(max-width:600px){.brand{font-size:.76rem}.box{padding:.85rem}table{font-size:.78rem}th{font-size:.7rem}th,td{padding:.42rem .2rem;word-break:normal}h1{font-size:1.64rem}.big{font-size:2.3rem}.strip{padding:.4rem}.smallcut{display:none}.labels{align-items:flex-start;flex-wrap:wrap}.modes button{padding:.35rem .6rem}.line{flex-wrap:wrap}}
+@media(min-width:1200px){#view[data-slide="6"] th,#view[data-slide="6"] td{padding:.29rem .52rem}
+#view[data-slide="6"] .grid .box{padding:.75rem 1.25rem}#view[data-slide="6"] .note{margin-top:.6rem}}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="ic" aria-hidden="true"><i></i><i></i><i></i></span>CM01 &nbsp; · &nbsp; 세 화면 차량 관측 연구</div><span class="tag">수동 주차면 없음 &nbsp; / &nbsp; 비식별 집계</span><b class="index" id="index"></b></header>
+<main id="view" aria-live="polite"></main>
+<footer><nav id="nav" aria-label="장 선택"></nav><div class="controls"><button id="back">← 이전</button><small>좌우 방향키</small><button id="next">다음 →</button></div></footer>
+<script>
+const M=__METRICS__, T=__FIXTURE__, f=M.field, g=f.hold, post=M.diagnostic, demo=document.querySelector('#view')
+let step=0, mode='all', tick=7
+const round=(n,d=1)=>n.toFixed(d), pct=(n,d)=>round(100*n/d), sep=n=>n.toLocaleString('ko-KR')
+function title(part,a,b){return `<div class="top"><div class="chap">${part}</div><h1>${a}</h1><p class="intro">${b}</p></div>`}
+const card=(txt,style='')=>`<div class="box ${style}">${txt}</div>`
+const note=(s,w=false)=>`<div class="note ${w?'no':''}">${s}</div>`
+const table=(headers,rows,focus='')=>`<div class="box strip"><table><thead><tr>${headers.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>`<tr class="${row[0]===focus?'focus':''}">${row.map(x=>'<td>'+x+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`
+const pill=(key,label)=>`<button data-mode="${key}" aria-pressed="${mode===key}">${label}</button>`
+const score=(name,n,sub,style='')=>card(`<h3>${name}</h3><div class="big">${n}</div><p class="${style==='deep'?'muted':''}">${sub}</p>`,style)
+const bar=(label,n,m,style='')=>`<div class="stroke"><label>${label}</label><div class="meter ${style}"><i style="width:${100*n/m}%"></i></div><b>${n}</b></div>`
+const pages=[
+()=>title('01　/　핵심 결과','대수 오차는 줄었다. 새 위치는 확인하지 못했다.','과거 한 현장의 후반 94시각을 다시 비교했다. 기준 U에서 위치 기억 H로 바뀐 결과다.')+
+`<div class="grid tri">${score('수량 절대오차 합',g.U.pooled.ae+' → '+g.H.pooled.ae,'3개 패널 × 94시각 · '+pct(g.U.pooled.ae-g.H.pooled.ae,g.U.pooled.ae)+'% 감소','deep')}${score('수량이 불변인데 달라진 횟수',g.U.pooled.spurious+' → '+g.H.pooled.spurious,'불변 263건 중 1건 순감소')}${score('이미 확인한 점유 위치',f.review.H.near20+' / 45','20픽셀 이내 · 추가 적중 0건')}</div>
+<div class="grid m">${card(`<h3>세 화면의 대수가 전부 맞은 시각</h3><p class="big green">${g.H.triple} / 94</p><p>기준 ${g.U.triple}회, 직전의 즉시 보충 N은 ${g.N.triple}회였다.</p>`)}${card(`<h3>수량이 맞아도 놓친 것</h3><p class="big">${g.H.total_only} / ${g.H.exact_sum}</p><p>합계는 맞았지만 패널별 오차가 서로 상쇄된 시각이다.</p>`)}</div>`+
+note('<b>운영 반영 보류.</b> 패널별 관측 수는 서로 다른 실제 차량 수가 아니다. 한 대를 두 번 셌을 수도 있다.',true),
+()=>title('02　/　합성 동작 예시','한 번의 검출 대신, 같은 위치의 반복을 본다.','아래 상자는 실제 CCTV에서 가져온 것이 아니다. 동일한 연구 코드에 가상의 관측 24개를 넣은 결과다.')+
+`<div class="grid">${card(`<div class="road"><div class="stepnum" id="readout"></div><div class="outline"></div><div class="smallcopy">큰 상자 1개</div><div id="proposal" class="little">?</div><div class="under">실선: 두 검출기　점선: 단독 또는 과거 근거</div></div><div class="line s"><b id="state"></b><span class="muted" id="duration"></span></div><input type="range" id="cursor" min="0" max="23" value="${tick}" aria-label="합성 관측 선택"><div class="between"><button id="play">자동 재생</button><small>눈금을 움직여 전후 비교</small></div>`)}
+${card(`<h3>즉시 보충 N <span id="n"></span></h3><div id="nt" class="tape"></div><p class="muted s">두 검출기가 동시에 확인한 순간만 더한다.</p><h3 class="separate">위치 기억 H <span id="h"></span></h3><div id="ht" class="tape"></div><p class="muted s">21번 이내에 4번 반복되면 켠다. 보조 근거가 없으면 8회까지만 유지한다.</p><p class="separate" id="why"></p>`)}</div>`+
+note('작은 후보가 실제로 다른 차량인지는 이 규칙으로 알 수 없다. 숫자를 안정시키는 일과 위치를 검증하는 일은 다르다.'),
+()=>{const index=['p1','p2','p3'].indexOf(mode), scope=mode==='dev'?f.dev:g
+const names={U:'기준 U',N:'즉시 보충 N',F:'현재 지지 F',Q:'기억만 Q',D:'단기 보정 D',H:'결합 H',Med5:'수량 중위수'}
+const rows=Object.entries(names).map(([k,name])=>{let t=scope[k],p=index>=0?t.panels[index]:t.pooled;return [name,p.ae,p.exact,p.spurious,p.sign,p.exact_change]})
+const base=index>=0?scope.H.panels[index]:scope.H.pooled
+return title('03　/　현장 수량','오차와 오변경을 같이 봐야 한다.','오차 합과 오변경은 낮을수록, 나머지는 높을수록 좋다. 10초 간격의 과거 기록과 비교했다.')+
+`<div class="between"><div class="modes">${pill('all','후반 전체')}${pill('p1','화면 1')}${pill('p2','화면 2')}${pill('p3','화면 3')}${pill('dev','개발 구간')}</div><small>패널 ${base.n}개 · 불변 ${base.steps-base.changed}건 · 변화 ${base.changed}건</small></div><div class="s">${table(['방식','오차 합','수량 일치','오변경','방향 일치','증감량 일치'],rows,'결합 H')}</div>`+
+note('후반 전체에서 H는 오변경 13건을 바로잡고 12건을 새로 만들었다. 중위수는 오변경이 더 적지만 실제 증감량을 5건만 맞혔다.')},
+()=>{const h=post.field
+return title('04　/　시간 이동 대조','오차 감소분 45 중 42는 한 위치를 보충한 결과다.','다른 시각에도 같은 보충을 했을 때 오차가 얼마나 달라지는지 93가지 시각 이동으로 비교했다.')+
+`<div class="grid wide">${card(`<h3>부족한 대수를 채운 효과</h3>${bar('기준 U',g.U.pooled.ae,220,'base')}${bar('단기 D',g.D.pooled.ae,220,'base')}${bar('결합 H',g.H.pooled.ae,220)}<div class="separate"><div class="big">${f.evidence.hold[0].h} / 42</div><p>보충 42개는 모두 첫 화면의 거의 같은 위치였다. 다른 화면에는 보충하지 않았다.</p></div>`)}
+${card(`<h3>보충 시각만 바꾼 결과</h3><div class="big xl dl">${h.roll_q_only.tied}회 동점</div><p>원래 시각이 더 나은 경우는 ${h.roll_q_only.strictly_won}번이었다. 나머지 51번은 언제 더해도 오차가 같았다.</p><p class="separate muted">단기 보정만 옮길 때는 원래 시각이 93번 모두 이겼다. 전체 이동의 이득을 보충 시각의 효과로 해석하면 안 된다.</p>`,'deep')}</div>`+
+note('<b>해석에 주의.</b> 시각 이동은 미래가 섞인 비교용 검사다. 일정한 과소계수 편향과 실제 차량 출현을 구분할 수 없다.',true)},
+()=>{const z=post.stress.supports.all.H, a=post.stress.scores.all
+return title('05　/　공개 가림 사례','추가 상자 307개 중 별도 위치를 맞힌 건 85개였다.','공개 원본 26장의 밝기와 압축만 바꾼 546번의 관측이다. 같은 사진이 반복되므로 독립 표본 546장이 아니다.')+
+`<div class="grid tri">${score('기존과 다른 정답',z.additional,'두 위치가 따로 대응했다.','nc')}${score('같은 정답과 겹침',z.overlaps_claimed,'이미 쓰인 주석에 다시 닿았다.')}${score('대응하지 못함',z.no_hit,'영역 겹침 기준 0.50 미달')}</div>
+<div class="meter m"><i style="width:${100*z.additional/z.total}%"></i><i style="width:${100*z.overlaps_claimed/z.total}%"></i><i style="width:${100*z.no_hit/z.total}%"></i></div>
+<div class="grid m">${score('화면 전체 대수와 위치 동시 일치',a.D.joint+' → '+a.H.joint,'단기 보정 D에서 보충 H를 결합한 결과','deep')}${score('같은 비교의 수량 평균오차',round(a.D.mae,2)+' → '+round(a.H.mae,2),'수량 오차는 오히려 감소했다.')}</div>`+
+note('수량만 보면 좋은 변화지만, 위치까지 모두 맞아야 한다면 반대다. 미대응 상자를 전부 가짜 차량이라고 단정할 수도 없다.',true)},
+()=>{let s=post.stress
+return title('06　/　사후 검토','다른 검출기도 두 대를 따로 봤을까?','RF-DETR이 원래 상자와 작은 후보에 서로 다른 검출을 제공할 때만 보충하는 R을 사후에 시험했다.')+
+`<div class="grid wide">${card(`<h3>공개 주석 안에서 추가 적중 / 보충 수</h3><div class="m">${table(['자료','결합 H','추가 확인 R'],['cnr','ndis','all'].map((k,i)=>[[ 'CNR 22장','NDIS 4장','전체 26장'][i],...['H','R'].map(a=>s.supports[k][a].additional+' / '+s.supports[k][a].total)]),'전체 26장')}</div><p class="separate">R의 추가 적중 26건은 NDIS 원본 <b>${s.scene_reach.all.R.gained_tp}장</b>에서만 나왔다. CNR에서는 6개를 남겼지만 추가 적중은 없었다.</p>`)}
+${card(`<h3>현장 보충 중 두 위치 동시 지지</h3><div class="big xl dl">${post.field.witness_accepted} / ${f.rf.H[0].added}</div><p>RF-DETR은 큰 상자는 지지했지만 작은 위치를 따로 지지하지 않았다.</p><p class="separate muted">다른 모델의 미검출 역시 정답이 아니다. 실제 차량의 존재와 중복 여부는 미확정이다.</p>`,'deep')}</div>`+
+note('정확해 보이는 26/32라는 비율만으로는 다른 장소에서 통할 규칙을 고를 수 없다.')},
+()=>{const e=M.external.results.all,s=M.stress.results
+const row=(label,t)=>[label,...['U','H'].map(k=>round(t[k].f1,4)),...['U','H'].map(k=>round(t[k].mae,3)),t.U.joint+' → '+t.H.joint]
+return title('07　/　다른 장소','위치와 수량이 함께 좋아지지는 않았다.','공개 주석과 일대일 대응했다. F1은 클수록, 수량 평균 절대오차는 작을수록 좋다.')+
+table(['자료','기준 F1','H F1','기준 오차','H 오차','동시 일치'],[row('EPFL 649화면',e),row('가림 26장',s.case),row('대조 26장',s.control),row('신규 72장',s.fresh)])+
+`<div class="grid m">${score('EPFL 세 카메라 조합',M.external.triples.H.joint+' / '+sep(M.external.triples.H.n),'세 화면의 대수와 위치를 모두 맞힌 경우','deep')}${score('신규 사진에서 불필요한 수량 변화',s.fresh.U.spurious+' → '+s.fresh.H.spurious,'주석 안 1,440개 전이 · 가림 보충은 없었다.')}</div><div class="fn">EPFL은 연속 화면, 나머지는 각 원본당 21관측이다. EPFL의 주석 파일이 없는 77화면은 제외했다.</div>`+
+note('EPFL의 평균 대수 오차와 가림 자료의 위치 F1이 사전 기준을 넘지 못했다.',true)},
+()=> title('08　/　판정','자동으로 한 대를 더하지 않는다.','단기 보정은 비교 대상으로 남긴다. 확인되지 않은 보충은 대수에 넣기 전에 별도 검토한다.')+
+`<div class="grid tri">${card('<div class="av">01　동일 시각</div><h2 class="s">세 카메라의 시계를 맞춘다.</h2><p class="m">모니터 프레임 시각만 같아서는 부족하다. 카메라별 촬영 시각과 실제 시간차를 함께 남긴다.</p>')}${card('<div class="av">02　위치와 중복</div><h2 class="s">정답을 모델과 따로 만든다.</h2><p class="m">두 검토자가 차량·빈 곳·가림·통과 차량을 구별하고, 다른 화면에도 보이는 동일 차량은 별도로 연결한다.</p>')}${card('<div class="av">03　별도 날짜</div><h2 class="s">현장 실제 대수로 시험한다.</h2><p class="m">다른 날짜에 촬영하고 사각지대까지 포함한 현장 대수, 각 위치, 오변경을 함께 검증한다.</p>')}</div>
+<div class="box deep m"><h2>이번에 확인한 것: 세 패널의 수량 오차와 일부 위치</h2><p class="muted m">시설 전체 실대수, 화면 간 차량 중복, 사각지대, 바닥 좌표는 검증하지 못했다. 원본 영상과 차량별 기록은 공개하지 않았다.</p></div>`+
+note('기존 앱과 모델은 바꾸지 않았다. 이 화면은 실제 연구 집계와 합성 예시만 사용한다.')
+]
+const tabs=['결과','동작','현장','시간','위치','교차','전이','판정']
+let timer=0
+function stop(){clearInterval(timer);timer=0}
+function draw(k){
+ tick=Number(k)
+ const [w,n,h]=T[tick]
+ const set=(id,val)=>document.getElementById(id).textContent=val
+ set('readout','합성 관측 '+(tick+1)+' / 24')
+ set('state',['근거가 잠시 끊김','한 검출기의 보조 근거','두 검출기의 동시 지지'][w])
+ set('duration','관측 간격 0.5초')
+ set('n','· '+n+'개');set('h','· '+h+'개')
+ set('why',h===2?(w?'반복 근거를 확인해 후보를 더한다.':'과거 근거의 유효 기간 안에서만 유지한다.'):tick<5?'아직 같은 위치의 반복이 네 번에 못 미친다.':'근거가 없는 상태가 8회를 넘어 후보를 뺀다.')
+ document.querySelector('#cursor').value=tick
+ document.querySelector('#proposal').className='little a'+w
+ for (let [id,arm] of [['nt',1],['ht',2]]) document.getElementById(id).innerHTML=T.map((v,j)=>`<i class="${v[arm]===2?(arm===1?'second':'live'):''} ${j===tick?'now':''}"></i>`).join('')
+}
+function show(n,keep=false){
+ stop(); step=(n+pages.length)%pages.length
+ if(!keep)mode='all'
+ document.querySelector('#nav').innerHTML=tabs.map((t,i)=>`<button data-step="${i}" aria-pressed="${i===step}">${t}</button>`).join('')
+ document.querySelector('#index').textContent='0'+(step+1)+' / 08'
+ demo.dataset.slide=step;demo.innerHTML=pages[step]()
+ document.querySelectorAll('[data-step]').forEach(el=>el.onclick=()=>show(Number(el.dataset.step)))
+ document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>{mode=el.dataset.mode;show(step,true)})
+ if(step===1){
+   draw(tick)
+   const play=document.querySelector('#play')
+   document.querySelector('#cursor').oninput=e=>{stop();play.textContent='자동 재생';draw(e.target.value)}
+   play.onclick=()=>{if(timer){stop();play.textContent='자동 재생'}else{draw(0);play.textContent='정지';timer=setInterval(()=>{if(tick===23){stop();play.textContent='자동 재생'}else draw(tick+1)},500)}}
+ }
+ if(!keep)window.scrollTo(0,0)
+}
+document.querySelector('#back').onclick=()=>show(step-1)
+document.querySelector('#next').onclick=()=>show(step+1)
+document.addEventListener('keydown',e=>{if(e.target.tagName!=='INPUT'&&['ArrowRight','ArrowLeft'].includes(e.key))show(step+(e.key==='ArrowRight'?1:-1))})
+show(0)
+</script>
+</body></html>
