@@ -4,7 +4,8 @@ import csv
 from math import comb
 from statistics import median
 import sys
-from op_inputs import sealed, read, save, OUT, ROOT, np
+from op_replay import sealed
+from op_inputs import read, save, OUT, ROOT, np
 from op_core import ARMS
 from cm_audit import inside, recount
 from vr_audit import cardinality
@@ -99,7 +100,7 @@ def site():
 def annotated(domain):
     expected = read(OUT/(domain+"-summary.json"))
     if domain == "transfer":
-        from op_transfer import frozen
+        from op_replay import frozen
         from op_extra import fresh_labels
         rows = frozen()
         refs = fresh_labels(rows)

@@ -5,8 +5,9 @@ import subprocess
 import sys
 
 from check_bundle import verify_metrics
-from op_inputs import OUT, ROOT, HERE, DOMAINS, read, save, encode, sealed
-from op_transfer import frozen
+from op_replay import sealed
+from op_inputs import OUT, ROOT, HERE, DOMAINS, read, save, encode
+from op_replay import frozen
 
 PUBLISHED = ROOT / "reports" / "occlusion-probe" / "metrics.json"
 AUDITED = ("field","epfl","static","noise","transfer")

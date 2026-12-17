@@ -1,6 +1,7 @@
 """Site measurements. Read the truth only after the intervention stream has been closed."""
 from collections import Counter, defaultdict
-from op_inputs import sealed, OUT, save
+from op_replay import sealed
+from op_inputs import OUT, save
 from op_core import ARMS, compose, boxes, np, match, iou
 from cm_field import chunk, shifts
 from score_series import references

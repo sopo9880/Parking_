@@ -1,7 +1,8 @@
 """Exploratory spatial concentration and timing, after P's score. No threshold revision."""
 from collections import Counter, defaultdict
 import json
-from op_inputs import STORE, OUT, check, read, save, sealed
+from op_replay import sealed
+from op_inputs import STORE, OUT, check, read, save
 from op_core import np, boxes, iou, match
 from score_series import SITE_SHA
 from cm_field import RF_SHA

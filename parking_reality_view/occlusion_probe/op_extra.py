@@ -1,6 +1,7 @@
 """Predeclared transfer and duplicate sensitivity. No new inferences."""
 from collections import defaultdict, Counter
-from op_inputs import DOMAINS, sealed, OUT, read, save
+from op_replay import sealed
+from op_inputs import DOMAINS, OUT, read, save
 from op_core import np, boxes, match, iou, compose, project, decision, regions, ARMS
 from op_public import summarize, filter_roi
 
@@ -42,7 +43,8 @@ def sequence(rows, refs):
 
 def transfer():
     import pklot
-    from op_transfer import frozen, prior, FIELDS, select
+    from op_replay import frozen
+    from op_transfer import prior, FIELDS, select
     rows = frozen()
     chosen = select()
     assert len(rows) == 144
@@ -94,7 +96,7 @@ def sensitivity(rows):
 
 
 def run():
-    from op_transfer import frozen
+    from op_replay import frozen
     result = {s:sensitivity(sealed(s)) for s in DOMAINS}
     result["transfer"] = sensitivity(frozen())
     return result

@@ -1,7 +1,8 @@
 """Independent annotated image and video comparisons; store no per-image rows in reports."""
 from collections import Counter, defaultdict
 from itertools import combinations
-from op_inputs import sealed, save, OUT, cm
+from op_replay import sealed
+from op_inputs import save, OUT, cm
 from op_core import boxes, np, iou, match, compose, ARMS
 from op_field import funnel
 from public_eval import filter_roi

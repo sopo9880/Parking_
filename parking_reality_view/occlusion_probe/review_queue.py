@@ -1,7 +1,8 @@
 """Optional local follow-up: select blind, complete panel reviews without generating image copies."""
 from collections import Counter
 from hashlib import sha256
-from op_inputs import OUT, RAW, STORE, check, sealed, read, save, np
+from op_replay import sealed
+from op_inputs import OUT, RAW, STORE, check, read, save, np
 from op_core import boxes, iou, match
 from cm_field import RF_SHA
 import json
