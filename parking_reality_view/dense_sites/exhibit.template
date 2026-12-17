@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none';form-action 'none'">
+<title>DS01 · 두 번 놓친 차</title>
+<style>
+:root{color-scheme:light;--ink:#142a30;--paper:#f5f3e9;--cyan:#61edc0;--orange:#ff966a;--cream:#f6eacd;--dim:#8ca1a8;--edge:#ced5cd;--mono:Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all;letter-spacing:-.035em}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:transparent;letter-spacing:inherit;font-weight:700;transition:color .1s}
+button:hover{background:#dce7dd}
+button:focus-visible,input:focus-visible{outline:3px solid #16755a;outline-offset:3px}
+main{margin:0 auto;max-width:1780px;padding:clamp(16px,2.3vw,44px) clamp(24px,4.7vw,84px) 16px}
+header,.stamp,.head,#options,nav,.navctl,.bartext,.note,#foot,.stage{display:flex;align-items:center}
+header,.bartext,#foot{justify-content:space-between}
+header{padding-bottom:clamp(10px,1vw,20px);border-bottom:2px solid var(--ink)}
+.stamp{font-weight:800;gap:14px;font-size:clamp(16px,1.22vw,24px)}
+.logo{font:700 clamp(18px,1.6vw,28px) var(--mono);color:var(--cyan);padding:6px 14px;background:var(--ink);letter-spacing:.045em}
+.stage{font:700 clamp(12px,1vw,18px) var(--mono);gap:9px;letter-spacing:.02em}
+#number{color:#99613a}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,3.04vw,55px);letter-spacing:-.07em;line-height:1.26;margin:clamp(18px,1.85vw,32px) 0 clamp(13px,1.35vw,24px)}
+.head{justify-content:space-between;margin-bottom:clamp(14px,1.4vw,26px);gap:14px;flex-wrap:wrap}
+#tag{font-size:clamp(14px,1.12vw,20px);color:#497167;font-weight:700}
+#options{gap:3px;flex-wrap:wrap}
+#options button{padding:9px 17px;font-size:clamp(13px,1.04vw,19px);border:1px solid #b7c7bc}
+#options button[aria-pressed=true]{background:#103b38;color:var(--paper);border-color:#103b38}
+.focus{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(22px,3.8vw,68px);align-items:stretch}
+figure{margin:0;min-width:0;display:flex;flex-direction:column}
+#visual{position:relative;display:flex;flex-direction:column;flex:auto;justify-content:center;background:#12272e;color:var(--paper);min-height:clamp(330px,27.4vw,484px);border-radius:4px;overflow:hidden}
+#visual svg{display:block;width:100%;height:auto}
+figcaption{color:#425955;font-size:clamp(13px,1.02vw,19px);line-height:1.55;margin-top:12px}
+aside{align-self:center}
+#big{font:700 clamp(46px,5.22vw,97px)/1 var(--mono);letter-spacing:-.065em;color:#0f6a52;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#big.kr{font:800 clamp(34px,3.5vw,67px)/1.3 "Malgun Gothic",sans-serif;letter-spacing:-.06em}
+h2{font-size:clamp(19px,1.5vw,28px);line-height:1.5;letter-spacing:-.055em;margin-top:8px}
+p{font-size:clamp(16px,1.24vw,23px);line-height:1.7;color:#334c4c;margin:clamp(14px,1.22vw,24px) 0}
+dl{margin:0;border-top:1px solid #abbab0}
+dl div{display:flex;gap:12px;justify-content:space-between;align-items:baseline;padding:clamp(8px,.76vw,14px) 0;border-bottom:1px solid var(--edge);font-size:clamp(15px,1.16vw,22px)}
+dd{margin:0;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+nav{margin-top:clamp(19px,2.25vw,42px);border-top:1px solid #9cada3;padding-top:14px;justify-content:space-between;gap:16px}
+#pages{display:flex;flex-wrap:wrap;gap:3px}
+#pages button{padding:8px .9vw;color:#47605a;font-size:clamp(13px,1vw,18px)}
+#pages button[aria-current=page]{color:#0e493e;background:#c8e8d7}
+.navctl{gap:6px;flex-shrink:0}
+.navctl button{font-size:22px;background:var(--ink);color:#fff;width:41px;height:36px}
+.navctl button:hover{background:#2b695b}
+#foot{font-size:clamp(11px,.9vw,17px);color:#56716b;margin-top:14px;letter-spacing:-.015em}
+#foot i{font-style:normal;letter-spacing:.04em;font-family:var(--mono)}
+.bars,.deltas,.runs,.flow,.risk,.end{padding:clamp(18px,2.55vw,46px) clamp(24px,3.4vw,60px)}
+.bartext{gap:10px;line-height:1.25}
+.bartext strong{font-size:clamp(16px,1.22vw,23px)}
+.bartext b{font:700 clamp(22px,1.95vw,36px) var(--mono)}
+.bartext small{margin-left:auto;color:#bcd1ce;font-size:clamp(13px,1vw,18px)}
+.bar{margin:8px 0 0;height:clamp(11px,1.1vw,22px);background:#29414a}
+.bar i{display:block;height:100%;background:var(--c)}
+.grow{animation:grow .42s ease-out;transform-origin:left}
+@keyframes grow{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+.barunit+.barunit{margin-top:clamp(20px,1.62vw,30px)}
+.eyebrow{color:#aec6c1;font-size:clamp(13px,1vw,18px);font-weight:700;margin-bottom:clamp(14px,1.65vw,32px)}
+.deltaline{display:grid;grid-template-columns:7% 1fr 24%;align-items:center;gap:10px;font:700 clamp(14px,1.27vw,23px)/1.52 var(--mono)}
+.deltaline b{text-align:right}
+.axis{position:relative;background:linear-gradient(90deg,#213740 49.8%,#acbbba 49.8%,#acbbba 50.2%,#213740 50.2%);height:clamp(12px,1.05vw,20px)}
+.axis i{position:absolute;top:0;height:100%;background:var(--c)}
+.run{margin-top:10px;display:grid;grid-template-columns:repeat(13,1fr);gap:5px}
+.run b{background:#2c444b;height:clamp(26px,3vw,56px);border-radius:3px}
+.run+.bartext{margin-top:clamp(18px,2.35vw,43px)}
+.riskgrid{display:grid;grid-template-columns:repeat(20,1fr);gap:5px}
+.riskgrid span{height:clamp(17px,1.64vw,30px);border-radius:3px}
+.risk .bartext{margin-top:22px}
+.flow .data{display:flex;align-items:center;justify-content:space-between;gap:11px;border-bottom:1px solid #456167;padding:16px 0;font-weight:700;font-size:clamp(17px,1.54vw,29px)}
+.flow b{font:700 clamp(24px,2.25vw,42px) var(--mono)}
+.end div{display:grid;grid-template-columns:25% 1fr;gap:15px;align-items:center;padding:clamp(14px,1.65vw,30px) 0;border-bottom:1px solid #476068;font-size:clamp(16px,1.29vw,24px)}
+.end strong{color:var(--cyan);font-size:clamp(20px,1.7vw,32px)}
+#move{display:flex;align-items:center;gap:15px;justify-content:center;font-size:clamp(13px,1vw,18px);color:#c4d5d0;padding:0 4% 3.5%}
+#move input{accent-color:var(--cyan);width:51%}
+@media(min-width:1150px) and (max-height:780px){main{padding-top:19px} h1{margin:16px 0 12px;font-size:36px}.head{margin-bottom:13px}#visual{min-height:324px}nav{margin-top:17px}#foot{margin-top:9px}p{font-size:16px}}
+@media(max-width:1030px){.focus{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}#visual{min-height:300px}#pages button{padding:7px .65vw} .bartext{flex-wrap:wrap} .bartext small{display:none}.deltaline{grid-template-columns:8% 1fr 32%} #foot{gap:12px}}
+@media(max-width:780px){main{padding:16px}.focus{display:flex;flex-direction:column;gap:20px}#visual{min-height:0}#tag{font-size:13px}#big{font-size:49px}#options button{padding:7px 10px}#pages button{padding:9px}nav{align-items:flex-start;flex-direction:column-reverse;gap:12px}.stamp{font-size:14px;gap:8px}.logo{font-size:16px;padding:5px 8px}#foot{flex-wrap:wrap}h1{font-size:clamp(26px,5.5vw,34px)}.head{gap:12px}.bartext small{display:inline}.flow b{font-size:26px}.run,.riskgrid{gap:3px}.navctl{align-self:flex-end}}
+@media(max-width:480px){.bartext small{display:none}#options button{padding:7px 8px;font-size:12px}.bars,.deltas,.runs,.flow,.risk,.end{padding:20px 15px}.flow b{font-size:20px}.flow .data{font-size:14px}.deltaline{font-size:13px}.axis{height:10px}.end div{font-size:14px}.end strong{font-size:18px}.stage{font-size:11px}.stamp{font-size:13px}.logo{font-size:13px}.risk .bartext strong{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.grow{animation:none}}
+</style></head><body><main>
+<header><div class="stamp"><span class="logo">DS01</span>주차장 환경 이해 연구</div><div class="stage" id="number"></div></header>
+<h1 id="title" aria-live="polite"></h1>
+<div class="head"><div id="tag"></div><div id="options" role="group" aria-label="조건 선택"></div></div>
+<section class="focus">
+<figure><div id="visual"></div><figcaption id="caption"></figcaption></figure>
+<aside><div id="big"></div><h2 id="label"></h2><p id="note"></p><dl id="rows"></dl></aside>
+</section>
+<nav aria-label="연구 장면"><div id="pages"></div><div class="navctl"><button id="back" aria-label="이전 장면">←</button><button id="next" aria-label="다음 장면">→</button></div></nav>
+<div id="foot"><span>공개 사진의 집계와 합성 도식만 표시 · 운영 변경 없음</span><i>DS01  /  PARKING RESEARCH</i></div>
+</main><script>
+"use strict";
+const data=@@PAGES@@;
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('ko-KR');
+const pc=n=>(n*100).toFixed(2)+'%';
+let current=0, option=0;
+
+const color=name=>'var(--'+name+')';
+const ink=(c)=>'style="color:'+color(c)+'"';
+function vehicle(x,y,paint,bearing){
+  return `<g transform="translate(${x} ${y}) rotate(${bearing})">
+    <rect x="-37" y="-71" width="78" height="153" rx="22" fill="#08171c" opacity=".65"/>
+    <rect x="-39" y="-76" width="78" height="152" rx="19" fill="${paint}"/>
+    <path fill="none" stroke="#16353f" stroke-width="2.8" stroke-opacity=".4" d="M-31 -50 L-24 -68 H24 L31 -50 M-27 57 L-22 69 H22 L27 57"/>
+    <path d="M-33 -45 Q0 -57 33 -45 L26 -19 Q0 -25 -26 -19 Z M-26 35 H26 L33 54 Q0 61 -33 54 Z" fill="#19363f"/>
+    <path d="M-34 -39 L-28 -16 V28 L-34 48 Z M34 -39 L28 -16 V28 L34 48 Z" fill="#203941"/>
+    <rect x="-26" y="-16" width="52" height="48" rx="9" fill="#fff" fill-opacity=".16"/>
+    <path d="M-30 -65 L-18 -70 M30 -65 L18 -70" stroke="#fdf4ce" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-31 66 L-21 71 M31 66 L21 71" stroke="#ea6b55" stroke-linecap="round" stroke-width="5"/>
+  </g>`;
+}
+function drawing(mode){
+  let out=`<svg viewBox="0 0 900 358" aria-label="합성 주차 장면 두 장. 가운데 노란 차는 기본 검출기가 양쪽 모두 놓쳤다." role="img">
+    <defs>
+      <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#35525a"/><stop offset="1" stop-color="#233b43"/></linearGradient>
+      <linearGradient id="beam"><stop stop-color="#b4ffe6" stop-opacity="0"/><stop offset="1" stop-color="#97f5d8" stop-opacity=".25"/></linearGradient>
+      <clipPath id="crop"><rect x="0" y="0" width="382" height="224" rx="5"/></clipPath>
+    </defs>`;
+  for(let panel=0;panel<2;panel++){
+    let a=panel?482:36;
+    out+=`<g transform="translate(${a} 65)">
+      <text x="0" y="-22" fill="#cce3df" font-size="21" font-weight="700">${panel?'다음 사진':'앞 사진'}</text>
+      <text x="382" y="-22" text-anchor="end" fill="#94b2b0" font-family="Consolas" font-size="19">0${panel+1} / 02</text>
+      <g clip-path="url(#crop)">
+        <rect width="382" height="224" fill="url(#floor)"/>
+        <g stroke="#96a5a6" opacity=".58" stroke-width="4"><path d="M0 13 H382 M14 13 V204 M132 13 V204 M250 13 V204 M368 13 V204"/></g>
+        ${vehicle(72,110,'#8eb7bf',-3)}
+        ${vehicle(191,111,'#ffc964',2)}
+        ${vehicle(307,110,'#becaca',panel?2:-1)}
+        <g fill="none" stroke-width="3" stroke="#61edc0">
+          <rect x="24" y="25" width="97" height="174" rx="6"/>
+          <rect x="259" y="25" width="97" height="174" rx="6"/>
+        </g>
+        <g class="scan"><rect x="-75" width="75" height="224" fill="url(#beam)"/><path d="M0 0V224" stroke="#b8ffe8" stroke-width="3"/></g>
+        <g class="candidate" fill="none" opacity="${mode?1:0}" stroke="#ff966a" stroke-dasharray="9 6" stroke-width="4">
+          <rect x="142" y="24" width="98" height="177" rx="6"/>
+        </g>
+      </g>
+    </g>`;
+  }
+  if(mode===2)out+=`<g id="bridge">
+      <path d="M227 263 V309 H673 V263" fill="none" stroke="#ff966a" stroke-width="3" stroke-dasharray="9 7"/>
+      <circle cx="227" cy="263" r="6" fill="#ff966a"/><circle cx="673" cy="263" r="6" fill="#ff966a"/>
+      <rect x="372" y="293" width="156" height="35" rx="6" fill="#502d24"/>
+      <text x="450" y="318" text-anchor="middle" font-size="21" font-weight="700" fill="#ffb795">같은 차 추정</text>
+    </g>`;
+  else out+=`<text x="450" y="332" font-size="22" fill="#ceeee1" text-anchor="middle" font-weight="700">
+      <tspan fill="#61edc0">실선 · 기본 관측</tspan><tspan dx="34" fill="${mode?'#ff966a':'#ffc964'}">${mode?'점선 · 추가 후보':'노란 차 · 두 번 누락'}</tspan></text>`;
+  return out+`</svg><label id="move">판독 순서 <input id="scrub" type="range" min="0" max="100" value="100" aria-label="합성 판독 단계"><output id="progress">100%</output></label>`;
+}
+function move(p){
+  $('scrub').value=p;
+  $('progress').textContent=p+'%';
+  document.querySelectorAll('.scan').forEach(e=>{
+    e.setAttribute('transform','translate('+(p*4.56)+' 0)');
+    e.setAttribute('opacity',(p===0 || p>=100)?0:1);
+  });
+  document.querySelectorAll('.candidate').forEach(e=>e.setAttribute('opacity',option && p>43?1:0));
+  if($('bridge'))$('bridge').setAttribute('opacity',Math.max(0,Math.min(1,(p-70)/20)));
+}
+function graphic(g){
+  if(g.type==='drawing')return drawing(g.mode);
+  if(g.type==='bars')return '<div class="bars">'+g.rows.map(([name,v,desc,c])=>`
+    <div class="barunit"><div class="bartext"><strong>${name}</strong><small>${desc}</small><b ${ink(c)}>${pc(v)}</b></div>
+      <div class="bar"><i class="grow" style="--c:${color(c)};width:${100*v}%"></i></div></div>`).join('')+'</div>';
+  if(g.type==='delta'){
+    const max=Math.max(.01,...g.rows.map(v=>Math.abs(v[1])));
+    return '<div class="deltas"><div class="eyebrow">← 감소　 /　 기준 0　 /　 증가 →</div>'+g.rows.map(([k,v])=>{
+      let w=Math.abs(v)*48/max,c=v<0?'orange':'cyan';
+      return `<div class="deltaline"><span>${k}</span><div class="axis">
+      <i style="--c:${color(c)};left:${v<0?50-w:50}%;width:${w}%"></i></div>
+      <b ${ink(c)}>${v>0?'+':''}${(100*v).toFixed(2)}%p</b></div>`;
+    }).join('')+'</div>';
+  }
+  if(g.type==='runs'){
+    const top=Math.max(g.bad,g.good);
+    return '<div class="runs"><div class="eyebrow">가장 오래 이어진 연결 · 칸 하나당 한 건</div>'+
+      [['미적중',g.bad,'orange'],['적중',g.good,'cyan']].map(([k,v,c])=>`<div class="bartext"><strong>${k} 연속</strong>
+      <b ${ink(c)}>${v}</b></div><div class="run" style="grid-template-columns:repeat(${top},1fr)">${Array.from({length:top},(_,i)=>i<v?'<b style="background:'+color(c)+'"></b>':'<b></b>').join('')}</div>`).join('')+'</div>';
+  }
+  if(g.type==='flow')return `<div class="flow"><div class="eyebrow">기본 관측 I　→　추가 후보 D 반영 시</div>
+      <div class="data">적중 <b>${fmt(g.old)}　→　<span ${ink('cyan')}>${fmt(g.new)}</span></b></div>
+      <div class="data">오경보 <b>${fmt(g.prior)}　→　<span ${ink('cyan')}>${fmt(g.final)}</span></b></div></div>`;
+  if(g.type==='risk')return `<div class="risk"><div class="eyebrow">한 칸 = 하루 × 카메라 × 방향 한 조합</div><div class="riskgrid">
+    ${Array.from({length:g.n},(_,i)=>'<span style="background:'+color(i<g.miss?'orange':'cyan')+'"></span>').join('')}</div>
+    <div class="bartext"><strong ${ink('orange')}>초과 ${g.miss}개</strong><strong ${ink('cyan')}>충족 ${g.n-g.miss}개</strong></div></div>`;
+  if(g.type==='end')return `<div class="end"><div><strong>관측</strong><span>사진에서 얻은 위치와 기존 검출 기록</span></div>
+     <div><strong>추정</strong><span>같은 차일 수 있는 두 위치의 연결</span></div>
+     <div><strong style="color:var(--orange)">미확인</strong><span>가려진 차 · 실제 신원 · 시설 전체 고유 대수</span></div></div>`;
+  throw Error('missing drawing');
+}
+function show(i,j=0){
+  current=(i+data.length)%data.length;option=j;
+  const scene=data[current], item=scene.options[j];
+  for(let id of ['title','note','caption','label'])$(id).textContent=item[id];
+  $('big').textContent=item.number;
+  $('big').className=/[가-힣]{2}/.test(item.number)?'kr':'';
+  $('tag').textContent=scene.tag;
+  $('number').textContent='0'+(current+1)+' / 0'+data.length;
+  $('rows').innerHTML=item.rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  $('options').innerHTML=scene.options.map((t,k)=>`<button data-opt="${k}" aria-pressed="${k===j}">${t.tab}</button>`).join('');
+  document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-current',+b.dataset.page===current?'page':'false'));
+  $('visual').innerHTML=graphic(item.graphic);
+  if($('scrub')){
+    $('scrub').oninput=e=>move(+e.target.value);
+    move(100);
+  }
+  window.scrollTo(0,0);
+}
+$('pages').innerHTML=data.map((s,i)=>`<button data-page="${i}">${s.label}</button>`).join('');
+$('pages').onclick=e=>{if(e.target.hasAttribute('data-page'))show(+e.target.dataset.page)};
+$('options').onclick=e=>{
+  if(!e.target.hasAttribute('data-opt'))return;
+  show(current,+e.target.dataset.opt);
+  document.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+};
+$('back').onclick=()=>show(current-1);
+$('next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT'||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+});
+show(0);
+</script></body></html>

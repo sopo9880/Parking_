@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none';form-action 'none'">
+<title>DS01 · 두 번 놓친 차</title>
+<style>
+:root{color-scheme:light;--ink:#142a30;--paper:#f5f3e9;--cyan:#61edc0;--orange:#ff966a;--cream:#f6eacd;--dim:#8ca1a8;--edge:#ced5cd;--mono:Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all;letter-spacing:-.035em}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:transparent;letter-spacing:inherit;font-weight:700;transition:color .1s}
+button:hover{background:#dce7dd}
+button:focus-visible,input:focus-visible{outline:3px solid #16755a;outline-offset:3px}
+main{margin:0 auto;max-width:1780px;padding:clamp(16px,2.3vw,44px) clamp(24px,4.7vw,84px) 16px}
+header,.stamp,.head,#options,nav,.navctl,.bartext,.note,#foot,.stage{display:flex;align-items:center}
+header,.bartext,#foot{justify-content:space-between}
+header{padding-bottom:clamp(10px,1vw,20px);border-bottom:2px solid var(--ink)}
+.stamp{font-weight:800;gap:14px;font-size:clamp(16px,1.22vw,24px)}
+.logo{font:700 clamp(18px,1.6vw,28px) var(--mono);color:var(--cyan);padding:6px 14px;background:var(--ink);letter-spacing:.045em}
+.stage{font:700 clamp(12px,1vw,18px) var(--mono);gap:9px;letter-spacing:.02em}
+#number{color:#99613a}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,3.04vw,55px);letter-spacing:-.07em;line-height:1.26;margin:clamp(18px,1.85vw,32px) 0 clamp(13px,1.35vw,24px)}
+.head{justify-content:space-between;margin-bottom:clamp(14px,1.4vw,26px);gap:14px;flex-wrap:wrap}
+#tag{font-size:clamp(14px,1.12vw,20px);color:#497167;font-weight:700}
+#options{gap:3px;flex-wrap:wrap}
+#options button{padding:9px 17px;font-size:clamp(13px,1.04vw,19px);border:1px solid #b7c7bc}
+#options button[aria-pressed=true]{background:#103b38;color:var(--paper);border-color:#103b38}
+.focus{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(22px,3.8vw,68px);align-items:stretch}
+figure{margin:0;min-width:0;display:flex;flex-direction:column}
+#visual{position:relative;display:flex;flex-direction:column;flex:auto;justify-content:center;background:#12272e;color:var(--paper);min-height:clamp(330px,27.4vw,484px);border-radius:4px;overflow:hidden}
+#visual svg{display:block;width:100%;height:auto}
+figcaption{color:#425955;font-size:clamp(13px,1.02vw,19px);line-height:1.55;margin-top:12px}
+aside{align-self:center}
+#big{font:700 clamp(46px,5.22vw,97px)/1 var(--mono);letter-spacing:-.065em;color:#0f6a52;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#big.kr{font:800 clamp(34px,3.5vw,67px)/1.3 "Malgun Gothic",sans-serif;letter-spacing:-.06em}
+h2{font-size:clamp(19px,1.5vw,28px);line-height:1.5;letter-spacing:-.055em;margin-top:8px}
+p{font-size:clamp(16px,1.24vw,23px);line-height:1.7;color:#334c4c;margin:clamp(14px,1.22vw,24px) 0}
+dl{margin:0;border-top:1px solid #abbab0}
+dl div{display:flex;gap:12px;justify-content:space-between;align-items:baseline;padding:clamp(8px,.76vw,14px) 0;border-bottom:1px solid var(--edge);font-size:clamp(15px,1.16vw,22px)}
+dd{margin:0;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+nav{margin-top:clamp(19px,2.25vw,42px);border-top:1px solid #9cada3;padding-top:14px;justify-content:space-between;gap:16px}
+#pages{display:flex;flex-wrap:wrap;gap:3px}
+#pages button{padding:8px .9vw;color:#47605a;font-size:clamp(13px,1vw,18px)}
+#pages button[aria-current=page]{color:#0e493e;background:#c8e8d7}
+.navctl{gap:6px;flex-shrink:0}
+.navctl button{font-size:22px;background:var(--ink);color:#fff;width:41px;height:36px}
+.navctl button:hover{background:#2b695b}
+#foot{font-size:clamp(11px,.9vw,17px);color:#56716b;margin-top:14px;letter-spacing:-.015em}
+#foot i{font-style:normal;letter-spacing:.04em;font-family:var(--mono)}
+.bars,.deltas,.runs,.flow,.risk,.end{padding:clamp(18px,2.55vw,46px) clamp(24px,3.4vw,60px)}
+.bartext{gap:10px;line-height:1.25}
+.bartext strong{font-size:clamp(16px,1.22vw,23px)}
+.bartext b{font:700 clamp(22px,1.95vw,36px) var(--mono)}
+.bartext small{margin-left:auto;color:#bcd1ce;font-size:clamp(13px,1vw,18px)}
+.bar{margin:8px 0 0;height:clamp(11px,1.1vw,22px);background:#29414a}
+.bar i{display:block;height:100%;background:var(--c)}
+.grow{animation:grow .42s ease-out;transform-origin:left}
+@keyframes grow{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+.barunit+.barunit{margin-top:clamp(20px,1.62vw,30px)}
+.eyebrow{color:#aec6c1;font-size:clamp(13px,1vw,18px);font-weight:700;margin-bottom:clamp(14px,1.65vw,32px)}
+.deltaline{display:grid;grid-template-columns:7% 1fr 24%;align-items:center;gap:10px;font:700 clamp(14px,1.27vw,23px)/1.52 var(--mono)}
+.deltaline b{text-align:right}
+.axis{position:relative;background:linear-gradient(90deg,#213740 49.8%,#acbbba 49.8%,#acbbba 50.2%,#213740 50.2%);height:clamp(12px,1.05vw,20px)}
+.axis i{position:absolute;top:0;height:100%;background:var(--c)}
+.run{margin-top:10px;display:grid;grid-template-columns:repeat(13,1fr);gap:5px}
+.run b{background:#2c444b;height:clamp(26px,3vw,56px);border-radius:3px}
+.run+.bartext{margin-top:clamp(18px,2.35vw,43px)}
+.riskgrid{display:grid;grid-template-columns:repeat(20,1fr);gap:5px}
+.riskgrid span{height:clamp(17px,1.64vw,30px);border-radius:3px}
+.risk .bartext{margin-top:22px}
+.flow .data{display:flex;align-items:center;justify-content:space-between;gap:11px;border-bottom:1px solid #456167;padding:16px 0;font-weight:700;font-size:clamp(17px,1.54vw,29px)}
+.flow b{font:700 clamp(24px,2.25vw,42px) var(--mono)}
+.end div{display:grid;grid-template-columns:25% 1fr;gap:15px;align-items:center;padding:clamp(14px,1.65vw,30px) 0;border-bottom:1px solid #476068;font-size:clamp(16px,1.29vw,24px)}
+.end strong{color:var(--cyan);font-size:clamp(20px,1.7vw,32px)}
+#move{display:flex;align-items:center;gap:15px;justify-content:center;font-size:clamp(13px,1vw,18px);color:#c4d5d0;padding:0 4% 3.5%}
+#move input{accent-color:var(--cyan);width:51%}
+@media(min-width:1150px) and (max-height:780px){main{padding-top:19px} h1{margin:16px 0 12px;font-size:36px}.head{margin-bottom:13px}#visual{min-height:324px}nav{margin-top:17px}#foot{margin-top:9px}p{font-size:16px}}
+@media(max-width:1030px){.focus{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}#visual{min-height:300px}#pages button{padding:7px .65vw} .bartext{flex-wrap:wrap} .bartext small{display:none}.deltaline{grid-template-columns:8% 1fr 32%} #foot{gap:12px}}
+@media(max-width:780px){main{padding:16px}.focus{display:flex;flex-direction:column;gap:20px}#visual{min-height:0}#tag{font-size:13px}#big{font-size:49px}#options button{padding:7px 10px}#pages button{padding:9px}nav{align-items:flex-start;flex-direction:column-reverse;gap:12px}.stamp{font-size:14px;gap:8px}.logo{font-size:16px;padding:5px 8px}#foot{flex-wrap:wrap}h1{font-size:clamp(26px,5.5vw,34px)}.head{gap:12px}.bartext small{display:inline}.flow b{font-size:26px}.run,.riskgrid{gap:3px}.navctl{align-self:flex-end}}
+@media(max-width:480px){.bartext small{display:none}#options button{padding:7px 8px;font-size:12px}.bars,.deltas,.runs,.flow,.risk,.end{padding:20px 15px}.flow b{font-size:20px}.flow .data{font-size:14px}.deltaline{font-size:13px}.axis{height:10px}.end div{font-size:14px}.end strong{font-size:18px}.stage{font-size:11px}.stamp{font-size:13px}.logo{font-size:13px}.risk .bartext strong{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.grow{animation:none}}
+</style></head><body><main>
+<header><div class="stamp"><span class="logo">DS01</span>주차장 환경 이해 연구</div><div class="stage" id="number"></div></header>
+<h1 id="title" aria-live="polite"></h1>
+<div class="head"><div id="tag"></div><div id="options" role="group" aria-label="조건 선택"></div></div>
+<section class="focus">
+<figure><div id="visual"></div><figcaption id="caption"></figcaption></figure>
+<aside><div id="big"></div><h2 id="label"></h2><p id="note"></p><dl id="rows"></dl></aside>
+</section>
+<nav aria-label="연구 장면"><div id="pages"></div><div class="navctl"><button id="back" aria-label="이전 장면">←</button><button id="next" aria-label="다음 장면">→</button></div></nav>
+<div id="foot"><span>공개 사진의 집계와 합성 도식만 표시 · 운영 변경 없음</span><i>DS01  /  PARKING RESEARCH</i></div>
+</main><script>
+"use strict";
+const data=[{"label":"두 번의 누락","tag":"판독 원리  /  합성 도식","options":[{"title":"두 사진에서 모두 놓친 차를 찾을 수 있을까?","tab":"기본 관측 I","note":"가운데 노란 차에는 기본 검출 상자가 없다. 한쪽의 상자를 반대편으로 옮기는 방식으로는 비교를 시작할 수 없다.","number":"1,239","label":"두 사진 모두 놓친 기회","rows":[["평가 시야","CNR 홀수 5대"],["사진 쌍","902쌍"],["같은 주석 ID","22,834건"]],"graphic":{"type":"drawing","mode":0},"caption":"도식은 가상 예시다. 집계는 실제 공개 사진으로 계산했다.","signal":""},{"title":"기존 상자와 무관하게 사진을 다시 읽는다","tab":"새 위치 후보","note":"별도 검출기 D가 매 사진에서 직접 위치를 찾는다. I와 중복되지 않는 후보만 남기고, 원래 관측은 지우지 않는다.","number":"415","label":"추가로 맞힌 사진별 위치","rows":[["추가 후보","562건"],["남은 정답","2,163건"],["위치 정밀도","73.84%"]],"graphic":{"type":"drawing","mode":1},"caption":"새 위치를 확인한 횟수다. 같은 차량이 여러 장에 등장할 수 있다.","signal":""},{"title":"위치를 두 번 찾고, 같은 차로 연결해야 한다","tab":"연결 추정","note":"두 위치가 모두 맞고 두 주석 ID가 같아야 적중이다. 실행 중에는 정답 ID를 볼 수 없으므로 연결을 추정으로만 남긴다.","number":"143","label":"올바르게 복구한 연결","rows":[["연결 제안","210건"],["미적중","67건"],["전체 복구율","11.54%"]],"graphic":{"type":"drawing","mode":2},"caption":"같은 자리에 다른 차가 들어와도 위치는 이어질 수 있다. 실제 신원을 확정하지 않는다.","signal":""}]},{"label":"첫 판정","tag":"사전 시험  /  두 위치의 동시 복구","options":[{"title":"새 시야에서는 기존 대조군 H가 앞섰다","tab":"미학습 시야 V","note":"D가 R보다 향상됐지만 복구 정밀도 80%와 재현율 20%에 못 미쳤다. 주요 판정 A는 미달이다.","number":"19.74%","label":"D의 추가 연결 F1","rows":[["양쪽 미적중 기회","1,239건"],["정밀도","68.10%"],["재현율","11.54%"]],"graphic":{"type":"bars","rows":[["혼합 학습 D",0.1973775017253278,"143 적중 / 210 제안","cyan"],["다른 검출기 H",0.34210526315789475,"273 적중 / 357 제안","cream"],["PK만 학습 R",0.06531332744924978,"74 적중 / 1,027 제안","orange"]]},"caption":"표시는 F1이다. 정밀도는 제안 중 적중, 재현율은 전체 기회 중 적중 비율이다.","signal":""},{"title":"다른 날짜의 같은 시야에서는 순서가 바뀌었다","tab":"학습 시야 S","note":"이 사진들은 훈련에 쓰지 않았다. 다만 D는 같은 카메라의 다른 날짜를 보고 배웠다. 새 시야와 같은 조건이 아니다.","number":"40.04%","label":"D의 추가 연결 F1","rows":[["양쪽 미적중 기회","712건"],["정밀도","82.82%"],["재현율","26.40%"]],"graphic":{"type":"bars","rows":[["혼합 학습 D",0.40042598509052185,"188 적중 / 227 제안","cyan"],["다른 검출기 H",0.2623318385650224,"117 적중 / 180 제안","cream"],["PK만 학습 R",0.05201916495550993,"38 적중 / 749 제안","orange"]]},"caption":"표시는 F1이다. 정밀도는 제안 중 적중, 재현율은 전체 기회 중 적중 비율이다.","signal":""},{"title":"별도 카메라에서는 검출 기회부터 적었다","tab":"별도 자료 U","note":"UFPR05에서 I가 양쪽을 모두 놓친 기회는 14건이었다. 이틀뿐인 결과로 우열이나 전이 성능을 판단하지 않는다.","number":"0.00%","label":"D의 추가 연결 F1","rows":[["양쪽 미적중 기회","14건"],["정밀도","0.00%"],["재현율","0.00%"]],"graphic":{"type":"bars","rows":[["혼합 학습 D",0.0,"0 적중 / 1 제안","cyan"],["다른 검출기 H",0.35294117647058826,"3 적중 / 3 제안","cream"],["PK만 학습 R",0.0041753653444676405,"1 적중 / 465 제안","orange"]]},"caption":"표시는 F1이다. 정밀도는 제안 중 적중, 재현율은 전체 기회 중 적중 비율이다.","signal":""}]},{"label":"시야 교차","tag":"사후 대조  /  같은 사진 1,729장","options":[{"title":"같은 사진을 두 모델로 읽어 시야 차이를 비교했다","tab":"원본 크기","note":"기본 크기에서는 9대 중 8대가 학습 시야에서 더 좋았다. 학습 카메라와 함께 배경·차량 분포도 달라진다.","number":"+12.56%p","label":"학습 시야 − 미학습 시야 F1","rows":[["같은 기회","1,951건"],["날짜 구간 하한","+6.83%p"],["날짜 구간 상한","+18.70%p"]],"graphic":{"type":"bars","rows":[["학습 시야 · 원본",0.32441471571906355,"388건 적중","cyan"],["학습 시야 · 확대",0.20184291355857834,"230건 적중","dim"],["미학습 시야 · 원본",0.1987740805604203,"227건 적중","orange"],["미학습 시야 · 확대",0.11945701357466064,"132건 적중","dim"]]},"caption":"같은 날짜의 모든 카메라를 묶어 20,000번 다시 뽑은 95% 구간이다.","signal":""},{"title":"단순 확대는 모든 시야에서 성능을 떨어뜨렸다","tab":"1.75배 확대","note":"학습 시야와 미학습 시야 모두 원본 크기보다 F1이 낮았다. 두 경우 모두 카메라 9대에서 같은 방향이었다.","number":"+8.24%p","label":"학습 시야 − 미학습 시야 F1","rows":[["같은 기회","1,951건"],["날짜 구간 하한","+5.14%p"],["날짜 구간 상한","+11.54%p"]],"graphic":{"type":"bars","rows":[["학습 시야 · 원본",0.32441471571906355,"388건 적중","dim"],["학습 시야 · 확대",0.20184291355857834,"230건 적중","cyan"],["미학습 시야 · 원본",0.1987740805604203,"227건 적중","dim"],["미학습 시야 · 확대",0.11945701357466064,"132건 적중","orange"]]},"caption":"같은 날짜의 모든 카메라를 묶어 20,000번 다시 뽑은 95% 구간이다.","signal":""}]},{"label":"카메라별","tag":"사후 대조  /  같은 장면의 F1 차이","options":[{"title":"시야 차이는 카메라에 따라 달랐다","tab":"학습 효과","note":"전체 평균에 가려지는 예외를 확인한다. 한 대씩 뺀 결과가 같더라도 새 시설의 성능을 보장하지는 않는다.","number":"8 / 9","label":"F1이 오른 카메라","rows":[["시야 단순평균","+10.20%p"],["가장 큰 차이","+30.99%p"],["가장 작은 차이","-9.54%p"]],"graphic":{"type":"delta","rows":[["C1",0.13728358590521098],["C2",0.11724137931034484],["C3",0.06266846361185985],["C4",0.05763125763125765],["C5",-0.09538866930171275],["C6",0.30989358642507914],["C7",0.042809632167237655],["C8",0.10041299696472106],["C9",0.18572340505426008]]},"caption":"F1 차이 · 학습 시야에서 미학습 시야를 뺀 값이다.","signal":""},{"title":"이미 학습한 시야도 확대하면 더 놓쳤다","tab":"확대 효과","note":"전체 평균에 가려지는 예외를 확인한다. 한 대씩 뺀 결과가 같더라도 새 시설의 성능을 보장하지는 않는다.","number":"0 / 9","label":"F1이 오른 카메라","rows":[["시야 단순평균","-12.32%p"],["가장 큰 차이","-5.87%p"],["가장 작은 차이","-27.52%p"]],"graphic":{"type":"delta","rows":[["C1",-0.06847394250993222],["C2",-0.063013698630137],["C3",-0.27521008403361347],["C4",-0.1701226309921962],["C5",-0.05869218500797452],["C6",-0.11459545670071991],["C7",-0.10318900700025929],["C8",-0.090311986863711],["C9",-0.165165715482486]]},"caption":"F1 차이 · 학습 시야 확대에서 원본 크기를 뺀 값이다.","signal":""}]},{"label":"실패 지점","tag":"사후 분석  /  독립 검출기 D","options":[{"title":"남은 누락은 어느 단계에서 생겼나?","tab":"새 시야 V","note":"후보 자체가 없는 경우와 점수가 기준에 닿지 못한 경우가 다르다. 낮은 점수가 모두 진짜 차량이라는 뜻은 아니다.","number":"2,478","label":"두 사진에서 확인한 끝점","rows":[["위치 적중","400건"],["점수 기준","0.50"],["배정 경합","0건"]],"graphic":{"type":"bars","rows":[["위치 적중",0.16142050040355124,"400건","cyan"],["낮은 점수",0.5173527037933817,"1,282건","orange"],["저장 후보 미적중",0.2469733656174334,"612건","cream"],["중복 제외",0.07425343018563357,"184건","dim"]]},"caption":"두 사진에서 같은 차를 놓친 경우마다 끝점은 둘이다. 제안 점수는 확률이 아니다.","signal":""},{"title":"남은 누락은 어느 단계에서 생겼나?","tab":"익숙한 시야 S","note":"학습 시야에서도 후보가 기존 관측과 겹치면 중복을 피하기 위해 추가하지 않는다. 이 과정에서 정답도 빠질 수 있다.","number":"1,424","label":"두 사진에서 확인한 끝점","rows":[["위치 적중","456건"],["점수 기준","0.50"],["배정 경합","0건"]],"graphic":{"type":"bars","rows":[["위치 적중",0.3202247191011236,"456건","cyan"],["낮은 점수",0.4585674157303371,"653건","orange"],["저장 후보 미적중",0.13342696629213482,"190건","cream"],["중복 제외",0.0877808988764045,"125건","dim"]]},"caption":"두 사진에서 같은 차를 놓친 경우마다 끝점은 둘이다. 제안 점수는 확률이 아니다.","signal":""}]},{"label":"연속 오류","tag":"사후 분석  /  지속은 확신이 아니다","options":[{"title":"오래 이어진 제안도 틀릴 수 있다","tab":"새 시야 V","note":"미적중 연결 67건 중 35건은 4회 이상 이어진 오판에 속했다. 오래 보였다는 이유만으로 차가 있다고 확정할 수 없다.","number":"13회","label":"최장 미적중 연속 구간","rows":[["전체 미적중","67건"],["미적중 연속열","30개"],["복구한 그룹","65 / 252"]],"graphic":{"type":"runs","bad":13,"good":6},"caption":"같은 사진 속 같은 추가 후보로 이어진 연결만 한 연속열로 센다. 칸 하나는 연결 한 건이다.","signal":""},{"title":"맞힌 연결도 같은 차를 반복해 센다","tab":"익숙한 시야 S","note":"188건을 복구해도 이 숫자가 차량 188대는 아니다. 카메라·날짜·주석 ID로 묶으면 적중이 있던 그룹은 59개다.","number":"13회","label":"최장 미적중 연속 구간","rows":[["전체 미적중","39건"],["미적중 연속열","16개"],["복구한 그룹","59 / 145"]],"graphic":{"type":"runs","bad":13,"good":13},"caption":"같은 사진 속 같은 추가 후보로 이어진 연결만 한 연속열로 센다. 칸 하나는 연결 한 건이다.","signal":""}]},{"label":"결합 시험","tag":"추가 실험  /  DS01에서 따로 남긴 사진","options":[{"title":"두 검출기의 장점을 그대로 합칠 수 있을까?","tab":"새 시야 D + H","note":"H가 놓친 한 건을 더 맞혔지만 34건을 더 제안했다. 제안 수가 함께 늘어 종합 점수가 오히려 떨어졌다.","number":"-6.63%p","label":"H 단독 대비 결합 F1 차이","rows":[["양쪽 미적중 기회","117건"],["결합 정밀도","45.56%"],["경보 비용 충족","3 / 10"]],"graphic":{"type":"bars","rows":[["D + H",0.3961352657004831,"41 적중 / 90 제안","cyan"],["대조군 H",0.4624277456647399,"40 적중 / 56 제안","cream"],["독립 검출기 D",0.013245033112582781,"1 적중 / 34 제안","orange"]]},"caption":"별도 W 279장 · 264쌍 · 같은 시설 3일. 학습·주 평가와는 다른 사진이지만 이전 진단에 포함됐다.","signal":""},{"title":"두 검출기의 장점을 그대로 합칠 수 있을까?","tab":"익숙한 시야 O + H","note":"세 건을 더 맞혀 H보다 2.62%p 높았지만 목표 3%p에 못 미쳤다. 세 날 중 하루에서만 개선됐다.","number":"+2.62%p","label":"H 단독 대비 결합 F1 차이","rows":[["양쪽 미적중 기회","117건"],["결합 정밀도","72.88%"],["경보 비용 충족","6 / 10"]],"graphic":{"type":"bars","rows":[["O + H",0.48863636363636365,"43 적중 / 59 제안","cyan"],["대조군 H",0.4624277456647399,"40 적중 / 56 제안","cream"],["독립 검출기 O",0.15267175572519084,"10 적중 / 14 제안","orange"]]},"caption":"별도 W 279장 · 264쌍 · 같은 시설 3일. 학습·주 평가와는 다른 사진이지만 이전 진단에 포함됐다.","signal":""}]},{"label":"경보 비용","tag":"가상 변경  /  적용하지 않은 결과","options":[{"title":"합계가 좋아져도 놓치는 변화가 있다","tab":"전체","note":"D 후보를 더했을 때 가상의 등장·소실 정답은 149건 늘고 12건 사라졌다. 기존 적중의 상실을 순증가로 가리지 않았다.","number":"12건","label":"이전에는 맞혔던 변화의 상실","rows":[["주석 변화","7,460건"],["추가 적중","+149건"],["오경보 감소","264건"]],"graphic":{"type":"flow","old":5667,"new":5804,"prior":2506,"final":2242},"caption":"V·S·U를 합친 집계다. 실제 차단기 통과나 시설 출입이 아닌 사진 주석의 변화를 비교했다.","signal":""},{"title":"카메라 합산과 날짜별 위험은 다르다","tab":"날짜 분리","note":"주석 변화가 20건 이상인 구간만 살폈다. 집계 기간을 하루씩 나누면 오경보가 늘거나 기존 적중 상실이 기준을 넘는 경우가 있었다.","number":"31 / 140","label":"날짜별 비용 기준 초과","rows":[["카메라 × 방향","20개"],["날짜로 세분","180개"],["20건 미만 제외","40개"]],"graphic":{"type":"risk","n":140,"miss":31},"caption":"주 판정 B는 카메라·방향별 합산 20/20 충족이다. 날짜 분석은 이후에 따로 시행했다.","signal":""}]},{"label":"결론","tag":"결정  /  검토용 연구 자산","options":[{"title":"위치 후보를 남기되 자동 삭제는 하지 않는다","tab":"다음 판단","note":"후보와 기존 관측을 구분하고 새 연결은 검토용으로만 둔다. 독립 현장 정답과 다른 시설의 전이 검증 없이는 세 화면의 고유 대수를 확정하지 않는다.","number":"검토 전용","label":"운영 앱 · 기존 모델 유지","rows":[["새 위치 판정 A","미달"],["경보 비용 B","합산 충족"],["별도 결합 시험","미달"]],"graphic":{"type":"end"},"caption":"모든 도식은 합성이고 수치는 공개 자료를 로컬에서 측정한 집계다. Jetson 실시간 성능은 검증하지 않았다.","signal":""}]}];
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('ko-KR');
+const pc=n=>(n*100).toFixed(2)+'%';
+let current=0, option=0;
+
+const color=name=>'var(--'+name+')';
+const ink=(c)=>'style="color:'+color(c)+'"';
+function vehicle(x,y,paint,bearing){
+  return `<g transform="translate(${x} ${y}) rotate(${bearing})">
+    <rect x="-37" y="-71" width="78" height="153" rx="22" fill="#08171c" opacity=".65"/>
+    <rect x="-39" y="-76" width="78" height="152" rx="19" fill="${paint}"/>
+    <path fill="none" stroke="#16353f" stroke-width="2.8" stroke-opacity=".4" d="M-31 -50 L-24 -68 H24 L31 -50 M-27 57 L-22 69 H22 L27 57"/>
+    <path d="M-33 -45 Q0 -57 33 -45 L26 -19 Q0 -25 -26 -19 Z M-26 35 H26 L33 54 Q0 61 -33 54 Z" fill="#19363f"/>
+    <path d="M-34 -39 L-28 -16 V28 L-34 48 Z M34 -39 L28 -16 V28 L34 48 Z" fill="#203941"/>
+    <rect x="-26" y="-16" width="52" height="48" rx="9" fill="#fff" fill-opacity=".16"/>
+    <path d="M-30 -65 L-18 -70 M30 -65 L18 -70" stroke="#fdf4ce" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-31 66 L-21 71 M31 66 L21 71" stroke="#ea6b55" stroke-linecap="round" stroke-width="5"/>
+  </g>`;
+}
+function drawing(mode){
+  let out=`<svg viewBox="0 0 900 358" aria-label="합성 주차 장면 두 장. 가운데 노란 차는 기본 검출기가 양쪽 모두 놓쳤다." role="img">
+    <defs>
+      <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#35525a"/><stop offset="1" stop-color="#233b43"/></linearGradient>
+      <linearGradient id="beam"><stop stop-color="#b4ffe6" stop-opacity="0"/><stop offset="1" stop-color="#97f5d8" stop-opacity=".25"/></linearGradient>
+      <clipPath id="crop"><rect x="0" y="0" width="382" height="224" rx="5"/></clipPath>
+    </defs>`;
+  for(let panel=0;panel<2;panel++){
+    let a=panel?482:36;
+    out+=`<g transform="translate(${a} 65)">
+      <text x="0" y="-22" fill="#cce3df" font-size="21" font-weight="700">${panel?'다음 사진':'앞 사진'}</text>
+      <text x="382" y="-22" text-anchor="end" fill="#94b2b0" font-family="Consolas" font-size="19">0${panel+1} / 02</text>
+      <g clip-path="url(#crop)">
+        <rect width="382" height="224" fill="url(#floor)"/>
+        <g stroke="#96a5a6" opacity=".58" stroke-width="4"><path d="M0 13 H382 M14 13 V204 M132 13 V204 M250 13 V204 M368 13 V204"/></g>
+        ${vehicle(72,110,'#8eb7bf',-3)}
+        ${vehicle(191,111,'#ffc964',2)}
+        ${vehicle(307,110,'#becaca',panel?2:-1)}
+        <g fill="none" stroke-width="3" stroke="#61edc0">
+          <rect x="24" y="25" width="97" height="174" rx="6"/>
+          <rect x="259" y="25" width="97" height="174" rx="6"/>
+        </g>
+        <g class="scan"><rect x="-75" width="75" height="224" fill="url(#beam)"/><path d="M0 0V224" stroke="#b8ffe8" stroke-width="3"/></g>
+        <g class="candidate" fill="none" opacity="${mode?1:0}" stroke="#ff966a" stroke-dasharray="9 6" stroke-width="4">
+          <rect x="142" y="24" width="98" height="177" rx="6"/>
+        </g>
+      </g>
+    </g>`;
+  }
+  if(mode===2)out+=`<g id="bridge">
+      <path d="M227 263 V309 H673 V263" fill="none" stroke="#ff966a" stroke-width="3" stroke-dasharray="9 7"/>
+      <circle cx="227" cy="263" r="6" fill="#ff966a"/><circle cx="673" cy="263" r="6" fill="#ff966a"/>
+      <rect x="372" y="293" width="156" height="35" rx="6" fill="#502d24"/>
+      <text x="450" y="318" text-anchor="middle" font-size="21" font-weight="700" fill="#ffb795">같은 차 추정</text>
+    </g>`;
+  else out+=`<text x="450" y="332" font-size="22" fill="#ceeee1" text-anchor="middle" font-weight="700">
+      <tspan fill="#61edc0">실선 · 기본 관측</tspan><tspan dx="34" fill="${mode?'#ff966a':'#ffc964'}">${mode?'점선 · 추가 후보':'노란 차 · 두 번 누락'}</tspan></text>`;
+  return out+`</svg><label id="move">판독 순서 <input id="scrub" type="range" min="0" max="100" value="100" aria-label="합성 판독 단계"><output id="progress">100%</output></label>`;
+}
+function move(p){
+  $('scrub').value=p;
+  $('progress').textContent=p+'%';
+  document.querySelectorAll('.scan').forEach(e=>{
+    e.setAttribute('transform','translate('+(p*4.56)+' 0)');
+    e.setAttribute('opacity',(p===0 || p>=100)?0:1);
+  });
+  document.querySelectorAll('.candidate').forEach(e=>e.setAttribute('opacity',option && p>43?1:0));
+  if($('bridge'))$('bridge').setAttribute('opacity',Math.max(0,Math.min(1,(p-70)/20)));
+}
+function graphic(g){
+  if(g.type==='drawing')return drawing(g.mode);
+  if(g.type==='bars')return '<div class="bars">'+g.rows.map(([name,v,desc,c])=>`
+    <div class="barunit"><div class="bartext"><strong>${name}</strong><small>${desc}</small><b ${ink(c)}>${pc(v)}</b></div>
+      <div class="bar"><i class="grow" style="--c:${color(c)};width:${100*v}%"></i></div></div>`).join('')+'</div>';
+  if(g.type==='delta'){
+    const max=Math.max(.01,...g.rows.map(v=>Math.abs(v[1])));
+    return '<div class="deltas"><div class="eyebrow">← 감소　 /　 기준 0　 /　 증가 →</div>'+g.rows.map(([k,v])=>{
+      let w=Math.abs(v)*48/max,c=v<0?'orange':'cyan';
+      return `<div class="deltaline"><span>${k}</span><div class="axis">
+      <i style="--c:${color(c)};left:${v<0?50-w:50}%;width:${w}%"></i></div>
+      <b ${ink(c)}>${v>0?'+':''}${(100*v).toFixed(2)}%p</b></div>`;
+    }).join('')+'</div>';
+  }
+  if(g.type==='runs'){
+    const top=Math.max(g.bad,g.good);
+    return '<div class="runs"><div class="eyebrow">가장 오래 이어진 연결 · 칸 하나당 한 건</div>'+
+      [['미적중',g.bad,'orange'],['적중',g.good,'cyan']].map(([k,v,c])=>`<div class="bartext"><strong>${k} 연속</strong>
+      <b ${ink(c)}>${v}</b></div><div class="run" style="grid-template-columns:repeat(${top},1fr)">${Array.from({length:top},(_,i)=>i<v?'<b style="background:'+color(c)+'"></b>':'<b></b>').join('')}</div>`).join('')+'</div>';
+  }
+  if(g.type==='flow')return `<div class="flow"><div class="eyebrow">기본 관측 I　→　추가 후보 D 반영 시</div>
+      <div class="data">적중 <b>${fmt(g.old)}　→　<span ${ink('cyan')}>${fmt(g.new)}</span></b></div>
+      <div class="data">오경보 <b>${fmt(g.prior)}　→　<span ${ink('cyan')}>${fmt(g.final)}</span></b></div></div>`;
+  if(g.type==='risk')return `<div class="risk"><div class="eyebrow">한 칸 = 하루 × 카메라 × 방향 한 조합</div><div class="riskgrid">
+    ${Array.from({length:g.n},(_,i)=>'<span style="background:'+color(i<g.miss?'orange':'cyan')+'"></span>').join('')}</div>
+    <div class="bartext"><strong ${ink('orange')}>초과 ${g.miss}개</strong><strong ${ink('cyan')}>충족 ${g.n-g.miss}개</strong></div></div>`;
+  if(g.type==='end')return `<div class="end"><div><strong>관측</strong><span>사진에서 얻은 위치와 기존 검출 기록</span></div>
+     <div><strong>추정</strong><span>같은 차일 수 있는 두 위치의 연결</span></div>
+     <div><strong style="color:var(--orange)">미확인</strong><span>가려진 차 · 실제 신원 · 시설 전체 고유 대수</span></div></div>`;
+  throw Error('missing drawing');
+}
+function show(i,j=0){
+  current=(i+data.length)%data.length;option=j;
+  const scene=data[current], item=scene.options[j];
+  for(let id of ['title','note','caption','label'])$(id).textContent=item[id];
+  $('big').textContent=item.number;
+  $('big').className=/[가-힣]{2}/.test(item.number)?'kr':'';
+  $('tag').textContent=scene.tag;
+  $('number').textContent='0'+(current+1)+' / 0'+data.length;
+  $('rows').innerHTML=item.rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  $('options').innerHTML=scene.options.map((t,k)=>`<button data-opt="${k}" aria-pressed="${k===j}">${t.tab}</button>`).join('');
+  document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-current',+b.dataset.page===current?'page':'false'));
+  $('visual').innerHTML=graphic(item.graphic);
+  if($('scrub')){
+    $('scrub').oninput=e=>move(+e.target.value);
+    move(100);
+  }
+  window.scrollTo(0,0);
+}
+$('pages').innerHTML=data.map((s,i)=>`<button data-page="${i}">${s.label}</button>`).join('');
+$('pages').onclick=e=>{if(e.target.hasAttribute('data-page'))show(+e.target.dataset.page)};
+$('options').onclick=e=>{
+  if(!e.target.hasAttribute('data-opt'))return;
+  show(current,+e.target.dataset.opt);
+  document.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+};
+$('back').onclick=()=>show(current-1);
+$('next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT'||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+});
+show(0);
+</script></body></html>
