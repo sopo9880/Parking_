@@ -1,0 +1,26 @@
+{
+  "cameras": {
+    "cnr-camera-1": 57,
+    "cnr-camera-3": 57,
+    "cnr-camera-5": 57,
+    "cnr-camera-7": 51,
+    "cnr-camera-9": 57
+  },
+  "code": {
+    "COMPANION_ko.md": "9e081cf500274925efcc9032f236b57bc65ef4385fe030390e353729a82357b5",
+    "audit_ds.py": "142324c6d0d7bfd841505da1fb281e41abf9c50203f4a6edf703e00187ec1be1",
+    "companion.py": "257972bf6fa880581df7ede33443a914b53d48bfbe53340d21a1aa0204263905",
+    "cross_score.py": "e082369e238b469fb85fa3f3a5969b1a45306aad864b75cbada931b1476588f0",
+    "evaluate_ds.py": "6a1c76d5f313d93f9c99a4934fe0eff2cb2148edc204347cce05720d88107d63",
+    "judge.py": "aabad5ac73db0164337c057a1268f0b3c4dda60ca3d3025a8b54fca142d99d3c",
+    "layer.py": "07afa07776a098f3d77d2b27d20e87f012ca74759027ba932dc4df52301ef807",
+    "pyramid.py": "684b96ee894270dfa58d812307b5b0e04b8b6aa63fe4face42e78245d287400f"
+  },
+  "cross": "30de6fb44ecb9eb6ba85f1b971cf10cbd8c281160a5c94d35d4a493091507aa1",
+  "days": 3,
+  "images": 279,
+  "pairs": 264,
+  "parent": "0b29dec1880689dcb47d098d8c87aa49a0d1781e4e5562967fcaec0341651081",
+  "predictions": "18cd0afcb9a2a852fb26acb004f72afe6fc99ca8d25070e0a8473bbdb31ddd31",
+  "source": "12388b7c8e708760cd578c3c5304c67d4c23cf8a199b9e1d7f7474fc67687fee"
+}
