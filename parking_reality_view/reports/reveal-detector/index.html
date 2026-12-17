@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>같은 자리, 다른 차 · SR01 주차장 관측 연구</title>
+<style>
+:root{--bg:#0b2327;--paper:#f4f2e8;--mint:#8df0c9;--blue:#87c2df;--ink:#102c30;--edge:#305054;--sub:#b6cdcd;--accent:#ffb579;--muted:#517072}
+*{box-sizing:border-box}
+body{margin:0;font:clamp(15px,1.19vw,21px)/1.55 "Malgun Gothic","Noto Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--paper);word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.024em}
+body,button,input{font-family:inherit}body{font-family:"Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+main{max-width:1760px;margin:auto;padding:2.05vh 3.4vw;min-height:100vh;display:flex;flex-direction:column}
+header,nav,.tabs,.pick,.row,footer,.jump,.wheel{display:flex;align-items:center;gap:.7em;flex-wrap:wrap}
+header,footer,.spread{justify-content:space-between}
+header{border-bottom:1px solid var(--edge);padding-bottom:1.25vh}
+.brand{letter-spacing:.09em;font-weight:750;font-size:.86em;display:flex;align-items:center;gap:.68em;color:var(--mint)}
+.brand span{border:2px solid currentColor;border-radius:9px;width:2.1em;height:1.8em;display:flex;justify-content:center;align-items:center}
+.brand span:before{content:"";display:block;border-left:3px solid currentColor;border-right:3px solid currentColor;width:6px;height:11px;transform:skew(-16deg)}
+button{border:0;background:none;color:inherit;cursor:pointer;font-size:.86em;padding:.46em .8em;border-radius:7px;font-weight:600;letter-spacing:-.02em}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button:hover{background:#325154}
+nav{gap:.28em}nav button{color:var(--sub)}nav button[aria-current=page]{color:var(--bg);background:var(--mint)}
+nav button small{font:inherit;font-size:.83em;opacity:.78;margin-right:.3em}
+#stage{flex:1;display:flex;flex-direction:column;justify-content:center;padding:2vh 0;gap:2.45vh}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(30px,3.2vw,61px);letter-spacing:-.065em;line-height:1.23;font-weight:800}
+h2{font-size:1.4em;letter-spacing:-.05em;line-height:1.32}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:.9em;flex-wrap:wrap}
+.eye{color:var(--mint);font-size:.78em;font-weight:bold;letter-spacing:.09em;line-height:1.4;margin-bottom:.6em}
+.pick{gap:.38em} .pick button{padding:.48em .95em;border:1px solid #466769;color:#d0e5e1}.pick button[aria-pressed=true]{background:#224248;border-color:var(--mint);color:var(--mint)}
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:1.1em;align-items:stretch}
+.split>*{min-width:0}
+figure,aside{display:flex;flex-direction:column;justify-content:space-between;gap:.96em;padding:1.65em 1.8em;border-radius:20px}
+figure{background:linear-gradient(130deg,#18383b,#102f35);border:1px solid #2c4e51}
+aside{background:var(--paper);color:var(--ink)}
+.sub,figcaption,footer{color:var(--sub);font-size:.84em}aside .sub{color:var(--muted)}figcaption{line-height:1.55}
+.tag{color:var(--mint);font-size:.83em;font-weight:650;letter-spacing:.04em}
+.light{color:var(--mint)}.amber{color:var(--accent)}.number{font-variant-numeric:tabular-nums;font-family:Arial,"Malgun Gothic",sans-serif;letter-spacing:-.035em}
+.big{font-size:clamp(38px,4.6vw,86px);line-height:1.05;font-weight:720;letter-spacing:-.045em}
+.major{font-size:1.22em;font-weight:750;line-height:1.48}
+.em{color:#136254}.neg{color:#934820}p{line-height:1.6}
+.narrative{border-top:1px solid #bbcbc4;padding-top:.9em}.narrative p+p{margin-top:.55em}
+.wheel{display:grid;grid-template-columns:auto 1fr auto;background:#0a242880;padding:.5em 1em;border-radius:10px;font-size:.8em}
+input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;min-width:0}
+svg{width:100%;display:block;height:auto;max-height:34vh}
+.bars{display:grid;gap:.88em}.label{display:flex;justify-content:space-between;align-items:baseline;gap:.5em;flex-wrap:wrap;margin-bottom:.29em;font-size:.95em}
+.label span:last-child{font-size:1.18em;font-weight:bold;white-space:nowrap}
+.rail{height:.66em;background:#315257;border-radius:5px;overflow:hidden}.rail i{display:block;height:100%;border-radius:5px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.4em 1em}
+.stat{padding:.7em 0;border-bottom:1px solid #bfd0ca;min-width:0}
+.stat b{display:block;font-size:1.48em;line-height:1.35;word-break:normal;overflow-wrap:anywhere}
+.stat span{font-size:.82em;color:#546d70}
+.note{font-size:.92em;line-height:1.65}.section{padding-top:.8em;border-top:1px solid #3d5859}
+footer{padding-top:1.3vh;border-top:1px solid var(--edge);gap:.9em}
+footer .jump{gap:.75em}footer button{border:1px solid #557071;font-size:.98em;padding:.37em .9em}#pageNo{font-variant-numeric:tabular-nums;color:var(--mint)}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.56em;align-items:center}
+.flow>.box{border:1px solid #507474;padding:1em .65em;border-radius:13px;text-align:center;font-size:.94em;background:#22464a}
+.flow strong{display:block;font-size:1.55em;color:var(--mint);line-height:1.5}
+.focus{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.2em}
+#stepper{display:flex;align-items:center;gap:5px}#stepper i{height:4px;width:2em;background:#35585c;border-radius:3px}#stepper i.on{background:var(--mint)}
+@media(min-width:1100px) and (max-height:820px){body{font-size:15px}figure,aside{padding:1.25em 1.5em;gap:.74em}#stage{gap:1.65vh;padding:1.6vh 0}.big{font-size:58px}.head h1{font-size:40px}}
+@media(max-width:1120px){main{padding:20px 3vw}header{justify-content:flex-start;gap:10px}.split{grid-template-columns:1.3fr 1fr}.pick{margin-top:.22em}figure,aside{padding:1.3em;gap:.82em}nav{margin-left:auto}nav button{padding:.46em .65em}nav button small{display:none}#stepper{display:none}}
+@media(max-width:840px){.split{grid-template-columns:1fr}header{justify-content:space-between}nav{margin:0;flex:1 0 100%;display:grid;grid-template-columns:repeat(3,1fr)}nav button{white-space:nowrap;padding:.48em .22em}main{padding:16px 4.1vw}#stage{justify-content:flex-start;padding:22px 0;gap:1em}.head{gap:.65em}button{min-height:38px}.pick{gap:.4em}.pick button{padding:.43em .75em}figure,aside{border-radius:15px}footer .jump{width:100%;justify-content:space-between}.flow{gap:.35em}.flow>.box{padding:.7em .25em;font-size:.88em}.big{font-size:51px}svg{max-height:none}}
+@media(max-width:410px){body{font-size:14px}nav{gap:2px}nav button{font-size:.86em}.stat b{font-size:1.33em}.flow strong{font-size:1.24em}figure,aside{padding:1.12em}h1{font-size:28px}.pick button{font-size:.89em}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><span></span>SR01 &nbsp; / &nbsp; 주차장 관측 연구</div><nav aria-label="연구 장면"></nav></header>
+<section id="stage">
+<div class="head"><div><div id="eye" class="eye"></div><h1 id="title"></h1></div><div class="pick" id="choices" aria-label="비교 조건"></div></div>
+<section class="split" aria-live="polite"><figure id="viz"></figure><aside id="result"></aside></section>
+</section>
+<footer><span>차량 그림은 합성 도식입니다. 수치는 공개 자료 실험과 연구 PC의 실측입니다.</span><div id="stepper"></div><div class="jump"><button id="prev">← 이전</button><span id="pageNo"></span><button id="next">다음 →</button></div></footer>
+</main>
+<script>
+'use strict';
+const D={"audit":{"checks":{"aggregate_fields":1624,"fields":421008,"graphs":210504,"identities":232952,"stress":384,"tables":105252,"valid":5704,"windows":5750},"differences":0},"ci":{"cnr":{"in":{"B":{"lower":-0.10936876244124193,"upper":-0.06442045398811574,"valid":20000},"C":{"lower":-0.10670163899181641,"upper":-0.05799754626950677,"valid":20000}},"out":{"B":{"lower":-0.07042349957287142,"upper":-0.006571298071969494,"valid":20000},"C":{"lower":-0.06842001338223587,"upper":-0.002795708163645553,"valid":20000}}},"pucpr":{"in":{"B":{"lower":0.11282654288125168,"upper":0.18242125796913072,"valid":20000},"C":{"lower":0.09614641947098557,"upper":0.14867530771661674,"valid":20000}},"out":{"B":{"lower":0.13457824839266375,"upper":0.20463276665188873,"valid":20000},"C":{"lower":0.1100263689589116,"upper":0.16958709746470024,"valid":20000}}},"ufpr04":{"in":{"B":{"lower":0.08208955223880599,"upper":0.15447835195072135,"valid":20000},"C":{"lower":0.08050280710725333,"upper":0.14698766517193287,"valid":20000}},"out":{"B":{"lower":0.09024110859665302,"upper":0.16269569760349933,"valid":20000},"C":{"lower":0.08651477832512311,"upper":0.15303186799345014,"valid":20000}}},"ufpr05":{"in":{"B":{"lower":0.1324759324810943,"upper":0.17327232349071697,"valid":20000},"C":{"lower":0.10689864361316086,"upper":0.15042199280032784,"valid":20000}},"out":{"B":{"lower":0.15551690011514713,"upper":0.2039933029410752,"valid":20000},"C":{"lower":0.12629379116769526,"upper":0.1757382910133969,"valid":20000}}}},"control":{"bright":{"B_in":36,"B_out":49,"C2":0,"C2_frames":0,"T1":1,"T1_frames":1,"T_in":3,"T_out":1,"X":0,"X_frames":0,"X_in":36,"X_out":49,"after":3232,"before":3245,"different":108,"linked":3196,"n":108},"dim":{"B_in":35,"B_out":33,"C2":0,"C2_frames":0,"T1":0,"T1_frames":0,"T_in":0,"T_out":0,"X":0,"X_frames":0,"X_in":35,"X_out":33,"after":3247,"before":3245,"different":107,"linked":3212,"n":108},"same":{"B_in":0,"B_out":0,"C2":0,"C2_frames":0,"T1":0,"T1_frames":0,"T_in":0,"T_out":0,"X":0,"X_frames":0,"X_in":0,"X_out":0,"after":3245,"before":3245,"different":0,"linked":3245,"n":108},"shade":{"B_in":30,"B_out":23,"C2":85,"C2_frames":50,"T1":0,"T1_frames":0,"T_in":1,"T_out":0,"X":0,"X_frames":0,"X_in":30,"X_out":23,"after":3252,"before":3245,"different":105,"linked":3222,"n":108},"shift":{"B_in":74,"B_out":55,"C2":0,"C2_frames":0,"T1":4,"T1_frames":4,"T_in":1,"T_out":3,"X":0,"X_frames":0,"X_in":74,"X_out":55,"after":3264,"before":3245,"different":108,"linked":3190,"n":108}},"dev":269,"diagnostic":{"counts":{"gt":315,"hit":121,"linked_proposals":39120,"max_linked":271,"pred":336,"windows":1630,"with_false":157,"with_proposal":252,"with_reference":279,"without_reference_false":147},"false":{"not_paired":6,"only_gone":1,"same_id":206,"uncovered_end":2},"miss":{"no_detection":43,"not_linked":1,"one_way":40,"silent":110}},"follow":{"ci":{"lower":0.15803850203992925,"n":20000,"upper":0.31934206518428265},"gate":{"pair":false,"retention":false},"leave_one_gain":{"cnr-camera-1":-0.0013828890040306074,"cnr-camera-2":0.0002695516052656499,"cnr-camera-3":-0.0002790267216432607,"cnr-camera-4":0.0004398094086472959,"cnr-camera-5":0.001769288269276248,"cnr-camera-6":0.0007393414393315201,"cnr-camera-7":0.0007930465374741402,"cnr-camera-8":0.00018245346320278077,"cnr-camera-9":-5.492520246219712e-05},"total":{"in":{"B":{"gt":4480,"hit":3510,"pred":4716,"tight":3331},"C":{"gt":4480,"hit":3552,"pred":4887,"tight":3373},"T":{"gt":4480,"hit":2774,"pred":3592,"tight":2581},"X":{"gt":4480,"hit":3641,"pred":5056,"tight":3451},"Y":{"gt":4480,"hit":3672,"pred":5261,"tight":3480}},"out":{"B":{"gt":2489,"hit":1719,"pred":2819,"tight":1628},"C":{"gt":2489,"hit":1766,"pred":2990,"tight":1675},"T":{"gt":2489,"hit":1383,"pred":2131,"tight":1291},"X":{"gt":2489,"hit":1850,"pred":3158,"tight":1756},"Y":{"gt":2489,"hit":1880,"pred":3364,"tight":1783}},"swap":{"C2":{"gt":315,"hit":34,"pred":153,"tight":34},"T1":{"gt":315,"hit":161,"pred":745,"tight":144},"X":{"gt":315,"hit":121,"pred":336,"tight":109}}},"windows":1630},"gate":{"appearance":false,"cnr_safety":false,"per_group":{"pucpr":{"both_lowers_positive":true,"min_gain":true,"n_tiny":true,"precision_safety":true,"reverse_safety":true,"small_gain":false},"ufpr05":{"both_lowers_positive":true,"min_gain":true,"n_tiny":true,"precision_safety":true,"reverse_safety":true,"small_gain":false}},"tiny":false},"groups":{"cnr":{"counts":{"id_skipped":0,"pairs":2047,"valid":2047},"in":{"B":{"false_persistent":539,"gt":5235,"hit":4219,"open_gt":4869,"open_hit":4210,"pred":5230,"replacement_gt":366,"replacement_hit":9,"tiny_gt":400,"tiny_hit":113},"C":{"false_persistent":668,"gt":5235,"hit":4266,"open_gt":4869,"open_hit":4215,"pred":5409,"replacement_gt":366,"replacement_hit":51,"tiny_gt":400,"tiny_hit":114},"N":{"false_persistent":0,"gt":5235,"hit":0,"open_gt":4869,"open_hit":0,"pred":0,"replacement_gt":366,"replacement_hit":0,"tiny_gt":400,"tiny_hit":0},"R":{"false_persistent":294,"gt":5235,"hit":3242,"open_gt":4869,"open_hit":3084,"pred":3921,"replacement_gt":366,"replacement_hit":158,"tiny_gt":400,"tiny_hit":99},"S":{"false_persistent":7222,"gt":5235,"hit":901,"open_gt":4869,"open_hit":868,"pred":8515,"replacement_gt":366,"replacement_hit":33,"tiny_gt":400,"tiny_hit":48},"T":{"false_persistent":303,"gt":5235,"hit":3299,"open_gt":4869,"open_hit":3138,"pred":3925,"replacement_gt":366,"replacement_hit":161,"tiny_gt":400,"tiny_hit":100}},"loc":{"A":{"add":179,"gain":91,"gt":49625,"hit":46967,"pred":48895,"tiny_gt":1584,"tiny_hit":871},"H":{"gt":49625,"hit":46420,"pred":49367,"tiny_gt":1584,"tiny_hit":1021},"I":{"gt":49625,"hit":46876,"pred":48716,"tiny_gt":1584,"tiny_hit":852},"J":{"gt":49625,"hit":26705,"pred":27283,"tiny_gt":1584,"tiny_hit":375},"L":{"add":112,"gain":64,"gt":49625,"hit":46940,"pred":48828,"tiny_gt":1584,"tiny_hit":859},"P":{"gt":49625,"hit":29598,"pred":30520,"tiny_gt":1584,"tiny_hit":354}},"out":{"B":{"false_persistent":538,"gt":2840,"hit":1946,"open_gt":2473,"open_hit":1940,"pred":2893,"replacement_gt":367,"replacement_hit":6,"tiny_gt":312,"tiny_hit":64},"C":{"false_persistent":672,"gt":2840,"hit":1997,"open_gt":2473,"open_hit":1946,"pred":3079,"replacement_gt":367,"replacement_hit":51,"tiny_gt":312,"tiny_hit":64},"N":{"false_persistent":0,"gt":2840,"hit":0,"open_gt":2473,"open_hit":0,"pred":0,"replacement_gt":367,"replacement_hit":0,"tiny_gt":312,"tiny_hit":0},"R":{"false_persistent":295,"gt":2840,"hit":1547,"open_gt":2473,"open_hit":1385,"pred":2128,"replacement_gt":367,"replacement_hit":162,"tiny_gt":312,"tiny_hit":63},"S":{"false_persistent":7201,"gt":2840,"hit":508,"open_gt":2473,"open_hit":472,"pred":8081,"replacement_gt":367,"replacement_hit":36,"tiny_gt":312,"tiny_hit":35},"T":{"false_persistent":302,"gt":2840,"hit":1591,"open_gt":2473,"open_hit":1429,"pred":2129,"replacement_gt":367,"replacement_hit":162,"tiny_gt":312,"tiny_hit":66}}},"pucpr":{"counts":{"id_skipped":0,"pairs":722,"valid":722},"in":{"B":{"false_persistent":534,"gt":2211,"hit":1821,"open_gt":1919,"open_hit":1819,"pred":2675,"replacement_gt":292,"replacement_hit":2,"tiny_gt":142,"tiny_hit":114},"C":{"false_persistent":541,"gt":2211,"hit":1921,"open_gt":1919,"open_hit":1832,"pred":2782,"replacement_gt":292,"replacement_hit":89,"tiny_gt":142,"tiny_hit":119},"N":{"false_persistent":0,"gt":2211,"hit":0,"open_gt":1919,"open_hit":0,"pred":0,"replacement_gt":292,"replacement_hit":0,"tiny_gt":142,"tiny_hit":0},"R":{"false_persistent":331,"gt":2211,"hit":2096,"open_gt":1919,"open_hit":1837,"pred":2496,"replacement_gt":292,"replacement_hit":259,"tiny_gt":142,"tiny_hit":124},"S":{"false_persistent":1541,"gt":2211,"hit":495,"open_gt":1919,"open_hit":486,"pred":2080,"replacement_gt":292,"replacement_hit":9,"tiny_gt":142,"tiny_hit":15},"T":{"false_persistent":333,"gt":2211,"hit":2099,"open_gt":1919,"open_hit":1841,"pred":2500,"replacement_gt":292,"replacement_hit":258,"tiny_gt":142,"tiny_hit":124}},"loc":{"A":{"add":843,"gain":614,"gt":76334,"hit":75069,"pred":76263,"tiny_gt":5513,"tiny_hit":5340},"H":{"gt":76334,"hit":10273,"pred":10482,"tiny_gt":5513,"tiny_hit":283},"I":{"gt":76334,"hit":74455,"pred":75420,"tiny_gt":5513,"tiny_hit":5327},"J":{"gt":76334,"hit":72178,"pred":72310,"tiny_gt":5513,"tiny_hit":5151},"L":{"add":267,"gain":191,"gt":76334,"hit":74646,"pred":75687,"tiny_gt":5513,"tiny_hit":5334},"P":{"gt":76334,"hit":74198,"pred":74504,"tiny_gt":5513,"tiny_hit":5242}},"out":{"B":{"false_persistent":539,"gt":1903,"hit":1547,"open_gt":1612,"open_hit":1543,"pred":2391,"replacement_gt":291,"replacement_hit":4,"tiny_gt":119,"tiny_hit":92},"C":{"false_persistent":545,"gt":1903,"hit":1652,"open_gt":1612,"open_hit":1557,"pred":2503,"replacement_gt":291,"replacement_hit":95,"tiny_gt":119,"tiny_hit":98},"N":{"false_persistent":0,"gt":1903,"hit":0,"open_gt":1612,"open_hit":0,"pred":0,"replacement_gt":291,"replacement_hit":0,"tiny_gt":119,"tiny_hit":0},"R":{"false_persistent":282,"gt":1903,"hit":1817,"open_gt":1612,"open_hit":1558,"pred":2175,"replacement_gt":291,"replacement_hit":259,"tiny_gt":119,"tiny_hit":106},"S":{"false_persistent":1601,"gt":1903,"hit":421,"open_gt":1612,"open_hit":413,"pred":2065,"replacement_gt":291,"replacement_hit":8,"tiny_gt":119,"tiny_hit":8},"T":{"false_persistent":284,"gt":1903,"hit":1821,"open_gt":1612,"open_hit":1562,"pred":2178,"replacement_gt":291,"replacement_hit":259,"tiny_gt":119,"tiny_hit":106}}},"ufpr04":{"counts":{"id_skipped":35,"pairs":387,"valid":352},"in":{"B":{"false_persistent":149,"gt":728,"hit":602,"open_gt":657,"open_hit":602,"pred":934,"replacement_gt":71,"replacement_hit":0,"tiny_gt":47,"tiny_hit":20},"C":{"false_persistent":150,"gt":728,"hit":610,"open_gt":657,"open_hit":603,"pred":944,"replacement_gt":71,"replacement_hit":7,"tiny_gt":47,"tiny_hit":20},"N":{"false_persistent":0,"gt":728,"hit":0,"open_gt":657,"open_hit":0,"pred":0,"replacement_gt":71,"replacement_hit":0,"tiny_gt":47,"tiny_hit":0},"R":{"false_persistent":135,"gt":728,"hit":670,"open_gt":657,"open_hit":609,"pred":865,"replacement_gt":71,"replacement_hit":61,"tiny_gt":47,"tiny_hit":26},"S":{"false_persistent":2720,"gt":728,"hit":328,"open_gt":657,"open_hit":315,"pred":3145,"replacement_gt":71,"replacement_hit":13,"tiny_gt":47,"tiny_hit":20},"T":{"false_persistent":133,"gt":728,"hit":666,"open_gt":657,"open_hit":606,"pred":865,"replacement_gt":71,"replacement_hit":60,"tiny_gt":47,"tiny_hit":26}},"loc":{"A":{"add":61,"gain":38,"gt":17751,"hit":17172,"pred":17877,"tiny_gt":634,"tiny_hit":469},"H":{"gt":17751,"hit":12518,"pred":13171,"tiny_gt":634,"tiny_hit":111},"I":{"gt":17751,"hit":17134,"pred":17816,"tiny_gt":634,"tiny_hit":436},"J":{"gt":17751,"hit":15225,"pred":15400,"tiny_gt":634,"tiny_hit":316},"L":{"add":33,"gain":19,"gt":17751,"hit":17153,"pred":17849,"tiny_gt":634,"tiny_hit":453},"P":{"gt":17751,"hit":16025,"pred":16258,"tiny_gt":634,"tiny_hit":341}},"out":{"B":{"false_persistent":135,"gt":726,"hit":595,"open_gt":655,"open_hit":591,"pred":909,"replacement_gt":71,"replacement_hit":4,"tiny_gt":49,"tiny_hit":20},"C":{"false_persistent":136,"gt":726,"hit":604,"open_gt":655,"open_hit":593,"pred":919,"replacement_gt":71,"replacement_hit":11,"tiny_gt":49,"tiny_hit":21},"N":{"false_persistent":0,"gt":726,"hit":0,"open_gt":655,"open_hit":0,"pred":0,"replacement_gt":71,"replacement_hit":0,"tiny_gt":49,"tiny_hit":0},"R":{"false_persistent":120,"gt":726,"hit":657,"open_gt":655,"open_hit":596,"pred":832,"replacement_gt":71,"replacement_hit":61,"tiny_gt":49,"tiny_hit":23},"S":{"false_persistent":2751,"gt":726,"hit":323,"open_gt":655,"open_hit":304,"pred":3185,"replacement_gt":71,"replacement_hit":19,"tiny_gt":49,"tiny_hit":21},"T":{"false_persistent":121,"gt":726,"hit":659,"open_gt":655,"open_hit":597,"pred":832,"replacement_gt":71,"replacement_hit":62,"tiny_gt":49,"tiny_hit":24}}},"ufpr05":{"counts":{"id_skipped":11,"pairs":2594,"valid":2583},"in":{"B":{"false_persistent":750,"gt":4748,"hit":3844,"open_gt":4053,"open_hit":3840,"pred":5924,"replacement_gt":695,"replacement_hit":4,"tiny_gt":211,"tiny_hit":104},"C":{"false_persistent":773,"gt":4748,"hit":4070,"open_gt":4053,"open_hit":3865,"pred":6174,"replacement_gt":695,"replacement_hit":205,"tiny_gt":211,"tiny_hit":104},"N":{"false_persistent":0,"gt":4748,"hit":0,"open_gt":4053,"open_hit":0,"pred":0,"replacement_gt":695,"replacement_hit":0,"tiny_gt":211,"tiny_hit":0},"R":{"false_persistent":561,"gt":4748,"hit":4346,"open_gt":4053,"open_hit":3783,"pred":5252,"replacement_gt":695,"replacement_hit":563,"tiny_gt":211,"tiny_hit":105},"S":{"false_persistent":38150,"gt":4748,"hit":1615,"open_gt":4053,"open_hit":1425,"pred":40551,"replacement_gt":695,"replacement_hit":190,"tiny_gt":211,"tiny_hit":79},"T":{"false_persistent":565,"gt":4748,"hit":4363,"open_gt":4053,"open_hit":3799,"pred":5252,"replacement_gt":695,"replacement_hit":564,"tiny_gt":211,"tiny_hit":107}},"loc":{"A":{"add":562,"gain":48,"gt":126237,"hit":123523,"pred":128157,"tiny_gt":3598,"tiny_hit":1676},"H":{"gt":126237,"hit":88675,"pred":90738,"tiny_gt":3598,"tiny_hit":631},"I":{"gt":126237,"hit":123475,"pred":127595,"tiny_gt":3598,"tiny_hit":1656},"J":{"gt":126237,"hit":99794,"pred":100628,"tiny_gt":3598,"tiny_hit":531},"L":{"add":353,"gain":44,"gt":126237,"hit":123519,"pred":127948,"tiny_gt":3598,"tiny_hit":1674},"P":{"gt":126237,"hit":105371,"pred":106591,"tiny_gt":3598,"tiny_hit":579}},"out":{"B":{"false_persistent":741,"gt":4067,"hit":3179,"open_gt":3360,"open_hit":3177,"pred":5237,"replacement_gt":707,"replacement_hit":2,"tiny_gt":193,"tiny_hit":101},"C":{"false_persistent":758,"gt":4067,"hit":3403,"open_gt":3360,"open_hit":3197,"pred":5478,"replacement_gt":707,"replacement_hit":206,"tiny_gt":193,"tiny_hit":101},"N":{"false_persistent":0,"gt":4067,"hit":0,"open_gt":3360,"open_hit":0,"pred":0,"replacement_gt":707,"replacement_hit":0,"tiny_gt":193,"tiny_hit":0},"R":{"false_persistent":549,"gt":4067,"hit":3723,"open_gt":3360,"open_hit":3149,"pred":4598,"replacement_gt":707,"replacement_hit":574,"tiny_gt":193,"tiny_hit":92},"S":{"false_persistent":38146,"gt":4067,"hit":1390,"open_gt":3360,"open_hit":1192,"pred":40315,"replacement_gt":707,"replacement_hit":198,"tiny_gt":193,"tiny_hit":69},"T":{"false_persistent":552,"gt":4067,"hit":3735,"open_gt":3360,"open_hit":3161,"pred":4598,"replacement_gt":707,"replacement_hit":574,"tiny_gt":193,"tiny_hit":96}}}},"pairs":5750,"panels":498,"photos":6332,"runtime":{"timing":{"first":112.21950000617653,"le500":165,"max_ms":177.04099998809397,"n":165,"p50_ms":67.74860003497452,"p95_ms":119.55329999327653,"peak_allocated_mib":106.4228515625}},"stress":{"cnr":{"B":{"gt":2516,"hidden_gt":650,"hidden_hit":618,"hit":750,"partial_gt":309,"partial_hit":123,"pred":786,"untouched_gt":1449,"untouched_hit":8},"C":{"gt":2516,"hidden_gt":650,"hidden_hit":618,"hit":750,"partial_gt":309,"partial_hit":123,"pred":786,"untouched_gt":1449,"untouched_hit":8},"N":{"gt":2516,"hidden_gt":650,"hidden_hit":0,"hit":0,"partial_gt":309,"partial_hit":0,"pred":0,"untouched_gt":1449,"untouched_hit":0},"R":{"gt":2516,"hidden_gt":650,"hidden_hit":518,"hit":644,"partial_gt":309,"partial_hit":125,"pred":695,"untouched_gt":1449,"untouched_hit":0},"S":{"gt":2516,"hidden_gt":650,"hidden_hit":136,"hit":425,"partial_gt":309,"partial_hit":32,"pred":442,"untouched_gt":1449,"untouched_hit":243},"T":{"gt":2516,"hidden_gt":650,"hidden_hit":521,"hit":648,"partial_gt":309,"partial_hit":126,"pred":694,"untouched_gt":1449,"untouched_hit":0}},"pucpr":{"B":{"gt":10274,"hidden_gt":3417,"hidden_hit":3349,"hit":3565,"partial_gt":454,"partial_hit":207,"pred":3615,"untouched_gt":6261,"untouched_hit":7},"C":{"gt":10274,"hidden_gt":3417,"hidden_hit":3349,"hit":3565,"partial_gt":454,"partial_hit":207,"pred":3615,"untouched_gt":6261,"untouched_hit":7},"N":{"gt":10274,"hidden_gt":3417,"hidden_hit":0,"hit":0,"partial_gt":454,"partial_hit":0,"pred":0,"untouched_gt":6261,"untouched_hit":0},"R":{"gt":10274,"hidden_gt":3417,"hidden_hit":3360,"hit":3699,"partial_gt":454,"partial_hit":333,"pred":3722,"untouched_gt":6261,"untouched_hit":0},"S":{"gt":10274,"hidden_gt":3417,"hidden_hit":75,"hit":279,"partial_gt":454,"partial_hit":9,"pred":287,"untouched_gt":6261,"untouched_hit":192},"T":{"gt":10274,"hidden_gt":3417,"hidden_hit":3358,"hit":3697,"partial_gt":454,"partial_hit":333,"pred":3722,"untouched_gt":6261,"untouched_hit":0}},"ufpr04":{"B":{"gt":4368,"hidden_gt":1335,"hidden_hit":1295,"hit":1523,"partial_gt":483,"partial_hit":214,"pred":1596,"untouched_gt":2453,"untouched_hit":12},"C":{"gt":4368,"hidden_gt":1335,"hidden_hit":1295,"hit":1523,"partial_gt":483,"partial_hit":214,"pred":1596,"untouched_gt":2453,"untouched_hit":12},"N":{"gt":4368,"hidden_gt":1335,"hidden_hit":0,"hit":0,"partial_gt":483,"partial_hit":0,"pred":0,"untouched_gt":2453,"untouched_hit":0},"R":{"gt":4368,"hidden_gt":1335,"hidden_hit":1286,"hit":1659,"partial_gt":483,"partial_hit":357,"pred":1731,"untouched_gt":2453,"untouched_hit":0},"S":{"gt":4368,"hidden_gt":1335,"hidden_hit":278,"hit":876,"partial_gt":483,"partial_hit":71,"pred":904,"untouched_gt":2453,"untouched_hit":508},"T":{"gt":4368,"hidden_gt":1335,"hidden_hit":1286,"hit":1658,"partial_gt":483,"partial_hit":356,"pred":1731,"untouched_gt":2453,"untouched_hit":0}},"ufpr05":{"B":{"gt":4705,"hidden_gt":1552,"hidden_hit":1520,"hit":1678,"partial_gt":404,"partial_hit":151,"pred":1744,"untouched_gt":2593,"untouched_hit":6},"C":{"gt":4705,"hidden_gt":1552,"hidden_hit":1520,"hit":1678,"partial_gt":404,"partial_hit":151,"pred":1744,"untouched_gt":2593,"untouched_hit":6},"N":{"gt":4705,"hidden_gt":1552,"hidden_hit":0,"hit":0,"partial_gt":404,"partial_hit":0,"pred":0,"untouched_gt":2593,"untouched_hit":0},"R":{"gt":4705,"hidden_gt":1552,"hidden_hit":1482,"hit":1790,"partial_gt":404,"partial_hit":302,"pred":1836,"untouched_gt":2593,"untouched_hit":0},"S":{"gt":4705,"hidden_gt":1552,"hidden_hit":470,"hit":1433,"partial_gt":404,"partial_hit":73,"pred":1462,"untouched_gt":2593,"untouched_hit":853},"T":{"gt":4705,"hidden_gt":1552,"hidden_hit":1483,"hit":1792,"partial_gt":404,"partial_hit":303,"pred":1836,"untouched_gt":2593,"untouched_hit":0}}},"train":766};
+const $=s=>document.getElementById(s),fmt=x=>x.toLocaleString('ko-KR');
+const percent=(x,p=2)=>x===null?'해당 없음':(100*x).toFixed(p)+'%';
+const pp=x=>(x>=0?'+':'−')+(Math.abs(x)*100).toFixed(2)+'%p';
+const pairs=(a,b)=>fmt(a)+' / '+fmt(b);
+const ratio=(r,n,d)=>r[d]?r[n]/r[d]:null;
+const f=r=>2*r.hit/(r.gt+r.pred),rr=(r,a)=>ratio(r,a+'_hit',a+'_gt');
+const stat=(tag,n,c='')=>`<div class="stat"><span>${tag}</span><b class="number ${c}">${n}</b></div>`;
+const notes=(...v)=>`<div class="narrative note">${v.map(x=>`<p>${x}</p>`).join('')}</div>`;
+const bars=arr=>`<div class="bars">${arr.map(([t,v,k='var(--blue)',label=''])=>`<div><div class="label"><span>${t}</span><span class="number" style="color:${k}">${label||percent(v)}</span></div><div class="rail"><i style="background:${k};width:${v===null?0:v*100}%"></i></div></div>`).join('')}</div>`;
+const mint='var(--mint)', blue='var(--blue)', amber='var(--accent)';
+const panel=(t,n,desc,stats,note)=>`<div><p class="sub">${t}</p><div class="big number em">${n}</div></div><p class="major">${desc}</p><div class="stats">${stats}</div>${note}`;
+const cameras=['PUCPR','UFPR05','UFPR04','CNR'],ids=['pucpr','ufpr05','ufpr04','cnr'];
+const tabs=['교체','설계','등장','소실','같은 위치','소형차','가림','후속','검증'];
+const heads=['같은 자리, 다른 차','두 사진에서 변화를 직접 찾기','새로 보인 차의 위치를 맞혔나?','직전의 차가 사라진 위치는?','같은 자리에 다른 차가 보일 때','작은 차량을 추가로 찾았나?','가림이 걷히면 새 차로 보일까?','세 화면이 말해 주지 않는 것'];
+const items=[['교체','추가','소실'],['상자','색차','시간 학습'],cameras,cameras,cameras,cameras,cameras,['양방향 교체','전체 변화'],['오경보','변형 대조','처리 시간','검산·한계']];
+let scene=0,choice=0,stage=100;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+function vehicle(x,y,fill,angle=0,a=1){
+ return `<g transform="translate(${x} ${y}) rotate(${angle})" opacity="${a}">
+ <rect x="-28" y="-53" width="60" height="112" rx="15" fill="#071a1f" opacity=".58"/>
+ <path d="M-29-26h-6v5h6m58 0h6v-5h-6" fill="${fill}"/>
+ <rect x="-28" y="-54" width="56" height="108" rx="13" fill="${fill}"/>
+ <path d="M-24-30Q0-36 24-30L20-12H-20Z M-20 20H20L23 35Q0 39-23 35Z" fill="#12353d"/>
+ <path d="M-24-23L-20-8V16L-24 27Z M24-23L20-8V16L24 27Z" fill="#27474a"/>
+ <path d="M-21-38Q0-43 21-38 M-18 42Q0 45 18 42" fill="none" stroke="#263e45" opacity=".35" stroke-width="1.8"/>
+ <rect x="-17" y="-8" width="34" height="26" fill="#fff" opacity=".19" rx="6"/>
+ <path d="M-20-49h10m20 0h10" fill="none" stroke="#f3ffe6" stroke-width="4" stroke-linecap="round"/>
+ <path d="M-19 49h9m20 0h9" fill="none" stroke="#e55a50" stroke-width="4" stroke-linecap="round"/></g>`
+}
+function lot(x,title,index,fraction){
+ const old=index!==1,newcar=index!==2;
+ const fixed=vehicle(54,112,'#97b2bc',1)+vehicle(224,112,'#b1c4b9',-2)+vehicle(138,272,'#819fb1',180);
+ const guide=[12,98,183,267].map(x=>`<path d="M${x} 45v128M${x} 212v124" stroke="#6b8e8a" stroke-width="2"/>`).join('');
+ const ring=`<rect x="101" y="49" width="74" height="127" rx="9" stroke="${fraction>.5?'#8df0c9':'#ffb579'}" stroke-width="2" fill="none" stroke-dasharray="7 5"/>`;
+ return `<g transform="translate(${x} 3)"><text x="139" y="23" fill="#cee5dd" font-size="19" font-weight="600" text-anchor="middle">${title}</text>
+ <rect x="0" y="39" width="280" height="304" rx="11" fill="#244348"/>
+ <path d="M8 192H274" stroke="#9eb3a3" stroke-dasharray="16 12" opacity=".53" stroke-width="2"/>
+ ${guide}${ring}${fixed}
+ ${old?vehicle(138,112,'#ffab69',0,clamp(1-2*fraction)):''}
+ ${newcar?vehicle(138,112,'#83f1c3',180,clamp(2*fraction-1)):''}</g>`
+}
+function drawing(s,k,value){
+ const frac=value/100;
+ const left=lot(12,'직전 관측',k,0);
+ const right=lot(380,'현재 관측',k,frac);
+ const mask=s===6?`<rect x="${380+280*(.04+.18*2)}" y="42" width="${280*.35*(1-frac)}" height="304" fill="#71868a"/><rect x="${12+280*(.04+.18*2)}" y="42" width="${280*.35}" height="304" fill="#71868a"/>`:'';
+ return `<svg viewBox="0 0 672 354" role="img" aria-label="${s===6?'직전 화면에 가림 띠를 씌운 뒤 걷어내는 합성 도식':'두 시점의 주차장을 비교한 가상 도식'}">${s===6?lot(12,'가림 띠 적용',0,1):left}<path d="M309 191h49m-14-15 15 15-15 15" fill="none" stroke="#95d9c4" stroke-width="4" stroke-linecap="round"/>${s===6?lot(380,'가림 해제',0,1):right}${mask}</svg>`
+}
+function show(s,k=0,reset=true){
+ scene=(s+tabs.length)%tabs.length;
+ choice=k;
+ if(reset)stage=100;
+ const i=scene;
+ const c=D.groups[ids[k]],q=D.ci[ids[k]],name=cameras[k];
+ $('eye').textContent=`SR01  /  ${String(i+1).padStart(2,'0')}  ·  `+['합성 원리','실험 방법','공개 자료 · 등장','공개 자료 · 소실','공개 자료 · 교체','공개 자료 · 전체 위치','합성 스트레스 시험','별도 교체 쌍','진단'][i];
+ $('title').textContent=i===7?['두 방향 모두가 교체를 가리킬 때','기존 변화 후보를 남겨 두면?'][k]:i===8?['어떤 위치를 교체로 잘못 봤나?','차량은 그대로, 사진만 바꾸면?','세 화면의 처리 비용','본편에서 넘지 못한 기준'][k]:heads[i];
+ if(i===7)$('eye').textContent='SR01-X  /  08  ·  다른 날짜의 CNR 9개 카메라';
+ if(i===8)$('eye').textContent='SR01  /  09  ·  '+['교체 실패 분석','합성 변형 · 교체 없음','연구 PC · 개발 영상','주 판정'][k];
+ $('choices').innerHTML=items[i].map((t,j)=>`<button data-k="${j}" aria-pressed="${j===k}">${t}</button>`).join('');
+ $('choices').querySelectorAll('button').forEach(el=>el.onclick=()=>{const j=+el.dataset.k;show(i,j);$('choices').children[j].focus({preventScroll:true})});
+ document.querySelectorAll('nav button').forEach((el,n)=>el.setAttribute('aria-current',n===i?'page':'false'));
+ $('pageNo').textContent=`${i+1} / ${tabs.length}`;
+ $('stepper').innerHTML=tabs.map((_,a)=>`<i class="${a<=i?'on':''}"></i>`).join('');
+ let fig='',side='';
+ const slider=`<label class="wheel">직전<input id="time" type="range" min="0" max="100" step="1" aria-label="두 장면 비교" value="${stage}">현재</label>`;
+ const caption=t=>`<figcaption>${t}</figcaption>`;
+ if(i===0){
+  const ab=[[4,4],[3,4],[4,3]][k];
+  fig=`<div class="row spread"><b class="tag">합성 도식 · 같은 카메라</b><span class="sub">색은 설명을 위한 표시입니다</span></div><div id="drawing">${drawing(i,k,stage)}</div>${slider}`;
+  side=panel('예시 속 차량 수',`${ab[0]} → ${ab[1]}대`,[
+   '중앙의 차는 바뀌었지만 전체 대수와 위치는 같습니다.',
+   '비어 있던 위치에 새 차가 나타나면 상자만으로도 단서를 얻습니다.',
+   '한 대가 사라져도 실제로 주차장을 떠났는지는 모릅니다.'][k],
+   stat('등장',k===2?'0건':'1건','em')+stat('소실',k===1?'0건':'1건','neg'),
+   notes('슬라이더로 두 관측을 비교해 보세요. 중간 모습은 실제 이동 경로가 아닙니다.','이 연구는 전체 대수 대신 위치별 변화를 검증했습니다.'));
+ }else if(i===1){
+  const methods=[['B · 상자 대응','두 시점의 차량 상자를 최대한 짝짓습니다. 현재 남는 상자를 등장 후보로 봅니다.','겹침','짝이 남나?'],['C · 색차 추가','짝이 있더라도 차량 상자 내부의 색이 크게 달라졌다면 등장 후보로 추가합니다.','색차','색이 변했나?'],['T · 시간 학습','두 장의 세밀한 특징과 색 차이를 함께 학습합니다. 상자가 없던 곳도 중심을 제안할 수 있습니다.','특징 차이','변화의 중심']];
+  const m=methods[k];
+  fig=`<h2>${m[0]}</h2><div class="flow"><div class="box">관측<strong>두 장</strong></div><span>→</span><div class="box">비교<strong>${m[2]}</strong></div><span>→</span><div class="box">질문<strong>${m[3]}</strong></div></div><p>${m[1]}</p>${caption('두 장을 거꾸로 비교하면 직전 위치의 소실도 추정할 수 있습니다. 학습·판정에서 같은 화면의 사진만 짝지었습니다.')}`;
+  side=panel('분리한 공개 평가 사진',fmt(D.photos)+'장','카메라 12대의 두 시점 '+fmt(D.pairs)+'쌍을 위치별로 채점했습니다.',
+   stat('실제 추가 학습',fmt(D.train)+'쌍')+stat('개발 전용',fmt(D.dev)+'쌍'),
+   notes('학습은 PUCPR·UFPR04에서만 했습니다. 판정 문턱을 정한 다음 평가 사진의 예측을 고정했습니다.','다른 연구가 사용한 주차장입니다. 독립 현장 검증과 다릅니다.'));
+ }else if(i===2||i===3){
+  const key=i===2?'in':'out',m=c[key],a=f(m.B)>f(m.C)?'B':'C',v=f(m.T)-f(m[a]),ci=q[key][a];
+  fig=`<div class="row spread"><h2>${name} · 위치 F1</h2><span class="tag">${fmt(c.counts.valid)}쌍</span></div>${bars([['B  상자 대응',f(m.B),blue],['C  색차 추가',f(m.C),blue],['T  시간 학습',f(m.T),mint],['R  위치 보정 전',f(m.R),amber]])}${caption('F1 = 적중 수 × 2 ÷ (정답 수 + 제안 수). 겹침 비율 0.50 이상인 상자끼리 일대일로 짝지었습니다.')}`;
+  side=panel('T와 더 높은 대조군 '+a+'의 차이',pp(v),'날짜별로 다시 뽑은 95% 구간은 '+pp(ci.lower)+' ~ '+pp(ci.upper)+'입니다.',
+    stat('T 적중 / 정답',pairs(m.T.hit,m.T.gt))+stat('T 오경보',fmt(m.T.pred-m.T.hit)+'건','neg'),
+    notes((i===2?'직전 사진에 없던 ID가 이번에 표시된 경우입니다.':'직전 사진의 ID가 이번에 표시되지 않은 경우입니다.')+' 실제 시설 출입을 뜻하지 않습니다.', 'ID 평가에서 제외한 쌍: '+fmt(c.counts.id_skipped)+'건.'));
+ }else if(i===4){
+  const m=c.in,t=m.T;
+  fig=`<h2>${name} · 교체 위치 재현율</h2>${bars([['B  상자 대응',rr(m.B,'replacement')],['C  색차 추가',rr(m.C,'replacement')],['T  시간 학습',rr(t,'replacement'),mint],['T  비어 있던 위치 등',rr(t,'open'),amber]])}${caption('교체는 다른 ID의 직전 상자와 50% 이상 겹치는 등장입니다. 나머지는 빈자리 외에 위치가 어긋난 경우도 포함합니다.')}`;
+  side=panel('교체 위치에서 T가 맞힌 수',fmt(t.replacement_hit)+'건','교체 정답 '+fmt(t.replacement_gt)+'건 중 '+percent(rr(t,'replacement'))+'입니다.',
+    stat('B 적중',fmt(m.B.replacement_hit)+'건')+stat('C 적중',fmt(m.C.replacement_hit)+'건'),
+    notes('반대 오류도 있습니다. T의 등장 오경보 중 '+fmt(t.false_persistent)+'건은 양쪽에 같은 ID로 남은 차량과 겹쳤습니다.','외관이 같은지, 실제로 교체됐는지는 따로 확인해야 합니다.'));
+ }else if(i===5){
+  const m=c.loc,t=m.A;
+  fig=`<h2>${name} · 작은 상자 재현율</h2>${bars([['H  고해상도 검출',rr(m.H,'tiny')],['I  기존 주차장 학습',rr(m.I,'tiny')],['L  I + 공간 보강',rr(m.L,'tiny'),amber],['A  I + 시간 보강',rr(t,'tiny'),mint]])}${caption('가로 × 세로가 1,024화소 미만인 주석 상자가 소형입니다. 차종이나 실제 거리를 뜻하지 않습니다.')}`;
+  side=panel('시간 보강으로 바뀐 재현율',pp(rr(t,'tiny')-rr(m.I,'tiny')),'소형 정답 '+fmt(t.tiny_gt)+'건에서 적중이 '+fmt(m.I.tiny_hit)+'건에서 '+fmt(t.tiny_hit)+'건이 됐습니다.',
+    stat('전체 위치 추가',fmt(t.add)+'건')+stat('전체 적중 순증',fmt(t.gain)+'건'),
+    notes('전체 정밀도: '+percent(m.I.hit/m.I.pred)+' → '+percent(t.hit/t.pred)+'입니다.','H와 I는 학습과 검출기 자체가 달라 두 결과의 차이를 시간 정보의 효과로 볼 수 없습니다.'));
+ }else if(i===6){
+  const m=D.stress[ids[k]],t=m.T;
+  fig=`<div class="row spread"><h2>${name} · 합성 가림</h2><span class="tag">96장</span></div><div id="drawing">${drawing(i,0,stage)}</div>${slider}`;
+  side=`<div><div class="sub">T가 새로 보였다고 표시한 비율</div><div class="big number em">${percent(rr(t,'hidden'),1)}</div></div><p class="major">이전의 가림 띠가 상자 폭의 95% 이상을 덮은 경우입니다.</p><div class="stats">${stat('부분 가림',percent(rr(t,'partial')))+stat('가리지 않은 곳',percent(rr(t,'untouched')),'neg')}</div>${notes('같은 사진 위에 회색 띠를 씌웠다가 걷었습니다. 차가 실제로 들어오지 않아도 등장처럼 보일 수 있습니다.','실제 가림 깊이나 움직이는 차량을 검증한 결과가 아닙니다.')}`;
+ }else{
+  const p=D.runtime,t=p.timing,ok=v=>v?'통과':'미달';
+  const d=D.follow,m=d.total.swap,z=d.total.in,g=d.total.out;
+  if(i===8&&k===0){
+   const a=D.diagnostic,miss=a.miss,fp=a.false,gt=a.counts;
+   fig=`<h2>교체 미탐 ${fmt(gt.gt-gt.hit)}건</h2>${bars([['양쪽 신호 모두 없음',miss.silent/(gt.gt-gt.hit),blue,miss.silent+'건'],['한쪽 이상의 검출 부족',miss.no_detection/(gt.gt-gt.hit),amber,miss.no_detection+'건'],['한쪽 신호만 있음',miss.one_way/(gt.gt-gt.hit),blue,miss.one_way+'건'],['기하 대응 실패',miss.not_linked/(gt.gt-gt.hit),amber,miss.not_linked+'건']])}${caption('두 시점의 검출 상자를 짝지은 뒤 정답을 아는 선택기가 골라도 '+gt.gt+'건 중 '+gt.max_linked+'건이 상한입니다. 모델의 실측이 아닙니다.')}`;
+   side=panel('교체 오경보 중 양쪽에 같은 ID',percent(fp.same_id/(gt.pred-gt.hit)),'오경보 '+(gt.pred-gt.hit)+'건 중 '+fp.same_id+'건에서 두 시점 모두 같은 주석 ID와 위치가 겹쳤습니다.',
+      stat('교체 정답 없는 쌍의 오경보',gt.without_reference_false+'건','neg')+stat('오경보가 난 관측 쌍',gt.with_false+'쌍','neg'),
+      notes('같은 차로 표시된 위치를 교체로 오인하는 문제가 큽니다.','이 결과만으로 밝기나 그림자가 원인이라고 단정할 수 없습니다.'));
+  }else if(i===8&&k===1){
+   const c=D.control,h=['same','dim','bright','shade','shift'],sum=name=>h.reduce((n,a)=>n+c[a][name],0);
+   const label={same:'원본 반복',dim:'밝기 30% 감소',bright:'밝기 30% 증가',shade:'가운데 1/3 그늘',shift:'오른쪽 2화소 이동'};
+   fig=`<h2>짝이 사라져 생긴 거짓 등장·소실</h2>${bars(h.map(a=>[label[a],(c[a].B_in+c[a].B_out)/150,a==='shift'?amber:blue,fmt(c[a].B_in+c[a].B_out)+'건']))}${caption('막대의 끝은 150건입니다. 차량은 그대로인데도 기존 상자 대응에서 짝을 잃은 경우가 두 방향 합계 '+fmt(sum('B_in')+sum('B_out'))+'건입니다.')}`;
+   side=panel('양방향 X가 잘못 알린 교체',fmt(sum('X'))+'건','CNR 사진 '+fmt(c.same.n)+'장에 각각 다섯 조건을 적용했습니다. 실제 교체가 없는 합성 대조입니다.',
+       stat('색차 C2의 교체 오경보',fmt(sum('C2'))+'건','neg')+stat('한 방향 이상 T1',fmt(sum('T1'))+'건','neg'),
+       notes('X도 왼쪽의 거짓 등장·소실을 그대로 유지합니다. 교체 오경보와는 다른 오류입니다.','단순한 밝기·그늘·흔들림만으로는 실제 관측 쌍의 교체 오경보를 재현하지 못했습니다.'));
+  }else if(k===0){
+   fig=`<div class="row spread"><h2>CNR · 교체 쌍 F1</h2><span class="tag">${fmt(d.windows)}쌍</span></div>${bars([['C2  양쪽의 색차',f(m.C2)],['T1  한쪽 이상이 지지',f(m.T1),amber],['X  양쪽이 모두 지지',f(m.X),mint]])}${caption('직전과 현재에 겹쳐 보이는 다른 ID가 있고, 이전 ID는 사라져야 합니다. 두 시점의 올바른 위치를 함께 맞혀야 1건입니다.')}`;
+   side=panel('X − C2 교체 F1  ·  '+ok(d.gate.pair),pp(f(m.X)-f(m.C2)),'날짜별로 다시 뽑은 95% 구간은 '+pp(d.ci.lower)+' ~ '+pp(d.ci.upper)+'입니다.',
+      stat('X 적중 / 정답',pairs(m.X.hit,m.X.gt))+stat('X 정밀도',percent(m.X.hit/m.X.pred)),
+      notes('본편의 결과를 본 뒤 만든 가설입니다. 본편의 사진은 제외하고 모델과 판정 문턱은 고정했습니다.','직전과 현재의 두 신호는 같은 망에서 나옵니다. 독립된 두 증거는 아닙니다.'));
+  }else if(k===1){
+   fig=`<h2>CNR · 전체 등장 F1</h2>${bars([['B  상자 대응',f(z.B)],['C  색차 추가',f(z.C)],['T  시간 학습만',f(z.T),amber],['X  상자 대응 + 양방향 교체',f(z.X),mint]])}${caption('X는 상자 대응에서 남은 후보를 보존합니다. 대응된 두 위치에서 양방향의 변화 예측이 모두 일치한 경우만 교체로 더합니다.')}`;
+   side=panel('X − 더 높은 대조군  ·  '+ok(d.gate.retention),pp(f(z.X)-Math.max(f(z.B),f(z.C))),'소실 F1 차이는 '+pp(f(g.X)-Math.max(f(g.B),f(g.C)))+'입니다.',
+      stat('X 등장 오경보',fmt(z.X.pred-z.X.hit)+'건','neg')+stat('X 소실 오경보',fmt(g.X.pred-g.X.hit)+'건','neg'),
+      notes('카메라를 하나씩 빼고 다시 계산한 X − B 등장 F1의 최솟값은 '+pp(Math.min(...Object.values(d.leave_one_gain)))+'입니다.','이 후속 결과로 본편 판정을 바꾸거나 실제 입출차를 주장하지 않습니다.'));
+  }else if(k===2){
+   fig=`<h2>연구 PC · 세 패널 순서대로 처리</h2>${bars([['중앙값',clamp(t.p50_ms/500),blue,t.p50_ms.toFixed(1)+' ms'],['95백분위',clamp(t.p95_ms/500),mint,t.p95_ms.toFixed(1)+' ms'],['최대 지연',clamp(t.max_ms/500),amber,t.max_ms.toFixed(1)+' ms']])}${caption('막대의 끝은 500ms 비교선입니다. 입력 디코딩·디스크와 대기열은 제외했습니다. GPU 동기화와 출력 좌표 변환을 포함했습니다.')}`;
+   side=panel('세 화면을 500ms 안에 처리',pairs(t.le500,t.n),'반복 사용한 개발 영상입니다. 실제 현장의 위치 정확도는 측정하지 않았습니다.',
+     stat('패널 입력',fmt(D.panels)+'장')+stat('연구 장치','RTX 5060 Ti'),
+     notes('카메라마다 직전 관측을 따로 보관합니다. 첫 입력에서는 변화 추정을 내지 않습니다.','서로 다른 화면을 합치거나 고유 차량 수를 계산하지 않았습니다.'));
+  }else{
+   fig=`<h2>사전 판정과 검산</h2><div class="section"><span class="tag">판정 1</span><p class="major">등장 위치 &nbsp;·&nbsp; ${ok(D.gate.appearance)}</p><p class="sub">주 평가 자료 두 곳 각각 대조군 대비 +2%p, 구간 하한 양수, 소실·다른 장소 성능 하락 제한.</p></div><div class="section"><span class="tag">판정 2</span><p class="major">소형 위치 보강 &nbsp;·&nbsp; ${ok(D.gate.tiny)}</p><p class="sub">주 평가 자료 두 곳에서 정답 100건 이상, 재현율 +2%p, 정밀도 하락 1%p 이내.</p></div>${caption('주 평가: PUCPR와 UFPR05. 대조: UFPR04와 CNR. 합성 가림은 별도 시험입니다.')}`;
+   side=panel('두 채점기의 수치 불일치',fmt(D.audit.differences)+'건',fmt(D.audit.checks.fields)+'개 값을 별도 그래프 대응으로 검산했습니다.',
+    stat('새 현장 정답','미확인','neg')+stat('Jetson','미실측','neg'),
+    notes('화면의 표시는 관측과 추정입니다. 실제 입출차, 절대 위치, 차량 신원과 전체 고유 대수는 확정하지 않았습니다.','코드와 검산 절차는 같은 폴더의 README에서 확인하세요.'));
+  }
+ }
+ $('viz').innerHTML=fig;$('result').innerHTML=side;
+ const input=$('time');
+ if(input)input.oninput=()=>{stage=+input.value;$('drawing').innerHTML=drawing(scene,choice,stage)};
+}
+document.querySelector('nav').innerHTML=tabs.map((name,i)=>`<button data-s="${i}"><small>0${i+1}</small>${name}</button>`).join('');
+document.querySelectorAll('nav button').forEach((node,i)=>node.onclick=()=>show(i));
+$('prev').onclick=()=>show(scene-1);$('next').onclick=()=>show(scene+1);
+window.addEventListener('keydown',e=>{
+ if(e.target.tagName==='INPUT'||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(scene+(e.key==='ArrowRight'?1:-1))}
+});
+show(0,0)
+</script>
+</body></html>
