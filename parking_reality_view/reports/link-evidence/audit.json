@@ -1,0 +1,26 @@
+{
+  "code": {
+    "audit_le.py": "b9456bc53dd6cb57f44fc1322d96910c8e0dc4db67b38c7a3348799fcdeb685e"
+  },
+  "counters": {
+    "diagnostic_fields": 168,
+    "event_tables": 91780,
+    "excluded": 46,
+    "frames": 10192,
+    "independent_questions": 38080,
+    "input_pairs": 7680,
+    "labels": 476680,
+    "primary_fields": 239320,
+    "sparse_graphs": 145310,
+    "transfer_fields": 536176,
+    "valid_pairs": 7634,
+    "witness_fields": 213
+  },
+  "differences": 0,
+  "proofs": {
+    "counts": "457896c32f11387ed6e67248ae155a5ba37252a2b6cd4909bbda505119da8a18",
+    "diagnosis": "473244f208a5b75219b0c8299475ec9f9e620f853033bf371be01be9ff0ea4d7",
+    "transfer": "f41d7639410087090c43911644b10bf2758188fea901b89c02b834c11ea9ba58",
+    "witness": "cfe52e8fbca04442fe8dd692d093079fbbe3c2c8cfeca62e5ec48810962002be"
+  }
+}
