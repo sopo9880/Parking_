@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>사라진 검출, 남아 있는 차 | LE01</title>
+<style>
+:root{--ink:#13252d;--light:#f4f3ee;--leaf:#10715f;--green:#73eebc;--amber:#ffc571;--sky:#9bc5ff;--dim:#98adb6;--outline:#c5ceca;--panel:#172c34;font-size:clamp(15px,min(1.18vw,2.1vh),23px)}
+*{box-sizing:border-box}
+body{background:var(--light);color:var(--ink);font:1rem/1.6 "Malgun Gothic","Noto Sans KR",system-ui,sans-serif;letter-spacing:-.03em;word-break:keep-all;overflow-wrap:anywhere;margin:0}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{white-space:nowrap;background:none;border:0;border-radius:.58rem;padding:.48rem .88rem;font-size:.94rem;font-weight:700;letter-spacing:-.03em}
+button:focus-visible,input:focus-visible{outline:3px solid #0da88c;outline-offset:3px}
+button:hover{background:#dce6df}
+#wrap{max-width:100rem;margin:auto;padding:2.7vh 3.5vw 2vh;display:flex;flex-direction:column;gap:2.35vh}
+header,nav,footer,.navbtn,.brand,.divider,.top,.keyline,.amount,.range{display:flex;align-items:center}
+header,footer,.divider,.amount,.range{justify-content:space-between}
+header{height:2.3rem}
+.brand{gap:.8rem;font-weight:800;letter-spacing:-.04em;font-size:1.05rem}
+.logo{background:var(--ink);color:var(--green);border-radius:.55rem;letter-spacing:.1em;padding:.18rem .62rem;font:800 1.08rem/1.6 Consolas,monospace}
+.keyline,.page{font-size:.86rem;color:#456067;font-weight:700}
+.dot{width:.64rem;height:.64rem;border-radius:50%;background:#159b7d;margin-right:.45rem}
+nav{gap:.3rem;padding:.36rem 0;border-block:1px solid var(--outline);flex-wrap:wrap;justify-content:space-between}
+nav button{font-size:.89rem;display:flex;gap:.44rem;align-items:baseline}
+nav small{font-family:Consolas,monospace;font-weight:500;letter-spacing:0;opacity:.75}
+nav button[aria-current=page],#next{background:var(--ink);color:white}
+nav button[aria-current=page] small{color:var(--green)}
+#top{display:flex;flex-direction:column;gap:1.5vh}
+h1,h2,p,figure{margin:0}
+h1{font-size:2.27rem;letter-spacing:-.075em;line-height:1.23;font-weight:850}
+.divider{gap:1rem;flex-wrap:wrap}
+#choices{display:flex;flex-wrap:wrap;gap:.52rem}
+#choices button{color:#29424a;border:1px solid #aab9b6;font-size:.90rem;line-height:1.4;padding:.44rem 1.1rem;border-radius:2.5rem}
+#choices button[aria-pressed=true]{color:white;background:var(--leaf);border-color:var(--leaf)}
+.seq{font:600 1rem/1.3 Consolas,monospace;color:var(--leaf);letter-spacing:.03em}
+#body{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:1.25rem;min-height:min(50vh,27rem)}
+figure,aside{padding:1.6rem 1.8rem;border-radius:1.33rem}
+figure{color:#f5f9f8;background:radial-gradient(circle at 95% 0%,#284954 0,transparent 54%),var(--panel);display:flex;flex-direction:column;gap:1.2rem;min-width:0}
+h2{font-size:1.22rem;line-height:1.5;font-weight:700}
+figure h2{display:flex;align-items:center;gap:.65rem}
+figure h2::before{content:"";width:.28rem;height:1.14rem;border-radius:.4rem;background:var(--green)}
+#visual{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:1rem}
+.amount{font-weight:650;font-size:1.08rem;gap:.7rem;margin-bottom:.24rem}
+.amount b,.v b{font:750 1.48rem/1.4 Consolas,monospace;letter-spacing:-.035em}
+.track{height:.83rem;background:#34505a;border-radius:.44rem;overflow:hidden}
+.track span{display:block;border-radius:inherit;height:100%;background:var(--tone)}
+#visual b{color:var(--tone)}
+.t0{--tone:#b6c4c9}.t1{--tone:var(--green)}.t2{--tone:var(--amber)}.t3{--tone:var(--sky)}
+.v{display:grid;align-items:center;grid-template-columns:1fr 1fr 1.9fr;gap:.3rem;background:#29434caa;border-radius:.8rem;padding:1rem;font-weight:700}
+.v b{font:700 1.24rem/1.4 "Malgun Gothic",sans-serif}
+.v span:last-child{color:#d3e1e3;text-align:right;font-size:1rem;font-weight:600}
+aside{border:1px solid #c1ccca;background:#ffffffda;display:flex;flex-direction:column;justify-content:center;gap:1rem}
+aside .label{color:var(--leaf);font-size:1.04rem;font-weight:800}
+aside .big{font-size:2.22rem;font-weight:850;letter-spacing:-.065em;line-height:1.33}
+aside p{font-size:1.08rem;line-height:1.7;margin:0}
+aside .note{font-size:.94rem;color:#53666d;line-height:1.62;border-top:1px solid var(--outline);padding-top:1rem}
+footer{gap:.7rem;flex-wrap:wrap}
+footer .page{font-weight:500;font-size:.82rem}
+.navbtn{gap:.58rem}
+#next:hover{background:var(--leaf)}
+#back{border:1px solid var(--outline)}
+#next,#back{font-size:.92rem;min-width:6.2rem}
+#progress{flex:1;max-width:18vw;min-width:3rem;background:#d6dfdb;height:.25rem;border-radius:.2rem}
+#progress i{display:block;height:100%;border-radius:inherit;background:var(--leaf)}
+#sim{width:100%;max-height:30vh;display:block}
+.range{gap:.65rem;font-size:.87rem;color:#d7e6e5}
+.range label{white-space:nowrap}
+input[type=range]{min-width:2rem;flex:1;accent-color:var(--green)}
+#phase{font:1rem Consolas,monospace;min-width:3rem;text-align:right;color:var(--green)}
+@media(max-aspect-ratio: 3/2) and (min-width:901px){#body{min-height:30rem}#sim{max-height:24rem}}
+@media(max-width:1150px){#wrap{gap:1.2rem}nav{justify-content:flex-start;gap:.2rem}nav button{padding:.42rem .52rem}aside,.v,figure{padding:1.15rem}#body{gap:1rem}aside .big{font-size:1.95rem}aside p{font-size:1rem}}
+@media(max-width:900px){#body{grid-template-columns:1fr}#wrap{padding:1.1rem 4.5vw}figure{min-height:21rem}#sim{max-height:none}#visual{gap:1.28rem}.v{padding:.94rem}h1{font-size:1.85rem;line-height:1.38}aside{gap:.65rem}footer .page{width:100%}#progress{max-width:40vw}.keyline{font-size:.8rem}.navbtn{margin-left:auto}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{justify-content:center;font-size:.9rem;padding:.4rem .18rem;gap:.25rem}}
+@media(max-width:520px){.brand{font-size:.93rem;gap:.4rem}.keyline{display:none}.seq{display:none}h1{font-size:1.67rem}#choices button{padding:.37rem .76rem}#choices{gap:.34rem}figure h2{font-size:1rem}figure h2::before{flex-shrink:0}#visual{gap:1rem}.range{flex-wrap:wrap}.range label{width:100%}.amount{font-size:.93rem}.amount b{font-size:1.22rem}.v{grid-template-columns:1fr 1fr}.v span:last-child{grid-column:1/3;text-align:left}#wrap{gap:.95rem}.v b{font-size:1rem}.v span:last-child{font-size:.92rem}#back,#next{min-width:4.3rem;padding:.55rem .6rem}figure{min-height:18rem;padding:1.1rem .92rem}header{height:auto}#sim{margin:.5rem 0}aside .big{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<div id="wrap">
+<header><div class="brand"><span class="logo">LE01</span> 주차장 관측 연구 <span aria-hidden="true">/</span> 차량의 연속성</div><div class="keyline"><i class="dot"></i>합성 도식 · 공개 자료 집계</div></header>
+<nav aria-label="연구 단계" id="nav"></nav>
+<main id="top">
+<h1 id="title"></h1>
+<div class="divider"><div id="choices" role="group" aria-label="비교 조건"></div><span class="seq" id="seq"></span></div>
+</main>
+<section id="body" aria-live="polite">
+<figure><h2 id="heading"></h2><div id="visual"></div></figure>
+<aside><div class="label" id="label"></div><div class="big" id="stat"></div><p id="text"></p><p class="note" id="note"></p></aside>
+</section>
+<footer><span class="page">LE01 · 합성 도식과 비식별 집계만 사용　/　← → 단계 이동</span>
+<div id="progress"><i></i></div>
+<div class="navbtn"><button id="back">← 이전</button><button id="next">다음 →</button></div></footer>
+</div>
+<script>
+'use strict';
+const DATA=[{"name":"질문","options":[{"title":"상자가 사라지면, 차도 사라졌을까?","tag":"검출 누락","heading":"같은 카메라의 두 시점","label":"합성 예시","message":"오른쪽 점선은 직전 위치다. 현재 검출이 빠져도 같은 차를 뒷받침할 단서가 있는지 두 사진을 비교한다.","note":"상자가 빠져도 차가 떠났다고 볼 수 없다.","rows":[],"badge":"같은 차가 남아 있다","kind":"cars"},{"title":"상자가 사라지면, 차도 사라졌을까?","tag":"빈자리","heading":"같은 카메라의 두 시점","label":"합성 예시","message":"왼쪽과 같은 위치를 그대로 복사하면 빈 곳에 차가 남는다. 이 때문에 유지 판단에도 반대편 사진이 필요하다.","note":"빈 위치를 보더라도 시설 밖으로 나간 경로는 모른다.","rows":[],"badge":"그 자리에 차가 없다","kind":"cars"},{"title":"상자가 사라지면, 차도 사라졌을까?","tag":"교체","heading":"같은 카메라의 두 시점","label":"합성 예시","message":"앞뒤 수는 모두 세 대다. 두 장의 위치가 겹쳐도 차량이 같다는 보장은 없다. 이번 실험은 검출이 한쪽만 남은 경우를 다룬다.","note":"이미 연결된 교체 여부는 이번 복구의 범위 밖이다.","rows":[],"badge":"다른 차가 같은 자리에 있다","kind":"cars"}]},{"name":"진단","options":[{"title":"연결보다 먼저 놓친 위치를 찾았다","tag":"연결 실패","heading":"놓친 연결 8,932건의 구성","label":"한쪽 이상 위치 실패","message":"8,412건은 두 사진 중 적어도 한 곳에서 위치를 맞히지 못했다. 양쪽을 맞히고도 잇지 못한 경우는 520건이다.","note":"설계용 실제 사진 5,750쌍 중 중복 ID 등 46쌍은 제외했다.","rows":[["양쪽 모두 놓침","5,632",63.05418719211823,1],["한쪽만 놓침","2,780",31.124048365427676,2],["양쪽 적중, 연결 실패","520",5.821764442454097,3]],"badge":"94.18%","kind":"bars"},{"title":"두 위치가 정확할 때만 보면 거의 완벽하다","tag":"분모 비교","heading":"기존 연결 적중률","label":"서로 다른 분모","message":"분자는 모두 244,906건이다. 검출 단계에서 사라진 질문을 빼면 연결 성능이 더 높아 보인다.","note":"정답의 차량 ID는 실험 채점에만 사용했다.","rows":[["양쪽 위치 적중 중","99.79%",99.78812350769682,1],["모든 동일 ID 중","96.48%",96.48122030586437,2],["소형 동일 ID 중","71.90%",71.90248565965584,3]],"badge":"253,838건","kind":"bars"},{"title":"한쪽의 차량 위치를 질문으로 쓴다","tag":"복구 기회","heading":"어디까지 시도할 수 있었나","label":"반대편을 읽을 기회","message":"한쪽 사진에만 위치가 맞은 경우라도 이미 다른 상자에 연결됐으면 제외한다. 남은 위치를 기준으로 양쪽 사진을 비교한다.","note":"직접 투영 적합은 정답을 아는 분석이다. 실제 복구 수가 아니다.","rows":[["한쪽 위치만 적중","2,780",100.0,0],["그중 짝이 없는 위치","2,349",84.49640287769785,1],["단순 투영도 위치 적합","2,321",83.48920863309353,2]],"badge":"2,349건","kind":"bars"}]},{"name":"복구","options":[{"title":"두 사진을 읽으면 같은 차를 더 찾을까?","tag":"X  CNR 주 평가","heading":"복구 F1  /  1,630쌍 · 기회 1,157건","label":"P의 복구 정밀도","message":"유지 제안 1,136건 중 731건이 맞았다. 한쪽만 맞은 기회 전체를 기준으로 한 재현율은 63.18%다.","note":"주 평가 X는 70% 정밀도 기준 미달이다. U·C1은 별도 보조 자료다. C1은 X와 날짜가 겹친다.","rows":[["K  모두 유지","25.42%",25.420375865479723,0],["N  밝기 상관","41.87%",41.86851211072664,0],["S  한 장 확인","31.50%",31.498829039812648,0],["P  두 장 비교","63.76%",63.759267335368506,1]],"badge":"64.35%","kind":"bars"},{"title":"두 사진을 읽으면 같은 차를 더 찾을까?","tag":"U  UFPR05 전이","heading":"복구 F1  /  260쌍 · 기회 23건","label":"P의 복구 정밀도","message":"유지 제안 70건 중 22건이 맞았다. 한쪽만 맞은 기회 전체를 기준으로 한 재현율은 95.65%다.","note":"주 평가 X는 70% 정밀도 기준 미달이다. U·C1은 별도 보조 자료다. C1은 X와 날짜가 겹친다.","rows":[["K  모두 유지","7.26%",7.255520504731862,0],["N  밝기 상관","25.85%",25.850340136054424,0],["S  한 장 확인","37.84%",37.83783783783784,0],["P  두 장 비교","47.31%",47.31182795698925,1]],"badge":"31.43%","kind":"bars"},{"title":"두 사진을 읽으면 같은 차를 더 찾을까?","tag":"C1  CNR 1번 대조","heading":"복구 F1  /  40쌍 · 기회 36건","label":"P의 복구 정밀도","message":"유지 제안 42건 중 22건이 맞았다. 한쪽만 맞은 기회 전체를 기준으로 한 재현율은 61.11%다.","note":"주 평가 X는 70% 정밀도 기준 미달이다. U·C1은 별도 보조 자료다. C1은 X와 날짜가 겹친다.","rows":[["K  모두 유지","21.26%",21.256038647342994,0],["N  밝기 상관","50.79%",50.79365079365079,0],["S  한 장 확인","37.29%",37.28813559322034,0],["P  두 장 비교","56.41%",56.41025641025641,1]],"badge":"52.38%","kind":"bars"}]},{"name":"경보","options":[{"title":"경보를 늦추는 대가도 따로 측정했다","tag":"X  등장","heading":"CNR 주 평가  /  등장 후보 중 오경보","label":"오경보 감소율","message":"변화 F1은 76.34%에서 80.77%로 올랐다. 정답 4,480건 중 맞혔던 39건을 잃어 재현율이 0.87%p 낮아졌다.","note":"P가 지지한 위치를 보류한 가정이다. 실제 경보나 기록을 삭제하지 않았다.","rows":[["B  기본 검출","1,206",100.0,2],["P  두 장 비교 후","644",53.39966832504146,1]],"badge":"46.60%","kind":"bars"},{"title":"경보를 늦추는 대가도 따로 측정했다","tag":"X  소실","heading":"CNR 주 평가  /  소실 후보 중 오경보","label":"오경보 감소율","message":"변화 F1은 64.77%에서 71.23%로 올랐다. 정답 2,489건 중 맞혔던 19건을 잃어 재현율이 0.76%p 낮아졌다.","note":"P가 지지한 위치를 보류한 가정이다. 실제 경보나 기록을 삭제하지 않았다.","rows":[["B  기본 검출","1,100",100.0,2],["P  두 장 비교 후","584",53.09090909090909,1]],"badge":"46.91%","kind":"bars"},{"title":"경보를 늦추는 대가도 따로 측정했다","tag":"U  등장","heading":"UFPR05 전이  /  등장 후보 중 오경보","label":"오경보 감소율","message":"변화 F1은 77.84%에서 82.53%로 올랐다. 정답 249건 중 맞혔던 1건을 잃어 재현율이 0.40%p 낮아졌다.","note":"P가 지지한 위치를 보류한 가정이다. 실제 경보나 기록을 삭제하지 않았다.","rows":[["B  기본 검출","101",100.0,2],["P  두 장 비교 후","67",66.33663366336634,1]],"badge":"33.66%","kind":"bars"},{"title":"경보를 늦추는 대가도 따로 측정했다","tag":"U  소실","heading":"UFPR05 전이  /  소실 후보 중 오경보","label":"오경보 감소율","message":"변화 F1은 77.34%에서 82.53%로 올랐다. 정답 242건 중 맞힌 수는 215건으로 같다.","note":"P가 지지한 위치를 보류한 가정이다. 실제 경보나 기록을 삭제하지 않았다.","rows":[["B  기본 검출","99",100.0,2],["P  두 장 비교 후","64",64.64646464646465,1]],"badge":"35.35%","kind":"bars"}]},{"name":"원인","options":[{"title":"반대쪽을 보기 전에 출발 상자가 틀릴 수 있다","tag":"X  CNR 주 평가","heading":"복구 비적중 405건의 구성","label":"출발점 미적중","message":"처음 차로 잡은 상자는 실제 차체와 정답 영역이 충분히 겹치지 않을 수 있다. 다른 검출기의 도움을 받을 수 있을까?","note":"정답에 대응하지 않았다는 뜻이다. 차가 없었다고 단정할 수는 없다.","rows":[["출발점 미적중","341",84.19753086419753,2],["반대쪽 ID 없음","60",14.814814814814815,3],["그 밖의 위치 오류","4",0.9876543209876543,0]],"badge":"341건","kind":"bars"},{"title":"반대쪽을 보기 전에 출발 상자가 틀릴 수 있다","tag":"U  UFPR05 전이","heading":"복구 비적중 48건의 구성","label":"출발점 미적중","message":"처음 차로 잡은 상자는 실제 차체와 정답 영역이 충분히 겹치지 않을 수 있다. 다른 검출기의 도움을 받을 수 있을까?","note":"정답에 대응하지 않았다는 뜻이다. 차가 없었다고 단정할 수는 없다.","rows":[["출발점 미적중","47",97.91666666666667,2],["반대쪽 ID 없음","1",2.0833333333333335,3],["그 밖의 위치 오류","0",0.0,0]],"badge":"47건","kind":"bars"},{"title":"반대쪽을 보기 전에 출발 상자가 틀릴 수 있다","tag":"C1  CNR 1번 대조","heading":"복구 비적중 20건의 구성","label":"출발점 미적중","message":"처음 차로 잡은 상자는 실제 차체와 정답 영역이 충분히 겹치지 않을 수 있다. 다른 검출기의 도움을 받을 수 있을까?","note":"정답에 대응하지 않았다는 뜻이다. 차가 없었다고 단정할 수는 없다.","rows":[["출발점 미적중","17",85.0,2],["반대쪽 ID 없음","2",10.0,3],["그 밖의 위치 오류","1",5.0,0]],"badge":"17건","kind":"bars"}]},{"name":"기억","options":[{"title":"두 시점 모두 놓쳤다면 한 장 더 거슬러 본다","tag":"K  무조건 유지","heading":"세 장 묶음 1,531개  /  기회 237건","label":"두 시점 모두 적중","message":"더 오래된 한 장의 차를 나중 두 사진에서 각각 확인한다. 1,557건 제안 중 148건이 맞았다. 정밀도 9.51%다.","note":"과거 단서가 없는 차량은 이 방법으로 복원할 수 없다.","rows":[["위치까지 복구","148",9.505459216441876,1],["나중 ID 없음","1,184",76.04367373153501,2],["나머지 미적중","225",14.45086705202312,0]],"badge":"148 / 237","kind":"bars"},{"title":"두 시점 모두 놓쳤다면 한 장 더 거슬러 본다","tag":"P  두 번 확인","heading":"세 장 묶음 1,531개  /  기회 237건","label":"두 시점 모두 적중","message":"더 오래된 한 장의 차를 나중 두 사진에서 각각 확인한다. 183건 제안 중 102건이 맞았다. 정밀도 55.74%다.","note":"과거 단서가 없는 차량은 이 방법으로 복원할 수 없다.","rows":[["위치까지 복구","102",55.73770491803279,1],["나중 ID 없음","6",3.278688524590164,2],["나머지 미적중","75",40.98360655737705,0]],"badge":"102 / 237","kind":"bars"}]},{"name":"교차 확인","options":[{"title":"다른 검출기도 지지해야 더 안전할까?","tag":"정밀도","heading":"주 평가 X를 다시 사용한 탐색  /  정밀도","label":"출발 지지까지 요구하면","message":"I와 다른 검출기 H가 처음 상자를 지지할 때만 P를 채택하면 정밀도는 높아진다. 대신 P가 이미 맞힌 209건을 잃는다.","note":"같은 자료로 정한 조건이다. 원래 복구 판정은 미달로 유지한다.","rows":[["P  두 장 비교","64.35%",64.34859154929578,1],["A  출발 지지 + P","80.80%",80.80495356037152,2],["H  상대 지지만","86.76%",86.7579908675799,0],["J  양쪽 지지 + P","88.53%",88.53211009174312,3]],"badge":"731 → 522건","kind":"bars"},{"title":"다른 검출기도 지지해야 더 안전할까?","tag":"재현율","heading":"주 평가 X를 다시 사용한 탐색  /  재현율","label":"출발 지지까지 요구하면","message":"I와 다른 검출기 H가 처음 상자를 지지할 때만 P를 채택하면 정밀도는 높아진다. 대신 P가 이미 맞힌 209건을 잃는다.","note":"같은 자료로 정한 조건이다. 원래 복구 판정은 미달로 유지한다.","rows":[["P  두 장 비교","63.18%",63.18063958513397,1],["A  출발 지지 + P","45.12%",45.116681071737254,2],["H  상대 지지만","49.27%",49.265341400172865,0],["J  양쪽 지지 + P","33.36%",33.36214347450303,3]],"badge":"731 → 522건","kind":"bars"},{"title":"다른 검출기도 지지해야 더 안전할까?","tag":"F1","heading":"주 평가 X를 다시 사용한 탐색  /  F1","label":"출발 지지까지 요구하면","message":"I와 다른 검출기 H가 처음 상자를 지지할 때만 P를 채택하면 정밀도는 높아진다. 대신 P가 이미 맞힌 209건을 잃는다.","note":"같은 자료로 정한 조건이다. 원래 복구 판정은 미달로 유지한다.","rows":[["P  두 장 비교","63.76%",63.759267335368506,1],["A  출발 지지 + P","57.90%",57.90349417637272,2],["H  상대 지지만","62.84%",62.84454244762955,0],["J  양쪽 지지 + P","48.46%",48.46202134337727,3]],"badge":"731 → 522건","kind":"bars"}]},{"name":"전이","options":[{"title":"두 증거를 합친 결과는 장소마다 달랐다","tag":"CNR","heading":"CNR  /  복구 F1","label":"L의 정밀도","message":"L은 반대편을 H가 지지하거나, 출발점을 H가 지지하고 P도 동의할 때 유지한다. P 대비 차이의 날짜 구간은 -4.43 ~ +7.39%p다.","note":"최초 진단용 날짜의 추가 대조다. 결합식은 자료 간 전이 기준을 통과하지 못했다.","rows":[["P  두 장 비교","62.06%",62.05770277626566,0],["H  상대 지지","57.16%",57.1647509578544,0],["W  P 또는 H","67.22%",67.2182006204757,3],["L  조건부 결합","64.29%",64.29061000685401,1]],"badge":"74.56%","kind":"bars"},{"title":"두 증거를 합친 결과는 장소마다 달랐다","tag":"UFPR05","heading":"UFPR05  /  복구 F1","label":"L의 정밀도","message":"L은 반대편을 H가 지지하거나, 출발점을 H가 지지하고 P도 동의할 때 유지한다. P 대비 차이의 날짜 구간은 -21.09 ~ +6.21%p다.","note":"최초 진단용 날짜의 추가 대조다. 결합식은 자료 간 전이 기준을 통과하지 못했다.","rows":[["P  두 장 비교","44.07%",44.065166795965865,0],["H  상대 지지","30.67%",30.666666666666664,0],["W  P 또는 H","44.92%",44.92307692307692,3],["L  조건부 결합","36.55%",36.554621848739494,1]],"badge":"66.41%","kind":"bars"},{"title":"두 증거를 합친 결과는 장소마다 달랐다","tag":"PUCPR","heading":"PUCPR  /  복구 F1","label":"L의 정밀도","message":"L은 반대편을 H가 지지하거나, 출발점을 H가 지지하고 P도 동의할 때 유지한다. H가 놓친 곳이 많아 지지를 요구하면 복구 수가 크게 줄었다.","note":"최초 진단용 날짜의 추가 대조다. 결합식은 자료 간 전이 기준을 통과하지 못했다.","rows":[["P  두 장 비교","75.45%",75.45098039215686,0],["H  상대 지지","2.11%",2.1148036253776437,0],["W  P 또는 H","75.45%",75.45098039215686,3],["L  조건부 결합","3.30%",3.303303303303303,1]],"badge":"91.67%","kind":"bars"},{"title":"두 증거를 합친 결과는 장소마다 달랐다","tag":"UFPR04","heading":"UFPR04  /  복구 F1","label":"L의 정밀도","message":"L은 반대편을 H가 지지하거나, 출발점을 H가 지지하고 P도 동의할 때 유지한다. H가 놓친 곳이 많아 지지를 요구하면 복구 수가 크게 줄었다.","note":"최초 진단용 날짜의 추가 대조다. 결합식은 자료 간 전이 기준을 통과하지 못했다.","rows":[["P  두 장 비교","56.71%",56.708860759493675,0],["H  상대 지지","7.65%",7.650273224043716,0],["W  P 또는 H","56.71%",56.708860759493675,3],["L  조건부 결합","15.71%",15.706806282722512,1]],"badge":"93.75%","kind":"bars"}]},{"name":"결론","options":[{"title":"다시 살필 후보로 쓰되, 기록은 지우지 않는다","tag":"판정","heading":"지금 알 수 있는 것","label":"사용 범위","message":"한쪽 검출이 사라졌을 때 원본 두 장을 다시 보는 절차를 보존한다. 주차장 운영 앱과 실제 상태는 변경하지 않았다.","note":"기술별 판정이다. 새 현장과 Jetson 성능은 확인하지 않았다.","rows":[["복구 정밀도","미달","64.35%  /  기준 70%",2],["변화 오경보","충족","등장·소실 모두 감소",1],["조건부 결합","미달","카메라별 전이 불안정",2]],"badge":"검토용","kind":"verdict"},{"title":"다음에는 차가 사라진 순간을 확인해야 한다","tag":"다음 질문","heading":"검증에 필요한 세 가지 기록","label":"확인하지 않은 것","message":"카메라 간 차량 신원이나 전체 고유 대수를 구하지 않았다. 두 사진의 차이를 입출차 사건으로 바꾸지 않는다.","note":"화면은 합성 도식과 비식별 집계다. 원본·개별 좌표·ID·가중치는 포함하지 않았다.","rows":[["관측","검출","현재 화면의 차체 위치",1],["추정","지지","같은 위치의 차량 단서",3],["미확인","보류","가림·이동 경로와 신원",2]],"badge":"연속 관측","kind":"verdict"}]}];
+const el = id => document.getElementById(id), pad = n => (n+1).toString().padStart(2,'0');
+let scene=0, option=0;
+function car(x,c,flip=false){
+return `<g transform="translate(${x} 120) rotate(${flip?180:0})">
+<rect x="-33" y="-54" width="72" height="119" rx="19" fill="#08171b99"/>
+<path d="M-35 -23h70M-35 31h70" stroke="#111c21" stroke-width="13" stroke-linecap="round"/>
+<rect x="-33" y="-61" width="66" height="122" rx="17" fill="${c}"/>
+<path d="M-30 -45Q0 -51 30 -45 M-31 41Q0 45 31 41" stroke="#071e2b55" stroke-width="2.1" fill="none"/>
+<path d="M-28 -28Q0 -38 28 -28L28 36Q0 43 -28 36Z" fill="#132936"/>
+<path d="M-25 -27H22L-10 -11H-24Z" fill="#587b8a"/>
+<rect x="-23" y="-12" width="46" height="38" rx="6" fill="${c}"/>
+<path d="M-21 -7V20" stroke="#ffffff70" stroke-width="2.5"/>
+<path d="M-26 -52l12 -3M26 -52l-12 -3" stroke="#fffaeb" stroke-width="5" stroke-linecap="round"/>
+<path d="M-23 55h9M23 55h-9" stroke="#e55649" stroke-width="5" stroke-linecap="round"/>
+<path d="M-36 -19h7M36 -19h-7" stroke="${c}" stroke-width="5" stroke-linecap="round"/>
+</g>`;}
+function paint(p){
+const side=(x,isNow)=>{
+const box=(mid,dashed=false)=>`<rect x="${mid-42}" y="49" width="84" height="144" rx="8" stroke="${dashed?'#ffcc72':'#6ff2bd'}" stroke-width="3.1" ${dashed?'stroke-dasharray="9 6"':''} fill="none"/>`;
+let changed=isNow&&p>.53;
+let carMid = changed&&option===1?'':car(169,changed&&option===2?'#c5a4ed':'#faac5e',true);
+let shade=isNow&&option===0?`<g opacity="${p*.74}"><rect x="120" y="44" width="98" height="160" fill="#0a1821"/><path d="M121 130L217 56V110L121 184Z" fill="#40505966"/></g>`:'';
+let status=changed?['검출 누락','빈자리','다른 차'][option]:'세 위치 관측';
+return `<g transform="translate(${x} 0)"><rect width="338" y="31" height="192" rx="15" fill="#40555e"/>
+<path d="M14 200V41H324V200M118 200V41M220 200V41" stroke="#bbcac766" stroke-width="3.2" fill="none"/>
+${car(65,'#cbe2e9')}${carMid}${car(272,'#86b6eb')}${shade}
+${box(65)}${box(169,changed&&option!==2)}${box(272)}
+<text x="4" y="19" font-weight="700" font-size="18" fill="#f4fbf8">${isNow?'현재':'직전'}</text>
+<text x="169" y="251" text-anchor="middle" font-size="18" font-weight="700" fill="${changed?'#ffce83':'#83eabc'}">${status}</text></g>`;};
+el('sim').innerHTML=side(1,false)+side(395,true)+'<path d="M351 126H383M372 115L383 126L372 137" fill="none" stroke="#e2f1ec" stroke-width="4"/>';
+el('phase').textContent=Math.round(100*p)+'%';
+}
+function move(v){el('scrub').value=v;paint(Number(v)/100);}
+function select(i,j=0){
+scene=(i+DATA.length)%DATA.length;option=j;
+let group=DATA[scene], card=group.options[j];
+el('title').textContent=card.title;el('seq').textContent=pad(scene)+' / '+DATA.length.toString().padStart(2,'0');
+for(let [id,key] of Object.entries({heading:'heading',label:'label',stat:'badge',text:'message',note:'note'}))el(id).textContent=card[key];
+[...el('nav').children].forEach((b,k)=>b.setAttribute('aria-current',k===scene?'page':'false'));
+el('choices').innerHTML=group.options.map((c,k)=>`<button data-opt="${k}" aria-pressed="${k===j}">${c.tag}</button>`).join('');
+el('choices').querySelectorAll('button').forEach((b,k)=>b.onclick=()=>select(scene,k));
+el('progress').firstElementChild.style.width=100*(scene+1)/DATA.length+'%';
+if(card.kind==='cars'){
+el('visual').innerHTML='<svg id="sim" viewBox="0 0 734 259" role="img" aria-label="합성한 직전과 현재 차량 도식"></svg><div class="range"><label for="scrub">합성 장면의 변화</label><input type="range" id="scrub" min="0" max="100" step="1"><output id="phase"></output></div>';
+el('scrub').oninput=e=>paint(e.target.value/100);move(100);
+}else if(card.kind==='bars'){
+el('visual').innerHTML=card.rows.map(([k,v,n,t])=>`<div class="metric t${t}"><div class="amount"><span>${k}</span><b>${v}</b></div><div class="track"><span style="width:${n}%"></span></div></div>`).join('');
+}else{
+el('visual').innerHTML=card.rows.map(([k,v,n,t])=>`<div class="v t${t}"><span>${k}</span><b>${v}</b><span>${n}</span></div>`).join('');
+}
+}
+el('nav').innerHTML=DATA.map((s,i)=>`<button data-page="${i}"><small>${pad(i)}</small>${s.name}</button>`).join('');
+[...el('nav').children].forEach((b,i)=>b.onclick=()=>select(i));
+el('back').onclick=()=>select(scene-1);el('next').onclick=()=>select(scene+1);
+document.addEventListener('keydown',e=>{
+if(e.target.type==='range'||e.metaKey||e.ctrlKey||e.altKey)return;
+if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();select(scene+(e.key==='ArrowLeft'?-1:1))}
+});
+select(0);
+</script>
+</body></html>
