@@ -1,0 +1,187 @@
+{
+  "model_inputs": {
+    "A": {
+      "public": "58b85582cbad25318fb25fd54bb5906440dfa3e3115b2563480856321f426dd1",
+      "site": "02deae55b78c78acbcd840afddd0a6680a760f76ce4955e7f9bdfdfffa1fe6c1"
+    },
+    "B": {
+      "public": "ede0204116c64e552fc06168502f2556739eca971e205a87cea08e542ce934d7",
+      "site": "33267df9e8ff8bc1239b90377b6c757c1dddf938176aa841f5045230e120fdc3"
+    },
+    "C": {
+      "public": "11e9d68a707db69def3fcd217e9e7f33d28d39294cd2b43a9d4ed9265052286e",
+      "site": "bcceaaa7a6603365824c471618ad2a26e3019232beada652ef46b9d4cf7c661d"
+    },
+    "C960": {
+      "public": "0fc1464c78745ab0de962aee88cc2bc03cb38790c2319ea23c759f552137c45f",
+      "site": "30f581401d30a6755df61c5da88b1f53f64a5ca0612051e2c7d665e7a04e3053"
+    },
+    "D": {
+      "public": "b7b3f624ecc23a1c0a29eb8c7ef751dedda12862c82eac634cb7017956a6fa66",
+      "site": "93f78d458f35dda5a92b5bc01b81c30022b243c1635d85104a56e88e4cf9b972"
+    },
+    "E": {
+      "public": "acf31900c847d872f204a3ca004bc4078d76b911d66c4b32f24444a68ac42dea",
+      "site": "69d044c3341acf0962e2c80c20073d1b6d47111b671df0dd229b665f339e55a0"
+    },
+    "F": {
+      "public": "01f62f4476044e1621378b031eaddeaf595d35cb00e1aba03a4da15f480fb4c6",
+      "site": "e0fbfec747157fd2b29892185a6a1940738a4dc89f6a9f3d411a2d8ded3f9a66"
+    },
+    "B_NMS": {
+      "public": "e57ffb12081757983515a43bd72296f62a2053a0a153e926742af3b05f9e19a8",
+      "site": "ceb5b7bb6f9fba1b65173c52aca219ca3fd4d3100d49771a75bc7c02363b29f9"
+    }
+  },
+  "secondary_inputs": {
+    "A": "f1c73e649edeffa444c7872744c0bd9b7638e4c90cb92e660b9cecd535a5a4a7",
+    "D": "508af7c2cab7986c8c59e09d2717a78341ab9faf3bd28abdaa2224fe7dd543bb",
+    "E": "1ca965b3fb7c8ad51dde8845c18541d866d9262d275f12d21bf962943b941600",
+    "F": "1417608310e72efbd22f4b47cdab960ce3fe4fde189c0ed2a1c3960d23e0b428"
+  },
+  "map": {
+    "freeze.py": "d571b567cfc2681f4dc4b647e4c15afc51da699d6abf867f8c7638383488765d",
+    "TRANSFER_ko.md": "54ddc0a7ea1764de4bc943833384690c145a3ac5b1640c3d235efd255691bd47",
+    "../view_witness/predict.py": "05ee7069629d680d602b11e261f6dd087b586c805153b5e40c9d58c64952d3d5",
+    "../view_witness/witness.py": "14aa976fb6a1c98d50318c7b519ec7e7d95f665d651f7f5b94f137b1ce5c16ad",
+    "../clock_geometry/parking_infer.py": "3e4586badcb7d119ff5484bfb39b9b21f01205a61e3e76a0af30d4534bf27090",
+    "../clock_geometry/parking_groups.py": "53e5f9b43d4c526c123342682319b54f3ed5a301422fc20bd0cfa58c6d346c41"
+  },
+  "split": {
+    "sources": {
+      "pucpr": "1a08a39c53e2c8eed19a54edd4e2d91135e8632e859786b5c26b829774127f4c",
+      "ufpr04": "6a3831bb5af85685942cd4a018e3dcef1ccca2043f870f8f7d6f2b571308e977",
+      "ufpr05": "7cc6a531574713226c71f4ed73a92b740ce051d78268e66c8a40b14e20478dee"
+    },
+    "splits": [
+      {
+        "split": "train",
+        "source": "pucpr",
+        "n": 384,
+        "dates": 29,
+        "first": "2012-09-11",
+        "last": "2012-10-30",
+        "train_boxes": 33102
+      },
+      {
+        "split": "pk_time",
+        "source": "pucpr",
+        "n": 64,
+        "dates": 8,
+        "first": "2012-10-31",
+        "last": "2012-11-20",
+        "train_boxes": null
+      },
+      {
+        "split": "train",
+        "source": "ufpr04",
+        "n": 384,
+        "dates": 21,
+        "first": "2012-12-07",
+        "last": "2013-01-17",
+        "train_boxes": 16286
+      },
+      {
+        "split": "pk_time",
+        "source": "ufpr04",
+        "n": 64,
+        "dates": 5,
+        "first": "2013-01-18",
+        "last": "2013-01-29",
+        "train_boxes": null
+      },
+      {
+        "split": "pk_camera",
+        "source": "ufpr05",
+        "n": 256,
+        "dates": 28,
+        "first": "2013-02-22",
+        "last": "2013-04-16",
+        "train_boxes": null
+      }
+    ],
+    "sizes": {
+      "train": 768,
+      "pk_time": 128,
+      "pk_camera": 256
+    },
+    "unique": {
+      "key": 1152,
+      "filename": 1152,
+      "sha": 1152,
+      "pixel": 1152
+    },
+    "code": {
+      "pklot.py": "aaf6420a44f77887cbee6c78d852e671f39e039a3028761327b566492db66087",
+      "PROTOCOL_ko.md": "73fadc803b74fc7a6b30b09c834624907a66a3cfade218d2f2504275313608f0"
+    }
+  },
+  "source_sha": "4241f308002866df794504f049c0706bc80745a2171881800cfe1875a48d2e44",
+  "field_geometry": "automatic 864 by 486",
+  "map_application": {
+    "A": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.4898255000007339
+    },
+    "B": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.33123549999436364
+    },
+    "C": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.33363410003948957
+    },
+    "C960": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.34083729999838397
+    },
+    "D": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.3809084999957122
+    },
+    "E": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.4488565999781713
+    },
+    "F": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.4735849000280723
+    },
+    "B_NMS": {
+      "photos": 1420,
+      "triples": 4572,
+      "elapsed_seconds": 0.44636080000782385
+    }
+  },
+  "scoring": {
+    "public-result": {
+      "detector_score.py": "8227a7ed7ee36a9c2a4093e67129138ec6e1bb6141a41342cf9a4a9b0518cfd2",
+      "scoring.py": "1766c731ffe3f781cb152d90eff36a55b257f1c3487e7984ec9afcc5922849ae"
+    },
+    "transfer-result": {
+      "transfer_score.py": "c52b3dadc4aa06ec1b57f65599a7580a2f8f9249109097c70ee88291dc79721d",
+      "scoring.py": "1766c731ffe3f781cb152d90eff36a55b257f1c3487e7984ec9afcc5922849ae"
+    },
+    "evidence-result": {
+      "evidence.py": "3f1c59c33c268bd9c9f2bf929d91dfa6f81ef121a26c9cdfd9e53f8688a382cb"
+    },
+    "quality-result": {
+      "retention.py": "7c7a8c4c5d297a6f2475831a4cca9fc1c87aa0be6a0211c87416f55f57dfa1a7",
+      "scoring.py": "1766c731ffe3f781cb152d90eff36a55b257f1c3487e7984ec9afcc5922849ae",
+      "quality.py": "55b2edd03ed313df31660b53eca5e48189ecab6612bcf87caf5c821e08bfce58"
+    },
+    "independent": {
+      "recount.py": "c1bdbcf0f2beb073c5993e2b1317e945315186be79c02606fabcff29e679aacb"
+    }
+  },
+  "export": {
+    "aggregate.py": "42864792630dc1bb77c254ed6fc26abe4028fa7167db8c991377086225f766c2"
+  }
+}

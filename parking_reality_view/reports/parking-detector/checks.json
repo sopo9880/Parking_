@@ -1,0 +1,496 @@
+{
+  "parent": "e7cd8a84971d5e388293d297d30b927c3806a254c542b3dd351f5574120f9cec",
+  "code": {
+    "recount.py": "c1bdbcf0f2beb073c5993e2b1317e945315186be79c02606fabcff29e679aacb"
+  },
+  "matched": {
+    "A": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 2825,
+        "reference": 9722,
+        "tp": 2700,
+        "tp75": 2588,
+        "joint": 2,
+        "exact": 7,
+        "absolute": 6905
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 8146,
+        "reference": 11857,
+        "tp": 7985,
+        "tp75": 7807,
+        "joint": 43,
+        "exact": 48,
+        "absolute": 3767
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 33368,
+        "reference": 35999,
+        "tp": 32015,
+        "tp75": 30963,
+        "joint": 247,
+        "exact": 365,
+        "absolute": 3363
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 2282,
+        "reference": 1874,
+        "tp": 1367,
+        "tp75": 1262,
+        "joint": 103,
+        "exact": 169,
+        "absolute": 912
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2427,
+        "reference": 3302,
+        "tp": 2284,
+        "tp75": 1603,
+        "joint": 23,
+        "exact": 39,
+        "absolute": 911
+      }
+    },
+    "B": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 2728,
+        "reference": 9722,
+        "tp": 2540,
+        "tp75": 2480,
+        "joint": 1,
+        "exact": 6,
+        "absolute": 7034
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 6678,
+        "reference": 11857,
+        "tp": 6482,
+        "tp75": 6408,
+        "joint": 34,
+        "exact": 42,
+        "absolute": 5265
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 31215,
+        "reference": 35999,
+        "tp": 29677,
+        "tp75": 29062,
+        "joint": 243,
+        "exact": 334,
+        "absolute": 5648
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 2780,
+        "reference": 1874,
+        "tp": 1583,
+        "tp75": 1450,
+        "joint": 134,
+        "exact": 178,
+        "absolute": 1084
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2514,
+        "reference": 3302,
+        "tp": 2297,
+        "tp75": 1597,
+        "joint": 23,
+        "exact": 35,
+        "absolute": 890
+      }
+    },
+    "C": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 3805,
+        "reference": 9722,
+        "tp": 3373,
+        "tp75": 3219,
+        "joint": 3,
+        "exact": 6,
+        "absolute": 6011
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 7338,
+        "reference": 11857,
+        "tp": 7220,
+        "tp75": 7064,
+        "joint": 57,
+        "exact": 62,
+        "absolute": 4551
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 29668,
+        "reference": 35999,
+        "tp": 27394,
+        "tp75": 26716,
+        "joint": 206,
+        "exact": 276,
+        "absolute": 7747
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 3801,
+        "reference": 1874,
+        "tp": 1751,
+        "tp75": 1530,
+        "joint": 223,
+        "exact": 236,
+        "absolute": 1953
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2283,
+        "reference": 3302,
+        "tp": 2073,
+        "tp75": 1380,
+        "joint": 25,
+        "exact": 37,
+        "absolute": 1165
+      }
+    },
+    "C960": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 3922,
+        "reference": 9722,
+        "tp": 3723,
+        "tp75": 3627,
+        "joint": 5,
+        "exact": 11,
+        "absolute": 5868
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 7915,
+        "reference": 11857,
+        "tp": 7824,
+        "tp75": 7773,
+        "joint": 52,
+        "exact": 53,
+        "absolute": 3974
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 30389,
+        "reference": 35999,
+        "tp": 28445,
+        "tp75": 27928,
+        "joint": 244,
+        "exact": 309,
+        "absolute": 6912
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 3613,
+        "reference": 1874,
+        "tp": 1820,
+        "tp75": 1569,
+        "joint": 209,
+        "exact": 214,
+        "absolute": 1785
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2417,
+        "reference": 3302,
+        "tp": 2234,
+        "tp75": 1558,
+        "joint": 31,
+        "exact": 38,
+        "absolute": 1049
+      }
+    },
+    "D": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 9608,
+        "reference": 9722,
+        "tp": 9456,
+        "tp75": 9162,
+        "joint": 24,
+        "exact": 47,
+        "absolute": 160
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 12069,
+        "reference": 11857,
+        "tp": 11643,
+        "tp75": 11424,
+        "joint": 19,
+        "exact": 56,
+        "absolute": 362
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 32852,
+        "reference": 35999,
+        "tp": 29002,
+        "tp75": 26469,
+        "joint": 76,
+        "exact": 221,
+        "absolute": 3875
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 4570,
+        "reference": 1874,
+        "tp": 605,
+        "tp75": 552,
+        "joint": 0,
+        "exact": 37,
+        "absolute": 2728
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2656,
+        "reference": 3302,
+        "tp": 2419,
+        "tp75": 1935,
+        "joint": 12,
+        "exact": 27,
+        "absolute": 688
+      }
+    },
+    "E": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 9613,
+        "reference": 9722,
+        "tp": 9462,
+        "tp75": 9166,
+        "joint": 23,
+        "exact": 43,
+        "absolute": 167
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 12095,
+        "reference": 11857,
+        "tp": 11648,
+        "tp75": 11423,
+        "joint": 7,
+        "exact": 42,
+        "absolute": 366
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 32714,
+        "reference": 35999,
+        "tp": 29574,
+        "tp75": 26679,
+        "joint": 120,
+        "exact": 265,
+        "absolute": 3761
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 3505,
+        "reference": 1874,
+        "tp": 704,
+        "tp75": 597,
+        "joint": 7,
+        "exact": 105,
+        "absolute": 1871
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2633,
+        "reference": 3302,
+        "tp": 2422,
+        "tp75": 1937,
+        "joint": 21,
+        "exact": 33,
+        "absolute": 679
+      }
+    },
+    "F": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 9629,
+        "reference": 9722,
+        "tp": 9481,
+        "tp75": 9213,
+        "joint": 26,
+        "exact": 50,
+        "absolute": 161
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 12107,
+        "reference": 11857,
+        "tp": 11631,
+        "tp75": 11417,
+        "joint": 6,
+        "exact": 57,
+        "absolute": 350
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 33362,
+        "reference": 35999,
+        "tp": 31585,
+        "tp75": 29488,
+        "joint": 207,
+        "exact": 331,
+        "absolute": 3141
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 3154,
+        "reference": 1874,
+        "tp": 1263,
+        "tp75": 958,
+        "joint": 16,
+        "exact": 130,
+        "absolute": 1320
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2650,
+        "reference": 3302,
+        "tp": 2500,
+        "tp75": 1967,
+        "joint": 16,
+        "exact": 27,
+        "absolute": 698
+      }
+    },
+    "B_NMS": {
+      "pk_time": {
+        "n": 128,
+        "displayed": 3656,
+        "reference": 9722,
+        "tp": 3499,
+        "tp75": 3423,
+        "joint": 3,
+        "exact": 11,
+        "absolute": 6100
+      },
+      "pk_camera": {
+        "n": 256,
+        "displayed": 7544,
+        "reference": 11857,
+        "tp": 7389,
+        "tp75": 7290,
+        "joint": 37,
+        "exact": 43,
+        "absolute": 4391
+      },
+      "cnr": {
+        "n": 1407,
+        "displayed": 31697,
+        "reference": 35999,
+        "tp": 30728,
+        "tp75": 29955,
+        "joint": 321,
+        "exact": 392,
+        "absolute": 4932
+      },
+      "epfl": {
+        "n": 726,
+        "displayed": 2736,
+        "reference": 1874,
+        "tp": 1560,
+        "tp75": 1406,
+        "joint": 164,
+        "exact": 222,
+        "absolute": 1046
+      },
+      "ndis": {
+        "n": 142,
+        "displayed": 2548,
+        "reference": 3302,
+        "tp": 2421,
+        "tp75": 1668,
+        "joint": 33,
+        "exact": 42,
+        "absolute": 814
+      }
+    }
+  },
+  "site_absolute": {
+    "A": 530,
+    "B": 450,
+    "C": 1343,
+    "C960": 1450,
+    "D": 1475,
+    "E": 1807,
+    "F": 1028,
+    "B_NMS": 337
+  },
+  "multi": {
+    "A": {
+      "n": 4571,
+      "exact_locations": 730,
+      "absolute": 17245,
+      "raw_absolute": 59229
+    },
+    "B": {
+      "n": 4571,
+      "exact_locations": 867,
+      "absolute": 27587,
+      "raw_absolute": 39319
+    },
+    "C": {
+      "n": 4571,
+      "exact_locations": 902,
+      "absolute": 40874,
+      "raw_absolute": 34280
+    },
+    "C960": {
+      "n": 4571,
+      "exact_locations": 902,
+      "absolute": 35485,
+      "raw_absolute": 36306
+    },
+    "D": {
+      "n": 4571,
+      "exact_locations": 199,
+      "absolute": 40019,
+      "raw_absolute": 56432
+    },
+    "E": {
+      "n": 4571,
+      "exact_locations": 352,
+      "absolute": 34671,
+      "raw_absolute": 58071
+    },
+    "F": {
+      "n": 4571,
+      "exact_locations": 494,
+      "absolute": 20873,
+      "raw_absolute": 73756
+    },
+    "B_NMS": {
+      "n": 4571,
+      "exact_locations": 901,
+      "absolute": 21630,
+      "raw_absolute": 47564
+    }
+  },
+  "repeat": {
+    "public": {
+      "images": 2789,
+      "counts": 2789,
+      "box_scores_identical": 2789
+    },
+    "site": {
+      "images": 498,
+      "counts": 498,
+      "box_scores_identical": 498
+    }
+  }
+}

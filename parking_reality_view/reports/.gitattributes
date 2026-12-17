@@ -1,0 +1,2 @@
+# Keep this evidence bundle byte-identical across Windows and Unix checkouts.
+parking-detector/** -text

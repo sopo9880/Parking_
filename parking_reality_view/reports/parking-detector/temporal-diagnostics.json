@@ -1,0 +1,1090 @@
+{
+  "seal": "13d840d28889aad3e11f6a84f1aef71040514235f5ef8e637b667be444b215a2",
+  "code": {
+    "temporal_audit.py": "79a77f2aabafb0dd4bf4f3540608ffbd9a836892c34b6ff009e139323ed35af1"
+  },
+  "epfl": {
+    "A": {
+      "prior_file_absent": {
+        "S": {
+          "n": 14,
+          "previous_hit": 6,
+          "tp": 6,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.42857142857142855,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 14,
+          "previous_hit": 6,
+          "tp": 0,
+          "lost": 6,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": 1.0
+        },
+        "W": {
+          "n": 14,
+          "previous_hit": 6,
+          "tp": 0,
+          "lost": 6,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": 1.0
+        }
+      },
+      "one_prior_overlap": {
+        "S": {
+          "n": 8,
+          "previous_hit": 0,
+          "tp": 0,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": null
+        },
+        "U": {
+          "n": 8,
+          "previous_hit": 0,
+          "tp": 0,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": null
+        },
+        "W": {
+          "n": 8,
+          "previous_hit": 0,
+          "tp": 0,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": null
+        }
+      },
+      "two_prior_overlaps": {
+        "S": {
+          "n": 1765,
+          "previous_hit": 1295,
+          "tp": 1295,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.7337110481586402,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 1765,
+          "previous_hit": 1295,
+          "tp": 1305,
+          "lost": 18,
+          "gained": 28,
+          "recall": 0.7393767705382436,
+          "loss_fraction": 0.013899613899613899
+        },
+        "W": {
+          "n": 1765,
+          "previous_hit": 1295,
+          "tp": 1300,
+          "lost": 20,
+          "gained": 25,
+          "recall": 0.7365439093484419,
+          "loss_fraction": 0.015444015444015444
+        }
+      },
+      "no_prior_overlap": {
+        "S": {
+          "n": 61,
+          "previous_hit": 43,
+          "tp": 43,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.7049180327868853,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 61,
+          "previous_hit": 43,
+          "tp": 1,
+          "lost": 43,
+          "gained": 1,
+          "recall": 0.01639344262295082,
+          "loss_fraction": 1.0
+        },
+        "W": {
+          "n": 61,
+          "previous_hit": 43,
+          "tp": 7,
+          "lost": 37,
+          "gained": 1,
+          "recall": 0.11475409836065574,
+          "loss_fraction": 0.8604651162790697
+        }
+      },
+      "startup": {
+        "S": {
+          "n": 26,
+          "previous_hit": 23,
+          "tp": 23,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.8846153846153846,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 26,
+          "previous_hit": 23,
+          "tp": 23,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.8846153846153846,
+          "loss_fraction": 0.0
+        },
+        "W": {
+          "n": 26,
+          "previous_hit": 23,
+          "tp": 23,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.8846153846153846,
+          "loss_fraction": 0.0
+        }
+      }
+    },
+    "B_NMS": {
+      "prior_file_absent": {
+        "S": {
+          "n": 14,
+          "previous_hit": 7,
+          "tp": 7,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.5,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 14,
+          "previous_hit": 7,
+          "tp": 0,
+          "lost": 7,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": 1.0
+        },
+        "W": {
+          "n": 14,
+          "previous_hit": 7,
+          "tp": 0,
+          "lost": 7,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": 1.0
+        }
+      },
+      "one_prior_overlap": {
+        "S": {
+          "n": 8,
+          "previous_hit": 2,
+          "tp": 2,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.25,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 8,
+          "previous_hit": 2,
+          "tp": 1,
+          "lost": 1,
+          "gained": 0,
+          "recall": 0.125,
+          "loss_fraction": 0.5
+        },
+        "W": {
+          "n": 8,
+          "previous_hit": 2,
+          "tp": 1,
+          "lost": 1,
+          "gained": 0,
+          "recall": 0.125,
+          "loss_fraction": 0.5
+        }
+      },
+      "two_prior_overlaps": {
+        "S": {
+          "n": 1765,
+          "previous_hit": 1476,
+          "tp": 1476,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.8362606232294617,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 1765,
+          "previous_hit": 1476,
+          "tp": 1472,
+          "lost": 25,
+          "gained": 21,
+          "recall": 0.8339943342776204,
+          "loss_fraction": 0.016937669376693765
+        },
+        "W": {
+          "n": 1765,
+          "previous_hit": 1476,
+          "tp": 1466,
+          "lost": 26,
+          "gained": 16,
+          "recall": 0.8305949008498583,
+          "loss_fraction": 0.017615176151761516
+        }
+      },
+      "no_prior_overlap": {
+        "S": {
+          "n": 61,
+          "previous_hit": 51,
+          "tp": 51,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.8360655737704918,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 61,
+          "previous_hit": 51,
+          "tp": 1,
+          "lost": 50,
+          "gained": 0,
+          "recall": 0.01639344262295082,
+          "loss_fraction": 0.9803921568627451
+        },
+        "W": {
+          "n": 61,
+          "previous_hit": 51,
+          "tp": 4,
+          "lost": 47,
+          "gained": 0,
+          "recall": 0.06557377049180328,
+          "loss_fraction": 0.9215686274509803
+        }
+      },
+      "startup": {
+        "S": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        },
+        "W": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        }
+      }
+    },
+    "I": {
+      "prior_file_absent": {
+        "S": {
+          "n": 14,
+          "previous_hit": 14,
+          "tp": 14,
+          "lost": 0,
+          "gained": 0,
+          "recall": 1.0,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 14,
+          "previous_hit": 14,
+          "tp": 1,
+          "lost": 13,
+          "gained": 0,
+          "recall": 0.07142857142857142,
+          "loss_fraction": 0.9285714285714286
+        },
+        "W": {
+          "n": 14,
+          "previous_hit": 14,
+          "tp": 2,
+          "lost": 12,
+          "gained": 0,
+          "recall": 0.14285714285714285,
+          "loss_fraction": 0.8571428571428571
+        }
+      },
+      "one_prior_overlap": {
+        "S": {
+          "n": 8,
+          "previous_hit": 8,
+          "tp": 8,
+          "lost": 0,
+          "gained": 0,
+          "recall": 1.0,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 8,
+          "previous_hit": 8,
+          "tp": 7,
+          "lost": 1,
+          "gained": 0,
+          "recall": 0.875,
+          "loss_fraction": 0.125
+        },
+        "W": {
+          "n": 8,
+          "previous_hit": 8,
+          "tp": 7,
+          "lost": 1,
+          "gained": 0,
+          "recall": 0.875,
+          "loss_fraction": 0.125
+        }
+      },
+      "two_prior_overlaps": {
+        "S": {
+          "n": 1765,
+          "previous_hit": 1610,
+          "tp": 1610,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9121813031161473,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 1765,
+          "previous_hit": 1610,
+          "tp": 1631,
+          "lost": 7,
+          "gained": 28,
+          "recall": 0.9240793201133144,
+          "loss_fraction": 0.004347826086956522
+        },
+        "W": {
+          "n": 1765,
+          "previous_hit": 1610,
+          "tp": 1624,
+          "lost": 7,
+          "gained": 21,
+          "recall": 0.920113314447592,
+          "loss_fraction": 0.004347826086956522
+        }
+      },
+      "no_prior_overlap": {
+        "S": {
+          "n": 61,
+          "previous_hit": 60,
+          "tp": 60,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9836065573770492,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 61,
+          "previous_hit": 60,
+          "tp": 0,
+          "lost": 60,
+          "gained": 0,
+          "recall": 0.0,
+          "loss_fraction": 1.0
+        },
+        "W": {
+          "n": 61,
+          "previous_hit": 60,
+          "tp": 3,
+          "lost": 57,
+          "gained": 0,
+          "recall": 0.04918032786885246,
+          "loss_fraction": 0.95
+        }
+      },
+      "startup": {
+        "S": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        },
+        "U": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        },
+        "W": {
+          "n": 26,
+          "previous_hit": 24,
+          "tp": 24,
+          "lost": 0,
+          "gained": 0,
+          "recall": 0.9230769230769231,
+          "loss_fraction": 0.0
+        }
+      }
+    }
+  },
+  "site": {
+    "A_S": {
+      "absolute_quarters": [
+        125,
+        126,
+        139,
+        140
+      ],
+      "changed_abs": 32,
+      "unchanged_abs": 226,
+      "delta_absolute": 258,
+      "spurious_by_cam": [
+        39,
+        64,
+        73
+      ],
+      "changed_sign_by_cam": [
+        11,
+        9,
+        1
+      ],
+      "before": {
+        "quarters_saved": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "views_saved": [
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "better": 0,
+          "worse": 0,
+          "same": 372,
+          "gained_exact": 0,
+          "lost_exact": 0
+        },
+        "mae_gain_dropping_one_view": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "views_saved": [
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "better": 0,
+          "worse": 0,
+          "same": 372,
+          "gained_exact": 0,
+          "lost_exact": 0
+        },
+        "mae_gain_dropping_one_view": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "A_U": {
+      "absolute_quarters": [
+        115,
+        126,
+        153,
+        121
+      ],
+      "changed_abs": 40,
+      "unchanged_abs": 193,
+      "delta_absolute": 233,
+      "spurious_by_cam": [
+        36,
+        55,
+        70
+      ],
+      "changed_sign_by_cam": [
+        11,
+        7,
+        1
+      ],
+      "before": {
+        "quarters_saved": [
+          10,
+          0,
+          -14,
+          19
+        ],
+        "views_saved": [
+          3,
+          4,
+          8
+        ],
+        "paired": {
+          "better": 61,
+          "worse": 49,
+          "same": 262,
+          "gained_exact": 25,
+          "lost_exact": 20
+        },
+        "mae_gain_dropping_one_view": [
+          0.04838709677419355,
+          0.04435483870967742,
+          0.028225806451612902
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          10,
+          0,
+          -14,
+          19
+        ],
+        "views_saved": [
+          3,
+          4,
+          8
+        ],
+        "paired": {
+          "better": 61,
+          "worse": 49,
+          "same": 262,
+          "gained_exact": 25,
+          "lost_exact": 20
+        },
+        "mae_gain_dropping_one_view": [
+          0.04838709677419355,
+          0.04435483870967742,
+          0.028225806451612902
+        ]
+      }
+    },
+    "A_W": {
+      "absolute_quarters": [
+        118,
+        127,
+        152,
+        123
+      ],
+      "changed_abs": 36,
+      "unchanged_abs": 181,
+      "delta_absolute": 217,
+      "spurious_by_cam": [
+        31,
+        53,
+        67
+      ],
+      "changed_sign_by_cam": [
+        11,
+        7,
+        1
+      ],
+      "before": {
+        "quarters_saved": [
+          7,
+          -1,
+          -13,
+          17
+        ],
+        "views_saved": [
+          0,
+          4,
+          6
+        ],
+        "paired": {
+          "better": 59,
+          "worse": 52,
+          "same": 261,
+          "gained_exact": 24,
+          "lost_exact": 22
+        },
+        "mae_gain_dropping_one_view": [
+          0.04032258064516129,
+          0.024193548387096774,
+          0.016129032258064516
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          7,
+          -1,
+          -13,
+          17
+        ],
+        "views_saved": [
+          0,
+          4,
+          6
+        ],
+        "paired": {
+          "better": 59,
+          "worse": 52,
+          "same": 261,
+          "gained_exact": 24,
+          "lost_exact": 22
+        },
+        "mae_gain_dropping_one_view": [
+          0.04032258064516129,
+          0.024193548387096774,
+          0.016129032258064516
+        ]
+      }
+    },
+    "B_NMS_S": {
+      "absolute_quarters": [
+        103,
+        69,
+        72,
+        93
+      ],
+      "changed_abs": 30,
+      "unchanged_abs": 227,
+      "delta_absolute": 257,
+      "spurious_by_cam": [
+        34,
+        73,
+        71
+      ],
+      "changed_sign_by_cam": [
+        9,
+        7,
+        2
+      ],
+      "before": {
+        "quarters_saved": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "views_saved": [
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "better": 0,
+          "worse": 0,
+          "same": 372,
+          "gained_exact": 0,
+          "lost_exact": 0
+        },
+        "mae_gain_dropping_one_view": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          22,
+          57,
+          67,
+          47
+        ],
+        "views_saved": [
+          49,
+          -10,
+          154
+        ],
+        "paired": {
+          "better": 184,
+          "worse": 73,
+          "same": 115,
+          "gained_exact": 92,
+          "lost_exact": 40
+        },
+        "mae_gain_dropping_one_view": [
+          0.5806451612903226,
+          0.8185483870967742,
+          0.15725806451612903
+        ]
+      }
+    },
+    "B_NMS_U": {
+      "absolute_quarters": [
+        91,
+        66,
+        73,
+        76
+      ],
+      "changed_abs": 34,
+      "unchanged_abs": 171,
+      "delta_absolute": 205,
+      "spurious_by_cam": [
+        19,
+        66,
+        53
+      ],
+      "changed_sign_by_cam": [
+        10,
+        9,
+        2
+      ],
+      "before": {
+        "quarters_saved": [
+          12,
+          3,
+          -1,
+          17
+        ],
+        "views_saved": [
+          7,
+          9,
+          15
+        ],
+        "paired": {
+          "better": 71,
+          "worse": 43,
+          "same": 258,
+          "gained_exact": 46,
+          "lost_exact": 29
+        },
+        "mae_gain_dropping_one_view": [
+          0.0967741935483871,
+          0.08870967741935484,
+          0.06451612903225806
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          34,
+          60,
+          66,
+          64
+        ],
+        "views_saved": [
+          56,
+          -1,
+          169
+        ],
+        "paired": {
+          "better": 201,
+          "worse": 54,
+          "same": 117,
+          "gained_exact": 103,
+          "lost_exact": 34
+        },
+        "mae_gain_dropping_one_view": [
+          0.6774193548387096,
+          0.907258064516129,
+          0.2217741935483871
+        ]
+      }
+    },
+    "B_NMS_W": {
+      "absolute_quarters": [
+        94,
+        67,
+        71,
+        79
+      ],
+      "changed_abs": 30,
+      "unchanged_abs": 183,
+      "delta_absolute": 213,
+      "spurious_by_cam": [
+        22,
+        71,
+        55
+      ],
+      "changed_sign_by_cam": [
+        10,
+        9,
+        2
+      ],
+      "before": {
+        "quarters_saved": [
+          9,
+          2,
+          1,
+          14
+        ],
+        "views_saved": [
+          5,
+          7,
+          14
+        ],
+        "paired": {
+          "better": 68,
+          "worse": 46,
+          "same": 258,
+          "gained_exact": 44,
+          "lost_exact": 31
+        },
+        "mae_gain_dropping_one_view": [
+          0.0846774193548387,
+          0.07661290322580645,
+          0.04838709677419355
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          31,
+          59,
+          68,
+          61
+        ],
+        "views_saved": [
+          54,
+          -3,
+          168
+        ],
+        "paired": {
+          "better": 199,
+          "worse": 57,
+          "same": 116,
+          "gained_exact": 100,
+          "lost_exact": 35
+        },
+        "mae_gain_dropping_one_view": [
+          0.6653225806451613,
+          0.8951612903225806,
+          0.2056451612903226
+        ]
+      }
+    },
+    "I_S": {
+      "absolute_quarters": [
+        255,
+        214,
+        254,
+        233
+      ],
+      "changed_abs": 35,
+      "unchanged_abs": 271,
+      "delta_absolute": 306,
+      "spurious_by_cam": [
+        35,
+        72,
+        83
+      ],
+      "changed_sign_by_cam": [
+        10,
+        6,
+        1
+      ],
+      "before": {
+        "quarters_saved": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "views_saved": [
+          0,
+          0,
+          0
+        ],
+        "paired": {
+          "better": 0,
+          "worse": 0,
+          "same": 372,
+          "gained_exact": 0,
+          "lost_exact": 0
+        },
+        "mae_gain_dropping_one_view": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          -130,
+          -88,
+          -115,
+          -93
+        ],
+        "views_saved": [
+          -107,
+          -188,
+          -131
+        ],
+        "paired": {
+          "better": 11,
+          "worse": 274,
+          "same": 87,
+          "gained_exact": 6,
+          "lost_exact": 45
+        },
+        "mae_gain_dropping_one_view": [
+          -1.2862903225806452,
+          -0.9596774193548387,
+          -1.189516129032258
+        ]
+      }
+    },
+    "I_U": {
+      "absolute_quarters": [
+        270,
+        215,
+        254,
+        239
+      ],
+      "changed_abs": 37,
+      "unchanged_abs": 236,
+      "delta_absolute": 273,
+      "spurious_by_cam": [
+        30,
+        64,
+        81
+      ],
+      "changed_sign_by_cam": [
+        9,
+        7,
+        0
+      ],
+      "before": {
+        "quarters_saved": [
+          -15,
+          -1,
+          0,
+          -6
+        ],
+        "views_saved": [
+          -4,
+          -28,
+          10
+        ],
+        "paired": {
+          "better": 69,
+          "worse": 89,
+          "same": 214,
+          "gained_exact": 3,
+          "lost_exact": 6
+        },
+        "mae_gain_dropping_one_view": [
+          -0.07258064516129033,
+          0.024193548387096774,
+          -0.12903225806451613
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          -145,
+          -89,
+          -115,
+          -99
+        ],
+        "views_saved": [
+          -111,
+          -216,
+          -121
+        ],
+        "paired": {
+          "better": 13,
+          "worse": 270,
+          "same": 89,
+          "gained_exact": 4,
+          "lost_exact": 46
+        },
+        "mae_gain_dropping_one_view": [
+          -1.3588709677419355,
+          -0.9354838709677419,
+          -1.3185483870967742
+        ]
+      }
+    },
+    "I_W": {
+      "absolute_quarters": [
+        276,
+        216,
+        258,
+        240
+      ],
+      "changed_abs": 40,
+      "unchanged_abs": 239,
+      "delta_absolute": 279,
+      "spurious_by_cam": [
+        30,
+        64,
+        80
+      ],
+      "changed_sign_by_cam": [
+        9,
+        6,
+        0
+      ],
+      "before": {
+        "quarters_saved": [
+          -21,
+          -2,
+          -4,
+          -7
+        ],
+        "views_saved": [
+          -2,
+          -35,
+          3
+        ],
+        "paired": {
+          "better": 64,
+          "worse": 89,
+          "same": 219,
+          "gained_exact": 3,
+          "lost_exact": 5
+        },
+        "mae_gain_dropping_one_view": [
+          -0.12903225806451613,
+          0.004032258064516129,
+          -0.14919354838709678
+        ]
+      },
+      "v8": {
+        "quarters_saved": [
+          -151,
+          -90,
+          -119,
+          -100
+        ],
+        "views_saved": [
+          -109,
+          -223,
+          -128
+        ],
+        "paired": {
+          "better": 13,
+          "worse": 272,
+          "same": 87,
+          "gained_exact": 5,
+          "lost_exact": 46
+        },
+        "mae_gain_dropping_one_view": [
+          -1.4153225806451613,
+          -0.9556451612903226,
+          -1.3387096774193548
+        ]
+      }
+    }
+  }
+}
