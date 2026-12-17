@@ -1,0 +1,14 @@
+{
+  "calendar": {
+    "first": 301,
+    "gap": 13,
+    "last": 1329,
+    "neighbors": 1659,
+    "no_record": 16
+  },
+  "cfg": "8a41f762d1cce699941fa627b9a6e73c48cb3fd3f42dae9c186ed117135a1d0b",
+  "images": 1729,
+  "n": 1630,
+  "outputs": "869bdd5fa7c62c62a7d810168319057d2d32a270cd16e106c23f62723b1b1b6c",
+  "source": "87b624adbaef3e1d429cadcc25f8cfaf60a05c419425efbb757ec4bbe86ace76"
+}
