@@ -1,0 +1,43 @@
+{
+  "groups": {
+    "dev": {
+      "counts": {
+        "D": 11308,
+        "H": 4538,
+        "I": 4475,
+        "R": 32728
+      },
+      "images": 228,
+      "synchronized_ms": {
+        "D": {
+          "first": 5280.136100016534,
+          "n": 227,
+          "p50": 16.510699992068112,
+          "p95": 54.026760067790704
+        },
+        "R": {
+          "first": 12.908799923025072,
+          "n": 227,
+          "p50": 16.227400046773255,
+          "p95": 45.998559985309804
+        }
+      }
+    }
+  },
+  "images": 228,
+  "peak_mb": 195.80029296875,
+  "private": "4392c02fe21f9929977ed5e2660f235e6a0a33b4aa299bbd2aaf2350b5026c26",
+  "recipe": {
+    "code": {
+      "data_ds.py": "0555db93e750b97f3d29fab4d1000af91f2ddcb92996e83419a45e466535c651",
+      "predict_ds.py": "ea504bfd3f9e174e8cc933cf21f2d65d46921418f5453e044da05e5984fbdd61",
+      "pyramid.py": "684b96ee894270dfa58d812307b5b0e04b8b6aa63fe4face42e78245d287400f",
+      "train_ds.py": "c70bccd355e7d728bf4f9190bf5a0bb2e65ffdf444af30ea1f39d0081e2ef5e2"
+    },
+    "fit": {
+      "D": "7afd17bc6b5fa824de4f62fe4785a55bfb155aaaf2c1e07fa66e840249724ed8",
+      "R": "07a26f12a9a7ce8423fdcd1ff1f1799731e7ca7dbe179ea0d9aaa2a53d14976f"
+    },
+    "split": "ac474cd30fa50dda85643fdfe5cd6aaa25c44f3715250e414146ea10646106b9"
+  }
+}
