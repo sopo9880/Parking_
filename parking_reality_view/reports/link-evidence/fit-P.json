@@ -1,0 +1,66 @@
+{
+  "arm": "P",
+  "batch": 256,
+  "code": {
+    "PROTOCOL_ko.md": "f07a2cadd1b46c2a65b4fffd12ec5a039c78e6d15f058d5df379503fa4abc8bf",
+    "diagnosis.py": "50465ffa5aa0f8b4b68262c0e7e1915f7a07c7d7b928a106882047d8e0c52c09",
+    "learner.py": "9732355dfdf49c864444c62d262e5f55348c1015b88fab0786d5c9d77dfdb9e3",
+    "observer.py": "4b6ee67aaedde25f7e31d257a4a5f7c747cbdcc6a47654076bc58c1d27259cb2",
+    "prepare.py": "3b8ddc445a2a4e67d3137d3585ccb22c284e03750947e7f39b85ec639c822e8e",
+    "records.py": "51db638d2f8f49425557e8d7fb566c7caa639b4f293d5b9ea38c1c766045f634"
+  },
+  "env": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "python": "3.12.10",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191"
+  },
+  "epochs": 10,
+  "loss": [
+    0.11675231903791428,
+    0.07344360649585724,
+    0.0597657710313797,
+    0.05126563832163811,
+    0.043973058462142944,
+    0.03751135990023613,
+    0.030270352959632874,
+    0.023602914065122604,
+    0.02112186700105667,
+    0.01884603686630726
+  ],
+  "parameters": 190953,
+  "sampled": [
+    "5d10e074e7809a558a39be27f8ba5ea11577702aba5b8e83769b49818652323e",
+    "b1357096794de3cab6ce02c2e8c23104a369b17586619e2b1a3273800acba9b6",
+    "31029b6679805c9b29a1b3fe1c7e05f8974df11ff1c52398e50511be8491f9ca",
+    "5935e11d553cd76139b684b0e592d8ab7fce77d594f5dd0e8c299fb8fa87921d",
+    "d2b8814186e188c6c45574b2d505548c77c263aaaacb4499706bda0ad37614df",
+    "c345249d4be521863e0ae9f7b4654f34a3bfe570abc36ad507f69a163d3016a5",
+    "0ad9523079931cfcf7439d51f0b8af4ed439c6860d96a1d5234b0af6c938a151",
+    "8846c4078f2edd5e449a83310609c0756889652ff09dbfe302969ff837e55441",
+    "f04e8d575ecd2838fc46edef0cb2fa7dc4f894f028c14ef18ad603b8f9473992",
+    "46e4ef9457f38a0272939706438ca994dbb8a5ec6ab9f3bae9f9b717b79ef7ec"
+  ],
+  "seed": 173761,
+  "steps": 192,
+  "training": {
+    "counts": {
+      "n": 99302,
+      "pairs": 766,
+      "positive": 89921,
+      "positive_questions": 190,
+      "questions": 6476,
+      "skipped": 2
+    },
+    "patches": "240374dc8a3be33afb41e5c2674283e135d56655f5837e3d262c327ba48d2575",
+    "queries": "9b5ab2899335c05e94c2fa16f32e358f9d736d6479436153353c09adeae175d0",
+    "source": "b011634e61aa10dcd9abcca627e490786be5c1c58576bc80d6ef69d7b2ed7e6f",
+    "targets": "3bb75f6c45f18246b1e96cac796525ba471c56d20253147b19e897ca5d814e3b",
+    "truth": "fa673f6dc269a0c1417649b3384b1d7caaf0e8a6dd1b793cf4e93dba9ab47126"
+  },
+  "weights": "e35962c30a514e5a23c81fb7e455bac8110be80a987ff7f963f1183d600205ee"
+}
