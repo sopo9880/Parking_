@@ -21,7 +21,7 @@ def checked_data():
     return frozen()
 
 
-def ordered(data, stamps, width, height):
+def ordered(data, stamps, width, height, ties, view):
     """Independent grouping by requested frame, ordering by geometry alone."""
     result = []
     selected = data[np.isin(data[:, 0], stamps) & (data[:, 4] > 0) & (data[:, 5] > 0)]
@@ -29,8 +29,9 @@ def ordered(data, stamps, width, height):
         rows = [(float((a+.5*w)/width), float((b+h)/height), int(key))
                 for _, key, a, b, w, h in selected[selected[:, 0] == frame]]
         rows.sort(key=lambda q: q[:2])
-        if len({r[:2] for r in rows}) != len(rows):
-            raise ValueError("Indistinguishable image coordinates: audit ties before scoring")
+        for i in range(1, len(rows)):
+            if rows[i-1][:2] == rows[i][:2]:
+                ties.append((view, len(result), i-1, i))
         result.append([k for _, _, k in rows])
     return result
 
@@ -39,14 +40,17 @@ def targets():
     with zipfile.ZipFile(source("synth")) as f:
         names = sorted(n for n in f.namelist() if n.endswith("/gt/gt.txt"))
         for scene in sorted({s.split("/")[0] for s in names}):
+            ties = []
             views = [ordered(np.loadtxt(BytesIO(f.read(n)), delimiter=",", usecols=range(6), ndmin=2),
-                             range(991, 1801, 5), 1920, 1080) for n in names if n.startswith(scene+"/")]
+                             range(991, 1801, 5), 1920, 1080, ties, i)
+                     for i, n in enumerate(n for n in names if n.startswith(scene+"/"))]
             town, family, _ = scene.split("-")
-            yield scene, family, town, list(zip(*views, strict=True)), None
+            yield scene, family, town, list(zip(*views, strict=True)), None, ties
     raw = np.loadtxt(source("road"), usecols=range(7))
+    ties = []
     views = [ordered(raw[raw[:, 0] == c][:, [2,1,3,4,5,6]],
-                     [1+(k*15+1)//2 for k in range(660, 1200)], 3840, 2160) for c in range(1, 5)]
-    yield "RoundaboutHD", "road", "road", list(zip(*views, strict=True)), None
+                     [1+(k*15+1)//2 for k in range(660, 1200)], 3840, 2160, ties, c-1) for c in range(1, 5)]
+    yield "RoundaboutHD", "road", "road", list(zip(*views, strict=True)), None, ties
     private = load(pinned(DLP/"targets-private.json.gz", TARGETS))
     for k, v in private.items():
         if not v["dynamic"]:
@@ -54,7 +58,7 @@ def targets():
         t = v["frames"][1:]
         assert [row["time"] for row in t] == list(range(30, 30+len(t)))
         yield "projection"+k, v["mode"], "clip"+str(v["clip"]), [r["ids"] for r in t], [
-            r["count"] for r in t]
+            r["count"] for r in t], []
 
 
 def truths(labels, tri):
@@ -196,23 +200,58 @@ def gates(total, by, lag):
     return verdicts
 
 
+def verify_ties(record, ties):
+    """Source order cannot affect correctness if both points are unlinked wildcards."""
+    for c, t, i, j in ties:
+        row = record["rows"][t]
+        assert row["marks"][c][i] == row["marks"][c][j] == "?"
+        for key, edges in row["calls"].items():
+            for a, u, b, v in edges:
+                assert not (a == c and u in (i, j))
+                if key != "shifted":
+                    assert not (b == c and v in (i, j))
+        if t + 10 < len(record["rows"]):
+            assert not any(b == c and v in (i, j)
+                           for _, _, b, v in record["rows"][t+10]["calls"]["shifted"])
+
+
+def reference_only(labels, tri, prediction):
+    """Emulate prior report literally on the three repeated-ID road timestamps."""
+    sets = [set(labels[c]) for c in tri]
+    raw, total = sum(map(len, sets)), len(set.union(*sets))
+    actual = sum(len(i & j) for i, j in combinations(sets, 2))
+    values = Counter(n=1, raw=raw, truth=total, pairs=actual)
+    for m in "ACD":
+        groups = prediction["groups"][m]
+        links = pair_set([[tuple(x) for x in g] for g in groups])
+        wrong = sum(labels[a][i] != labels[b][j] for a,i,b,j in links)
+        err = raw - total - sum(len(g)-1 for g in groups)
+        d = dict(abs=abs(err), links=len(links), wrong=wrong, correct=len(links)-wrong,
+                 exact=err==0, joint=err==0 and wrong==0 and len(links)==actual)
+        values.update({m+"_"+k: int(v) for k,v in d.items()})
+    return values
+
+
 def evaluate():
     checked_data()
     primary, strata, block, lag = {}, {}, {}, {}
     road_all = Counter()
     good = 0
-    for scene, typ, location, targets_, count in targets():
+    coordinate_ties = 0
+    for scene, typ, location, targets_, count, ties in targets():
         record = load(WORK/(scene+".json.gz"))
+        verify_ties(record, ties)
+        coordinate_ties += len(ties)
         keep = [all(len(set(ids)) == len(ids) for ids in labels) for labels in targets_]
         if typ != "road":
             assert all(keep)
         for t, (frame, labels) in enumerate(zip(record["rows"], targets_, strict=True)):
             assert list(map(len, frame["marks"])) == list(map(len, labels))
             for tri, pred in zip(record["triples"], frame["predictions"], strict=True):
-                value = measurement(labels, tri, pred, frame["marks"], None if count is None else count[t])
                 if typ == "road":
-                    road_all.update(value)
+                    road_all.update(reference_only(labels, tri, pred))
                 if keep[t]:
+                    value = measurement(labels, tri, pred, frame["marks"], None if count is None else count[t])
                     good += 1
                     cuts(primary, typ, value)
                     cuts(strata, typ+"/"+location, value)
@@ -223,7 +262,7 @@ def evaluate():
     baseline(primary, road_all)
     assert good == 11664+68040+2148+3656 and road_all["n"] == 2160
     metrics = dict(primary=primary, strata=strata, control=lag, site=site(), gates=gates(primary,strata,lag),
-                   road_all=road_all)
+                   road_all=road_all, coordinate_ties=coordinate_ties)
     digest = put("scores.json", dict(metrics=metrics, blocks=block, decisions=SEAL, code=code(["score.py"])))
     print("Scored", digest)
     for name, series in primary.items():
