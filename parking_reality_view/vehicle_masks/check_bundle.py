@@ -13,10 +13,10 @@ SRC = Path(__file__).resolve().parent
 REPORT = SRC.parent/'reports/vehicle-masks'
 INDEX = REPORT/'sha256sums.txt'
 ARTS = set('''.gitattributes README.md inventory.md validation.md journal.md metrics.json
-    audit.json diagnostics.json runtime.json screen.json lock.json VM01.png VM01.mp4 index.html'''.split())
+    audit.json diagnostics.json runtime.json screen.json lock.json public-fingerprints.json VM01.png VM01.mp4 index.html'''.split())
 CODE = set('''.gitattributes PROTOCOL_ko.md MEASUREMENT_ko.md DIAGNOSTICS_ko.md README.md
     data.py inference.py run.py geometry.py aggregate.py registry.py score.py audit.py
-    public_replay.py single.py link.py diagnostics.py test_vm01.py test_diagnostics.py
+    public_replay.py fingerprints.py single.py link.py diagnostics.py test_vm01.py test_diagnostics.py
     render.py viewer.template check_bundle.py inspect_local.html test_view.py'''.split())
 ARMS = 'RVYHSFNZCG'
 checks = 0
@@ -149,6 +149,10 @@ def audit_counts(metrics, diag, math_check=False):
 def audit_receipts():
     metrics, diag, verified, speed, lock = map(get,['metrics','diagnostics','audit','runtime','lock'])
     provenance = metrics['provenance']
+    stable = get('public-fingerprints')
+    need(stable['frames']==1818 and stable['inputs']==provenance['public_pixels'],'public support')
+    need(stable['code']==digest(SRC/'fingerprints.py') and set(stable['methods'])==set(ARMS),'digest methods')
+    need(all(re.fullmatch('[a-f0-9]{64}',v) for v in stable['methods'].values()),'public digests')
     for group in ['inference','evaluation']:
         for file,sealed in provenance[group].items():
             need(file in CODE and digest(SRC/file)==sealed, 'changed code '+file)

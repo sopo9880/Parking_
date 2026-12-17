@@ -53,6 +53,7 @@ python -B single.py --input 'D:/private/original.jpg' --method C --output "$env:
 ~~~powershell
 python -B public_replay.py --check-images
 python -B -u public_replay.py --predict
+python -B -u fingerprints.py
 python -B -u link.py
 python -B -u score.py
 python -B -u audit.py
@@ -61,7 +62,7 @@ python -B -u diagnostics.py
 
 1. 사진 순서를 원본 메타데이터로 재구성한다. UFPR05는 선행 pklot.py의 균등 간격 표본 256장, CNR은 마지막 8일의 1,420장, NDIS는 train·validation 142장이다. 첫 명령은 주석 폴리곤을 채점하지 않고 파일·디코딩 결과·크기·순서의 통합 해시 **1ad9df9210f059f8999f00e42ef7902ab3c9b7be09d216087f3e2e8e757f5b45**를 대조한다. 실제 연구 PC에서 원본 직접 구성과 보존 입력이 일치했다. 1,818장 전체를 두 번 추론한 것은 아니다.
 2. public_replay.py는 공개 입력만 예측한다. run.py와 같은 Pipeline을 사용한다. 모든 관측은 먼저 저장한다. link.py가 이미지 주석이나 ID를 받지 않은 상태로 같은 카메라 내 시간순 제안을 별도 고정한다. score.py 이후에만 정답을 읽어 지표를 산출한다. 원래 형식 확인에서 예시 레코드를 살핀 것과 평가 전수 채점을 구분한다.
-3. audit.py는 첫 마스크 판정기의 패치 교집합 구현 대신 COCO RLE와 희소 최대매칭을 쓴다. diagnostics.py는 점 위치와 ID 대조를 추가로 검산한다. metrics.json, audit.json, diagnostics.json은 VM01_STORE에 생성된다. 공개만 재현할 때는 field와 현장 타이밍이 없다. 모델·입력·GPU·라이브러리가 다르면 마스크 경계가 달라질 수 있다. 실행 시간이 포함된 개별 예측 해시는 새 실행의 산출물 식별용이지 실행 간 일치 기준이 아니다. groups, comparisons, uncertainty, gate를 비교한다.
+3. audit.py는 첫 마스크 판정기의 패치 교집합 구현 대신 COCO RLE와 희소 최대매칭을 쓴다. diagnostics.py는 점 위치와 ID 대조를 추가로 검산한다. metrics.json, audit.json, diagnostics.json은 VM01_STORE에 생성된다. 공개만 재현할 때는 field와 현장 타이밍이 없다. 모델·입력·GPU·라이브러리가 다르면 마스크 경계가 달라질 수 있다. 실행 시간이 포함된 개별 예측 해시는 새 실행의 산출물 식별용이지 실행 간 일치 기준이 아니다. [시간을 뺀 공개 지문](../reports/vehicle-masks/public-fingerprints.json)은 각 조건에서 입력 픽셀 해시, 원래 예측 상자, 화소 경계와 압축 전 비트를 순서대로 대조한다. R은 상자만으로 결정된다. 비트 일치와 별개로 groups, comparisons, uncertainty, gate도 비교한다.
 4. 다른 모델로 실험하려면 별도 디렉터리와 규약을 사용한다. 기존 원장을 바꾸거나 해시 검사를 끄지 않는다.
 
 ## 4. 원래 3패널 묶음이 있는 연구 PC
@@ -72,6 +73,7 @@ python -B -u diagnostics.py
 $env:VM01_STORE = "$env:LOCALAPPDATA/VM01-full-replay"
 $env:VM01_INPUTS = "$env:LOCALAPPDATA/ParkingDetectorQuality"
 python -B -u run.py
+python -B -u fingerprints.py
 python -B -u link.py
 python -B -u score.py
 python -B -u audit.py
