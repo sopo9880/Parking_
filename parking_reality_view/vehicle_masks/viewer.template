@@ -31,7 +31,7 @@ footer{gap:1.2em}.nav button{min-width:5.5em}.progress{display:flex;align-items:
 @media(min-width:1100px) and (max-height:800px){.shell{gap:.75em;padding:1em 0}.card{padding:1.1em 1.45em;gap:.85em}.tabbar{gap:.2em}.figure svg{max-height:31vh} }
 @media(max-width:1080px){.tabbar{gap:.12em}.tabbar button{padding:.35em .58em}.card{padding:1.2em}.deck{gap:.75em}.shell{width:95%}}
 @media(max-width:840px){.shell{width:92%;gap:.95em}.deck{grid-template-columns:1fr}.tabbar{flex-wrap:wrap;gap:.32em}header{align-items:flex-start;flex-direction:column}.progress{display:none}footer{flex-wrap:wrap;gap:.55em}.nav{flex:1;justify-content:flex-end}.small,.muted,footer,.super{font-size:.9em}.figure svg{max-height:365px}.lede{margin-top:.5em}.card{gap:1em}.tabbar button{font-size:.9em}.chooser button{font-size:.89em}.big{font-size:2.1em}.figure label{margin-top:.4em}}
-@media(max-width:600px){.tabbar{display:grid;grid-template-columns:repeat(4,1fr);width:100%;gap:.18em}.tabbar button{padding:.35em .15em;white-space:nowrap;font-size:clamp(11px,3.18vw,14px)}}
+@media(max-width:600px){.tabbar{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:.18em}.tabbar button{padding:.35em .15em;white-space:nowrap;font-size:clamp(11px,3.18vw,14px)}}
 @media(max-width:400px){body{font-size:14px}.card{padding:1em}.chart{font-size:.95em}.chooser,.chips{gap:.35em}.tabbar{gap:.32em}.chooser button{padding:.39em .57em}.split{flex-wrap:wrap}.well{padding:.72em}.nav{justify-content:space-between}.nav button{min-width:6em}h2{font-size:1.19em}.mezz{gap:.45em}.duo{gap:.56em}}
 </style>
 </head>
@@ -48,8 +48,8 @@ footer{gap:1.2em}.nav button{min-width:5.5em}.progress{display:flex;align-items:
 <script>
 'use strict';
 const $=s=>document.getElementById(s), d=JSON.parse($('stats').textContent), ds=['cnr','ndis','pk_camera'], names=['CNRPark-EXT','NDISPark','UFPR05'];
-const labels=['윤곽','자동 단서','인접 차량','원인','촬영 조건','세 화면','실행 비용'];
-const switches=[['상자 전체 R','기준 윤곽 Y','확대와 이웃 단서 C'],['상자 S','자기 차에 + F','이웃 차에 − N','다시 확대 C'],names,names,names,['전체','좌상','좌하','우하'],['기준 Y','고해상도 H','확대와 이웃 단서 C']];
+const labels=['윤곽','자동 단서','인접 차량','원인','촬영 조건','세 화면','실행 비용','시간 연결','후속'];
+const switches=[['상자 전체 R','기준 윤곽 Y','확대와 이웃 단서 C'],['상자 S','자기 차에 + F','이웃 차에 − N','다시 확대 C'],names,names,names,['전체','좌상','좌하','우하'],['기준 Y','고해상도 H','확대와 이웃 단서 C'],['상자 B','기준 Y','확대 C'],['PUCPR','UFPR04']];
 const num=n=>Number(n).toLocaleString('ko-KR'), p=x=>x==null?'해당 없음':(100*x).toFixed(1)+'%', pp=x=>(x>0?'+':'')+(100*x).toFixed(2)+'%p', style=x=>x>=0?'accent':'bad';
 const block=(title,value,detail='')=>'<div class="well"><h3>'+title+'</h3><div class="big">'+value+'</div><p class="small">'+detail+'</p></div>';
 function bar(title,value,ratio,extra='',alt=''){return '<div class="chart"><div class="val"><span>'+title+'</span><strong>'+value+'</strong></div><div class="bar"><span class="'+alt+'" style="width:'+Math.min(100,100*ratio)+'%"></span></div>'+(extra?'<div class="small">'+extra+'</div>':'')+'</div>'}
@@ -84,7 +84,7 @@ function pairs(j){
  const k=ds[j], a=d.g[k], x=d.delta[k].redistribution, delta=a.C.pair-a.Y.pair;
  title('한 대만 맞으면 실패입니다.', '정답 상자의 교집합이 작은 상자 면적의 10% 이상인 두 차를 인접 쌍으로 정의했습니다.');
  $('a').innerHTML='<h2>'+names[j]+' · '+num(a.Y.pairs)+'쌍</h2><div class="charts">'+['R','Y','C'].map((m,i)=>bar(['상자 전체 R','기준 윤곽 Y','확대와 이웃 단서 C'][i],p(a[m].pair),a[m].pair,num(a[m].pair75)+'쌍에서 두 차 모두 적중',i===2?'alt':'')).join('')+'</div><p class="note">두 차가 서로 다른 마스크에 각각 IoU 0.75 이상이어야 합니다. 실제 가림의 앞뒤 순서를 검증한 것은 아닙니다.</p>';
- $('b').innerHTML='<div><h2>기준에서 바뀐 쌍</h2><div class="big '+style(delta)+'">'+pp(delta)+'</div></div><div class="duo">'+block('새로 맞힌 쌍',num(x.pairs_new),'Y 실패 → C 성공')+block('새로 놓친 쌍',num(x.pairs_lost),'Y 성공 → C 실패')+'</div><div class="subtle"><div class="split"><h3>두 자료에서 각 +2%p 이상</h3>'+badge(d.gate.separation)+'</div><p class="small">CNR·NDIS의 인접 차량 분리 판정입니다. 한 차량이 여러 쌍을 만들 수 있고 서로 다른 시각에 다시 등장할 수 있습니다.</p></div>';
+ $('b').innerHTML='<div><h2>기준에서 바뀐 쌍</h2><div class="big '+style(delta)+'">'+pp(delta)+'</div></div><div class="duo">'+block('새로 맞힌 쌍',num(x.pairs_new),'Y 실패 → C 성공')+block('새로 놓친 쌍',num(x.pairs_lost),'Y 성공 → C 실패')+'</div><div class="subtle"><div class="split"><h3>두 자료에서 각 +2%p 이상</h3>'+badge(d.gate.separation)+'</div><p class="small">주 판정은 CNR과 NDIS에만 적용합니다. CNR 1번 카메라를 빼면 쌍 적중률 차이는 '+pp(d.drop_one)+'입니다. 같은 차량이 반복 집계됩니다.</p></div>';
 }
 function reasons(j){
  const k=ds[j], m=d.delta[k], tags=['SF','FN','NC','ZC','YC'], data=tags.map(tag=>m[tag]), ref=Math.max(...data.map(a=>Math.max(a.gained,a.lost)),1), delta=m.YC;
@@ -110,11 +110,23 @@ function runtime(j){
  $('a').innerHTML='<h2>'+switches[6][j]+' · 3패널 처리</h2><div class="duo">'+block('중앙값',r.p50_ms.toFixed(0)+' ms','24묶음 p50')+block('느린 구간',r.p95_ms.toFixed(0)+' ms','24묶음 p95')+'</div><div>'+bar('500ms 이내',r.below_500_ms+' / 24',r.below_500_ms/24,'2Hz 주기와 비교 · 실시간 인증 아님')+'</div><p class="small">GPU 동기화와 CPU 마스크 압축 포함. 영상 디코딩, 파일 저장, 대기열, 모델 로딩은 제외했습니다. Jetson 실측은 하지 않았습니다.</p>';
  $('b').innerHTML='<h2>처리 지연 p95 · 낮을수록 빠름</h2><div class="charts">'+['Y','H','C'].map((m,i)=>bar(switches[6][i],d.runtime[m].p95_ms.toFixed(0)+' ms',d.runtime[m].p95_ms/peak,'',m===k?'alt':'')).join('')+'</div><div class="subtle"><div class="split"><h3>윤곽 '+badge(d.gate.contour)+'</h3><h3>인접 분리 '+badge(d.gate.separation)+'</h3></div><p class="small">판정은 공개 주차장 두 자료에 한합니다. 비용·독립 현장 검증이 남아 운영 프로그램은 바꾸지 않았습니다.</p></div>';
 }
-const screens=[shape,prompts,pairs,reasons,conditions,onsite,runtime];
+function identity(j){
+ const k='BYC'[j],a=d.links,right=a[k+'_right'],wrong=a[k+'_wrong'],unknown=a[k+'_unknown'];
+ title('비슷한 자리에 있으면 같은 차일까?', 'CNR의 연속된 두 사진을 같은 카메라·같은 날 안에서 비교했습니다. 시간 간격은 1~30분입니다.');
+ $('a').innerHTML='<h2>'+switches[7][j]+' · 두 시점의 연결</h2><div class="duo">'+block('서로 다른 ID',num(wrong),'오연결')+block('판정 불가',num(unknown),'성공 처리 안 함')+'</div><div class="charts">'+bar('판정 가능 제안 중 적중',p(right/(right+wrong)),right/(right+wrong),num(right)+' / '+num(right+wrong))+bar('모든 정답 연결 중 적중',p(right/a.truth),right/a.truth,num(right)+' / '+num(a.truth),'alt')+'</div>';
+ $('b').innerHTML='<h2>오연결과 누락을 함께 봤습니다.</h2>'+table(['단서','적중','오연결','보류'],Array.from('BYC',(m,i)=>[switches[7][i],num(a[m+'_right']),num(a[m+'_wrong']),num(a[m+'_unknown'])]))+'<p class="small">정답 연결 '+num(a.truth)+'건 중 양쪽 상자가 같은 주석 차량에 대응한 경우는 '+num(a.opportunities)+'건이었습니다.</p><p class="note">정지한 차량이 반복 등장할 수 있습니다. 카메라 간 동일 차량을 판별하거나 출차를 확정한 실험은 아닙니다.</p>';
+}
+function extra(j){
+ const ds=['pucpr','ufpr04'][j],v=d.extra[ds],r=d.add_time, amt=v.E.f75-v.H.f75;
+ title('고해상도 화면을 한 번만 더 읽으면?', '본편과 겹치지 않는 두 공개 카메라에서 256장씩 추가로 확인했습니다. 본편 판정과 분리한 후속 실험입니다.');
+ $('a').innerHTML='<h2>'+switches[8][j]+' · 정답 '+num(v.H.gt)+'건</h2>'+table(['방식','F1@0.75','인접 쌍'],Array.from('HEM',(m,i)=>[['고해상도 H','전체 재판독 E','인접만 반영 M'][i],p(v[m].f75),p(v[m].pair)]))+'<div class="subtle"><h3>전체 재판독 E − H · F1@0.75</h3><div class="big '+style(amt)+'">'+pp(amt)+'</div></div><p class="small">H의 모든 상자를 유지했습니다. E는 같은 화면의 특징을 공유하고 M은 가까운 예측끼리만 E로 바꿉니다.</p>';
+ $('b').innerHTML='<h2>현대 개발 세 화면 · H부터 E까지</h2><div class="duo">'+block('p95',r.p95_ms.toFixed(0)+' ms','세 화면 순차 처리')+block('500 ms 안에',r.below_500_ms+' / 24','실시간 인증 아님')+'</div><div class="split"><h3>두 자료의 E 결합 기준</h3>'+badge(d.add_gate)+'</div><p class="small">F1과 인접 쌍의 재표집 하한이 양수여야 합니다. IoU 0.50에서 F1이 1%p 넘게 하락해도 탈락입니다.</p><p class="note">연구용 결합 시험입니다. 정확도 검증은 공개 자료에 한하며, 현장 적용과 대수 판단은 별개입니다.</p>';
+}
+const screens=[shape,prompts,pairs,reasons,conditions,onsite,runtime,identity,extra];
 function show(i,j=0,move=false){
  scene=(screens.length+i)%screens.length;choice=j;let n=scene+1;
  $('tabs').innerHTML=labels.map((v,k)=>'<button type="button" data-tab="'+k+'" '+(scene===k?'aria-current="page"':'')+'>'+v+'</button>').join('');
- $('label').textContent='0'+n+' / 07   ·   '+labels[scene];$('counter').textContent=n+' / 7';
+ $('label').textContent='0'+n+' / 0'+screens.length+'   ·   '+labels[scene];$('counter').textContent=n+' / '+screens.length;
  $('progress').innerHTML=labels.map((v,k)=>'<i class="'+(k<=scene?'on':'')+'"></i>').join('');
  $('choice').innerHTML=switches[scene].map((v,k)=>'<button type="button" data-item="'+k+'" aria-pressed="'+(j===k)+'">'+v+'</button>').join('');
  screens[scene](choice);

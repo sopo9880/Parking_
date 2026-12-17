@@ -11,11 +11,11 @@ HTML = REPORT/'index.html'
 VIDEO = REPORT/'VM01.mp4'
 POSTER = REPORT/'VM01.png'
 DIMS = [(1600,900),(1280,720),(1024,768),(768,1024),(390,844),(320,740)]
-STATES = [3,4,3,3,3,4,3]
+STATES = [3,4,3,3,3,4,3,3,2]
 # page, selection, whole seconds. Only the first two pages have animated synthetic cars.
 STORY = [(0,0,4),(0,1,4),(0,2,6),(1,0,3),(1,1,3),(1,2,4),(1,3,4),
          (2,0,5),(2,1,5),(3,0,6),(3,1,6),(4,0,5),(4,1,5),(4,2,5),
-         (5,0,6),(6,0,4),(6,1,4),(6,2,7)]
+         (5,0,6),(6,0,4),(6,1,4),(6,2,7),(7,0,5),(7,2,7),(8,0,7),(8,1,8)]
 SECONDS = sum(t for _,_,t in STORY)
 FRAME_RATE = 24
 
@@ -25,7 +25,7 @@ def need(ok, note):
         raise ValueError(note)
 
 
-def summary(metrics, speed):
+def summary(metrics, speed, diagnostic, bridge, time_b):
     def ratio(x, y):
         return x/y if y else None
     def show(r):
@@ -34,7 +34,13 @@ def summary(metrics, speed):
                     f75=ratio(2*r['tp75'], r['pred']+r['gt']),
                     pair=ratio(r['pair75'], r['pairs']), small=ratio(r['small75'], r['small']))
     keys = ('cnr','ndis','pk_camera','ndis_day','ndis_night')
-    return dict(g={g:{m:show(metrics['groups'][g][m]) for m in 'RYHSFNC'} for g in keys},
+    all_cnr = metrics['groups']['cnr']
+    cam1 = metrics['groups']['cnr_cam1']
+    drop = ((all_cnr['C']['pair75']-all_cnr['Y']['pair75'])-(cam1['C']['pair75']-cam1['Y']['pair75']))
+    return dict(links=diagnostic['links'], add_time={k:time_b[k] for k in ['p95_ms','below_500_ms']},
+                drop_one=drop/(all_cnr['C']['pairs']-cam1['C']['pairs']), add_gate=bridge['candidate'],
+                extra={k:{m:show(q['groups'][m]) for m in 'HEM'} for k,q in bridge['summary'].items()},
+                g={g:{m:show(metrics['groups'][g][m]) for m in 'RYHSFNC'} for g in keys},
                 ci={g:dict(lo=t['f75']['interval'][0], hi=t['f75']['interval'][1], n=t['blocks'])
                     for g,t in metrics['uncertainty'].items()},
                 gate={m:metrics['gate'][m] for m in ['contour','separation']},
@@ -50,7 +56,8 @@ def text(payload):
 
 
 def article():
-    return text(summary(*[json.loads((REPORT/name).read_bytes()) for name in ['metrics.json','runtime.json']]))
+    inputs = ['metrics','runtime','diagnostics','bridge','bridge-speed']
+    return text(summary(*[json.loads((REPORT/(name+'.json')).read_bytes()) for name in inputs]))
 
 
 def work():
@@ -98,7 +105,7 @@ def exercise(path, dest, capture=False):
             page.locator('#next').click()
             need(page.evaluate('scene') == 0, 'forward wrap')
             page.locator('#prev').click()
-            need(page.evaluate('scene') == 6, 'reverse wrap')
+            need(page.evaluate('scene') == len(STATES)-1, 'reverse wrap')
             page.keyboard.press('ArrowRight')
             need(page.evaluate('scene') == 0, 'right arrow')
             page.locator('#spread').focus()
@@ -107,7 +114,7 @@ def exercise(path, dest, capture=False):
             page.evaluate('gap=53;show(0,2)')
             page.locator('#next').focus()
             page.keyboard.press('ArrowLeft')
-            need(page.evaluate('scene') == 6, 'left arrow')
+            need(page.evaluate('scene') == len(STATES)-1, 'left arrow')
         need(not failures, failures[:12])
         if capture:
             page.set_viewport_size(dict(width=1600, height=900))

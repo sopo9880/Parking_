@@ -1,0 +1,14 @@
+{
+  "below_500_ms": 24,
+  "code": "34b9ea8f406b6f9b9528bf54743d9a23817e89aad3adfd87798ab404e7457017",
+  "followup": "d75f37a548de82346601fdb8bb4bb7b335be39d2f91237735147b5d73535e306",
+  "main": "1fea0db8f83b388952604cffbfbf17422a8ba09fd91921c74bbaafe86aa64a62",
+  "n": 24,
+  "observations": 739,
+  "p50_ms": 345.5431499751285,
+  "p95_ms": 358.50924500846304,
+  "panels": 72,
+  "peak_B": 760326656,
+  "same_H_masks": 72,
+  "same_boxes": 72
+}

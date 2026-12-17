@@ -13,11 +13,12 @@ SRC = Path(__file__).resolve().parent
 REPORT = SRC.parent/'reports/vehicle-masks'
 INDEX = REPORT/'sha256sums.txt'
 ARTS = set('''.gitattributes README.md inventory.md validation.md journal.md metrics.json
-    audit.json diagnostics.json runtime.json screen.json lock.json public-fingerprints.json VM01.png VM01.mp4 index.html'''.split())
+    bridge.json bridge-lock.json bridge-speed.json audit.json diagnostics.json runtime.json screen.json lock.json public-fingerprints.json VM01.png VM01.mp4 index.html'''.split())
 CODE = set('''.gitattributes PROTOCOL_ko.md MEASUREMENT_ko.md DIAGNOSTICS_ko.md README.md
     data.py inference.py run.py geometry.py aggregate.py registry.py score.py audit.py
     public_replay.py fingerprints.py single.py link.py diagnostics.py test_vm01.py test_diagnostics.py
-    render.py viewer.template check_bundle.py inspect_local.html test_view.py'''.split())
+    render.py viewer.template check_bundle.py inspect_local.html test_view.py
+    BRIDGE_ko.md bridge.py bridge_score.py test_bridge.py'''.split())
 ARMS = 'RVYHSFNZCG'
 checks = 0
 
@@ -178,6 +179,61 @@ def audit_receipts():
     return metrics,diag
 
 
+def check_bridge(math_check):
+    seal, speed, result = map(get,['bridge-lock','bridge-speed','bridge'])
+    require = need
+    require(seal['n']==512 and seal['duplicates']==seal['previous_overlap']==0, 'additional support')
+    require(seal['previous']==get('public-fingerprints')['inputs'], 'additional photo exclusion')
+    require(seal['plan']==get('lock')['public']['plan'], 'additional environment inventory')
+    require(digest(REPORT/'bridge-lock.json')==result['seal']==speed['followup'], 'additional packets')
+    require(digest(REPORT/'lock.json')==speed['main'], 'additional speed source')
+    require(digest(SRC/'bridge_score.py')==result['code'] and
+            digest(SRC/'bridge.py')==speed['code'], 'additional scorers')
+    for file, sig in seal['code'].items():
+        require(file in CODE and digest(SRC/file)==sig, 'additional code '+file)
+    require(result['audit_values']==512*3*16 and result['mismatches']==0, 'extra dual scoring')
+    require(speed['n']==24 and 0<=speed['below_500_ms']<=24 and 0<speed['p50_ms']<=speed['p95_ms'],
+            'additional timings')
+    require(speed['panels']==speed['same_boxes']==speed['same_H_masks']==72 and
+            speed['observations']==get('runtime')['results']['H']['parity']['observations'],
+            'additional parity')
+    all_pass = True
+    require(set(result['summary'])=={'pucpr','ufpr04'}, 'additional cameras')
+    for key, cond in result['summary'].items():
+        v = cond['groups']
+        h = v['H']
+        require(set(v)==set('HEM') and h['images']==256 and 0<=cond['near']<=h['pred'],'support')
+        require(len(cond['blocks'])==({'pucpr':35,'ufpr04':27}[key]),'dates')
+        for method, x in v.items():
+            validate_counts(x)
+            require(all(x[k]==h[k] for k in ['pred','gt','pairs','small','anchors','images']),
+                    'additional denominator')
+            require(merge(b[method] for b in cond['blocks'])==Counter(x),'additional block totals')
+            if method == 'H':
+                continue
+            t = cond['transitions'][method]
+            require(t['n']==x['anchors'] and t['gained']+t['lost']<=t['n'] and
+                    t['gained']-t['lost']==x['fixed75']-h['fixed75'],'additional crossings')
+            require(t['after_1e6']==x['fixed_iou_1e6'] and t['before_1e6']==h['fixed_iou_1e6'],
+                    'additional fixed IoU')
+            require(x['pair75']-h['pair75']==t['pairs_new']-t['pairs_lost'],'additional neighbors')
+            ci = cond['uncertainty'][method]
+            require(ci['blocks']==len(cond['blocks']) and ci['draws']==20000 and ci['seed']==33157,
+                    'additional resampling')
+            if math_check:
+                from aggregate import resample
+                fresh = resample({str(i).zfill(4):{'Y':b['H'],'C':b[method]}
+                                  for i,b in enumerate(cond['blocks'])})
+                require(fresh==ci,'extra resampling: '+key+'/'+method)
+        e = v['E']
+        ok = (2*(e['tp50']-h['tp50'])/(h['pred']+h['gt'])>=-.01 and e['tp75']>h['tp75']
+              and e['pair75']>h['pair75'] and all(cond['uncertainty']['E'][k]['interval'][0]>0
+                                                   for k in ['f75','pair']))
+        require(ok==cond['candidate'],'additional camera gate')
+        all_pass &= ok
+    require(all_pass==result['candidate'],'additional global gate')
+
+
 def manifest():
     rows = []
     for directory, prefix, allowed in [(SRC,'../../vehicle_masks/',CODE),(REPORT,'',ARTS)]:
@@ -204,19 +260,50 @@ def manifest():
     return ('\n'.join(sorted(rows,key=lambda s:s[66:]))+'\n').encode()
 
 
+def sensitivity(metrics):
+    """Exploratory aggregate diagnostics only. Does not retune or refit a detector."""
+    g = metrics['groups']
+
+    def delta_withheld(total, omit):
+        a, b = (Counter(total[k])-Counter(omit[k]) for k in ['Y','C'])
+        return (2*(b['tp75']-a['tp75'])/(a['pred']+a['gt']),
+                (b['pair75']-a['pair75'])/a['pairs'])
+
+    for k, units in metrics['blocks'].items():
+        diff = [delta_withheld(g[k],u) for u in units]
+        print(k,'leave-one-block-out min/max (F1 then pairs in pp):',
+              [(round(100*min(x),4),round(100*max(x),4)) for x in zip(*diff)])
+    cam = [g['cnr_cam'+str(i)] for i in range(1,10)]
+    gains = [v['C']['pair75']-v['Y']['pair75'] for v in cam]
+    need(sum(gains)==g['cnr']['C']['pair75']-g['cnr']['Y']['pair75'],'net shifts')
+    print('CNR net new pairs by camera:',gains)
+    print('CNR leave one camera out (F1, pair pp):',
+          [tuple(round(x*100,4) for x in delta_withheld(g['cnr'],v)) for v in cam])
+    selected = {k:g[k]['Y'] for k in metrics['blocks']}
+    selected.update({k:t['groups']['H'] for k,t in get('bridge')['summary'].items()})
+    for k,v in selected.items():
+        print(k,'fixed number of proposals: loose F1 ceiling (%)',
+              round(200*min(v['pred'],v['gt'])/(v['pred']+v['gt']),4))
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--math',action='store_true',help='Also recompute paired resampling; requires NumPy and OpenCV.')
+    parser.add_argument('--sensitivity',action='store_true',help='Print camera influence and proposal ceilings.')
     parser.add_argument('--write',action='store_true',help='Authoring only. Commit after manual inspection.')
     args=parser.parse_args()
     metrics,diag=audit_receipts()
     audit_counts(metrics,diag,args.math)
+    check_bridge(args.math)
+    if args.sensitivity:
+        sensitivity(metrics)
     expected=manifest()
     if args.write:
         INDEX.write_bytes(expected)
     need(expected==INDEX.read_bytes(),'SHA-256 list mismatch')
     print('VM01 OK:', checks,'checks,',len(expected.splitlines()),'files; mask gate:',
-          metrics['gate']['contour'],'neighbor gate:',metrics['gate']['separation'])
+          metrics['gate']['contour'],'neighbor gate:',metrics['gate']['separation'],
+          'combined gate:',get('bridge')['candidate'])
 
 
 if __name__=='__main__':

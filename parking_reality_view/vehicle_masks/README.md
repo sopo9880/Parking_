@@ -93,3 +93,25 @@ python -B render.py
 ~~~
 
 render.py --render와 check_bundle.py --write는 작성자가 검토한 배포 자료를 만들 때만 쓴다. 검증용 실행에는 붙이지 않는다. 시연 숫자는 저장된 집계에 결합되며, 움직이는 두 자동차는 원본 화소가 아닌 설명용 도형이다.
+
+## 6. 본편과 분리한 추가 카메라 재현
+
+[고해상도 재판독 설계](BRIDGE_ko.md) · [예측](bridge.py) · [검산](bridge_score.py) · [결과](../reports/vehicle-masks/bridge.json)
+
+본편 공개 전용 또는 전체 원장 생성이 먼저 필요하다. VM01_STORE는 앞에서 사용한 폴더를 그대로 유지한다. 사진은 MetaPKLot의 PUCPR·UFPR04 두 카메라 자료이며, 원본 압축본은 [bridge.py](bridge.py)의 SETS와 SHA-256이 일치해야 한다. 모델을 학습하지 않고 H와 E를 사용한다. M은 E를 전부 계산한 뒤 예측 상자의 기하 조건만으로 일부를 선택한다.
+
+~~~powershell
+python -B -m unittest -q test_vm01 test_diagnostics test_bridge
+python -B bridge.py --check-inputs
+python -B -u bridge.py --predict
+python -B -u bridge_score.py
+python -B check_bundle.py --math --sensitivity
+~~~
+
+`bridge.py --predict`는 이전 원장의 1,818장과 새로운 512장의 중복을 먼저 확인한 다음 선택한 화면에만 추론한다. 예측은 VM01_STORE/bridge 아래에 보존된다. 부록 B는 본편 카메라에서 얻은 미세 조정이 아니라 [별도 규약](BRIDGE_ko.md)으로 정한 결합 방법의 전이 대조다. 다른 장치에서는 수치 연산 때문에 마스크가 달라질 수 있다. 현장 측정을 포함하는 전체 원장이 있는 경우에만 아래 명령을 추가한다.
+
+~~~powershell
+python -B -u bridge.py --benchmark
+~~~
+
+check_bundle.py는 저장소에 들어 있는 공개 배포본을 검사한다. `--math`는 NumPy·OpenCV 환경에서 날짜 및 접두사로 묶은 2만 회 재표집을 다시 계산한다. `--sensitivity`는 카메라·날짜 한 묶음 제외와 예측 수의 F1 상한을 출력한다. 사용자가 새로 생성한 원장의 비교는 모델·입력 해시를 먼저 맞춘 뒤 각 로컬 집계 파일의 조건별 값과 공개본을 직접 대조한다. 새 실행의 지연 차이만으로 정확도 차이라고 판단하지 않는다.
