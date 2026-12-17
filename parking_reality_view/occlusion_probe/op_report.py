@@ -4,6 +4,7 @@ import argparse
 import subprocess
 import sys
 
+from check_bundle import verify_metrics
 from op_inputs import OUT, ROOT, HERE, DOMAINS, read, save, encode, sealed
 from op_transfer import frozen
 
@@ -27,10 +28,11 @@ def calculate():
         go("op_audit.py",subject)
     go("op_extra.py","transfer","sensitivity")
     go("op_audit.py","transfer")
+    go("posthoc.py")
 
 
 def gather():
-    data = {k:read(OUT/(k+"-summary.json")) for k in (*AUDITED,"sensitivity")}
+    data = {k:read(OUT/(k+"-summary.json")) for k in (*AUDITED,"sensitivity","concentration")}
     data["audits"] = {k:read(OUT/("audit-"+k+".json")) for k in AUDITED}
     field, static = data["field"], data["static"]
     p,h = [field["hold"][k] for k in ("P","H")]
@@ -60,7 +62,6 @@ if __name__ == "__main__":
     result = gather()
     print("Primary gates",result["decision"])
     if args.export:
-        from check_bundle import verify_metrics
         verify_metrics(result)
         save(PUBLISHED,result,True)
     else:

@@ -75,7 +75,18 @@ def annotated(group):
 
 def verify_metrics(z):
     safe(z)
-    assert len(z)==8
+    assert len(z)==9
+    for key,v in z["concentration"].items():
+        obs=v["counts"]
+        assert obs["count_help"]+obs["count_harm"]==obs["n"]
+        assert obs["ae"]==214-obs["count_help"]+obs["count_harm"]
+        assert all(t["peak"]<=obs["n"] for t in v["peaks"].values())
+        probe=v["full_frame"]
+        assert probe["covered"]+probe["inactive"]==94
+        assert probe["pair_on"]+probe["pair_off"]==probe["pair"]
+        assert probe["pair_min"]<=probe["pair"]<=probe["pair_max"]
+        assert obs["ae"]+probe["forced_harm"]-probe["forced_help"]==probe["forced_peak_ae"]
+        assert probe["forced_adjustments"]==probe["forced_help"]+probe["forced_harm"]
     f=z["field"]
     for level,nt in (("dev",30),("hold",94)):
         assert set(f[level])==set(ARMS)|{"Bias"}
@@ -88,7 +99,7 @@ def verify_metrics(z):
                 assert sum(c[k] for c in v["panels"])==v["pooled"][k]
     assert [f["hold"][a]["pooled"]["ae"] for a in ("U","B","H")]==[217,214,172]
     assert f["hold"]["P"]["pooled"]["changed"]==16 and f["hold"]["P"]["pooled"]["steps"]==279
-    assert f["points"]["H"]["near20"]==39 and f["hold_H"]["n"]==90
+    assert f["points"]["H"]["near20"]==39 and f["all_H"]["n"]==90 and f["hold_H"]["n"]==42
     for v in f["rolls"].values():
         assert v["strictly_won"]+v["lost"]+v["tied"]==v["n"]==93
     for g in [f["all_candidates"],f["hold_candidates"],*f["panel_candidates"]]:
@@ -102,6 +113,7 @@ def verify_metrics(z):
         assert a["comparison_cells"]==a["frames"]*20 and a["sparse_calls"]<=a["comparison_cells"]
         assert a["discrepancies"]==0
     assert z["audits"]["field"]["discrepancies"]==0
+    assert all(p["interval"]["units"]==12 for p in z["transfer"]["parts"].values())
     assert z["transfer"]["shared"]==0 and z["transfer"]["prior"]==1584 and z["transfer"]["frames"]==144
     assert all(r["n"]==108 for r in z["transfer"]["transitions"].values())
     assert z["epfl"]["epfl"]["triples"]["P"]["n"]==1798
@@ -155,4 +167,4 @@ if __name__=="__main__":
     if args.write:
         SUMS.write_text(want,encoding="utf8",newline="\n")
     assert SUMS.read_bytes()==want.encode()
-    print("OP01 | files verified:",len(want.splitlines()),"| passed:",data["decision"]["passed"])
+    print("OP01 verification OK | files:",len(want.splitlines()),"| research candidate:","PASS" if data["decision"]["passed"] else "HOLD")

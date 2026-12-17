@@ -100,7 +100,7 @@ def ratios(v):
 
 
 def bootstrap(units):
-    """Within-domain paired resampling. A camera/day (CNR), clip (EPFL), or source photo is a unit."""
+    """Within-domain paired resampling. A camera/day (CNR), clip (EPFL), source photo, or four-photo transfer block is a unit."""
     rng = np.random.default_rng(20261217)
     n = len(units)
     ids = rng.integers(0, n, size=(10000,n))
@@ -131,6 +131,8 @@ def summarize(domain, rows, refs):
         gt, roi = refs[key]
         if domain == "epfl":
             unit = r["scene"]
+        elif domain == "transfer":
+            unit = r["source"],r["block"]
         elif r["source"] == "cnr" and domain == "static":
             unit = tuple(r["key"].split("/")[:2])
         else:

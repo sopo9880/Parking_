@@ -90,11 +90,12 @@ def run():
     selected = [rows[j] for j in grid[90:]]
     report.update(heads=len(rows), reviewed=len(tests), points=point_review(rows, panels, refs, camera, tests),
                   bias=offset, all_candidates=funnel(rows), hold_candidates=funnel(selected),
-                  hold_H=hold_support(selected),
+                  hold_H=hold_support(selected), all_H=hold_support(rows),
                   panel_candidates=[funnel([r for r in selected if r["index"] == k]) for k in range(3)],
                   rolls={a:shifts(series[a][30:], y[30:], series["B"][30:]) for a in ("H", "P")})
     assert [report["hold"][a]["pooled"]["ae"] for a in ("U","B","H")] == [217,214,172]
-    assert report["points"]["H"]["near20"] == 39 and report["hold_H"]["n"] == 90
+    assert report["points"]["H"]["near20"] == 39 and report["all_H"]["n"] == 90
+    assert report["hold_H"]["n"] == 42
     return report
 
 

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OP01 · 가려진 한 대의 근거</title>
+<style>
+:root{font-size:clamp(15px,1.24vw,23px);--dark:#112d38;--light:#f4f4ee;--muted:#486370;--teal:#077562;--lime:#aff29e;--rust:#a84424;--line:#d7dfdc}
+*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--dark);font-family:"Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all;line-height:1.5;font-variant-numeric:tabular-nums}button{font:inherit;cursor:pointer;color:inherit;letter-spacing:inherit;border:0;border-radius:.52rem;background:transparent;padding:.46rem .75rem;font-weight:700}button:focus-visible{outline:3px solid #ec9127}button:hover{background:#d4e4db}button[aria-pressed=true]{color:white;background:var(--dark)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:.75rem}header{padding:1.15rem 3.75vw;border-bottom:1px solid var(--line)}.id{font:800 1.1rem "Consolas",monospace;letter-spacing:-.025em}.id span{background:var(--dark);color:var(--lime);display:inline-block;border-radius:.36rem;padding:.38rem .66rem;margin-right:.44rem}nav{display:flex;flex-wrap:wrap;gap:.28rem;font-size:.88rem}.wrap{max-width:1840px;margin:auto;min-height:100vh;display:flex;flex-direction:column}main{flex:auto;margin:0 3.75vw;padding:1.65rem 0 1rem}.eyebrow{font-size:.84rem;font-weight:700;color:var(--teal);letter-spacing:.025em}h1,h2,h3,p{margin:0}h1{font-size:2.15rem;letter-spacing:-.062em;line-height:1.26;margin:.3rem 0 .68rem}h2{font-size:1.16rem}p{color:var(--muted);font-size:.99rem}main>p{margin-bottom:1.42rem}.layout,.three,.two{display:grid;gap:1.15rem;align-items:stretch}.layout{grid-template-columns:1.3fr 1fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{border:1px solid var(--line);border-radius:.95rem;background:white;padding:1.22rem 1.42rem;min-width:0}.ink{background:var(--dark);color:white;border-color:var(--dark)}.ink p{color:#d4e1e5}.ink b,.lime{color:var(--lime)}.stack{display:flex;flex-direction:column;justify-content:space-between;gap:.8rem}.row em,small{font-size:.82rem;font-style:normal;font-weight:500}.pill{display:inline-flex;font-weight:bold;color:var(--rust);background:#ffeadb;border-radius:1.5rem;font-size:.81rem;padding:.34rem .85rem}.note{margin-top:1.25rem;padding:1rem 1.33rem;color:#19463e;border-radius:.62rem;background:#e0edde;font-weight:600;font-size:.9rem}
+b,.good{color:var(--teal)}.bad{color:var(--rust)}.label{font-weight:bold;font-size:.93rem}.big{display:block;font:bold 2.7rem/1.1 "Consolas",monospace;letter-spacing:-.058em;margin:.6rem 0 .1rem}.bar{display:grid;grid-template-columns:7rem 1fr 3.4rem;gap:.72rem;align-items:center;margin:.8rem 0;font-size:.9rem}.bar strong{text-align:right;font:700 1rem "Consolas",monospace}.track{height:.76rem;background:#e9eeeb;border-radius:.3rem;overflow:hidden}.track>i{height:100%;display:block;border-radius:.3rem;background:#718893}.track>.p{background:var(--teal)}.track>.h{background:#cb7140}.sep{border-top:1px solid var(--line);margin:.72rem 0}.bodycopy{line-height:1.69}.small{font-size:.83rem}.metric{font:700 1.9rem "Consolas",monospace;letter-spacing:-.045em;color:var(--teal)}
+table{width:100%;border-collapse:collapse;text-align:right;margin-top:.62rem;font-size:.91rem}td,th{padding:.5rem .32rem;border-bottom:1px solid #e2e8e4}td:first-child,th:first-child{text-align:left}th{font-size:.8rem;color:var(--muted)}tbody tr:last-child td{border:0}.focus{font-weight:bold;color:var(--teal);background:#edf7ec}
+footer{border-top:1px solid var(--line);padding:.84rem 3.75vw;font-size:.82rem;color:var(--muted)}footer button{border:1px solid #becdca;padding:.4rem 1rem}.actions{display:flex;align-items:center;gap:.62rem}#next{background:var(--dark);color:white}.stage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem;font-size:.84rem}.stage button{padding:.6rem .15rem}.stage button[aria-pressed=true]{color:var(--dark);background:var(--lime)}.stage button:hover{color:var(--dark)}svg{display:block;width:100%;margin:auto}.svgtext{font-family:"Malgun Gothic",sans-serif;font-size:18px;font-weight:bold}
+.chip{display:inline-block;padding:.24rem .52rem;background:#e7efeb;border-radius:.42rem;color:var(--teal);font-weight:700;font-size:.8rem}.hot{background:#ffeadb;color:var(--rust)}
+@media(min-width:1160px){.trial svg{height:15.3rem}.tall{min-height:19.6rem}.three .tile{padding:1.05rem 1.22rem}}
+@media(max-width:1100px){header{align-items:flex-start;flex-direction:column}.id{font-size:.98rem}nav{width:100%}.layout{grid-template-columns:1.2fr 1fr}.tile{padding:1rem}.bar{grid-template-columns:6rem 1fr 3rem;gap:.48rem}}
+@media(max-width:860px){.two,.layout{grid-template-columns:1fr}.three{gap:.55rem}.three .tile{padding:.81rem}h1{font-size:1.87rem}main{padding-top:1.15rem}nav{display:grid;grid-template-columns:repeat(3,1fr)}.big{font-size:2rem}.metric{font-size:1.44rem}}
+@media(max-width:560px){.three{grid-template-columns:1fr}header{padding:.77rem 4vw}.id{font-size:.9rem}nav button{padding:.44rem .23rem}h1{font-size:1.66rem}.metric{font-size:1.26rem}.row{flex-wrap:wrap}.layout,.two{gap:.8rem}.bar{grid-template-columns:6.25rem 1fr 2.85rem}.bar strong{font-size:.91rem}.tile{padding:.94rem .76rem}footer{align-items:flex-start;flex-direction:column;font-size:.78rem}.actions{width:100%;justify-content:space-between}td,th{font-size:.77rem;padding:.54rem .12rem}.stage{font-size:.76rem}.label{font-size:.85rem}footer button{padding:.56rem 1.25rem}.three .tile{display:grid;grid-template-columns:1fr 1fr;align-items:center}.three .big{margin:0 0 0 auto}.three p{grid-column:span 2;font-size:.87rem;margin-top:.3rem}}
+</style>
+<body><div class="wrap"><header><div class="id"><span>OP01</span> 주차 영상 검증</div><nav aria-label="장 선택"></nav></header>
+<main aria-live="polite" id="view"></main>
+<footer><span>주차면 입력 없음 · 집계와 합성 도식만 표시 · 카메라 간 중복 제거 안 함</span><div class="actions"><button id="prev">← 이전</button><span id="count"></span><button id="next">다음 →</button></div></footer></div>
+<script>
+"use strict";
+const data=__DATA__;
+const f=data.field, q=f.hold, pos=f.points, P=q.P.pooled, H=q.H.pooled, gate=f.hold_H, tr=data.transfer;
+const titles=["요약","가림 실험","현장 검증","분리 근거","외부 자료","새 표본"];
+const el=id=>document.getElementById(id), names={U:"기존 U",B:"기준 B",H:"위치 기억 H",All:"모두 추가",Z:"확대만",M:"반전까지",In:"내부만",Out:"외부만",P:"가림 확인 P",Bias:"상수 보정",Replace:"대체만"};
+let screenNo=0,phase=0;
+const fmt=n=>n.toLocaleString("ko-KR"), pct=n=>(100*n).toFixed(2), num=(n,d=2)=>n.toFixed(d);
+const chart=(key,n,cap,cls="")=>'<div class="bar"><span>'+key+'</span><div class="track"><i class="'+cls+'" style="width:'+(100*n/cap)+'%"></i></div><strong>'+fmt(n)+'</strong></div>';
+const tile=(title,value,explain)=>'<article class="tile"><span class="label">'+title+'</span><b class="big">'+value+'</b><p class="small">'+explain+'</p></article>';
+const grid=(headers,rows)=>'<table><thead><tr>'+headers.map(c=>'<th>'+c+'</th>').join("")+'</tr></thead><tbody>'+rows.map(row=>'<tr class="'+(row[0]===names.P?"focus":"")+'">'+row.map(c=>'<td>'+c+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
+const cap=(h,lead)=>'<div class="eyebrow">0'+(screenNo+1)+' / 06 · '+titles[screenNo]+'</div><h1>'+h+'</h1><p>'+lead+'</p>';
+const note=s=>'<div class="note">'+s+'</div>';
+function trial(i){
+ phase=i;
+ const names=["① 확대","② 좌우 반전","③ 후보 가림","④ 구석 가림"];
+ const title=["서로 다른 상자가 필요합니다.","좌우를 바꿔도 둘이 남아야 합니다.","작은 후보만 가립니다.","구석에서도 같은 면적을 지웁니다."];
+ const desc=["기존 상자에 먼저 대응한 검출을 제외합니다. 남은 별도 검출만 새 차의 근거가 됩니다.","화면을 뒤집어 다시 검출한 뒤 좌표를 복원합니다. 한쪽에서만 보인 후보는 보류합니다.","큰 차량이 남은 채 작은 후보의 점수가 내려가야 합니다. 둘 다 사라지면 분리 근거가 아닙니다.","엉뚱한 부분을 지워도 후보가 사라지면 가림 효과로 보기 어렵습니다. 구석 대조가 불가능해도 보류합니다."];
+ const car=(x,y,s,color)=>'<g transform="translate('+x+' '+y+') scale('+s+')"><rect x="10" y="16" width="296" height="124" rx="37" fill="#071822"/><rect x="8" y="0" width="292" height="127" rx="34" fill="'+color+'"/><rect x="75" y="9" width="155" height="109" rx="22" fill="#28444e"/><path d="M108 16h77l7 95h-91z" fill="'+color+'"/><path d="M24 16v20M24 90v20" stroke="#ffad79" stroke-width="10" stroke-linecap="round"/><path d="M283 18v19M283 90v19" stroke="#fff7cd" stroke-width="11" stroke-linecap="round"/></g>';
+ const base='<rect width="650" height="315" rx="14" fill="#1b3e49"/><path d="M-5 50H665M-5 266H665" stroke="#53717b" stroke-width="3" stroke-dasharray="22 14"/>';
+ const marks='<rect x="116" y="69" width="414" height="183" rx="5" fill="none" stroke="#eff5eb" stroke-width="3"/><rect x="327" y="111" width="181" height="91" rx="5" fill="none" stroke="#bbf994" stroke-dasharray="10 5" stroke-width="4"/>';
+ const hide=i===2?'<rect x="345" y="120" width="145" height="73" fill="#929c9d"/>':i===3?'<rect x="0" y="0" width="145" height="73" fill="#929c9d"/>':'';
+ el("synthetic").innerHTML='<svg role="img" aria-label="실제 화면이 아닌 두 상자 가림 원리" viewBox="0 0 650 315">'+base+'<g transform="'+(i===1?'translate(650 0) scale(-1 1)':'')+'">'+car(120,75,1.3,"#9fbbc1")+car(330,120,.54,"#bcf79c")+marks+hide+'</g><text x="22" y="298" fill="#cce0e4" class="svgtext">합성 예시 · 흰 실선은 기존 상자, 연두 점선은 후보</text></svg>';
+ el("condition").textContent=title[i];el("explain").textContent=desc[i];
+ el("stages").innerHTML=names.map((n,j)=>'<button data-stage="'+j+'" aria-pressed="'+(i===j)+'">'+n+'</button>').join("");
+ document.querySelectorAll("[data-stage]").forEach(b=>b.onclick=()=>trial(+b.dataset.stage));
+}
+function method(){
+ return cap("작은 상자를 가리면 무엇이 사라질까?","두 대처럼 보이는 경우를 그린 합성 예시입니다. 아래에서 네 조건을 바꿔 볼 수 있습니다.")+
+ '<div class="layout"><div class="tile ink trial"><div id="synthetic"></div><div class="stage" id="stages"></div></div><div class="tile stack"><span class="eyebrow">가림 실험 · 판정 방식</span><h2 id="condition"></h2><p class="bodycopy" id="explain"></p><div class="sep"></div><p><b>판정 문턱 0.15</b><br>확대와 구석 대조 중 더 낮은 점수보다 후보 가림 점수가 0.15 이상 낮아야 합니다.</p></div></div>'+
+ note("판정은 새 상자를 더할 근거를 검사합니다. 이 도식의 차량이나 색상은 실제 자료가 아닙니다.");
+}
+const peak=data.concentration.P.full_frame, prior=data.concentration.H.full_frame, K=f.hold_candidates.total;
+const ext=[["CNR",data.static.cnr_rest],["NDIS",data.static.ndis_rest],["EPFL",data.epfl.epfl]];
+function pooled(a){
+ let t={};for(let v of Object.values(tr.parts))for(let k of ["pred","truth","tp","joint","ae"])t[k]=(t[k]||0)+v.scores[a][k];
+ t.f1=2*t.tp/(t.pred+t.truth);return t
+}
+function summary(){
+ return cap("가려진 차를 더 세면, 실제 대수에 가까워질까?","모니터 녹화에서 같은 시점의 세 화면을 94회 비교했습니다. 새 방법은 이전 방법보다 오차가 커졌습니다.")+
+ '<div class="layout"><div class="tile tall stack"><div class="row"><h2>현장 대수 절대오차 합</h2><small>작을수록 좋음</small></div><div>'+
+ ["U","B","H","P","Bias"].map(a=>chart(names[a],q[a].pooled.ae,240,a==="P"?"p":a==="H"?"h":"")).join("")+
+ '</div><p class="small">상수 보정은 첫 30개 시점의 오차 중앙값으로 보정한 비교군입니다. 차량을 찾거나 위치를 복원하지 않습니다.</p></div>'+
+ '<div class="tile ink stack tall"><div class="row"><h2>가림 확인 P</h2><span class="pill">채택 보류</span></div><div><b class="big">'+pos.P.near20+' / 45</b><p>차량이 있다고 기록된 지점에 근접한 횟수입니다.<br>이전 방식과 같고, 새 적중은 '+pos.P.gain_H+'건입니다.</p></div>'+
+ '<p class="bodycopy">실제 대수가 같을 때 수량이 바뀐 횟수는 <b>'+H.spurious+' → '+P.spurious+'회</b>로 늘었습니다. 세 화면에서 동시에 대수가 맞은 시각은 <b>'+q.H.triple+' → '+q.P.triple+'회</b>로 줄었습니다.</p></div></div>'+
+ note("대수가 맞아도 위치는 틀릴 수 있습니다. 카메라의 촬영 시각과 화면 간 같은 차량을 대조한 기록은 없습니다.");
+}
+function field(){
+ const arms=["B","H","All","Z","Replace","P"];
+ return cap("수량 오차와 위치 적중을 따로 봅니다.","기준 B는 짧은 검출 끊김을 보정한 결과입니다. 모든 비교는 같은 시각과 같은 검수 기록을 씁니다.")+
+ '<div class="two"><div class="tile"><h2>94개 시점 × 3개 화면</h2>'+grid(["방식","오차 합","거짓 변화","동시 일치"],arms.map(a=>[names[a],q[a].pooled.ae,q[a].pooled.spurious,q[a].triple]))+
+ '</div><div class="tile"><h2>별도 42개 시점 · 차량 기록 45건</h2>'+grid(["방식","12px","20px","30px"],arms.map(a=>[names[a],pos[a].near12,pos[a].near20,pos[a].near30]))+'</div></div>'+
+ note("내부 상자가 큰 상자보다 정확한지 보려고 기존 상자를 교체해 봤습니다. 대수는 같지만 20px 이내의 위치 적중은 39건에서 37건으로 줄었습니다.");
+}
+function panel(){
+ return cap("같은 곳에서 반복된 두 후보의 차이","각 화면에서 추가 후보가 가장 많이 겹친 위치를 사후에 찾았습니다. 전체 화면 검출기가 두 상자를 따로 찾았는지 비교했습니다.")+
+ '<div class="two"><div class="tile stack"><div class="row"><h2>첫째 화면 · 이전 방식 H</h2><span class="chip hot">분리 근거 부족</span></div><div>'+
+ chart("추가로 센 시각",prior.covered,94,"h")+chart("두 상자 검출",prior.pair,94,"p")+
+ '</div><p>이곳에서 한 대를 더 센 '+prior.covered+'번은 모두 수량 오차가 줄었습니다. 하지만 전체 화면에서는 두 상자를 한 번도 함께 찾지 못했습니다.</p></div>'+
+ '<div class="tile stack"><div class="row"><h2>둘째 화면 · 가림 확인 P</h2><span class="chip">추가 검수 대상</span></div><div>'+
+ chart("추가로 센 시각",peak.covered,94,"h")+chart("두 상자 검출",peak.pair,94,"p")+
+ '</div><p>가림 검사를 통과한 '+peak.covered+'회 외에도 '+peak.pair_off+'회 두 상자가 보였습니다. 이를 그대로 모두 더하면 오차 합은 '+P.ae+'에서 '+peak.forced_peak_ae+'으로 커집니다.</p></div></div>'+
+ note("전체 화면 검출과 확대 검출은 같은 모델입니다. 반복 검출이 실제 두 대의 증명은 아닙니다. 두 위치와 주변 차량까지 한 화면에서 함께 확인해야 합니다.");
+}
+function external(){
+ const r=data.noise.case.evidence.P;
+ return cap("정지사진에서는 나아졌지만, 영상에서는 달랐습니다.","기존 실험이 골랐던 사진을 뺀 CNR·NDIS와, 실제 시간 순서가 있는 EPFL을 따로 봅니다.")+
+ '<div class="tile"><h2>위치 F1 · IoU 0.50 기준, 단위 %</h2>'+
+ grid(["자료","표기 화면","기준 B","모두 추가","가림 P"],ext.map(([n,x])=>[n,fmt(x.labeled),pct(x.scores.B.f1),pct(x.scores.All.f1),pct(x.scores.P.f1)]))+
+ '</div><div class="two" style="margin-top:1rem"><div class="tile"><h2>반복 사진의 분리 적중은 '+r.pair+' / '+r.n+'건</h2><p>밝기와 압축만 달리한 사진입니다. '+r.pair+'건은 원본 '+r.originals_pair+'장에서 나왔습니다.</p></div><div class="tile"><h2>EPFL에서 거짓 변화 '+data.epfl.epfl.transitions.B.spurious+' → '+data.epfl.epfl.transitions.P.spurious+'회</h2><p>여러 차례 이어진 실제 영상에서는 차량 수의 안정성이 떨어졌습니다.</p></div></div>';
+}
+function transfer(){
+ const b=pooled("B"),p=pooled("P"),a=pooled("All");
+ const result=Object.values(tr.parts).reduce((v,x)=>v+x.evidence.P.new,0);
+ return cap("기존 표본과 겹치지 않는 144장에도 적용했습니다.","PKLot 3개 소스에서 날짜별로 연속한 4장씩 36묶음을 골랐습니다. 중복 원본과 학습 사진은 제외했습니다.")+
+ '<div class="three">'+tile("위치 F1 · %",pct(p.f1),"기준 "+pct(b.f1)+"% · 모두 추가 "+pct(a.f1)+"%")+tile("새 위치 일치",result+" / "+(p.pred-b.pred),"표기 범위 안에서 추가한 상자 기준")+tile("전 차량 위치 일치",p.joint+" / 144","기준 "+b.joint+"장과 같은 결과")+'</div>'+
+ '<div class="tile ink stack" style="margin-top:1.05rem"><h2>다음 검증 · 같은 순간의 세 화면을 통째로 확인</h2><p>첫째·둘째 화면의 반복 후보가 독립된 차인지 주변 차량까지 함께 표시합니다. 빈 화면과 가리는 물체도 남기고, 노출 시각과 같은 차량의 대응을 확인한 뒤 시설 전체 대수를 평가해야 합니다.</p></div>'+
+ note("이 실험은 위치를 찾는 방법을 비교한 연구입니다. 주차장 전체의 정확한 대수나 실제 차량 식별 성능은 검증하지 못했습니다.");
+}
+const pages=[summary,method,field,panel,external,transfer];
+function show(j){
+ screenNo=(j+pages.length)%pages.length;
+ document.querySelectorAll("[data-page]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.page===screenNo));
+ el("view").innerHTML=pages[screenNo]();
+ if(screenNo===1)trial(0);
+ el("count").textContent=(screenNo+1)+" / "+pages.length;
+ window.scrollTo(0,0);
+}
+document.querySelector("nav").innerHTML=titles.map((n,j)=>'<button data-page="'+j+'">'+n+'</button>').join("");
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>show(+b.dataset.page));
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(screenNo+1);if(e.key==="ArrowLeft")show(screenNo-1)});
+el("next").onclick=()=>show(screenNo+1);el("prev").onclick=()=>show(screenNo-1);
+show(0);
+</script></body></html>
