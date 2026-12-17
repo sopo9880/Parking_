@@ -1,0 +1,41 @@
+{
+  "answers": "80cf99b3be1c3d8c5033c9e86b8a4ba93dce20a7e66126d4c43dacd75766cfc1",
+  "config": {
+    "code": {
+      "PROTOCOL_ko.md": "f07a2cadd1b46c2a65b4fffd12ec5a039c78e6d15f058d5df379503fa4abc8bf",
+      "diagnosis.py": "50465ffa5aa0f8b4b68262c0e7e1915f7a07c7d7b928a106882047d8e0c52c09",
+      "learner.py": "9732355dfdf49c864444c62d262e5f55348c1015b88fab0786d5c9d77dfdb9e3",
+      "observer.py": "4b6ee67aaedde25f7e31d257a4a5f7c747cbdcc6a47654076bc58c1d27259cb2",
+      "prepare.py": "3b8ddc445a2a4e67d3137d3585ccb22c284e03750947e7f39b85ec639c822e8e",
+      "records.py": "51db638d2f8f49425557e8d7fb566c7caa639b4f293d5b9ea38c1c766045f634",
+      "run_le.py": "c83585b7712f5609ba2296b23e040abc1b681ac2691c254c6c74a90ecbee2559",
+      "trial.py": "d71feda4cb547ef9844bb0998b5d2b76377567e5aaec4e94bf0242460b563208"
+    },
+    "detector": "c448587f261771d4079b8cf7f39f4699cd212e7df889862f5e88112a83a580e8",
+    "dev": "9afce61f1807f834b6834164b395faefe8241802388d2d41f3338f263038ac40",
+    "models": {
+      "P": "43769f065b5c601364001738cf9bbc3bfb5858e187aa984da028d74a9fefbec4",
+      "S": "9f3ce076e3d07928639923ba2353bae71ea42439ef05427859ca780f285747ba"
+    },
+    "seed": 173761,
+    "split": "4fa00fb4ad3f5be4a1b6bc2bc7323861f96ee2924131e6c7c7c67724e22122dd",
+    "stage": "x"
+  },
+  "counts": {
+    "now": 5205,
+    "old": 3023,
+    "past": 1840
+  },
+  "env": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "python": "3.12.10",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.191"
+  },
+  "frames": 1729,
+  "pairs": 1630
+}
