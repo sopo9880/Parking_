@@ -1,0 +1,68 @@
+{
+  "audit": {
+    "changed_targets": 0,
+    "contrasts": 8,
+    "draws": 729,
+    "kept_F": 3201,
+    "kept_R": 5919,
+    "kept_V": 5688,
+    "methods": 2268,
+    "mismatches": 0,
+    "quads": 41052,
+    "sensors": 378,
+    "suggestions": 123404,
+    "views": 54
+  },
+  "distinct_reference_cells": {
+    "F": {
+      "samples": 5756,
+      "two_views_or_times": 305,
+      "unique": 305
+    },
+    "F265": {
+      "samples": 5717,
+      "two_views_or_times": 305,
+      "unique": 307
+    },
+    "F285": {
+      "samples": 4763,
+      "two_views_or_times": 302,
+      "unique": 303
+    },
+    "M": {
+      "samples": 1435,
+      "two_views_or_times": 227,
+      "unique": 230
+    },
+    "R": {
+      "samples": 5947,
+      "two_views_or_times": 305,
+      "unique": 306
+    },
+    "V": {
+      "samples": 5714,
+      "two_views_or_times": 304,
+      "unique": 305
+    },
+    "natural": {
+      "samples": 5132,
+      "two_views_or_times": 219,
+      "unique": 219
+    },
+    "real_R": {
+      "samples": 611,
+      "two_views_or_times": 114,
+      "unique": 115
+    },
+    "real_V": {
+      "samples": 588,
+      "two_views_or_times": 110,
+      "unique": 111
+    },
+    "target": {
+      "samples": 12918,
+      "two_views_or_times": 364,
+      "unique": 364
+    }
+  }
+}
