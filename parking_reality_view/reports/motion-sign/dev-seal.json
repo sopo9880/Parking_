@@ -1,0 +1,331 @@
+{
+  "code": {
+    "FREEZE_ko.md": "1f177895b490e8be8989000a0085f6bd1c413603965f926f4f4e3a562d1fac97",
+    "PROTOCOL_ko.md": "d45a3d2a61cc22a990b7726c4dca1b7890b5f0d4d9d416efb12c1e694e67b307",
+    "blind.py": "95ae8f0ea908b4859c2c9e54bd4264d40d380d656232e095ec3a1245ed70afad",
+    "corpus.py": "a76b6e1c0eca7b3e29a5e772ec370b42d7e8090a83d57cdbfff9477a5673eeba",
+    "evaluate.py": "c34e9172730bb69e0930dd571c1520245b7ad531a8e6e4ce647d489570e410fc",
+    "judge.py": "8e43b404da2d67c0d8d23c09fa53c14797fa1628ff8536c8adfd1bd140cd37ef",
+    "measure.py": "5d8ed9826815fd044f8ab99c16bec9ee09d056597e1a6dfe1ce830ab19e9db9e",
+    "motion.py": "44581015fbdd436a3c6279c53ae7ba007c10b1426468750935aeb29c841fbd51",
+    "sources.py": "c7fec51e2094ff5e10d4e6df9074fbd60533db7f582b9689c77c3a5c214cd60d"
+  },
+  "fold": "dev",
+  "numpy": "2.4.6",
+  "python": "3.12.10",
+  "records": {
+    "1": {
+      "arms": {
+        "K": {
+          "input": "085220e71bcfe6605d07d31a6da63509694de223d5034fdc0852f2b2440e373f",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 337639,
+          "oracle_links": true,
+          "output": "15a3980d29753eef821f7e2cc3606e3825d76ad3db77ddc7197c76b46002b690"
+        },
+        "N": {
+          "input": "614c639bdd34e43d0c08dcc86cfc5b2342344317e1d6fbd5e0e8c807beaf7d1f",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM",
+            "W0",
+            "W2",
+            "W8"
+          ],
+          "observations": 337639,
+          "oracle_links": false,
+          "output": "2a5abc6f741a125b6d980221b0e260b70877926cb030a68169f2ca3507af4874"
+        },
+        "Q": {
+          "input": "dc342360434fb4631dd6a5b5440c963c50e9d5936adb3b24e594c3b6dc7fbbf1",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 353540,
+          "oracle_links": true,
+          "output": "45dd04a84c1e37344638d23aeccda3c77b83d692a890a3cfb40745eda74ce38d"
+        },
+        "S": {
+          "input": "ab908e8ed89c45f1adea4fefe30d67d561e18d4ad5eb0e40dd6e967704c0106f",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 280280,
+          "oracle_links": false,
+          "output": "3e66bcf26e3b5dec15fb09dc45203aa94a50f58cf21f96fa5196ab0d61423f11"
+        }
+      },
+      "pins": {
+        "DJI_0001_agents.json": "8e45565b7a03a22c226b527a51cab08da0375bdffc439d8c35d4037dc9d8ad1e",
+        "DJI_0001_frames.json": "3a3b695d78ea4b1fa3e06f90340218707a23b6fa756461cedfff80efc4edf2ce",
+        "DJI_0001_instances.json": "98b3d24da6348154234503ae1e986d64ff9abbc620f00ae4baaafd3eee0bcfd2",
+        "DJI_0001_obstacles.json": "24c9e1d547859e6b78b25217516585e3f508a72fe7ccb586eac3f7093b7fd46a",
+        "DJI_0001_scene.json": "fca68b8b0c75b6932fdbd7d10c1d2707f55d98761d5e663d98b47590525523af"
+      }
+    },
+    "10": {
+      "arms": {
+        "K": {
+          "input": "1e7d5532304506b43e097adc0a70adc370c65f36b5cdb7c9ea52c55fb11e773e",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 299473,
+          "oracle_links": true,
+          "output": "d1f7328dec221ab48e3cbaad4a57becd991191ddaa13bce895acb2a7139241dd"
+        },
+        "N": {
+          "input": "0016ba32c43e7fcd68d45e97ce1d6570ea3e1d9b60e877b418c21f9caf252d8b",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM",
+            "W0",
+            "W2",
+            "W8"
+          ],
+          "observations": 299473,
+          "oracle_links": false,
+          "output": "c6c630edd98c655af808e8936bd123b6b117368a9c7b9f190a4428ec91aa8afe"
+        },
+        "Q": {
+          "input": "f04b96d5244060cb2f362bb67fcd36e9caa5c7972095166e8b8595ff52478b8f",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 314048,
+          "oracle_links": true,
+          "output": "14ca6060810112e6ad9aaa3784624b2bb57edc921f826081dbd0b97dea035d3d"
+        },
+        "S": {
+          "input": "9dcc80487d0a8a5b6afff620371461f9c01274807d8fa0c0945896cd999310d9",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 248611,
+          "oracle_links": false,
+          "output": "610a5b996645fc56df8013651675b590e976a5a34aaca60b939bb543726adf61"
+        }
+      },
+      "pins": {
+        "DJI_0010_agents.json": "a810b5f1e47c0190c3330b6b2ece3c5f60018eefe98084ecf6d152ecc132767a",
+        "DJI_0010_frames.json": "cbaff10bfae88c4c29258f40a6ac03c9079e012ce0dafc06f695d078040c5697",
+        "DJI_0010_instances.json": "ce4f10a27a2b57ff9f8d6efddcae85582f2bb81d98c6fa7d8528c090af9bbfe7",
+        "DJI_0010_obstacles.json": "5707233309f1a31bb763d1489e8531bee2e06e0fd37ced03057afd883ef5f245",
+        "DJI_0010_scene.json": "7622e55b1b90a68babe9f3612d816abe3493df81fc3723f543f26a11e265edbb"
+      }
+    },
+    "11": {
+      "arms": {
+        "K": {
+          "input": "20b02b18a59351b4bad0bb972c06e3a3bbd550224bd007989ca58ef27c2d97db",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 311660,
+          "oracle_links": true,
+          "output": "c1a3ab2a62b24516c2c74a9dcce1790e31868dde7072bd60d780bd1ab4213066"
+        },
+        "N": {
+          "input": "50f6ee3ecd7a6037983586ddee6ee46904d9ac5dde7fee73c88bf2b704aafbfb",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM",
+            "W0",
+            "W2",
+            "W8"
+          ],
+          "observations": 311660,
+          "oracle_links": false,
+          "output": "5053e7335a2ec47f5fa8f725449ec95a94138195c111184cd90276bf216a0b8b"
+        },
+        "Q": {
+          "input": "20b8258090628c6eb54a560014507e9e93010205f47c9d55bbadb1c14acff57d",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 326597,
+          "oracle_links": true,
+          "output": "29089eb4aa26ce9fefacc7b926b068e973890a902a21c5a85c6fae9b9b9397a1"
+        },
+        "S": {
+          "input": "221fdf7ede0a74766cbc844eee5fcc01dd097f8af8c3837cdc054aae234f7eab",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 258743,
+          "oracle_links": false,
+          "output": "edbd1abcbb486d21bc327552de7ed904e57ae3713351d8b83430af756fe61a70"
+        }
+      },
+      "pins": {
+        "DJI_0011_agents.json": "d9bd99a6d855fc9fdf516cc9b9c893377633dfae051294cdc4f095be3f4a46bb",
+        "DJI_0011_frames.json": "c0fd1da77e8677e396774f536f24b377aefc83c35d99534339750c79f4a60459",
+        "DJI_0011_instances.json": "48045fca4414fc19293386edf4c91c35c79bef30e28d9922d7a01a0a1fe86099",
+        "DJI_0011_obstacles.json": "180a1885db55e7fd4b209826812ddb0980e05261582de8cea2c35e9b283f556c",
+        "DJI_0011_scene.json": "fd382977de823a7a78b43236230117bd84030855d34e873a1739c573a069d920"
+      }
+    },
+    "2": {
+      "arms": {
+        "K": {
+          "input": "13043765168a370ba3fa3794d4c5d119e5869329e3c547a2ce2a56a2f9ab9818",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 382133,
+          "oracle_links": true,
+          "output": "51cb00eb820460cbc16f4ae444f77dbcdfa917a336b4db847e6dc829ab795da4"
+        },
+        "N": {
+          "input": "afcdc8db4df8f149390bf77f2902864469ccc586b87ca3be6d2994c512d3d94e",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM",
+            "W0",
+            "W2",
+            "W8"
+          ],
+          "observations": 382133,
+          "oracle_links": false,
+          "output": "670d4dcf0161b5fcd244bcb2e6ccb2fc3819a407a9ec1c369e6b95ed2f7219c0"
+        },
+        "Q": {
+          "input": "0860c4098852879bd3863a240df4fe1ad39d5d9a337b945c738c39d5e112ce44",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 400595,
+          "oracle_links": true,
+          "output": "98ff5e833bb44f0f283ef59fa85ad7b5698a223b785887e2583839a21bd995ff"
+        },
+        "S": {
+          "input": "7357e20d6093384bf8aefeaf530993f18671d359f7033e669aaf9cc9310365e9",
+          "methods": [
+            "F",
+            "C",
+            "T",
+            "A",
+            "U",
+            "M",
+            "T8",
+            "TM"
+          ],
+          "observations": 316506,
+          "oracle_links": false,
+          "output": "7fd85006655a6d0b5225913bdf6f2c69ecfba39351a9c034eed83ef011b98f60"
+        }
+      },
+      "pins": {
+        "DJI_0002_agents.json": "bc0d53dc430269126e25de943e737dca9d02d2e69789c490fb85a73e5619626a",
+        "DJI_0002_frames.json": "df7f5936d63b63e4eaf45fc24c7edc11c1afc6635c98e062c24910b986d70bfb",
+        "DJI_0002_instances.json": "1f5f97cbd7e873c7361b921a2e6ab034da54ba98c8baab7bea2f7e326c04adee",
+        "DJI_0002_obstacles.json": "6ed759eca9b82540ac1147d41dfa27dab0a1c3eaf5c75c08dd9c3788ff9d7e3c",
+        "DJI_0002_scene.json": "abf69912381d96079b2e30b46e29d859e072f5df1d1fa2761c235ca81f3c6208"
+      }
+    }
+  },
+  "scipy": "1.17.1"
+}
