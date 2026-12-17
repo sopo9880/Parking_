@@ -1,0 +1,87 @@
+{
+  "audit": {
+    "candidate_methods": 882,
+    "cases": 126,
+    "leave": 7,
+    "links": 3040877,
+    "mismatches": 0,
+    "observations": 3046914,
+    "road_methods": 504,
+    "views": 21,
+    "wrong_links": 390
+  },
+  "exposure": {
+    "base_120": {
+      "D_exposed": 7412,
+      "D_other": 36,
+      "J_exposed": 500,
+      "J_other": 178,
+      "K_exposed": 8329,
+      "K_other": 153,
+      "T_exposed": 7411,
+      "T_other": 36,
+      "exposed": 8346,
+      "stations": 13986
+    },
+    "base_30": {
+      "D_exposed": 3650,
+      "D_other": 13,
+      "J_exposed": 127,
+      "J_other": 120,
+      "K_exposed": 4552,
+      "K_other": 90,
+      "T_exposed": 3650,
+      "T_other": 13,
+      "exposed": 4587,
+      "stations": 13986
+    },
+    "bias_120": {
+      "D_exposed": 7199,
+      "D_other": 187,
+      "J_exposed": 321,
+      "J_other": 152,
+      "K_exposed": 8322,
+      "K_other": 446,
+      "T_exposed": 7199,
+      "T_other": 187,
+      "exposed": 8346,
+      "stations": 13986
+    },
+    "bias_30": {
+      "D_exposed": 3487,
+      "D_other": 116,
+      "J_exposed": 79,
+      "J_other": 83,
+      "K_exposed": 4536,
+      "K_other": 369,
+      "T_exposed": 3487,
+      "T_other": 116,
+      "exposed": 4587,
+      "stations": 13986
+    },
+    "clean_120": {
+      "D_exposed": 7415,
+      "D_other": 26,
+      "J_exposed": 502,
+      "J_other": 181,
+      "K_exposed": 8322,
+      "K_other": 147,
+      "T_exposed": 7415,
+      "T_other": 26,
+      "exposed": 8346,
+      "stations": 13986
+    },
+    "clean_30": {
+      "D_exposed": 3647,
+      "D_other": 7,
+      "J_exposed": 130,
+      "J_other": 125,
+      "K_exposed": 4542,
+      "K_other": 91,
+      "T_exposed": 3647,
+      "T_other": 7,
+      "exposed": 4587,
+      "stations": 13986
+    }
+  }
+}

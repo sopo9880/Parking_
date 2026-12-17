@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>AT01 | 주행 흔적과 주차 후보</title>
+<style>
+:root{--ink:#12293c;--mute:#54647e;--sea:#185585;--light:#d3e4fb;--gold:#ffd172;--paper:#f3f5fa;--steel:#c9d2e3;--coral:#b64b21;--blue:#6c50ae}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Noto Sans KR",system-ui,sans-serif;font-size:clamp(15px,1.16vw,20px);letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+button,input{font:inherit;cursor:pointer;color:inherit}
+button{border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible{outline:3px solid #d47c25;outline-offset:4px}
+.shell{max-width:1760px;margin:auto;padding:clamp(18px,2.15vw,44px) clamp(20px,4.3vw,78px) 30px}
+.mast,.tag,.foot,.topline,.ticks,.scrub,.plotHead,.controls,.identity{display:flex;align-items:center;justify-content:space-between;gap:.8em}
+.identity{font-size:.84em;font-weight:700;letter-spacing:.08em}
+.identity .mark{display:inline-block;background:var(--ink);padding:.56em .95em;border-radius:8px;color:white;font-family:Consolas,monospace;letter-spacing:.13em}
+.mast .key{font-size:.88em;color:var(--mute)}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:.48em;margin:1.55em 0 1.4em}
+nav button{text-align:left;padding:.8em .05em;border-top:3px solid var(--steel);font-size:.96em;font-weight:700;color:var(--mute)}
+nav button[aria-current]{border-color:var(--sea);color:var(--sea)}
+nav .n{margin-right:.72em;font:600 .96em Consolas,monospace}
+.topline{align-items:flex-end;margin:.3em 0 1.5em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,3.07vw,56px);letter-spacing:-.058em;line-height:1.25}
+h2{font-size:clamp(22px,2vw,38px);line-height:1.30;letter-spacing:-.05em}
+.options{display:flex;align-items:center;gap:.3em;white-space:nowrap;background:#dee4f0;padding:.3em;border-radius:24px}
+.options button{font-size:.91em;font-weight:700;padding:.56em 1.05em;border-radius:19px;color:#42585d}
+.options button[aria-pressed=true]{color:white;background:var(--sea)}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(12px,1.65vw,30px);align-items:stretch}
+#visual,aside{border-radius:22px;overflow:hidden}
+#visual{position:relative;background:#1e3050;color:white;height:clamp(380px,30vw,542px);padding:1.35em 1.65em;display:flex;flex-direction:column;justify-content:space-between}
+#visual.showchart{background:white;border:1px solid var(--steel);color:var(--ink);padding:1.7em 2em}
+aside{display:flex;flex-direction:column;background:#dfedf7;border:1px solid #ccdbee;padding:clamp(22px,2.3vw,42px);justify-content:space-between;gap:1em}
+.tag{color:var(--sea);font-weight:700;font-size:.9em}
+.tag em{font:600 .96em Consolas,monospace;letter-spacing:.04em}
+aside p{font-size:clamp(17px,1.4vw,24px);line-height:1.65;margin-top:.93em;color:#304763}
+#stat{border-top:1px solid #afc2e0;padding-top:1.03em;font-size:1em;font-weight:700;color:#1c4766;line-height:1.48}
+.ticks{font-size:.87em;color:#c1ddd9}
+.tick{font-family:Consolas,monospace;letter-spacing:.03em}
+#status{color:white;font-weight:bold}
+#sketch{width:100%;flex:1;min-height:0}
+.scrub{font-size:.88em;justify-content:flex-start;color:#ebfbf6}
+#scrub{min-width:0;flex:1;accent-color:#69ddff}
+#play{width:4.1em;background:#e7fff7;color:#144441;font-weight:700;padding:.45em .65em;border-radius:7px}
+#plot{height:100%;display:flex;flex-direction:column;justify-content:space-evenly;gap:1.15em}
+.plotHead{font-weight:700;color:var(--mute);border-bottom:1px solid var(--steel);padding-bottom:1em}
+.bar{display:grid;grid-template-columns:minmax(96px,7.2em) minmax(0,1fr) 4.1em 7.9em;align-items:center;gap:.55em}
+.bar strong{font-size:1.07em;text-align:right}
+.bar b{font-size:.98em}
+.bar .count{text-align:right;color:var(--mute);font:600 .98em Consolas,monospace;white-space:nowrap}
+.bg{height:1.08em;background:#e6ebf2;border-radius:.22em;overflow:hidden}
+.fg{display:block;height:100%;background:var(--ink);border-radius:.22em}
+.fg.teal{background:var(--sea)}
+.fg.red{background:var(--coral)}
+.fg.blue{background:var(--blue)}
+.foot{margin-top:1.4em;border-top:1px solid var(--steel);padding-top:1em;color:var(--mute);font-size:.9em;line-height:1.5}
+.controls{white-space:nowrap;font-weight:bold}
+.controls button{padding:.43em .95em;border-radius:20px;border:1px solid #acb9cf;background:white}
+.controls #next{background:var(--ink);border-color:var(--ink);color:white}
+.controls span{font-family:Consolas,monospace;color:var(--ink)}
+[hidden]{display:none!important}
+@media(min-width:1100px) and (min-height:800px){.shell{padding-top:2.5vw}nav{margin:1.65em 0 1.35em}.topline{margin:.4em 0 1.65em}}
+@media(max-width:1160px){main{grid-template-columns:1.55fr 1fr}.topline{align-items:flex-start;flex-direction:column}.shell{padding-inline:2.8vw}.options{align-self:flex-start}nav button{font-size:.88em}.bar{grid-template-columns:6.4em minmax(0,1fr) 4em 7.5em}#visual.showchart{padding:1.25em}}
+@media(max-width:900px){main{grid-template-columns:1fr}.mast .key{display:none}nav{grid-template-columns:repeat(3,1fr);gap:.5em}nav button{padding:.55em 0}.foot{flex-wrap:wrap}.controls{width:100%}#visual{height:auto;min-height:340px}.ticks{flex-wrap:wrap}#sketch{height:clamp(200px,48vw,340px);flex:auto}.shell{padding:20px 4vw}aside p{font-size:17px}#plot{min-height:290px}.options{flex-wrap:wrap}.options button{font-size:.86em}.topline{margin-bottom:.8em}}
+@media(max-width:500px){body{font-size:14px}h1{font-size:25px}.shell{padding:16px 14px}#visual,#visual.showchart{padding:14px;min-height:242px;border-radius:14px}nav{margin:20px 0 12px}nav button{font-size:.83em;letter-spacing:-.05em}nav .n{margin-right:.33em}.mast .identity{font-size:.79em}#sketch{height:48vw;min-height:148px}.scrub{gap:6px;font-size:.83em}.options{gap:1px;white-space:normal;border-radius:16px}.options button{padding:.55em .68em}.bar{grid-template-columns:1fr 4em 7.4em;gap:5px}.bar b{font-size:.93em}.bar .bg{grid-row:2;grid-column:1/4;height:.6em}.bar strong{grid-column:2;grid-row:1}.bar .count{grid-column:3;grid-row:1}aside{padding:18px;border-radius:14px}aside p{font-size:16px}.foot{margin-top:18px}#plot{min-height:245px;gap:1em}.ticks{font-size:.8em}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div class="identity"><span class="mark">AT01</span>주차장 공간 연구 <span> / </span> 이동과 공간</div><span class="key">← → 장면 이동　·　오프라인 시연</span></header>
+<nav id="tabs" aria-label="장"></nav>
+<div class="topline"><h1 id="title" aria-live="polite"></h1><div class="options" id="choice" aria-label="조건"></div></div>
+<main>
+ <section id="visual" aria-label="결과 도식">
+  <div class="ticks" id="ticks"><span id="status"></span><span class="tick" id="position"></span></div>
+  <svg id="sketch" viewBox="0 0 720 392" role="img" aria-label="직진 차량과 정차 차량의 합성 경로">
+   <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#50648d"/></pattern>
+    <symbol id="car" viewBox="-41 -24 82 48">
+     <rect x="-30" y="-23" width="15" height="46" rx="3" fill="#041a22"/><rect x="15" y="-23" width="15" height="46" rx="3" fill="#041a22"/>
+     <rect x="-40" y="-19" rx="10" width="80" height="38" fill="#f7f1de" stroke="#fff" stroke-width="1.5"/>
+     <path d="M-26,-14 L-17,-15 L12,-15 L24,-10 L24,10 L12,15 L-17,15 L-26,14 Z" fill="#355562"/>
+     <rect x="-15" y="-12" width="26" height="24" rx="4" fill="#c7d7d6"/>
+     <path d="M31,-6 L37,0 L31,6" fill="none" stroke="#124c53" stroke-width="3"/>
+     <path d="M38,-15 v8 M38,7 v8" stroke="#ffe17b" stroke-width="4"/>
+     <path d="M-38,-14 v7 M-38,7 v7" stroke="#df6e4d" stroke-width="4"/>
+     <circle cx="0" cy="0" r="4" fill="#0a3442"/>
+    </symbol>
+   </defs>
+   <rect width="720" height="392" fill="url(#dots)" rx="15"/>
+   <g id="trace"></g>
+  </svg>
+  <div class="scrub" id="range"><button id="play">재생</button><input aria-label="합성 경로 재생 위치" id="scrub" type="range" min="0" max="95" value="77"><span>합성 예시</span></div>
+  <div id="plot" hidden></div>
+ </section>
+ <aside><div class="tag"><span id="kind"></span><em id="code"></em></div><div><h2 id="headline"></h2><p id="body"></p></div><div id="stat"></div></aside>
+</main>
+<footer class="foot"><span id="foot">도식은 합성 예시입니다. 원본 영상·개별 주행 기록은 포함하지 않았습니다.</span>
+<div class="controls"><button id="prev" aria-label="이전 장면">← 이전</button><span id="idx"></span><button id="next" aria-label="다음 장면">다음 →</button></div></footer>
+</div>
+<script>
+"use strict";
+const study=[{"name":"두 경로","options":[{"label":"관측","title":"지나간 곳은 모두 통로일까?","headline":"주차하는 차도 흔적을 남긴다","body":"한 대는 가로질러 가고 다른 한 대는 칸에 들어가 멈춘다. 단순히 차가 지나간 곳을 모두 통로로 표시하면 어떤 문제가 생길까?","stat":"가상 15초  /  차 두 대의 중심을 관측","rows":null,"axis":"추정 위치 F1","note":"2×적중 / (기회+제안)","track":{"K":{"rest":true,"road":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]},"T":{"rest":false,"road":[5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36]}}},{"label":"짧은 이동","title":"단순한 이동 판정은 정차점도 덮었다","headline":"정차점 근처에서도 차는 움직였다","body":"움직인 곳에 같은 폭의 원을 그려 합쳤다. 가로 방향 38곳은 모두 찾았지만 주차한 지점까지 통행 근거가 있다고 표시했다.","stat":"주황 점  /  최종 판정을 경로와 함께 표시","rows":null,"axis":"추정 위치 F1","note":"2×적중 / (기회+제안)","track":{"K":{"rest":true,"road":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]},"T":{"rest":false,"road":[5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36]}}},{"label":"통과 구간","title":"양쪽으로 계속 나아갔는지 확인한다","headline":"정차점은 빠지고 양 끝도 빠졌다","body":"어느 지점의 앞뒤로 충분히 길고 곧은 이동이 있는지 확인한다. 정차점은 남기지 않았지만 길 양 끝도 찾지 못했다. 남지 않은 곳은 모름이다.","stat":"합성 사례  /  통과 판정 32곳, 미확인 6곳","rows":null,"axis":"추정 위치 F1","note":"2×적중 / (기회+제안)","track":{"K":{"rest":true,"road":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]},"T":{"rest":false,"road":[5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36]}}}]},{"name":"기준선","options":[{"label":"전체","title":"공개 주차장에서는 얼마나 찾았나","headline":"통과 구간이 덮은 비율 53.25%","body":"공개 수치 주석 7편을 세 방향으로 투영했다. 120초 안에 사용하지 않은 길까지 기준선 전체를 분모에 넣었다. 실제 CCTV를 분석한 값은 아니다.","stat":"조회점 13,986회  /  시점별로 따로 판단","rows":[{"label":"짧은 이동","value":0.6064636064636064,"display":"60.6%","note":"8,482/13,986","mood":"dark"},{"label":"통과 구간","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"teal"},{"label":"반대편 연결","value":0.5325325325325325,"display":"53.3%","note":"7,448/13,986","mood":"blue"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null},{"label":"시점","title":"카메라 방향을 바꿔도 같은가","headline":"같은 일곱 장면의 세 투영이다","body":"판독기에 주차장 지도와 카메라 위치를 주지 않았다. 화면마다 따로 눈금을 추정했다. 세 투영을 합쳐 차량의 위치나 수를 계산한 것은 아니다.","stat":"같은 시간과 장소  /  별개 주차장 세 곳이 아님","rows":[{"label":"시점 B","value":0.5328185328185329,"display":"53.3%","note":"2,484/4,662","mood":"teal"},{"label":"시점 C","value":0.5328185328185329,"display":"53.3%","note":"2,484/4,662","mood":"teal"},{"label":"시점 N","value":0.5317460317460317,"display":"53.2%","note":"2,479/4,662","mood":"teal"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null},{"label":"위치 대조","title":"흔적만 옆으로 옮겨도 잘 맞을까?","headline":"실제 위치와 대조의 차이 +48.40%p","body":"통과 방향에 수직으로 근거점을 5단위씩 옮겼다. 점의 수와 판정 반경은 그대로다. 위치를 잘못 연결하고도 생기는 일치를 확인했다.","stat":"통과 위치와 옆으로 옮긴 위치를 비교","rows":[{"label":"통과 구간","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"teal"},{"label":"옆으로 이동","value":0.04847704847704848,"display":"4.8%","note":"678/13,986","mood":"red"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null}]},{"name":"주차 칸","options":[{"label":"침범","title":"통행 흔적이 주차 칸에 들어갔나?","headline":"칸 중심 침범 48 → 15건","body":"같은 폭으로 통로를 표시해도 짧은 한 번의 이동과 길게 이어지는 통과는 다른 결과를 낸다. 주차 칸 중심에서 통행을 주장한 빈도를 셌다.","stat":"전체 주차 칸 침범 기준  /  1% 이하","rows":[{"label":"짧은 이동","value":0.006279434850863423,"display":"0.6%","note":"48/7,644","mood":"dark"},{"label":"통과 구간","value":0.0019623233908948193,"display":"0.2%","note":"15/7,644","mood":"teal"},{"label":"반대편 연결","value":0.0019623233908948193,"display":"0.2%","note":"15/7,644","mood":"blue"}],"axis":"침범률 · 낮을수록 좋음","note":"침범 / 칸","track":null},{"label":"중심 없음","title":"처음에 차량 중심이 없던 칸은?","headline":"낮은 침범률을 따로 확인한다","body":"주차한 차가 많으면 차가 지나다닐 수 없는 곳이 늘어난다. 시작 시각의 전체 주석에 차량 중심이 없던 칸만 다시 비교했다.","stat":"원래 중심이 없더라도 빈자리라고 확정하지 않음","rows":[{"label":"짧은 이동","value":0.005660377358490566,"display":"0.6%","note":"18/3,180","mood":"dark"},{"label":"통과 구간","value":0.002830188679245283,"display":"0.3%","note":"9/3,180","mood":"teal"},{"label":"반대편 연결","value":0.002830188679245283,"display":"0.3%","note":"9/3,180","mood":"blue"}],"axis":"침범률 · 낮을수록 좋음","note":"침범 / 기회","track":null},{"label":"폭 대조","title":"양방향 통과 사이를 채우면?","headline":"기준선 +1회, 칸 침범 +0회","body":"나란히 반대 방향으로 움직인 두 추적이 가까우면 그 가운데도 통행 근거로 추가했다. 원래 통과만으로도 덮은 곳이라면 추가 효과가 작다.","stat":"같은 시간에 같은 쌍이 마주쳤다는 뜻은 아님","rows":[{"label":"통과 구간","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"teal"},{"label":"반대편 연결","value":0.5325325325325325,"display":"53.3%","note":"7,448/13,986","mood":"blue"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null}]},{"name":"시간","options":[{"label":"30초와 120초","title":"어느 정도 기다려야 길이 드러날까?","headline":"시간이 짧으면 통과 근거도 적다","body":"시작이 같은 기록에서 앞 30초와 앞 120초를 따로 잘라 계산했다. 나중에 보인 이동을 앞선 판정에 넣지 않았다.","stat":"관측 시간  /  처리 속도 실측과는 다름","rows":[{"label":"30초","value":0.2619047619047619,"display":"26.2%","note":"3,663/13,986","mood":"blue"},{"label":"120초","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"teal"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null},{"label":"통행 기회","title":"차가 다니지 않은 길도 있었다","headline":"전체 13,986회 중 8,346회에 주행 근접 기록","body":"판독을 마친 뒤에 원래 차량의 이동 기록을 대조했다. 움직이는 중심이 기준선에서 2m 안을 지나간 경우다. 이 부분만 보면 결과가 달라진다.","stat":"부분 집계는 전체 기준을 대신하지 않는다","rows":[{"label":"전체","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"dark"},{"label":"근접 기록 있음","value":0.8879702851665469,"display":"88.8%","note":"7,411/8,346","mood":"teal"}],"axis":"통과 구간의 적중률","note":"적중 / 조회","track":null},{"label":"윤곽 교란","title":"시작할 때의 눈금이 달라지면","headline":"움직임은 같고 거리의 기준이 바뀐다","body":"첫 시각에 일부 차량의 지면 윤곽을 주거나 전부 주거나 20% 확대했다. 움직이는 중심은 세 조건 모두 같은 값을 썼다.","stat":"추정한 눈금의 오차가 판정 폭에도 영향을 준다","rows":[{"label":"기본","value":0.5324610324610325,"display":"53.2%","note":"7,447/13,986","mood":"teal"},{"label":"전체 윤곽","value":0.5320320320320321,"display":"53.2%","note":"7,441/13,986","mood":"teal"},{"label":"20% 확대","value":0.5280995280995281,"display":"52.8%","note":"7,386/13,986","mood":"teal"}],"axis":"기준선 적중률","note":"적중 / 전체","track":null}]},{"name":"후보 유보","options":[{"label":"8월 재시험","title":"통로에 놓인 주차 후보를 걸러낼까?","headline":"남은 근접 오류 196 → 83건","body":"이전 연구에서 모든 차량 윤곽을 줘도 통로 근처에 주차 위치를 잘못 제안했다. 같은 18편에서 통과 흔적과 겹친 후보만 보류했다.","stat":"참조 칸 밖, 이동 기준선에서 1.50m 안인 제안","rows":[{"label":"간격 추정","value":0.12012320328542095,"display":"12.0%","note":"234/1,948","mood":"dark"},{"label":"다른 줄 대조","value":0.10858725761772853,"display":"10.9%","note":"196/1,805","mood":"blue"},{"label":"통과까지 대조","value":0.05323925593329057,"display":"5.3%","note":"83/1,559","mood":"teal"}],"axis":"통로 근접 비율 · 낮을수록 좋음","note":"근접 / 제안","track":null},{"label":"보존","title":"올바른 후보까지 버린 건 아닐까?","headline":"맞힌 위치 1,076건 중 1,062건 유지","body":"통로 오류만 따지면 모든 제안을 보류하는 방법이 가장 좋다. 그래서 이전에 맞혔던 위치를 98% 이상 보존하는지 함께 판정했다.","stat":"직접 관측한 차량은 모두 남겨 두었다","rows":[{"label":"다른 줄 대조","value":1.0,"display":"100.0%","note":"1,076/1,076","mood":"blue"},{"label":"통과까지 대조","value":0.9869888475836431,"display":"98.7%","note":"1,062/1,076","mood":"teal"}],"axis":"기존 적중 보존율","note":"남은 적중 / 기존 적중","track":null},{"label":"6월 비교","title":"같은 방법이 6월에도 통할까?","headline":"맞힌 위치 86건 중 78건만 유지","body":"주 검증 7편에 전체 윤곽을 줬다. 근접 오류는 44건에서 10건으로 줄었지만, 올바른 위치는 90.7%만 남았다. 8월의 보존 기준에는 못 미친다.","stat":"6월은 비교용  /  8월 보존 기준은 98% 이상","rows":[{"label":"간격 추정","value":0.3282608695652174,"display":"32.8%","note":"151/460","mood":"dark"},{"label":"다른 줄 대조","value":0.1774193548387097,"display":"17.7%","note":"44/248","mood":"blue"},{"label":"통과까지 대조","value":0.06097560975609756,"display":"6.1%","note":"10/164","mood":"teal"}],"axis":"통로 근접 비율 · 낮을수록 좋음","note":"근접 / 제안","track":null}]},{"name":"결론","options":[{"label":"판정","title":"사전 기준을 각각 적용했다","headline":"주 평가 8/8  ·  별도 평가 3/3","body":"기준선 적중과 주차 칸 침범은 6월 7편에서 평가했다. 주차 후보를 보류하는 별도 판단은 8월 18편에서 검증했다. 한쪽으로 다른 쪽의 실패를 대체하지 않았다.","stat":"모든 항목을 충족해야 해당 판정 통과","rows":[{"label":"주 평가","value":1.0,"display":"100.0%","note":"8/8","mood":"teal"},{"label":"별도 평가","value":1.0,"display":"100.0%","note":"3/3","mood":"teal"}],"axis":"사전 조건 충족 비율","note":"충족 / 조건","track":null},{"label":"이후 120초","title":"나중에만 지나간 길은 거의 놓쳤다","headline":"앞 120초에 만든 지도를 고정했다","body":"이후 120초에 차가 접근한 지점 중 통과 흔적으로 미리 표시해 둔 곳을 셌다. 처음과 나중에 모두 쓴 길과 나중에만 쓴 길의 차이는 크다.","stat":"같은 주차장  /  실제 현장과 Jetson은 미검증","rows":[{"label":"모두","value":0.7385045422781272,"display":"73.9%","note":"5,284/7,155","mood":"teal"},{"label":"두 구간 모두","value":0.8959291432464657,"display":"89.6%","note":"5,260/5,871","mood":"blue"},{"label":"나중에만","value":0.018691588785046728,"display":"1.9%","note":"24/1,284","mood":"red"}],"axis":"다음 구간 근접과 일치","note":"일치 / 근접","track":null}]}];
+const el=s=>document.getElementById(s);
+const steps=study.flatMap((a,i)=>a.options.map((o,j)=>[i,j]));
+let page=0,option=0,timer=null;
+function stop(){clearInterval(timer);timer=null;el('play').textContent='재생'}
+function move(t){
+ const data=study[0].options[option].track;
+ let svg='';
+ const u=Math.min(74,t),x=a=>57+(a-2)*16.25, y=b=>95+b*20;
+ const color=option===1?'#ffc07e':'#68e7d0';
+ const line=(a,b,c,d,s,w,dash='')=>'<path d="M'+a+' '+b+'L'+c+' '+d+'" fill="none" stroke="'+s+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'" stroke-linecap="round"/>';
+ const label=(x,y,msg,fill,size=20)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+size+'" font-weight="bold" fill="'+fill+'">'+msg+'</text>';
+ const car=(a,b,angle)=>'<g transform="translate('+a+' '+b+') rotate('+angle+')"><use href="#car" x="-35" y="-21" width="70" height="42"/></g>';
+ svg+='<rect x="14" y="41" width="692" height="105" rx="16" fill="#233854"/>';
+ svg+=line(36,95,684,95,'#7894ab',2,'8 12');
+ for(let i=-2;i<3;i++){
+   const left=x(28)+i*74-34;
+   svg+='<path d="M'+left+' 197v108h68V197" stroke="#486688" stroke-width="3" fill="none"/>';
+ }
+ svg+=label(129,26,'가상 통과 경로','#e2f0fc',21);
+ svg+=label(523,181,'정차 위치','#cee6fb',19);
+ svg+=line(x(2),95,x(2+.5*u),95,'#8ae7ff',4);
+ svg+=line(x(28),y(2),x(28),y(2+.32*Math.min(18,u)),'#ffd38f',4);
+ if(option!==0){
+   const m=option===1?data.K:data.T;
+   for(let a=2;a<=39;a++){
+     svg+='<circle cx="'+x(a)+'" cy="133" r="5.2" fill="'+(m.road.includes(a)?color:'#536681')+'"/>';
+   }
+   svg+='<rect x="'+(x(28)-31)+'" y="200" width="62" height="102" rx="7" fill="none" stroke="'+(m.rest?'#ff9f68':'#68e7d0')+'" stroke-width="4"/>';
+   svg+=label(175,226,m.rest?'정차점도 통행 표시':'정차점은 미확인',color,22);
+   svg+=label(175,265,m.road.length+' / 38 지점',color,27);
+ }else{
+   svg+=label(175,226,'한 대는 통과하고','#f1f7ff',22);
+   svg+=label(175,264,'한 대는 멈춘다','#f1f7ff',22);
+ }
+ svg+=car(x(2+.5*u),95,0)+car(x(28),y(2+.32*Math.min(18,u)),90);
+ svg+=label(360,363,['선은 차량 중심의 이동','주황 점은 이동으로 덮인 위치','초록 점은 양쪽 이동이 확인된 위치'][option],'#edf9ff',23);
+ el('trace').innerHTML=svg;
+ el('position').textContent=['두 차량','짧은 이동','통과 근거'][option];
+ el('status').textContent=option===0?'가상의 15초 경로':'점은 15초 전체의 판정';
+ el('status').style.color='#ebf8ff';
+ el('scrub').value=t;
+}
+function show(i,j){
+ stop(); page=i;option=j;
+ let v=study[i].options[j],n=steps.findIndex(x=>x[0]===i&&x[1]===j);
+ const two=x=>String(x).padStart(2,'0');
+ el('tabs').innerHTML=study.map((x,k)=>'<button data-page="'+k+'" '+(k===i?'aria-current="page"':'')+'><span class="n">'+two(k+1)+'</span>'+x.name+'</button>').join('');
+ el('choice').innerHTML=study[i].options.map((x,k)=>'<button data-option="'+k+'" aria-pressed="'+(j===k)+'">'+x.label+'</button>').join('');
+ el('title').textContent=v.title;el('headline').textContent=v.headline;el('body').textContent=v.body;el('stat').textContent=v.stat;
+ el('kind').textContent=i===0?'가상의 두 경로':'공개 주차장 주석 기준';
+ el('code').textContent='AT01  /  '+two(i+1)+'.'+(j+1);
+ el('idx').textContent=two(n+1)+' / '+two(steps.length);
+ el('foot').textContent=i===0?'설명용으로 만든 두 경로에 실제 알고리즘을 적용했습니다. 점은 15초 전체의 결과입니다.':i===5&&j===1?'6월 주 검증 자료의 기본 윤곽 조건입니다. 두 번째 구간의 차량별 경로를 예측한 것이 아닙니다.':'공개 DLP 수치 주석에서 만든 모의 관측입니다. 실제 CCTV 검출 결과가 아닙니다.';
+ for(const k of ['ticks','sketch','range'])el(k).style.display=i===0?'':'none';
+ el('plot').hidden=i===0;
+ el('visual').classList.toggle('showchart',i>0);
+ if(i===0){el('plot').innerHTML='';move(80)}
+ else{
+ el('plot').innerHTML='<div class="plotHead"><span>'+v.axis+'</span><span>'+v.note+'</span></div>'+v.rows.map(v=>'<div class="bar"><b>'+v.label+'</b><div class="bg"><span style="width:'+(v.value*100)+'%" class="fg '+v.mood+'"></span></div><strong>'+v.display+'</strong><span class="count">'+v.note+'</span></div>').join('')}
+}
+function navigate(d){let k=steps.findIndex(x=>x[0]===page&&x[1]===option);show(...steps[(k+d+steps.length)%steps.length])}
+el('tabs').onclick=e=>{let q=e.target.closest('button');if(q)show(+q.dataset.page,0)};
+el('choice').onclick=e=>{let q=e.target.closest('button');if(q)show(page,+q.dataset.option)};
+el('next').onclick=()=>navigate(1);el('prev').onclick=()=>navigate(-1);
+el('scrub').oninput=e=>{stop();move(+e.target.value)};
+el('play').onclick=()=>{if(timer!==null){stop();return}let t=+el('scrub').value;let replay=t>=80&&t<95;if(t>=95)t=0;el('play').textContent="멈춤";timer=setInterval(()=>{move(t++);if(t>95){if(replay){t=0;replay=false}else stop()}},100)};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight')navigate(1);if(e.key==='ArrowLeft')navigate(-1)});
+show(0,0)
+</script>
+</body>
+</html>
