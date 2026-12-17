@@ -1,0 +1,1160 @@
+{
+  "gates": {
+    "clock20": true,
+    "keep70": true,
+    "leave40": true,
+    "no_apart": true,
+    "no_replay": false,
+    "reduction90": true,
+    "safe95": false,
+    "yield50": true
+  },
+  "leave": {
+    "3": 24,
+    "4": 24,
+    "5": 24,
+    "6": 24,
+    "7": 24,
+    "8": 24,
+    "9": 24
+  },
+  "narrow": {
+    "G": {
+      "apart": {
+        "approved": 7,
+        "bad": 7,
+        "exact": 0,
+        "fit": 7,
+        "geometry": 0,
+        "good": 0,
+        "n": 7,
+        "one": 2,
+        "still": 5,
+        "unconfirmed": 0,
+        "within": 0
+      },
+      "near": {
+        "approved": 14,
+        "bad": 7,
+        "exact": 7,
+        "fit": 14,
+        "geometry": 7,
+        "good": 7,
+        "n": 14,
+        "one": 1,
+        "still": 6,
+        "unconfirmed": 0,
+        "within": 7
+      },
+      "replay": {
+        "approved": 14,
+        "bad": 14,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 1,
+        "still": 13,
+        "unconfirmed": 0,
+        "within": 0
+      }
+    },
+    "W": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 7,
+        "geometry": 0,
+        "good": 0,
+        "n": 7,
+        "one": 0,
+        "still": 5,
+        "unconfirmed": 7,
+        "within": 0
+      },
+      "near": {
+        "approved": 7,
+        "bad": 0,
+        "exact": 7,
+        "fit": 14,
+        "geometry": 7,
+        "good": 7,
+        "n": 14,
+        "one": 0,
+        "still": 6,
+        "unconfirmed": 7,
+        "within": 7
+      },
+      "replay": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 0,
+        "still": 13,
+        "unconfirmed": 14,
+        "within": 0
+      }
+    },
+    "Z": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 7,
+        "geometry": 0,
+        "good": 0,
+        "n": 7,
+        "one": 0,
+        "still": 5,
+        "unconfirmed": 7,
+        "within": 0
+      },
+      "near": {
+        "approved": 7,
+        "bad": 5,
+        "exact": 1,
+        "fit": 14,
+        "geometry": 7,
+        "good": 2,
+        "n": 14,
+        "one": 0,
+        "still": 6,
+        "unconfirmed": 7,
+        "within": 2
+      },
+      "replay": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 0,
+        "still": 13,
+        "unconfirmed": 14,
+        "within": 0
+      }
+    }
+  },
+  "normal": {
+    "G": {
+      "apart": {
+        "approved": 14,
+        "bad": 14,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 2,
+        "still": 12,
+        "unconfirmed": 0,
+        "within": 0
+      },
+      "near": {
+        "approved": 28,
+        "bad": 0,
+        "exact": 28,
+        "fit": 28,
+        "geometry": 28,
+        "good": 28,
+        "n": 28,
+        "one": 0,
+        "still": 0,
+        "unconfirmed": 0,
+        "within": 28
+      },
+      "replay": {
+        "approved": 28,
+        "bad": 28,
+        "exact": 0,
+        "fit": 28,
+        "geometry": 0,
+        "good": 0,
+        "n": 28,
+        "one": 8,
+        "still": 19,
+        "unconfirmed": 0,
+        "within": 0
+      }
+    },
+    "W": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 0,
+        "still": 12,
+        "unconfirmed": 14,
+        "within": 0
+      },
+      "near": {
+        "approved": 28,
+        "bad": 0,
+        "exact": 28,
+        "fit": 28,
+        "geometry": 28,
+        "good": 28,
+        "n": 28,
+        "one": 0,
+        "still": 0,
+        "unconfirmed": 0,
+        "within": 28
+      },
+      "replay": {
+        "approved": 2,
+        "bad": 2,
+        "exact": 0,
+        "fit": 28,
+        "geometry": 0,
+        "good": 0,
+        "n": 28,
+        "one": 1,
+        "still": 19,
+        "unconfirmed": 26,
+        "within": 0
+      }
+    },
+    "Z": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "exact": 0,
+        "fit": 14,
+        "geometry": 0,
+        "good": 0,
+        "n": 14,
+        "one": 0,
+        "still": 12,
+        "unconfirmed": 14,
+        "within": 0
+      },
+      "near": {
+        "approved": 28,
+        "bad": 21,
+        "exact": 1,
+        "fit": 28,
+        "geometry": 28,
+        "good": 7,
+        "n": 28,
+        "one": 0,
+        "still": 0,
+        "unconfirmed": 0,
+        "within": 7
+      },
+      "replay": {
+        "approved": 2,
+        "bad": 2,
+        "exact": 0,
+        "fit": 28,
+        "geometry": 0,
+        "good": 0,
+        "n": 28,
+        "one": 1,
+        "still": 19,
+        "unconfirmed": 26,
+        "within": 0
+      }
+    }
+  },
+  "rank": {
+    "high": 15,
+    "low": 15,
+    "requested": 30
+  },
+  "scenes": {
+    "3": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 1,
+          "still": 1,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 2,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 1,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 1,
+          "bad": 1,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 1,
+          "still": 2,
+          "unconfirmed": 3,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 1,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 3,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 1,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 1
+        },
+        "replay": {
+          "approved": 1,
+          "bad": 1,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 1,
+          "still": 2,
+          "unconfirmed": 3,
+          "within": 0
+        }
+      }
+    },
+    "4": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 2,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 3,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 1,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 1
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      }
+    },
+    "5": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 3,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 1,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 1
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      }
+    },
+    "6": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 1,
+          "still": 1,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 1,
+          "still": 3,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 1,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 3,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 1,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 2,
+          "exact": 1,
+          "fit": 4,
+          "geometry": 4,
+          "good": 2,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 2
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 3,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      }
+    },
+    "7": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 2,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 3,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 1,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 1
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      }
+    },
+    "8": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "replay": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 4,
+          "unconfirmed": 4,
+          "within": 0
+        }
+      }
+    },
+    "9": {
+      "G": {
+        "apart": {
+          "approved": 2,
+          "bad": 2,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 4,
+          "bad": 4,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 1,
+          "still": 2,
+          "unconfirmed": 0,
+          "within": 0
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "exact": 4,
+          "fit": 4,
+          "geometry": 4,
+          "good": 4,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 4
+        },
+        "replay": {
+          "approved": 1,
+          "bad": 1,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 3,
+          "within": 0
+        }
+      },
+      "Z": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "exact": 0,
+          "fit": 2,
+          "geometry": 0,
+          "good": 0,
+          "n": 2,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 2,
+          "within": 0
+        },
+        "near": {
+          "approved": 4,
+          "bad": 3,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 4,
+          "good": 1,
+          "n": 4,
+          "one": 0,
+          "still": 0,
+          "unconfirmed": 0,
+          "within": 1
+        },
+        "replay": {
+          "approved": 1,
+          "bad": 1,
+          "exact": 0,
+          "fit": 4,
+          "geometry": 0,
+          "good": 0,
+          "n": 4,
+          "one": 0,
+          "still": 2,
+          "unconfirmed": 3,
+          "within": 0
+        }
+      }
+    }
+  },
+  "waterfall": {
+    "alignment": 0,
+    "delay": 0,
+    "motion": 0,
+    "no_basis": 0,
+    "usable": 28
+  }
+}
