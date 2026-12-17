@@ -1,0 +1,626 @@
+{
+  "code": {
+    "continuity.py": "2f7bd5dfb5bb75ef72c1a712e43abfcbe571bb933ec458369b1c77e715018844"
+  },
+  "counts": "30c334ec67ed5141728b52ab33269bbc6e62fc755776a5b788f0ad697516956f",
+  "data": {
+    "S": {
+      "D": {
+        "by_camera": {
+          "cnr-camera-2": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 0,
+              "longest": 0,
+              "runs": 0,
+              "single": 0
+            },
+            "valid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 4,
+              "links": 15,
+              "longest": 4,
+              "runs": 6,
+              "single": 1
+            }
+          },
+          "cnr-camera-4": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 4,
+              "longest": 1,
+              "runs": 4,
+              "single": 4
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 12,
+              "longest": 2,
+              "runs": 11,
+              "single": 10
+            }
+          },
+          "cnr-camera-6": {
+            "invalid": {
+              "four_or_more": 3,
+              "in_runs_of_4_or_more": 22,
+              "links": 33,
+              "longest": 13,
+              "runs": 11,
+              "single": 6
+            },
+            "valid": {
+              "four_or_more": 14,
+              "in_runs_of_4_or_more": 79,
+              "links": 118,
+              "longest": 13,
+              "runs": 36,
+              "single": 10
+            }
+          },
+          "cnr-camera-8": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 2,
+              "longest": 2,
+              "runs": 1,
+              "single": 0
+            },
+            "valid": {
+              "four_or_more": 3,
+              "in_runs_of_4_or_more": 23,
+              "links": 43,
+              "longest": 10,
+              "runs": 17,
+              "single": 9
+            }
+          }
+        },
+        "days": {
+          "any_fail": 17,
+          "any_loss": 4,
+          "both_ok": 63,
+          "cells": 80,
+          "large_loss": 4,
+          "medium_fail": 13,
+          "medium_total": 62,
+          "more_false": 13,
+          "small": 18
+        },
+        "groups": 145,
+        "groups_with_hit": 59,
+        "links": {
+          "invalid": {
+            "four_or_more": 3,
+            "in_runs_of_4_or_more": 22,
+            "links": 39,
+            "longest": 13,
+            "runs": 16,
+            "single": 10
+          },
+          "valid": {
+            "four_or_more": 18,
+            "in_runs_of_4_or_more": 106,
+            "links": 188,
+            "longest": 13,
+            "runs": 70,
+            "single": 30
+          }
+        },
+        "stages": {
+          "competition": 0,
+          "filter": 125,
+          "hit": 456,
+          "score": 653,
+          "unseen": 190
+        }
+      },
+      "H": {
+        "by_camera": {
+          "cnr-camera-2": {
+            "invalid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 10,
+              "links": 25,
+              "longest": 10,
+              "runs": 9,
+              "single": 4
+            },
+            "valid": {
+              "four_or_more": 2,
+              "in_runs_of_4_or_more": 10,
+              "links": 23,
+              "longest": 6,
+              "runs": 10,
+              "single": 4
+            }
+          },
+          "cnr-camera-4": {
+            "invalid": {
+              "four_or_more": 2,
+              "in_runs_of_4_or_more": 30,
+              "links": 34,
+              "longest": 15,
+              "runs": 6,
+              "single": 4
+            },
+            "valid": {
+              "four_or_more": 3,
+              "in_runs_of_4_or_more": 19,
+              "links": 40,
+              "longest": 8,
+              "runs": 17,
+              "single": 10
+            }
+          },
+          "cnr-camera-6": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 3,
+              "longest": 1,
+              "runs": 3,
+              "single": 3
+            },
+            "valid": {
+              "four_or_more": 4,
+              "in_runs_of_4_or_more": 31,
+              "links": 39,
+              "longest": 13,
+              "runs": 9,
+              "single": 3
+            }
+          },
+          "cnr-camera-8": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 1,
+              "longest": 1,
+              "runs": 1,
+              "single": 1
+            },
+            "valid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 7,
+              "links": 15,
+              "longest": 7,
+              "runs": 7,
+              "single": 4
+            }
+          }
+        },
+        "days": {
+          "any_fail": 37,
+          "any_loss": 11,
+          "both_ok": 43,
+          "cells": 80,
+          "large_loss": 11,
+          "medium_fail": 30,
+          "medium_total": 62,
+          "more_false": 35,
+          "small": 18
+        },
+        "groups": 145,
+        "groups_with_hit": 33,
+        "links": {
+          "invalid": {
+            "four_or_more": 3,
+            "in_runs_of_4_or_more": 40,
+            "links": 63,
+            "longest": 15,
+            "runs": 19,
+            "single": 12
+          },
+          "valid": {
+            "four_or_more": 10,
+            "in_runs_of_4_or_more": 67,
+            "links": 117,
+            "longest": 13,
+            "runs": 43,
+            "single": 21
+          }
+        },
+        "stages": {
+          "competition": 0,
+          "filter": 131,
+          "hit": 307,
+          "score": 0,
+          "unseen": 986
+        }
+      }
+    },
+    "U": {
+      "D": {
+        "by_camera": {
+          "ufpr05": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 1,
+              "longest": 1,
+              "runs": 1,
+              "single": 1
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 0,
+              "longest": 0,
+              "runs": 0,
+              "single": 0
+            }
+          }
+        },
+        "days": {
+          "any_fail": 2,
+          "any_loss": 0,
+          "both_ok": 2,
+          "cells": 4,
+          "large_loss": 0,
+          "medium_fail": 2,
+          "medium_total": 4,
+          "more_false": 2,
+          "small": 0
+        },
+        "groups": 3,
+        "groups_with_hit": 0,
+        "links": {
+          "invalid": {
+            "four_or_more": 0,
+            "in_runs_of_4_or_more": 0,
+            "links": 1,
+            "longest": 1,
+            "runs": 1,
+            "single": 1
+          },
+          "valid": {
+            "four_or_more": 0,
+            "in_runs_of_4_or_more": 0,
+            "links": 0,
+            "longest": 0,
+            "runs": 0,
+            "single": 0
+          }
+        },
+        "stages": {
+          "competition": 0,
+          "filter": 0,
+          "hit": 0,
+          "score": 1,
+          "unseen": 27
+        }
+      },
+      "H": {
+        "by_camera": {
+          "ufpr05": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 0,
+              "longest": 0,
+              "runs": 0,
+              "single": 0
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 3,
+              "longest": 1,
+              "runs": 3,
+              "single": 3
+            }
+          }
+        },
+        "days": {
+          "any_fail": 0,
+          "any_loss": 0,
+          "both_ok": 4,
+          "cells": 4,
+          "large_loss": 0,
+          "medium_fail": 0,
+          "medium_total": 4,
+          "more_false": 0,
+          "small": 0
+        },
+        "groups": 3,
+        "groups_with_hit": 1,
+        "links": {
+          "invalid": {
+            "four_or_more": 0,
+            "in_runs_of_4_or_more": 0,
+            "links": 0,
+            "longest": 0,
+            "runs": 0,
+            "single": 0
+          },
+          "valid": {
+            "four_or_more": 0,
+            "in_runs_of_4_or_more": 0,
+            "links": 3,
+            "longest": 1,
+            "runs": 3,
+            "single": 3
+          }
+        },
+        "stages": {
+          "competition": 0,
+          "filter": 0,
+          "hit": 11,
+          "score": 0,
+          "unseen": 17
+        }
+      }
+    },
+    "V": {
+      "D": {
+        "by_camera": {
+          "cnr-camera-1": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 1,
+              "longest": 1,
+              "runs": 1,
+              "single": 1
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 4,
+              "longest": 1,
+              "runs": 4,
+              "single": 4
+            }
+          },
+          "cnr-camera-3": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 1,
+              "longest": 1,
+              "runs": 1,
+              "single": 1
+            },
+            "valid": {
+              "four_or_more": 4,
+              "in_runs_of_4_or_more": 18,
+              "links": 35,
+              "longest": 5,
+              "runs": 15,
+              "single": 7
+            }
+          },
+          "cnr-camera-5": {
+            "invalid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 4,
+              "links": 9,
+              "longest": 4,
+              "runs": 5,
+              "single": 3
+            },
+            "valid": {
+              "four_or_more": 3,
+              "in_runs_of_4_or_more": 14,
+              "links": 40,
+              "longest": 5,
+              "runs": 21,
+              "single": 11
+            }
+          },
+          "cnr-camera-7": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 5,
+              "longest": 2,
+              "runs": 4,
+              "single": 3
+            },
+            "valid": {
+              "four_or_more": 2,
+              "in_runs_of_4_or_more": 10,
+              "links": 43,
+              "longest": 6,
+              "runs": 22,
+              "single": 10
+            }
+          },
+          "cnr-camera-9": {
+            "invalid": {
+              "four_or_more": 4,
+              "in_runs_of_4_or_more": 31,
+              "links": 51,
+              "longest": 13,
+              "runs": 19,
+              "single": 10
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 21,
+              "longest": 2,
+              "runs": 16,
+              "single": 11
+            }
+          }
+        },
+        "days": {
+          "any_fail": 30,
+          "any_loss": 8,
+          "both_ok": 66,
+          "cells": 96,
+          "large_loss": 8,
+          "medium_fail": 16,
+          "medium_total": 74,
+          "more_false": 25,
+          "small": 22
+        },
+        "groups": 252,
+        "groups_with_hit": 65,
+        "links": {
+          "invalid": {
+            "four_or_more": 5,
+            "in_runs_of_4_or_more": 35,
+            "links": 67,
+            "longest": 13,
+            "runs": 30,
+            "single": 18
+          },
+          "valid": {
+            "four_or_more": 9,
+            "in_runs_of_4_or_more": 42,
+            "links": 143,
+            "longest": 6,
+            "runs": 78,
+            "single": 43
+          }
+        },
+        "stages": {
+          "competition": 0,
+          "filter": 184,
+          "hit": 400,
+          "score": 1282,
+          "unseen": 612
+        }
+      },
+      "H": {
+        "by_camera": {
+          "cnr-camera-1": {
+            "invalid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 5,
+              "links": 15,
+              "longest": 5,
+              "runs": 7,
+              "single": 2
+            },
+            "valid": {
+              "four_or_more": 2,
+              "in_runs_of_4_or_more": 25,
+              "links": 50,
+              "longest": 15,
+              "runs": 18,
+              "single": 9
+            }
+          },
+          "cnr-camera-3": {
+            "invalid": {
+              "four_or_more": 3,
+              "in_runs_of_4_or_more": 14,
+              "links": 35,
+              "longest": 6,
+              "runs": 17,
+              "single": 9
+            },
+            "valid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 27,
+              "longest": 3,
+              "runs": 17,
+              "single": 11
+            }
+          },
+          "cnr-camera-5": {
+            "invalid": {
+              "four_or_more": 0,
+              "in_runs_of_4_or_more": 0,
+              "links": 7,
+              "longest": 3,
+              "runs": 5,
+              "single": 4
+            },
+            "valid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 19,
+              "links": 25,
+              "longest": 19,
+              "runs": 6,
+              "single": 4
+            }
+          },
+          "cnr-camera-7": {
+            "invalid": {
+              "four_or_more": 1,
+              "in_runs_of_4_or_more": 5,
+              "links": 10,
+              "longest": 5,
+              "runs": 6,
+              "single": 5
+            },
+            "valid": {
+              "four_or_more": 8,
+              "in_runs_of_4_or_more": 38,
+              "links": 77,
+              "longest": 6,
+              "runs": 33,
+              "single": 14
+            }
+          },
+          "cnr-camera-9": {
+            "invalid": {
+              "four_or_more": 2,
+              "in_runs_of_4_or_more": 11,
+              "links": 17,
+              "longest": 7,
+              "runs": 8,
+              "single": 6
+            },
+            "valid": {
+              "four_or_more": 6,
+              "in_runs_of_4_or_more": 68,
+              "links": 94,
+              "longest": 17,
+              "runs": 24,
+              "single": 12
+            }
+          }
+        },
+        "days": {
+          "any_fail": 41,
+          "any_loss": 7,
+          "both_ok": 55,
+          "cells": 96,
+          "large_loss": 7,
+          "medium_fail": 35,
+          "medium_total": 74,
+          "more_false": 37,
+          "small": 22
+        },
+        "groups": 252,
+        "groups_with_hit": 80,
+        "links": {
+          "invalid": {
+            "four_or_more": 7,
+            "in_runs_of_4_or_more": 35,
+            "links": 84,
+            "longest": 7,
+            "runs": 43,
+            "single": 26
+          },
+          "valid": {
+            "four_or_more": 17,
+            "in_runs_of_4_or_more": 150,
+            "links": 273,
+            "longest": 19,
+            "runs": 98,
+            "single": 50
+          }
+        },
+        "stages": {
+          "competition": 3,
+          "filter": 344,
+          "hit": 730,
+          "score": 0,
+          "unseen": 1401
+        }
+      }
+    }
+  }
+}

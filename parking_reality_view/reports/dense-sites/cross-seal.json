@@ -1,0 +1,48 @@
+{
+  "conditions": {
+    "code": {
+      "CROSSOVER_ko.md": "9a75fcf837c6ffb1c7e82806b4ff66bdc6b17b63f2cd6ccbf0750430bd61d207",
+      "cross_ds.py": "766af577c8c4ffa526d397f6f0df498a87efed84c22ac7a63e9950d0dc5e6667",
+      "odd_ds.py": "df4fae81d2d3acbd0b9e01b53cebedb046bfb83b68885ed1d598070e7ff01bcf"
+    },
+    "odd": "0b29dec1880689dcb47d098d8c87aa49a0d1781e4e5562967fcaec0341651081",
+    "parent": "30c334ec67ed5141728b52ab33269bbc6e62fc755776a5b788f0ad697516956f",
+    "source": "5af9f68edd459f68ca76d8e1e70a987673b09cc2f7f0ad83bc43e351e65222c9"
+  },
+  "expanded": [
+    1750,
+    1313
+  ],
+  "images": 1729,
+  "native": [
+    1000,
+    750
+  ],
+  "peak_mb": 408.61083984375,
+  "private": "d5169a4ebd9fbda7244b23ae5f3264d6bfd1ffd5d6e89321761e07e05b696431",
+  "proposals": {
+    "D75": 222289,
+    "O": 192309,
+    "O75": 251300
+  },
+  "synchronized_ms": {
+    "D75": {
+      "first": 348.52460003457963,
+      "n": 1728,
+      "p50": 27.56485005374998,
+      "p95": 34.96771506615914
+    },
+    "O": {
+      "first": 1426.6256999690086,
+      "n": 1728,
+      "p50": 12.413949996698648,
+      "p95": 18.06195497047156
+    },
+    "O75": {
+      "first": 31.51550004258752,
+      "n": 1728,
+      "p50": 27.67320000566542,
+      "p95": 34.54141999245621
+    }
+  }
+}
