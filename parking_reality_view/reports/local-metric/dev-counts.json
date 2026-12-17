@@ -1,0 +1,6492 @@
+{
+  "1": {
+    "A": {
+      "behavior": {
+        "covered": 353540,
+        "links": 337383,
+        "methods": {
+          "A_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 5,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 27,
+            "withheld": 0
+          },
+          "A_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 5,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "A_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 5,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 26,
+            "withheld": 0
+          },
+          "G_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 0,
+              "hit": 121,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 10,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 120,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 11,
+            "unknown": 26,
+            "withheld": 0
+          },
+          "P_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 120,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 11,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 120,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 11,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 5,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 5,
+            "samples": {
+              "ambiguous": 3,
+              "forward": 0,
+              "hit": 114,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 17,
+            "unknown": 26,
+            "withheld": 0
+          },
+          "S_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 5,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 5,
+            "samples": {
+              "ambiguous": 3,
+              "forward": 0,
+              "hit": 114,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 17,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 5,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 5,
+            "samples": {
+              "ambiguous": 3,
+              "forward": 0,
+              "hit": 114,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 17,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 4,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 4,
+            "samples": {
+              "ambiguous": 1,
+              "forward": 0,
+              "hit": 99,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 32,
+            "unknown": 26,
+            "withheld": 0
+          },
+          "Z_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 4,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 4,
+            "samples": {
+              "ambiguous": 1,
+              "forward": 0,
+              "hit": 99,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 32,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 4,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 4,
+            "samples": {
+              "ambiguous": 1,
+              "forward": 0,
+              "hit": 99,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 4,
+            "suppressed": 32,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 1,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 7,
+            "samples": {
+              "ambiguous": 53,
+              "forward": 0,
+              "hit": 130,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 5,
+            "suppressed": 1,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 1,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 7,
+            "samples": {
+              "ambiguous": 53,
+              "forward": 0,
+              "hit": 130,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 5,
+            "suppressed": 1,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 0,
+              "identity": 0,
+              "other": 1,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 5,
+            "mixed": 0,
+            "pred": 7,
+            "samples": {
+              "ambiguous": 53,
+              "forward": 0,
+              "hit": 130,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 5,
+            "suppressed": 1,
+            "unknown": 0,
+            "withheld": 0
+          }
+        },
+        "n": 6,
+        "observations": 337639,
+        "rev": 136,
+        "switches": 0,
+        "tracks": 256
+      },
+      "distances": {
+        "A": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 15
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 90
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 16
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 121
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 84
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 23
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 5,
+              "1": 8,
+              "10": 10,
+              "11": 14,
+              "12": 6,
+              "13": 5,
+              "14": 5,
+              "15": 3,
+              "16": 6,
+              "17": 2,
+              "18": 4,
+              "19": 6,
+              "2": 10,
+              "20": 5,
+              "21": 2,
+              "22": 1,
+              "23": 3,
+              "25": 2,
+              "27": 1,
+              "3": 11,
+              "4": 6,
+              "5": 3,
+              "6": 5,
+              "7": 3,
+              "8": 5,
+              "9": 5
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 122
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 32
+          }
+        },
+        "B": {
+          "far": {
+            "finite": 16,
+            "hit": 7,
+            "large": 0,
+            "n": 16,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 60,
+            "large": 0,
+            "n": 97,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 14,
+            "large": 0,
+            "n": 18,
+            "tight": 2
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 91,
+            "large": 0,
+            "n": 135,
+            "tight": 4
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 61,
+            "large": 0,
+            "n": 93,
+            "tight": 0
+          },
+          "near": {
+            "finite": 27,
+            "hit": 24,
+            "large": 0,
+            "n": 27,
+            "tight": 4
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "12": 1,
+              "19": 3,
+              "21": 1,
+              "22": 3,
+              "23": 1,
+              "24": 4,
+              "26": 2,
+              "27": 2,
+              "28": 5,
+              "29": 3,
+              "30": 8,
+              "31": 5,
+              "32": 5,
+              "33": 3,
+              "34": 8,
+              "35": 9,
+              "36": 8,
+              "37": 4,
+              "38": 12,
+              "39": 5,
+              "40": 7,
+              "41": 8,
+              "42": 5,
+              "43": 5,
+              "44": 6,
+              "45": 6,
+              "46": 3,
+              "47": 1,
+              "49": 1,
+              "50": 2
+            },
+            "hit": 92,
+            "large": 0,
+            "n": 136,
+            "tight": 4
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 32,
+            "large": 0,
+            "n": 39,
+            "tight": 4
+          }
+        },
+        "C": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 97
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 17
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 131
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 23
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 12,
+              "1": 13,
+              "10": 9,
+              "11": 6,
+              "12": 6,
+              "13": 2,
+              "14": 1,
+              "17": 5,
+              "2": 11,
+              "20": 3,
+              "29": 1,
+              "3": 10,
+              "4": 15,
+              "5": 8,
+              "6": 10,
+              "7": 8,
+              "8": 7,
+              "9": 9
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 132
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 35
+          }
+        },
+        "D": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 14
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 83
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 16
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 112
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 77
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 22
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 9,
+              "1": 7,
+              "10": 4,
+              "11": 7,
+              "12": 6,
+              "13": 7,
+              "14": 6,
+              "15": 3,
+              "16": 5,
+              "17": 5,
+              "18": 4,
+              "19": 4,
+              "2": 7,
+              "20": 5,
+              "21": 3,
+              "22": 2,
+              "23": 3,
+              "24": 3,
+              "25": 2,
+              "26": 1,
+              "27": 1,
+              "3": 8,
+              "30": 2,
+              "33": 1,
+              "4": 7,
+              "5": 7,
+              "6": 2,
+              "7": 2,
+              "8": 5,
+              "9": 8
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 113
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 30
+          }
+        },
+        "E": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 80
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 18
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 113
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 78
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 20
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 6,
+              "1": 8,
+              "10": 2,
+              "11": 8,
+              "12": 5,
+              "13": 8,
+              "14": 3,
+              "15": 6,
+              "16": 6,
+              "17": 4,
+              "18": 2,
+              "2": 2,
+              "20": 3,
+              "21": 2,
+              "22": 2,
+              "23": 1,
+              "24": 2,
+              "25": 2,
+              "26": 1,
+              "28": 2,
+              "29": 2,
+              "3": 8,
+              "30": 1,
+              "31": 3,
+              "36": 1,
+              "4": 5,
+              "5": 9,
+              "6": 9,
+              "7": 7,
+              "8": 10,
+              "9": 6
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 114
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 34
+          }
+        },
+        "F": {
+          "far": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 16,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 97,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 18,
+            "tight": 0
+          },
+          "linked": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 135,
+            "tight": 0
+          },
+          "medium": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 93,
+            "tight": 0
+          },
+          "near": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 27,
+            "tight": 0
+          },
+          "new": {
+            "finite": 0,
+            "hist": {},
+            "hit": 0,
+            "large": 0,
+            "n": 136,
+            "tight": 0
+          },
+          "static": {
+            "finite": 0,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 39,
+            "tight": 0
+          }
+        },
+        "G": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 97
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 17
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 134
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 26
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 42,
+              "1": 25,
+              "10": 2,
+              "11": 1,
+              "12": 1,
+              "13": 2,
+              "14": 2,
+              "16": 1,
+              "17": 2,
+              "2": 18,
+              "27": 1,
+              "3": 9,
+              "4": 11,
+              "5": 9,
+              "6": 3,
+              "7": 6,
+              "8": 1
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 135
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 38
+          }
+        },
+        "H": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 14
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 77,
+            "large": 0,
+            "n": 97,
+            "tight": 53
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 16,
+            "large": 0,
+            "n": 18,
+            "tight": 11
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 110,
+            "large": 0,
+            "n": 135,
+            "tight": 74
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 80,
+            "large": 0,
+            "n": 93,
+            "tight": 51
+          },
+          "near": {
+            "finite": 27,
+            "hit": 15,
+            "large": 0,
+            "n": 27,
+            "tight": 9
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 3,
+              "1": 4,
+              "10": 5,
+              "11": 5,
+              "12": 3,
+              "13": 1,
+              "14": 5,
+              "15": 6,
+              "16": 2,
+              "17": 5,
+              "18": 3,
+              "19": 7,
+              "2": 4,
+              "20": 5,
+              "21": 3,
+              "22": 5,
+              "23": 5,
+              "24": 2,
+              "25": 1,
+              "26": 1,
+              "27": 2,
+              "28": 1,
+              "3": 1,
+              "30": 3,
+              "32": 4,
+              "35": 3,
+              "38": 1,
+              "39": 1,
+              "4": 3,
+              "41": 1,
+              "42": 1,
+              "44": 2,
+              "46": 1,
+              "48": 2,
+              "5": 1,
+              "50": 4,
+              "52": 1,
+              "55": 1,
+              "57": 1,
+              "58": 2,
+              "6": 1,
+              "61": 1,
+              "62": 1,
+              "63": 1,
+              "67": 1,
+              "68": 2,
+              "7": 4,
+              "71": 1,
+              "75": 1,
+              "79": 1,
+              "8": 8,
+              "9": 3
+            },
+            "hit": 111,
+            "large": 0,
+            "n": 136,
+            "tight": 74
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 34,
+            "large": 0,
+            "n": 39,
+            "tight": 21
+          }
+        },
+        "L": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 96
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 17
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 133
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 25
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 5,
+              "1": 7,
+              "10": 5,
+              "11": 4,
+              "12": 1,
+              "13": 3,
+              "14": 3,
+              "15": 1,
+              "18": 1,
+              "2": 12,
+              "23": 1,
+              "27": 1,
+              "3": 11,
+              "4": 17,
+              "5": 19,
+              "6": 17,
+              "7": 14,
+              "8": 7,
+              "9": 7
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 134
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 38
+          }
+        },
+        "P": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 95
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 17
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 135,
+            "large": 0,
+            "n": 135,
+            "tight": 132
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 91
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 26
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 7,
+              "1": 10,
+              "10": 5,
+              "11": 7,
+              "12": 5,
+              "13": 7,
+              "14": 7,
+              "15": 3,
+              "16": 3,
+              "17": 2,
+              "19": 1,
+              "2": 12,
+              "20": 1,
+              "21": 1,
+              "25": 1,
+              "3": 11,
+              "4": 11,
+              "5": 11,
+              "6": 10,
+              "7": 4,
+              "8": 9,
+              "9": 8
+            },
+            "hit": 136,
+            "large": 0,
+            "n": 136,
+            "tight": 133
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 39,
+            "large": 0,
+            "n": 39,
+            "tight": 38
+          }
+        },
+        "S": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 10
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 79
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 10
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 134,
+            "large": 0,
+            "n": 135,
+            "tight": 103
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 92,
+            "large": 0,
+            "n": 93,
+            "tight": 69
+          },
+          "near": {
+            "finite": 27,
+            "hit": 27,
+            "large": 0,
+            "n": 27,
+            "tight": 25
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 2,
+              "1": 5,
+              "10": 9,
+              "11": 7,
+              "12": 7,
+              "13": 6,
+              "14": 5,
+              "15": 2,
+              "16": 3,
+              "17": 4,
+              "18": 5,
+              "19": 10,
+              "2": 10,
+              "20": 4,
+              "21": 10,
+              "22": 4,
+              "23": 1,
+              "24": 1,
+              "25": 1,
+              "26": 1,
+              "27": 2,
+              "28": 1,
+              "29": 1,
+              "3": 1,
+              "32": 1,
+              "33": 2,
+              "34": 1,
+              "38": 1,
+              "4": 5,
+              "40": 1,
+              "5": 1,
+              "6": 4,
+              "7": 6,
+              "8": 8,
+              "9": 4
+            },
+            "hit": 135,
+            "large": 0,
+            "n": 136,
+            "tight": 104
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 38,
+            "large": 0,
+            "n": 39,
+            "tight": 25
+          }
+        },
+        "Z": {
+          "far": {
+            "finite": 16,
+            "hit": 16,
+            "large": 0,
+            "n": 16,
+            "tight": 16
+          },
+          "horizontal": {
+            "finite": 97,
+            "hit": 97,
+            "large": 0,
+            "n": 97,
+            "tight": 91
+          },
+          "initial": {
+            "finite": 18,
+            "hit": 18,
+            "large": 0,
+            "n": 18,
+            "tight": 14
+          },
+          "linked": {
+            "finite": 135,
+            "hit": 125,
+            "large": 0,
+            "n": 135,
+            "tight": 96
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 84,
+            "large": 0,
+            "n": 93,
+            "tight": 69
+          },
+          "near": {
+            "finite": 27,
+            "hit": 26,
+            "large": 0,
+            "n": 27,
+            "tight": 12
+          },
+          "new": {
+            "finite": 136,
+            "hist": {
+              "0": 4,
+              "1": 6,
+              "10": 4,
+              "11": 4,
+              "12": 9,
+              "14": 2,
+              "15": 2,
+              "17": 1,
+              "19": 1,
+              "2": 12,
+              "20": 2,
+              "21": 3,
+              "22": 2,
+              "23": 2,
+              "24": 2,
+              "25": 1,
+              "26": 2,
+              "27": 2,
+              "28": 1,
+              "29": 1,
+              "3": 12,
+              "30": 1,
+              "31": 1,
+              "32": 2,
+              "33": 3,
+              "35": 2,
+              "36": 1,
+              "38": 1,
+              "4": 13,
+              "40": 3,
+              "42": 1,
+              "44": 1,
+              "45": 2,
+              "46": 1,
+              "5": 12,
+              "50": 1,
+              "51": 1,
+              "6": 6,
+              "7": 5,
+              "8": 2,
+              "9": 2
+            },
+            "hit": 126,
+            "large": 0,
+            "n": 136,
+            "tight": 97
+          },
+          "static": {
+            "finite": 30373,
+            "large": 0,
+            "n": 30373
+          },
+          "vertical": {
+            "finite": 39,
+            "hit": 29,
+            "large": 0,
+            "n": 39,
+            "tight": 6
+          }
+        }
+      },
+      "scope": {
+        "eligible": 136,
+        "opportunities": 148,
+        "same": 135,
+        "static": 30373,
+        "tracks": 9
+      }
+    }
+  },
+  "10": {
+    "A": {
+      "behavior": {
+        "covered": 314048,
+        "links": 299171,
+        "methods": {
+          "A_M": {
+            "false_forward": 40,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 6,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 8,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 9,
+              "hit": 160,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 37,
+            "unknown": 66,
+            "withheld": 52
+          },
+          "A_T": {
+            "false_forward": 52,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 9,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 9,
+              "hit": 200,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 37,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "A_T8": {
+            "false_forward": 52,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 9,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 9,
+              "hit": 200,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 37,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_M": {
+            "false_forward": 41,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 2,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 11,
+            "samples": {
+              "ambiguous": 11,
+              "forward": 10,
+              "hit": 172,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 22,
+            "unknown": 72,
+            "withheld": 54
+          },
+          "G_T": {
+            "false_forward": 55,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 2,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 15,
+              "forward": 10,
+              "hit": 212,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 22,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_T8": {
+            "false_forward": 55,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 2,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 15,
+              "forward": 10,
+              "hit": 212,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 22,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_M": {
+            "false_forward": 41,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 10,
+            "samples": {
+              "ambiguous": 7,
+              "forward": 10,
+              "hit": 171,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 34,
+            "unknown": 54,
+            "withheld": 43
+          },
+          "P_T": {
+            "false_forward": 51,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 10,
+              "hit": 204,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 34,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_T8": {
+            "false_forward": 51,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 10,
+              "hit": 204,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 34,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_M": {
+            "false_forward": 39,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 5,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 7,
+            "samples": {
+              "ambiguous": 7,
+              "forward": 6,
+              "hit": 149,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 59,
+            "unknown": 52,
+            "withheld": 42
+          },
+          "S_T": {
+            "false_forward": 50,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 9,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 6,
+              "hit": 180,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 59,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_T8": {
+            "false_forward": 50,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 9,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 6,
+              "hit": 180,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 59,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_M": {
+            "false_forward": 39,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 5,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 6,
+            "samples": {
+              "ambiguous": 5,
+              "forward": 5,
+              "hit": 147,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 61,
+            "unknown": 48,
+            "withheld": 42
+          },
+          "Z_T": {
+            "false_forward": 50,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 8,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 5,
+              "hit": 178,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 61,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_T8": {
+            "false_forward": 50,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 0,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 8,
+            "samples": {
+              "ambiguous": 6,
+              "forward": 5,
+              "hit": 178,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 61,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_M": {
+            "false_forward": 41,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 10,
+            "samples": {
+              "ambiguous": 41,
+              "forward": 14,
+              "hit": 187,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 6,
+            "suppressed": 1,
+            "unknown": 94,
+            "withheld": 60
+          },
+          "raw_T": {
+            "false_forward": 60,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 11,
+            "samples": {
+              "ambiguous": 48,
+              "forward": 14,
+              "hit": 228,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 7,
+            "suppressed": 1,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_T8": {
+            "false_forward": 60,
+            "fp_class": {
+              "forward": 1,
+              "fragment": 1,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 23,
+            "mixed": 0,
+            "pred": 11,
+            "samples": {
+              "ambiguous": 48,
+              "forward": 14,
+              "hit": 228,
+              "obstacle": 0,
+              "stationary": 1
+            },
+            "strict_hits": 7,
+            "suppressed": 1,
+            "unknown": 1,
+            "withheld": 0
+          }
+        },
+        "n": 13,
+        "observations": 299473,
+        "rev": 312,
+        "switches": 0,
+        "tracks": 302
+      },
+      "distances": {
+        "A": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 47
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 61
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 150,
+            "large": 0,
+            "n": 151,
+            "tight": 105
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 78
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 22
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 2,
+              "1": 1,
+              "10": 3,
+              "11": 7,
+              "12": 5,
+              "13": 6,
+              "14": 10,
+              "15": 8,
+              "16": 4,
+              "17": 7,
+              "18": 1,
+              "19": 2,
+              "2": 7,
+              "20": 5,
+              "21": 5,
+              "22": 2,
+              "23": 2,
+              "25": 6,
+              "26": 4,
+              "27": 1,
+              "28": 2,
+              "29": 3,
+              "3": 6,
+              "30": 4,
+              "31": 1,
+              "33": 1,
+              "34": 2,
+              "35": 4,
+              "36": 1,
+              "38": 1,
+              "39": 1,
+              "4": 3,
+              "5": 11,
+              "55": 1,
+              "6": 5,
+              "7": 3,
+              "8": 10,
+              "9": 5
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 152,
+            "tight": 106
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 59
+          }
+        },
+        "B": {
+          "far": {
+            "finite": 6,
+            "hit": 1,
+            "large": 0,
+            "n": 6,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 13,
+            "large": 0,
+            "n": 69,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 56,
+            "large": 0,
+            "n": 89,
+            "tight": 1
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 72,
+            "large": 0,
+            "n": 151,
+            "tight": 3
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 50,
+            "large": 0,
+            "n": 106,
+            "tight": 0
+          },
+          "near": {
+            "finite": 40,
+            "hit": 21,
+            "large": 0,
+            "n": 40,
+            "tight": 3
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "10": 1,
+              "11": 1,
+              "18": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1,
+              "25": 1,
+              "26": 1,
+              "27": 1,
+              "28": 2,
+              "29": 5,
+              "30": 4,
+              "31": 2,
+              "32": 2,
+              "33": 4,
+              "34": 8,
+              "35": 5,
+              "36": 8,
+              "37": 9,
+              "38": 5,
+              "39": 9,
+              "40": 11,
+              "41": 9,
+              "42": 11,
+              "43": 14,
+              "44": 6,
+              "45": 5,
+              "46": 9,
+              "47": 2,
+              "48": 1,
+              "49": 5,
+              "50": 3,
+              "51": 1,
+              "54": 2,
+              "70": 1
+            },
+            "hit": 72,
+            "large": 0,
+            "n": 152,
+            "tight": 3
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 59,
+            "large": 0,
+            "n": 83,
+            "tight": 3
+          }
+        },
+        "C": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 65
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 88
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 150,
+            "large": 0,
+            "n": 151,
+            "tight": 145
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 105
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 35
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 11,
+              "1": 9,
+              "10": 9,
+              "11": 7,
+              "12": 4,
+              "13": 6,
+              "14": 5,
+              "15": 6,
+              "16": 5,
+              "17": 3,
+              "18": 4,
+              "19": 4,
+              "2": 5,
+              "21": 1,
+              "23": 1,
+              "25": 2,
+              "28": 1,
+              "3": 15,
+              "4": 10,
+              "44": 1,
+              "5": 6,
+              "6": 6,
+              "7": 13,
+              "8": 11,
+              "9": 7
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 152,
+            "tight": 146
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 81
+          }
+        },
+        "D": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 46
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 67
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 150,
+            "large": 0,
+            "n": 151,
+            "tight": 111
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 80
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 26
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 3,
+              "1": 5,
+              "10": 2,
+              "11": 6,
+              "12": 5,
+              "13": 7,
+              "14": 8,
+              "15": 2,
+              "16": 7,
+              "17": 6,
+              "18": 5,
+              "19": 2,
+              "2": 4,
+              "20": 2,
+              "21": 4,
+              "22": 6,
+              "23": 1,
+              "24": 2,
+              "26": 5,
+              "27": 4,
+              "28": 2,
+              "29": 2,
+              "3": 8,
+              "30": 2,
+              "31": 2,
+              "32": 3,
+              "33": 1,
+              "34": 2,
+              "35": 1,
+              "4": 6,
+              "5": 9,
+              "54": 1,
+              "6": 8,
+              "7": 6,
+              "8": 9,
+              "9": 4
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 152,
+            "tight": 112
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 66
+          }
+        },
+        "E": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 69,
+            "large": 0,
+            "n": 69,
+            "tight": 63
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 64
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 151,
+            "large": 0,
+            "n": 151,
+            "tight": 91
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 63
+          },
+          "near": {
+            "finite": 40,
+            "hit": 40,
+            "large": 0,
+            "n": 40,
+            "tight": 23
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 7,
+              "1": 3,
+              "10": 5,
+              "11": 4,
+              "12": 3,
+              "13": 5,
+              "14": 7,
+              "16": 4,
+              "17": 8,
+              "18": 5,
+              "19": 1,
+              "2": 5,
+              "20": 4,
+              "21": 4,
+              "22": 4,
+              "23": 5,
+              "24": 5,
+              "25": 7,
+              "26": 7,
+              "27": 3,
+              "28": 5,
+              "29": 7,
+              "3": 2,
+              "30": 2,
+              "31": 3,
+              "32": 2,
+              "34": 1,
+              "39": 1,
+              "4": 6,
+              "5": 4,
+              "6": 7,
+              "7": 4,
+              "8": 9,
+              "9": 3
+            },
+            "hit": 152,
+            "large": 0,
+            "n": 152,
+            "tight": 92
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 29
+          }
+        },
+        "F": {
+          "far": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 6,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 69,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 89,
+            "tight": 0
+          },
+          "linked": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 151,
+            "tight": 0
+          },
+          "medium": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 106,
+            "tight": 0
+          },
+          "near": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 40,
+            "tight": 0
+          },
+          "new": {
+            "finite": 0,
+            "hist": {},
+            "hit": 0,
+            "large": 0,
+            "n": 152,
+            "tight": 0
+          },
+          "static": {
+            "finite": 0,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 83,
+            "tight": 0
+          }
+        },
+        "G": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 69,
+            "large": 0,
+            "n": 69,
+            "tight": 68
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 88
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 151,
+            "large": 0,
+            "n": 151,
+            "tight": 148
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 106
+          },
+          "near": {
+            "finite": 40,
+            "hit": 40,
+            "large": 0,
+            "n": 40,
+            "tight": 37
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 42,
+              "1": 23,
+              "10": 4,
+              "11": 1,
+              "12": 1,
+              "13": 3,
+              "14": 1,
+              "15": 1,
+              "16": 1,
+              "2": 20,
+              "20": 1,
+              "27": 1,
+              "3": 19,
+              "37": 1,
+              "4": 8,
+              "5": 6,
+              "6": 4,
+              "7": 7,
+              "8": 4,
+              "9": 4
+            },
+            "hit": 152,
+            "large": 0,
+            "n": 152,
+            "tight": 149
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 81
+          }
+        },
+        "H": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 2
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 61,
+            "large": 0,
+            "n": 69,
+            "tight": 40
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 77,
+            "large": 0,
+            "n": 89,
+            "tight": 54
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 143,
+            "large": 0,
+            "n": 151,
+            "tight": 112
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 99,
+            "large": 0,
+            "n": 106,
+            "tight": 81
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 30
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 9,
+              "1": 14,
+              "10": 3,
+              "11": 4,
+              "12": 2,
+              "13": 5,
+              "14": 4,
+              "15": 3,
+              "16": 2,
+              "17": 1,
+              "18": 3,
+              "2": 14,
+              "20": 1,
+              "21": 2,
+              "22": 3,
+              "23": 4,
+              "24": 1,
+              "25": 3,
+              "26": 4,
+              "27": 1,
+              "29": 3,
+              "3": 9,
+              "30": 1,
+              "32": 1,
+              "33": 2,
+              "34": 2,
+              "37": 2,
+              "38": 1,
+              "4": 6,
+              "40": 1,
+              "41": 2,
+              "45": 1,
+              "47": 1,
+              "5": 8,
+              "50": 1,
+              "51": 2,
+              "6": 9,
+              "7": 6,
+              "8": 4,
+              "9": 7
+            },
+            "hit": 144,
+            "large": 0,
+            "n": 152,
+            "tight": 113
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 73
+          }
+        },
+        "L": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 65
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 87
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 150,
+            "large": 0,
+            "n": 151,
+            "tight": 145
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 105
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 35
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 3,
+              "1": 8,
+              "10": 13,
+              "11": 14,
+              "12": 8,
+              "13": 12,
+              "14": 8,
+              "15": 13,
+              "16": 4,
+              "17": 7,
+              "18": 1,
+              "19": 1,
+              "2": 8,
+              "23": 2,
+              "24": 1,
+              "26": 1,
+              "27": 1,
+              "3": 5,
+              "4": 5,
+              "45": 1,
+              "5": 6,
+              "6": 8,
+              "7": 4,
+              "8": 9,
+              "9": 9
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 152,
+            "tight": 146
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 81
+          }
+        },
+        "P": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 5
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 63
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 89,
+            "large": 0,
+            "n": 89,
+            "tight": 88
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 150,
+            "large": 0,
+            "n": 151,
+            "tight": 143
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 106,
+            "large": 0,
+            "n": 106,
+            "tight": 104
+          },
+          "near": {
+            "finite": 40,
+            "hit": 39,
+            "large": 0,
+            "n": 40,
+            "tight": 35
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 5,
+              "1": 10,
+              "10": 9,
+              "11": 8,
+              "12": 13,
+              "13": 7,
+              "14": 4,
+              "15": 7,
+              "16": 3,
+              "17": 4,
+              "18": 2,
+              "19": 4,
+              "2": 3,
+              "20": 2,
+              "22": 1,
+              "24": 1,
+              "25": 1,
+              "26": 1,
+              "27": 1,
+              "3": 11,
+              "4": 12,
+              "45": 1,
+              "5": 10,
+              "6": 4,
+              "7": 9,
+              "8": 9,
+              "9": 10
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 152,
+            "tight": 144
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 83,
+            "large": 0,
+            "n": 83,
+            "tight": 81
+          }
+        },
+        "S": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 68,
+            "large": 0,
+            "n": 69,
+            "tight": 59
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 80,
+            "large": 0,
+            "n": 89,
+            "tight": 62
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 134,
+            "large": 0,
+            "n": 151,
+            "tight": 83
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 98,
+            "large": 0,
+            "n": 106,
+            "tight": 64
+          },
+          "near": {
+            "finite": 40,
+            "hit": 31,
+            "large": 0,
+            "n": 40,
+            "tight": 14
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 2,
+              "1": 3,
+              "10": 3,
+              "11": 7,
+              "12": 5,
+              "13": 3,
+              "14": 3,
+              "15": 3,
+              "16": 2,
+              "17": 3,
+              "18": 11,
+              "19": 5,
+              "2": 2,
+              "20": 2,
+              "21": 3,
+              "22": 3,
+              "23": 2,
+              "24": 2,
+              "25": 2,
+              "26": 3,
+              "27": 2,
+              "28": 4,
+              "29": 3,
+              "3": 4,
+              "30": 4,
+              "31": 2,
+              "32": 1,
+              "33": 1,
+              "34": 4,
+              "35": 3,
+              "36": 3,
+              "37": 4,
+              "39": 3,
+              "4": 3,
+              "41": 1,
+              "42": 1,
+              "43": 3,
+              "45": 1,
+              "46": 2,
+              "47": 1,
+              "48": 1,
+              "49": 1,
+              "5": 6,
+              "53": 1,
+              "54": 2,
+              "55": 2,
+              "56": 1,
+              "6": 6,
+              "7": 2,
+              "8": 4,
+              "9": 7
+            },
+            "hit": 135,
+            "large": 0,
+            "n": 152,
+            "tight": 84
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 67,
+            "large": 0,
+            "n": 83,
+            "tight": 25
+          }
+        },
+        "Z": {
+          "far": {
+            "finite": 6,
+            "hit": 6,
+            "large": 0,
+            "n": 6,
+            "tight": 6
+          },
+          "horizontal": {
+            "finite": 69,
+            "hit": 67,
+            "large": 0,
+            "n": 69,
+            "tight": 60
+          },
+          "initial": {
+            "finite": 89,
+            "hit": 77,
+            "large": 0,
+            "n": 89,
+            "tight": 58
+          },
+          "linked": {
+            "finite": 151,
+            "hit": 124,
+            "large": 0,
+            "n": 151,
+            "tight": 75
+          },
+          "medium": {
+            "finite": 106,
+            "hit": 91,
+            "large": 0,
+            "n": 106,
+            "tight": 59
+          },
+          "near": {
+            "finite": 40,
+            "hit": 28,
+            "large": 0,
+            "n": 40,
+            "tight": 11
+          },
+          "new": {
+            "finite": 152,
+            "hist": {
+              "0": 7,
+              "1": 2,
+              "10": 3,
+              "11": 6,
+              "12": 6,
+              "13": 4,
+              "14": 3,
+              "15": 3,
+              "16": 3,
+              "17": 3,
+              "18": 2,
+              "19": 3,
+              "2": 1,
+              "20": 1,
+              "22": 3,
+              "23": 7,
+              "24": 1,
+              "25": 1,
+              "26": 2,
+              "27": 2,
+              "28": 1,
+              "29": 2,
+              "3": 11,
+              "30": 2,
+              "31": 4,
+              "32": 1,
+              "33": 5,
+              "34": 3,
+              "35": 5,
+              "36": 1,
+              "37": 1,
+              "38": 3,
+              "39": 4,
+              "4": 4,
+              "40": 1,
+              "41": 6,
+              "43": 2,
+              "44": 1,
+              "45": 1,
+              "46": 1,
+              "47": 3,
+              "49": 1,
+              "5": 4,
+              "50": 2,
+              "51": 1,
+              "52": 1,
+              "53": 1,
+              "57": 2,
+              "58": 1,
+              "59": 2,
+              "6": 3,
+              "60": 1,
+              "7": 3,
+              "8": 2,
+              "9": 3
+            },
+            "hit": 125,
+            "large": 0,
+            "n": 152,
+            "tight": 76
+          },
+          "static": {
+            "finite": 26642,
+            "large": 0,
+            "n": 26642
+          },
+          "vertical": {
+            "finite": 83,
+            "hit": 58,
+            "large": 0,
+            "n": 83,
+            "tight": 16
+          }
+        }
+      },
+      "scope": {
+        "eligible": 152,
+        "opportunities": 168,
+        "same": 151,
+        "static": 26642,
+        "tracks": 8
+      }
+    }
+  },
+  "11": {
+    "A": {
+      "behavior": {
+        "covered": 326597,
+        "links": 311335,
+        "methods": {
+          "A_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 5,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 35,
+            "unknown": 43,
+            "withheld": 40
+          },
+          "A_T": {
+            "false_forward": 40,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 5,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 35,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "A_T8": {
+            "false_forward": 34,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 5,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 35,
+            "unknown": 8,
+            "withheld": 6
+          },
+          "G_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 34,
+            "unknown": 46,
+            "withheld": 41
+          },
+          "G_T": {
+            "false_forward": 41,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 34,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_T8": {
+            "false_forward": 35,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 340,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 34,
+            "unknown": 8,
+            "withheld": 6
+          },
+          "P_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 337,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 42,
+            "unknown": 38,
+            "withheld": 36
+          },
+          "P_T": {
+            "false_forward": 36,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 337,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 42,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_T8": {
+            "false_forward": 30,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 6,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 9,
+              "forward": 0,
+              "hit": 337,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 7,
+            "suppressed": 42,
+            "unknown": 8,
+            "withheld": 6
+          },
+          "S_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 57,
+            "unknown": 32,
+            "withheld": 30
+          },
+          "S_T": {
+            "false_forward": 30,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 57,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_T8": {
+            "false_forward": 24,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 8,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 8,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 57,
+            "unknown": 8,
+            "withheld": 6
+          },
+          "Z_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 15,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 301,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 90,
+            "unknown": 26,
+            "withheld": 24
+          },
+          "Z_T": {
+            "false_forward": 24,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 15,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 301,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 90,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_T8": {
+            "false_forward": 18,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 8,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 7,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 15,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 301,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 5,
+            "suppressed": 90,
+            "unknown": 8,
+            "withheld": 6
+          },
+          "raw_M": {
+            "false_forward": 6,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 2,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 63,
+              "forward": 0,
+              "hit": 364,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 2,
+            "unknown": 78,
+            "withheld": 43
+          },
+          "raw_T": {
+            "false_forward": 49,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 2,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 63,
+              "forward": 0,
+              "hit": 364,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 2,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_T8": {
+            "false_forward": 49,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 2,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 26,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 63,
+              "forward": 0,
+              "hit": 364,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 2,
+            "unknown": 4,
+            "withheld": 0
+          }
+        },
+        "n": 13,
+        "observations": 311660,
+        "rev": 441,
+        "switches": 0,
+        "tracks": 325
+      },
+      "distances": {
+        "A": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 4
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 113,
+            "large": 0,
+            "n": 115,
+            "tight": 47
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 89
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 212,
+            "large": 0,
+            "n": 214,
+            "tight": 119
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 74
+          },
+          "near": {
+            "finite": 61,
+            "hit": 59,
+            "large": 0,
+            "n": 61,
+            "tight": 41
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 7,
+              "1": 6,
+              "10": 10,
+              "11": 4,
+              "12": 6,
+              "13": 5,
+              "14": 5,
+              "15": 6,
+              "16": 3,
+              "17": 4,
+              "18": 7,
+              "19": 5,
+              "2": 4,
+              "20": 7,
+              "21": 6,
+              "22": 6,
+              "23": 9,
+              "24": 13,
+              "25": 13,
+              "26": 13,
+              "27": 8,
+              "28": 4,
+              "29": 4,
+              "3": 7,
+              "30": 3,
+              "31": 3,
+              "32": 1,
+              "35": 2,
+              "36": 1,
+              "4": 8,
+              "42": 1,
+              "47": 1,
+              "5": 3,
+              "6": 6,
+              "7": 6,
+              "8": 9,
+              "9": 8
+            },
+            "hit": 212,
+            "large": 0,
+            "n": 214,
+            "tight": 119
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 72
+          }
+        },
+        "B": {
+          "far": {
+            "finite": 20,
+            "hit": 0,
+            "large": 0,
+            "n": 20,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 35,
+            "large": 0,
+            "n": 115,
+            "tight": 2
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 71,
+            "large": 0,
+            "n": 105,
+            "tight": 2
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 114,
+            "large": 0,
+            "n": 214,
+            "tight": 10
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 71,
+            "large": 0,
+            "n": 133,
+            "tight": 0
+          },
+          "near": {
+            "finite": 61,
+            "hit": 43,
+            "large": 0,
+            "n": 61,
+            "tight": 10
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "12": 1,
+              "13": 1,
+              "17": 3,
+              "18": 3,
+              "19": 1,
+              "20": 1,
+              "21": 3,
+              "22": 1,
+              "23": 1,
+              "24": 2,
+              "25": 3,
+              "26": 2,
+              "27": 5,
+              "28": 2,
+              "29": 8,
+              "30": 8,
+              "31": 3,
+              "32": 3,
+              "33": 8,
+              "34": 10,
+              "35": 9,
+              "36": 9,
+              "37": 10,
+              "38": 7,
+              "39": 9,
+              "40": 18,
+              "41": 4,
+              "42": 7,
+              "43": 5,
+              "44": 12,
+              "45": 4,
+              "46": 4,
+              "47": 6,
+              "48": 5,
+              "49": 11,
+              "50": 6,
+              "51": 2,
+              "52": 3,
+              "53": 3,
+              "54": 3,
+              "55": 2,
+              "56": 1,
+              "57": 1,
+              "59": 2,
+              "6": 1,
+              "62": 1
+            },
+            "hit": 114,
+            "large": 0,
+            "n": 214,
+            "tight": 10
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 79,
+            "large": 0,
+            "n": 99,
+            "tight": 8
+          }
+        },
+        "C": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 14
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 114,
+            "large": 0,
+            "n": 115,
+            "tight": 90
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 95
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 213,
+            "large": 0,
+            "n": 214,
+            "tight": 186
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 121
+          },
+          "near": {
+            "finite": 61,
+            "hit": 60,
+            "large": 0,
+            "n": 61,
+            "tight": 51
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 16,
+              "1": 12,
+              "10": 7,
+              "11": 6,
+              "12": 8,
+              "13": 10,
+              "14": 12,
+              "15": 12,
+              "16": 12,
+              "17": 10,
+              "18": 7,
+              "19": 10,
+              "2": 11,
+              "20": 6,
+              "21": 7,
+              "22": 2,
+              "23": 4,
+              "24": 3,
+              "25": 2,
+              "27": 1,
+              "29": 1,
+              "3": 9,
+              "30": 1,
+              "4": 8,
+              "41": 1,
+              "5": 9,
+              "6": 9,
+              "7": 9,
+              "8": 4,
+              "9": 5
+            },
+            "hit": 213,
+            "large": 0,
+            "n": 214,
+            "tight": 186
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 96
+          }
+        },
+        "D": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 4
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 112,
+            "large": 0,
+            "n": 115,
+            "tight": 44
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 82
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 210,
+            "large": 0,
+            "n": 214,
+            "tight": 107
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 64
+          },
+          "near": {
+            "finite": 61,
+            "hit": 57,
+            "large": 0,
+            "n": 61,
+            "tight": 39
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 5,
+              "1": 6,
+              "10": 8,
+              "11": 6,
+              "12": 6,
+              "13": 4,
+              "14": 6,
+              "15": 3,
+              "16": 8,
+              "17": 4,
+              "18": 3,
+              "19": 7,
+              "2": 4,
+              "20": 7,
+              "21": 4,
+              "22": 7,
+              "23": 6,
+              "24": 8,
+              "25": 8,
+              "26": 8,
+              "27": 13,
+              "28": 6,
+              "29": 6,
+              "3": 4,
+              "30": 9,
+              "31": 6,
+              "32": 6,
+              "33": 3,
+              "34": 3,
+              "35": 1,
+              "37": 2,
+              "4": 7,
+              "41": 1,
+              "42": 1,
+              "44": 1,
+              "5": 5,
+              "51": 1,
+              "6": 6,
+              "7": 3,
+              "8": 6,
+              "9": 6
+            },
+            "hit": 210,
+            "large": 0,
+            "n": 214,
+            "tight": 107
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 98,
+            "large": 0,
+            "n": 99,
+            "tight": 63
+          }
+        },
+        "E": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 18
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 114,
+            "large": 0,
+            "n": 115,
+            "tight": 70
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 104,
+            "large": 0,
+            "n": 105,
+            "tight": 72
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 213,
+            "large": 0,
+            "n": 214,
+            "tight": 140
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 84
+          },
+          "near": {
+            "finite": 61,
+            "hit": 60,
+            "large": 0,
+            "n": 61,
+            "tight": 38
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 6,
+              "1": 11,
+              "10": 10,
+              "11": 9,
+              "12": 7,
+              "13": 5,
+              "14": 5,
+              "15": 7,
+              "16": 6,
+              "17": 4,
+              "18": 6,
+              "19": 4,
+              "2": 5,
+              "20": 4,
+              "21": 8,
+              "22": 6,
+              "23": 3,
+              "24": 10,
+              "25": 8,
+              "26": 5,
+              "27": 4,
+              "28": 5,
+              "29": 5,
+              "3": 10,
+              "30": 5,
+              "31": 1,
+              "32": 1,
+              "33": 1,
+              "34": 3,
+              "35": 1,
+              "36": 1,
+              "39": 2,
+              "4": 8,
+              "49": 1,
+              "5": 7,
+              "6": 7,
+              "7": 10,
+              "8": 5,
+              "9": 8
+            },
+            "hit": 213,
+            "large": 0,
+            "n": 214,
+            "tight": 140
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 70
+          }
+        },
+        "F": {
+          "far": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 20,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 115,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 105,
+            "tight": 0
+          },
+          "linked": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 214,
+            "tight": 0
+          },
+          "medium": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 133,
+            "tight": 0
+          },
+          "near": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 61,
+            "tight": 0
+          },
+          "new": {
+            "finite": 0,
+            "hist": {},
+            "hit": 0,
+            "large": 0,
+            "n": 214,
+            "tight": 0
+          },
+          "static": {
+            "finite": 0,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 99,
+            "tight": 0
+          }
+        },
+        "G": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 20
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 115,
+            "large": 0,
+            "n": 115,
+            "tight": 112
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 104
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 209
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 133
+          },
+          "near": {
+            "finite": 61,
+            "hit": 61,
+            "large": 0,
+            "n": 61,
+            "tight": 56
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 42,
+              "1": 35,
+              "10": 4,
+              "11": 1,
+              "12": 5,
+              "13": 1,
+              "14": 1,
+              "15": 4,
+              "16": 1,
+              "17": 2,
+              "18": 1,
+              "19": 3,
+              "2": 37,
+              "20": 3,
+              "23": 1,
+              "3": 20,
+              "31": 1,
+              "4": 22,
+              "5": 7,
+              "6": 4,
+              "7": 9,
+              "8": 7,
+              "9": 3
+            },
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 209
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 97
+          }
+        },
+        "H": {
+          "far": {
+            "finite": 20,
+            "hit": 15,
+            "large": 0,
+            "n": 20,
+            "tight": 10
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 89,
+            "large": 0,
+            "n": 115,
+            "tight": 55
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 93,
+            "large": 0,
+            "n": 105,
+            "tight": 78
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 187,
+            "large": 0,
+            "n": 214,
+            "tight": 138
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 115,
+            "large": 0,
+            "n": 133,
+            "tight": 90
+          },
+          "near": {
+            "finite": 61,
+            "hit": 57,
+            "large": 0,
+            "n": 61,
+            "tight": 38
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 10,
+              "1": 2,
+              "10": 6,
+              "11": 9,
+              "12": 17,
+              "13": 11,
+              "14": 8,
+              "15": 8,
+              "16": 8,
+              "17": 8,
+              "18": 8,
+              "19": 4,
+              "2": 8,
+              "20": 7,
+              "21": 4,
+              "22": 4,
+              "23": 2,
+              "24": 4,
+              "25": 7,
+              "26": 3,
+              "27": 4,
+              "28": 2,
+              "29": 5,
+              "3": 3,
+              "30": 1,
+              "31": 1,
+              "32": 1,
+              "33": 1,
+              "35": 1,
+              "38": 2,
+              "4": 4,
+              "40": 1,
+              "41": 1,
+              "42": 1,
+              "43": 2,
+              "45": 3,
+              "46": 1,
+              "47": 1,
+              "48": 2,
+              "49": 1,
+              "5": 4,
+              "50": 2,
+              "51": 1,
+              "52": 2,
+              "53": 1,
+              "55": 2,
+              "56": 2,
+              "57": 1,
+              "58": 1,
+              "6": 4,
+              "61": 1,
+              "67": 1,
+              "7": 6,
+              "8": 7,
+              "9": 3
+            },
+            "hit": 187,
+            "large": 0,
+            "n": 214,
+            "tight": 138
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 98,
+            "large": 0,
+            "n": 99,
+            "tight": 83
+          }
+        },
+        "L": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 15
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 115,
+            "large": 0,
+            "n": 115,
+            "tight": 94
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 98
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 190
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 123
+          },
+          "near": {
+            "finite": 61,
+            "hit": 61,
+            "large": 0,
+            "n": 61,
+            "tight": 52
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 8,
+              "1": 14,
+              "10": 10,
+              "11": 9,
+              "12": 10,
+              "13": 9,
+              "14": 8,
+              "15": 10,
+              "16": 7,
+              "17": 9,
+              "18": 5,
+              "19": 12,
+              "2": 16,
+              "20": 3,
+              "21": 4,
+              "22": 2,
+              "23": 2,
+              "24": 5,
+              "25": 3,
+              "27": 1,
+              "28": 1,
+              "3": 8,
+              "30": 2,
+              "38": 1,
+              "4": 7,
+              "5": 10,
+              "6": 12,
+              "7": 11,
+              "8": 4,
+              "9": 11
+            },
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 190
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 96
+          }
+        },
+        "P": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 15
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 115,
+            "large": 0,
+            "n": 115,
+            "tight": 92
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 105,
+            "large": 0,
+            "n": 105,
+            "tight": 96
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 188
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 133,
+            "large": 0,
+            "n": 133,
+            "tight": 120
+          },
+          "near": {
+            "finite": 61,
+            "hit": 61,
+            "large": 0,
+            "n": 61,
+            "tight": 53
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 11,
+              "1": 11,
+              "10": 8,
+              "11": 4,
+              "12": 8,
+              "13": 10,
+              "14": 6,
+              "15": 4,
+              "16": 6,
+              "17": 8,
+              "18": 8,
+              "19": 9,
+              "2": 11,
+              "20": 5,
+              "21": 1,
+              "22": 3,
+              "23": 4,
+              "24": 2,
+              "25": 3,
+              "26": 2,
+              "27": 1,
+              "28": 1,
+              "3": 16,
+              "30": 1,
+              "31": 2,
+              "34": 1,
+              "4": 11,
+              "5": 14,
+              "6": 6,
+              "7": 13,
+              "8": 17,
+              "9": 7
+            },
+            "hit": 214,
+            "large": 0,
+            "n": 214,
+            "tight": 188
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 99,
+            "large": 0,
+            "n": 99,
+            "tight": 96
+          }
+        },
+        "S": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 19
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 112,
+            "large": 0,
+            "n": 115,
+            "tight": 101
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 98,
+            "large": 0,
+            "n": 105,
+            "tight": 51
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 193,
+            "large": 0,
+            "n": 214,
+            "tight": 138
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 118,
+            "large": 0,
+            "n": 133,
+            "tight": 80
+          },
+          "near": {
+            "finite": 61,
+            "hit": 55,
+            "large": 0,
+            "n": 61,
+            "tight": 39
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 11,
+              "1": 7,
+              "10": 4,
+              "11": 4,
+              "12": 7,
+              "13": 4,
+              "14": 2,
+              "15": 4,
+              "16": 3,
+              "17": 6,
+              "18": 6,
+              "19": 5,
+              "2": 10,
+              "20": 4,
+              "21": 3,
+              "22": 3,
+              "23": 1,
+              "24": 7,
+              "25": 1,
+              "27": 2,
+              "28": 3,
+              "29": 4,
+              "3": 16,
+              "30": 4,
+              "31": 1,
+              "32": 5,
+              "33": 2,
+              "34": 2,
+              "35": 1,
+              "36": 2,
+              "37": 2,
+              "38": 5,
+              "39": 3,
+              "4": 9,
+              "41": 1,
+              "42": 6,
+              "43": 4,
+              "44": 3,
+              "45": 2,
+              "46": 1,
+              "48": 1,
+              "5": 5,
+              "50": 1,
+              "52": 1,
+              "56": 1,
+              "6": 9,
+              "7": 9,
+              "8": 7,
+              "9": 10
+            },
+            "hit": 193,
+            "large": 0,
+            "n": 214,
+            "tight": 138
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 81,
+            "large": 0,
+            "n": 99,
+            "tight": 37
+          }
+        },
+        "Z": {
+          "far": {
+            "finite": 20,
+            "hit": 20,
+            "large": 0,
+            "n": 20,
+            "tight": 20
+          },
+          "horizontal": {
+            "finite": 115,
+            "hit": 112,
+            "large": 0,
+            "n": 115,
+            "tight": 94
+          },
+          "initial": {
+            "finite": 105,
+            "hit": 82,
+            "large": 0,
+            "n": 105,
+            "tight": 51
+          },
+          "linked": {
+            "finite": 214,
+            "hit": 163,
+            "large": 0,
+            "n": 214,
+            "tight": 104
+          },
+          "medium": {
+            "finite": 133,
+            "hit": 95,
+            "large": 0,
+            "n": 133,
+            "tight": 63
+          },
+          "near": {
+            "finite": 61,
+            "hit": 48,
+            "large": 0,
+            "n": 61,
+            "tight": 21
+          },
+          "new": {
+            "finite": 214,
+            "hist": {
+              "0": 5,
+              "1": 7,
+              "10": 5,
+              "11": 4,
+              "12": 2,
+              "13": 11,
+              "14": 3,
+              "15": 9,
+              "16": 13,
+              "17": 5,
+              "18": 5,
+              "19": 7,
+              "2": 1,
+              "20": 10,
+              "21": 6,
+              "22": 1,
+              "23": 3,
+              "24": 3,
+              "25": 1,
+              "26": 1,
+              "27": 2,
+              "28": 4,
+              "29": 6,
+              "3": 4,
+              "30": 3,
+              "31": 4,
+              "32": 1,
+              "33": 2,
+              "34": 2,
+              "35": 5,
+              "36": 2,
+              "38": 1,
+              "39": 2,
+              "4": 7,
+              "40": 3,
+              "41": 6,
+              "42": 1,
+              "43": 5,
+              "44": 3,
+              "45": 1,
+              "46": 1,
+              "47": 3,
+              "48": 3,
+              "49": 6,
+              "5": 3,
+              "51": 1,
+              "52": 5,
+              "53": 4,
+              "54": 3,
+              "55": 2,
+              "56": 1,
+              "58": 1,
+              "6": 4,
+              "60": 1,
+              "62": 1,
+              "7": 3,
+              "8": 1,
+              "9": 5
+            },
+            "hit": 163,
+            "large": 0,
+            "n": 214,
+            "tight": 104
+          },
+          "static": {
+            "finite": 27567,
+            "large": 0,
+            "n": 27567
+          },
+          "vertical": {
+            "finite": 99,
+            "hit": 51,
+            "large": 0,
+            "n": 99,
+            "tight": 10
+          }
+        }
+      },
+      "scope": {
+        "eligible": 214,
+        "opportunities": 234,
+        "same": 214,
+        "static": 27567,
+        "tracks": 23
+      }
+    }
+  },
+  "2": {
+    "A": {
+      "behavior": {
+        "covered": 400595,
+        "links": 381878,
+        "methods": {
+          "A_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 291,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 44,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "A_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 291,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 44,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "A_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 13,
+            "samples": {
+              "ambiguous": 10,
+              "forward": 0,
+              "hit": 291,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 44,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "G_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 306,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 29,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "G_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 306,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 29,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "G_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 306,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 29,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "P_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 304,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 31,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "P_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 304,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 31,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "P_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 4,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 10,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 14,
+            "samples": {
+              "ambiguous": 19,
+              "forward": 0,
+              "hit": 304,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 8,
+            "suppressed": 31,
+            "unknown": 13,
+            "withheld": 0
+          },
+          "S_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 4,
+              "forward": 0,
+              "hit": 275,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 60,
+            "unknown": 12,
+            "withheld": 0
+          },
+          "S_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 4,
+              "forward": 0,
+              "hit": 275,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 60,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "S_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 4,
+              "forward": 0,
+              "hit": 275,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 60,
+            "unknown": 12,
+            "withheld": 0
+          },
+          "Z_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 260,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 75,
+            "unknown": 12,
+            "withheld": 0
+          },
+          "Z_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 260,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 75,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "Z_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 9,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 12,
+            "samples": {
+              "ambiguous": 2,
+              "forward": 0,
+              "hit": 260,
+              "obstacle": 0,
+              "stationary": 0
+            },
+            "strict_hits": 6,
+            "suppressed": 75,
+            "unknown": 12,
+            "withheld": 0
+          },
+          "raw_M": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 13,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 61,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 2
+            },
+            "strict_hits": 10,
+            "suppressed": 7,
+            "unknown": 27,
+            "withheld": 0
+          },
+          "raw_T": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 13,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 67,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 2
+            },
+            "strict_hits": 10,
+            "suppressed": 7,
+            "unknown": 0,
+            "withheld": 0
+          },
+          "raw_T8": {
+            "false_forward": 0,
+            "fp_class": {
+              "forward": 0,
+              "fragment": 3,
+              "identity": 0,
+              "other": 0,
+              "static": 0
+            },
+            "hit": 13,
+            "missed_observations": 17,
+            "mixed": 0,
+            "pred": 16,
+            "samples": {
+              "ambiguous": 67,
+              "forward": 0,
+              "hit": 328,
+              "obstacle": 0,
+              "stationary": 2
+            },
+            "strict_hits": 10,
+            "suppressed": 7,
+            "unknown": 7,
+            "withheld": 0
+          }
+        },
+        "n": 13,
+        "observations": 382133,
+        "rev": 352,
+        "switches": 0,
+        "tracks": 255
+      },
+      "distances": {
+        "A": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 104
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 30
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 158,
+            "large": 0,
+            "n": 159,
+            "tight": 145
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 92
+          },
+          "near": {
+            "finite": 55,
+            "hit": 54,
+            "large": 0,
+            "n": 55,
+            "tight": 42
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 5,
+              "1": 15,
+              "10": 10,
+              "11": 13,
+              "12": 8,
+              "13": 4,
+              "14": 10,
+              "15": 8,
+              "16": 4,
+              "17": 7,
+              "18": 1,
+              "2": 1,
+              "20": 1,
+              "21": 2,
+              "22": 1,
+              "23": 1,
+              "24": 3,
+              "25": 2,
+              "28": 1,
+              "3": 10,
+              "31": 1,
+              "32": 1,
+              "4": 8,
+              "47": 1,
+              "5": 11,
+              "6": 8,
+              "7": 10,
+              "8": 7,
+              "9": 5
+            },
+            "hit": 158,
+            "large": 0,
+            "n": 159,
+            "tight": 145
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 47,
+            "large": 0,
+            "n": 48,
+            "tight": 41
+          }
+        },
+        "B": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 90,
+            "large": 0,
+            "n": 111,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 26,
+            "large": 0,
+            "n": 32,
+            "tight": 0
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 133,
+            "large": 0,
+            "n": 159,
+            "tight": 3
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 84,
+            "large": 0,
+            "n": 93,
+            "tight": 0
+          },
+          "near": {
+            "finite": 55,
+            "hit": 38,
+            "large": 0,
+            "n": 55,
+            "tight": 3
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "12": 1,
+              "14": 1,
+              "17": 1,
+              "20": 1,
+              "22": 2,
+              "23": 2,
+              "24": 4,
+              "25": 2,
+              "26": 5,
+              "27": 2,
+              "28": 3,
+              "29": 4,
+              "30": 5,
+              "31": 15,
+              "32": 11,
+              "33": 12,
+              "34": 12,
+              "35": 12,
+              "36": 13,
+              "37": 14,
+              "38": 3,
+              "39": 8,
+              "40": 4,
+              "41": 5,
+              "42": 5,
+              "43": 3,
+              "44": 1,
+              "46": 1,
+              "47": 2,
+              "49": 1,
+              "50": 1,
+              "51": 1,
+              "54": 1,
+              "56": 1
+            },
+            "hit": 133,
+            "large": 0,
+            "n": 159,
+            "tight": 3
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 43,
+            "large": 0,
+            "n": 48,
+            "tight": 3
+          }
+        },
+        "C": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 109
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 31
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 154
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 55,
+            "hit": 55,
+            "large": 0,
+            "n": 55,
+            "tight": 50
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 20,
+              "1": 12,
+              "10": 5,
+              "11": 3,
+              "12": 4,
+              "13": 4,
+              "14": 2,
+              "15": 1,
+              "18": 3,
+              "19": 3,
+              "2": 19,
+              "20": 1,
+              "23": 1,
+              "27": 2,
+              "29": 1,
+              "3": 14,
+              "4": 18,
+              "5": 10,
+              "6": 12,
+              "7": 9,
+              "8": 11,
+              "9": 4
+            },
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 154
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 48,
+            "large": 0,
+            "n": 48,
+            "tight": 45
+          }
+        },
+        "D": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 104
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 30
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 158,
+            "large": 0,
+            "n": 159,
+            "tight": 145
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 92
+          },
+          "near": {
+            "finite": 55,
+            "hit": 54,
+            "large": 0,
+            "n": 55,
+            "tight": 42
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 8,
+              "1": 8,
+              "10": 7,
+              "11": 13,
+              "12": 6,
+              "13": 8,
+              "14": 5,
+              "15": 9,
+              "16": 5,
+              "17": 2,
+              "18": 1,
+              "2": 13,
+              "20": 2,
+              "21": 1,
+              "22": 1,
+              "23": 4,
+              "24": 1,
+              "25": 1,
+              "27": 1,
+              "3": 9,
+              "30": 2,
+              "4": 6,
+              "48": 1,
+              "5": 9,
+              "6": 10,
+              "7": 6,
+              "8": 10,
+              "9": 10
+            },
+            "hit": 158,
+            "large": 0,
+            "n": 159,
+            "tight": 145
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 47,
+            "large": 0,
+            "n": 48,
+            "tight": 41
+          }
+        },
+        "E": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 108
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 32
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 153
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 55,
+            "hit": 55,
+            "large": 0,
+            "n": 55,
+            "tight": 49
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 14,
+              "1": 19,
+              "10": 8,
+              "11": 6,
+              "12": 7,
+              "13": 2,
+              "14": 2,
+              "15": 2,
+              "16": 1,
+              "17": 2,
+              "18": 1,
+              "2": 21,
+              "20": 3,
+              "21": 2,
+              "3": 8,
+              "35": 1,
+              "4": 14,
+              "5": 12,
+              "6": 10,
+              "7": 10,
+              "8": 8,
+              "9": 6
+            },
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 153
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 48,
+            "large": 0,
+            "n": 48,
+            "tight": 45
+          }
+        },
+        "F": {
+          "far": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 11,
+            "tight": 0
+          },
+          "horizontal": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 111,
+            "tight": 0
+          },
+          "initial": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 32,
+            "tight": 0
+          },
+          "linked": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 159,
+            "tight": 0
+          },
+          "medium": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 93,
+            "tight": 0
+          },
+          "near": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 55,
+            "tight": 0
+          },
+          "new": {
+            "finite": 0,
+            "hist": {},
+            "hit": 0,
+            "large": 0,
+            "n": 159,
+            "tight": 0
+          },
+          "static": {
+            "finite": 0,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 0,
+            "hit": 0,
+            "large": 0,
+            "n": 48,
+            "tight": 0
+          }
+        },
+        "G": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 110
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 32
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 155
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 55,
+            "hit": 55,
+            "large": 0,
+            "n": 55,
+            "tight": 51
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 36,
+              "1": 33,
+              "10": 1,
+              "11": 3,
+              "12": 2,
+              "13": 3,
+              "14": 2,
+              "15": 1,
+              "16": 1,
+              "2": 24,
+              "20": 1,
+              "25": 1,
+              "27": 1,
+              "3": 12,
+              "31": 1,
+              "4": 14,
+              "5": 8,
+              "6": 3,
+              "7": 4,
+              "8": 3,
+              "9": 5
+            },
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 155
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 48,
+            "large": 0,
+            "n": 48,
+            "tight": 45
+          }
+        },
+        "H": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 104,
+            "large": 0,
+            "n": 111,
+            "tight": 68
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 22
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 151,
+            "large": 0,
+            "n": 159,
+            "tight": 104
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 88,
+            "large": 0,
+            "n": 93,
+            "tight": 63
+          },
+          "near": {
+            "finite": 55,
+            "hit": 52,
+            "large": 0,
+            "n": 55,
+            "tight": 30
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 4,
+              "1": 1,
+              "10": 2,
+              "11": 8,
+              "12": 2,
+              "13": 4,
+              "14": 5,
+              "15": 11,
+              "16": 4,
+              "17": 6,
+              "18": 5,
+              "19": 2,
+              "2": 8,
+              "20": 4,
+              "21": 4,
+              "22": 3,
+              "23": 5,
+              "24": 3,
+              "25": 3,
+              "26": 2,
+              "27": 2,
+              "28": 6,
+              "29": 1,
+              "3": 5,
+              "30": 3,
+              "31": 2,
+              "33": 1,
+              "34": 3,
+              "35": 1,
+              "36": 2,
+              "38": 1,
+              "39": 1,
+              "4": 9,
+              "40": 2,
+              "45": 1,
+              "48": 1,
+              "5": 4,
+              "51": 2,
+              "58": 1,
+              "59": 1,
+              "6": 4,
+              "7": 3,
+              "8": 6,
+              "9": 11
+            },
+            "hit": 151,
+            "large": 0,
+            "n": 159,
+            "tight": 104
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 47,
+            "large": 0,
+            "n": 48,
+            "tight": 36
+          }
+        },
+        "L": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 111
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 32
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 156
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 55,
+            "hit": 55,
+            "large": 0,
+            "n": 55,
+            "tight": 52
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 20,
+              "1": 8,
+              "10": 3,
+              "11": 4,
+              "12": 3,
+              "13": 3,
+              "14": 1,
+              "15": 3,
+              "17": 1,
+              "18": 1,
+              "2": 22,
+              "23": 1,
+              "24": 1,
+              "3": 30,
+              "35": 1,
+              "4": 13,
+              "5": 9,
+              "6": 14,
+              "7": 6,
+              "8": 10,
+              "9": 5
+            },
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 156
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 48,
+            "large": 0,
+            "n": 48,
+            "tight": 45
+          }
+        },
+        "P": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 108
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 32
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 153
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 93
+          },
+          "near": {
+            "finite": 55,
+            "hit": 55,
+            "large": 0,
+            "n": 55,
+            "tight": 49
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 21,
+              "1": 16,
+              "10": 8,
+              "11": 5,
+              "12": 2,
+              "13": 3,
+              "15": 2,
+              "16": 2,
+              "18": 1,
+              "19": 1,
+              "2": 25,
+              "20": 1,
+              "21": 1,
+              "23": 1,
+              "25": 2,
+              "27": 1,
+              "3": 12,
+              "4": 18,
+              "5": 9,
+              "6": 7,
+              "7": 8,
+              "8": 6,
+              "9": 7
+            },
+            "hit": 159,
+            "large": 0,
+            "n": 159,
+            "tight": 153
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 48,
+            "large": 0,
+            "n": 48,
+            "tight": 45
+          }
+        },
+        "S": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 111,
+            "large": 0,
+            "n": 111,
+            "tight": 98
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 32,
+            "large": 0,
+            "n": 32,
+            "tight": 27
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 156,
+            "large": 0,
+            "n": 159,
+            "tight": 121
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 93,
+            "large": 0,
+            "n": 93,
+            "tight": 69
+          },
+          "near": {
+            "finite": 55,
+            "hit": 52,
+            "large": 0,
+            "n": 55,
+            "tight": 41
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 11,
+              "1": 2,
+              "10": 4,
+              "11": 10,
+              "12": 6,
+              "13": 5,
+              "14": 7,
+              "15": 8,
+              "16": 5,
+              "17": 3,
+              "18": 2,
+              "19": 4,
+              "2": 7,
+              "20": 3,
+              "21": 3,
+              "22": 2,
+              "23": 3,
+              "24": 3,
+              "25": 3,
+              "26": 2,
+              "27": 2,
+              "28": 1,
+              "3": 4,
+              "30": 1,
+              "31": 2,
+              "32": 1,
+              "33": 2,
+              "34": 3,
+              "35": 3,
+              "36": 1,
+              "4": 9,
+              "42": 1,
+              "44": 1,
+              "47": 1,
+              "5": 9,
+              "6": 4,
+              "7": 8,
+              "8": 6,
+              "9": 7
+            },
+            "hit": 156,
+            "large": 0,
+            "n": 159,
+            "tight": 121
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 45,
+            "large": 0,
+            "n": 48,
+            "tight": 23
+          }
+        },
+        "Z": {
+          "far": {
+            "finite": 11,
+            "hit": 11,
+            "large": 0,
+            "n": 11,
+            "tight": 11
+          },
+          "horizontal": {
+            "finite": 111,
+            "hit": 108,
+            "large": 0,
+            "n": 111,
+            "tight": 97
+          },
+          "initial": {
+            "finite": 32,
+            "hit": 28,
+            "large": 0,
+            "n": 32,
+            "tight": 19
+          },
+          "linked": {
+            "finite": 159,
+            "hit": 139,
+            "large": 0,
+            "n": 159,
+            "tight": 102
+          },
+          "medium": {
+            "finite": 93,
+            "hit": 82,
+            "large": 0,
+            "n": 93,
+            "tight": 65
+          },
+          "near": {
+            "finite": 55,
+            "hit": 46,
+            "large": 0,
+            "n": 55,
+            "tight": 26
+          },
+          "new": {
+            "finite": 159,
+            "hist": {
+              "0": 6,
+              "1": 6,
+              "10": 4,
+              "11": 5,
+              "12": 2,
+              "13": 4,
+              "14": 2,
+              "15": 7,
+              "16": 4,
+              "17": 1,
+              "18": 2,
+              "19": 6,
+              "2": 11,
+              "20": 5,
+              "21": 1,
+              "22": 1,
+              "23": 3,
+              "24": 3,
+              "25": 4,
+              "27": 2,
+              "28": 2,
+              "29": 1,
+              "3": 5,
+              "30": 2,
+              "31": 2,
+              "33": 3,
+              "34": 1,
+              "35": 1,
+              "37": 2,
+              "38": 2,
+              "39": 2,
+              "4": 7,
+              "40": 3,
+              "42": 1,
+              "44": 2,
+              "45": 1,
+              "46": 3,
+              "47": 1,
+              "48": 5,
+              "49": 1,
+              "5": 10,
+              "54": 1,
+              "56": 1,
+              "59": 1,
+              "6": 3,
+              "7": 7,
+              "8": 3,
+              "9": 7
+            },
+            "hit": 139,
+            "large": 0,
+            "n": 159,
+            "tight": 102
+          },
+          "static": {
+            "finite": 34354,
+            "large": 0,
+            "n": 34354
+          },
+          "vertical": {
+            "finite": 48,
+            "hit": 31,
+            "large": 0,
+            "n": 48,
+            "tight": 5
+          }
+        }
+      },
+      "scope": {
+        "eligible": 159,
+        "opportunities": 170,
+        "same": 159,
+        "static": 34354,
+        "tracks": 12
+      }
+    }
+  }
+}
