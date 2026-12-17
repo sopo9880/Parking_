@@ -1,0 +1,134 @@
+{
+  "groups": {
+    "1-0-1": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 26,
+        "ticks": 26,
+        "unique": 1
+      },
+      "fresh": 2,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 74,
+        "ticks": 74,
+        "unique": 2
+      }
+    },
+    "1-1-1": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 86,
+        "ticks": 86,
+        "unique": 2
+      },
+      "fresh": 2,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 61,
+        "ticks": 61,
+        "unique": 2
+      }
+    },
+    "10-0-0": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 108,
+        "ticks": 108,
+        "unique": 4
+      },
+      "fresh": 6,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 274,
+        "ticks": 274,
+        "unique": 6
+      }
+    },
+    "10-0-1": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 86,
+        "ticks": 86,
+        "unique": 3
+      },
+      "fresh": 2,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 55,
+        "ticks": 55,
+        "unique": 2
+      }
+    },
+    "10-1-1": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 37,
+        "ticks": 37,
+        "unique": 1
+      },
+      "fresh": 2,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 73,
+        "ticks": 73,
+        "unique": 2
+      }
+    },
+    "11-0-0": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 97,
+        "ticks": 97,
+        "unique": 5
+      },
+      "fresh": 1,
+      "late": {
+        "clutter": 0,
+        "other": 0,
+        "same": 48,
+        "ticks": 48,
+        "unique": 1
+      }
+    },
+    "11-0-1": {
+      "common": 0,
+      "early": {
+        "clutter": 0,
+        "other": 0,
+        "same": 142,
+        "ticks": 142,
+        "unique": 6
+      },
+      "fresh": 3,
+      "late": {
+        "clutter": 2,
+        "other": 0,
+        "same": 117,
+        "ticks": 119,
+        "unique": 3
+      }
+    }
+  },
+  "verifier": {
+    "post_dw.py": "e840995950074eb6d0d67f17a9d56ade6ab71f96a5cd5739c48c7fafed6001ec",
+    "post_tr.py": "fcd13aa7c93efcfde7c716be1358e5f50b772da70d7761b31b676c7ac6c76724"
+  }
+}

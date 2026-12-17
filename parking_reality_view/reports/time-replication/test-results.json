@@ -1,0 +1,2359 @@
+{
+  "blocks": {
+    "AM": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "near": {
+          "approved": 19,
+          "bad": 0,
+          "good": 19,
+          "held": 5,
+          "n": 24
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 41,
+          "bad": 41,
+          "good": 0,
+          "held": 7,
+          "n": 48
+        },
+        "near": {
+          "approved": 24,
+          "bad": 0,
+          "good": 24,
+          "held": 0,
+          "n": 24
+        },
+        "small": {
+          "approved": 38,
+          "bad": 38,
+          "good": 0,
+          "held": 10,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "near": {
+          "approved": 19,
+          "bad": 0,
+          "good": 19,
+          "held": 5,
+          "n": 24
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 44,
+          "bad": 44,
+          "good": 0,
+          "held": 4,
+          "n": 48
+        },
+        "near": {
+          "approved": 22,
+          "bad": 0,
+          "good": 22,
+          "held": 2,
+          "n": 24
+        },
+        "small": {
+          "approved": 44,
+          "bad": 44,
+          "good": 0,
+          "held": 4,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      }
+    },
+    "PM": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "near": {
+          "approved": 23,
+          "bad": 0,
+          "good": 23,
+          "held": 1,
+          "n": 24
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 1,
+          "bad": 1,
+          "good": 0,
+          "held": 11,
+          "n": 12
+        },
+        "jump": {
+          "approved": 34,
+          "bad": 34,
+          "good": 0,
+          "held": 14,
+          "n": 48
+        },
+        "near": {
+          "approved": 24,
+          "bad": 0,
+          "good": 24,
+          "held": 0,
+          "n": 24
+        },
+        "small": {
+          "approved": 30,
+          "bad": 30,
+          "good": 0,
+          "held": 18,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "near": {
+          "approved": 23,
+          "bad": 0,
+          "good": 23,
+          "held": 1,
+          "n": 24
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 48,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 12,
+          "n": 12
+        },
+        "jump": {
+          "approved": 46,
+          "bad": 46,
+          "good": 0,
+          "held": 2,
+          "n": 48
+        },
+        "near": {
+          "approved": 23,
+          "bad": 0,
+          "good": 23,
+          "held": 1,
+          "n": 24
+        },
+        "small": {
+          "approved": 46,
+          "bad": 46,
+          "good": 0,
+          "held": 2,
+          "n": 48
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 24,
+          "n": 24
+        }
+      }
+    }
+  },
+  "comparison": {
+    "apart": {
+      "H_only": 0,
+      "R_only": 0,
+      "both": 0,
+      "neither": 24
+    },
+    "jump": {
+      "H_only": 0,
+      "R_only": 0,
+      "both": 0,
+      "neither": 96
+    },
+    "near": {
+      "H_only": 0,
+      "R_only": 0,
+      "both": 42,
+      "neither": 6
+    },
+    "small": {
+      "H_only": 0,
+      "R_only": 0,
+      "both": 0,
+      "neither": 96
+    },
+    "swap": {
+      "H_only": 0,
+      "R_only": 0,
+      "both": 0,
+      "neither": 48
+    }
+  },
+  "filtering": {
+    "apart": {
+      "alternative": 0,
+      "approved": 0,
+      "not_proposed": 24,
+      "remote": 0,
+      "sparse": 0
+    },
+    "jump": {
+      "alternative": 0,
+      "approved": 0,
+      "not_proposed": 6,
+      "remote": 0,
+      "sparse": 90
+    },
+    "near": {
+      "alternative": 0,
+      "approved": 42,
+      "not_proposed": 3,
+      "remote": 0,
+      "sparse": 3
+    },
+    "small": {
+      "alternative": 41,
+      "approved": 0,
+      "not_proposed": 6,
+      "remote": 0,
+      "sparse": 49
+    },
+    "swap": {
+      "alternative": 0,
+      "approved": 0,
+      "not_proposed": 48,
+      "remote": 0,
+      "sparse": 0
+    }
+  },
+  "gates": {
+    "apart": true,
+    "coverage": true,
+    "jump": true,
+    "keep": true,
+    "leave": true,
+    "precision": true,
+    "reduction": true,
+    "swap": true
+  },
+  "leave": {
+    "13": 38,
+    "15": 38,
+    "17": 40,
+    "18": 40,
+    "19": 39,
+    "20": 38,
+    "23": 38,
+    "24": 38,
+    "25": 38,
+    "27": 39,
+    "28": 38,
+    "29": 38
+  },
+  "method": {
+    "H": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 24,
+        "n": 24
+      },
+      "jump": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 96,
+        "n": 96
+      },
+      "near": {
+        "approved": 42,
+        "bad": 0,
+        "good": 42,
+        "held": 6,
+        "n": 48
+      },
+      "small": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 96,
+        "n": 96
+      },
+      "swap": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 48,
+        "n": 48
+      }
+    },
+    "P": {
+      "apart": {
+        "approved": 1,
+        "bad": 1,
+        "good": 0,
+        "held": 23,
+        "n": 24
+      },
+      "jump": {
+        "approved": 75,
+        "bad": 75,
+        "good": 0,
+        "held": 21,
+        "n": 96
+      },
+      "near": {
+        "approved": 48,
+        "bad": 0,
+        "good": 48,
+        "held": 0,
+        "n": 48
+      },
+      "small": {
+        "approved": 68,
+        "bad": 68,
+        "good": 0,
+        "held": 28,
+        "n": 96
+      },
+      "swap": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 48,
+        "n": 48
+      }
+    },
+    "R": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 24,
+        "n": 24
+      },
+      "jump": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 96,
+        "n": 96
+      },
+      "near": {
+        "approved": 42,
+        "bad": 0,
+        "good": 42,
+        "held": 6,
+        "n": 48
+      },
+      "small": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 96,
+        "n": 96
+      },
+      "swap": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 48,
+        "n": 48
+      }
+    },
+    "W": {
+      "apart": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 24,
+        "n": 24
+      },
+      "jump": {
+        "approved": 90,
+        "bad": 90,
+        "good": 0,
+        "held": 6,
+        "n": 96
+      },
+      "near": {
+        "approved": 45,
+        "bad": 0,
+        "good": 45,
+        "held": 3,
+        "n": 48
+      },
+      "small": {
+        "approved": 90,
+        "bad": 90,
+        "good": 0,
+        "held": 6,
+        "n": 96
+      },
+      "swap": {
+        "approved": 0,
+        "bad": 0,
+        "good": 0,
+        "held": 48,
+        "n": 48
+      }
+    }
+  },
+  "per_scene": {
+    "13": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "15": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 7,
+          "bad": 7,
+          "good": 0,
+          "held": 1,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "17": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 2,
+          "bad": 0,
+          "good": 2,
+          "held": 2,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 2,
+          "bad": 0,
+          "good": 2,
+          "held": 2,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "18": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 2,
+          "bad": 0,
+          "good": 2,
+          "held": 2,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 2,
+          "bad": 0,
+          "good": 2,
+          "held": 2,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 4,
+          "bad": 4,
+          "good": 0,
+          "held": 4,
+          "n": 8
+        },
+        "near": {
+          "approved": 2,
+          "bad": 0,
+          "good": 2,
+          "held": 2,
+          "n": 4
+        },
+        "small": {
+          "approved": 4,
+          "bad": 4,
+          "good": 0,
+          "held": 4,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "19": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 3,
+          "bad": 0,
+          "good": 3,
+          "held": 1,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 3,
+          "bad": 0,
+          "good": 3,
+          "held": 1,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "20": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 4,
+          "bad": 4,
+          "good": 0,
+          "held": 4,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 4,
+          "bad": 4,
+          "good": 0,
+          "held": 4,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "23": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 2,
+          "bad": 2,
+          "good": 0,
+          "held": 6,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 1,
+          "bad": 1,
+          "good": 0,
+          "held": 7,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "24": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 4,
+          "bad": 4,
+          "good": 0,
+          "held": 4,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "25": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 5,
+          "bad": 5,
+          "good": 0,
+          "held": 3,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "27": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 3,
+          "bad": 0,
+          "good": 3,
+          "held": 1,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 7,
+          "bad": 7,
+          "good": 0,
+          "held": 1,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 3,
+          "bad": 0,
+          "good": 3,
+          "held": 1,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "near": {
+          "approved": 3,
+          "bad": 0,
+          "good": 3,
+          "held": 1,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "28": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 7,
+          "bad": 7,
+          "good": 0,
+          "held": 1,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    },
+    "29": {
+      "H": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "P": {
+        "apart": {
+          "approved": 1,
+          "bad": 1,
+          "good": 0,
+          "held": 1,
+          "n": 2
+        },
+        "jump": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 6,
+          "bad": 6,
+          "good": 0,
+          "held": 2,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "R": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 8,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      },
+      "W": {
+        "apart": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 2,
+          "n": 2
+        },
+        "jump": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "near": {
+          "approved": 4,
+          "bad": 0,
+          "good": 4,
+          "held": 0,
+          "n": 4
+        },
+        "small": {
+          "approved": 8,
+          "bad": 8,
+          "good": 0,
+          "held": 0,
+          "n": 8
+        },
+        "swap": {
+          "approved": 0,
+          "bad": 0,
+          "good": 0,
+          "held": 4,
+          "n": 4
+        }
+      }
+    }
+  },
+  "positive": {
+    "alternative": 0,
+    "first": 3,
+    "geometry": 0,
+    "imprecise": 0,
+    "remote": 0,
+    "sparse": 3,
+    "usable": 42
+  },
+  "replicated": 0
+}

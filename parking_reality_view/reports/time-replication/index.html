@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>TR01 | 두 번째 움직임</title>
+<style>
+:root{--ink:#192f3f;--mute:#54647e;--sea:#12674f;--light:#d3e4fb;--gold:#ffd172;--paper:#f3f5fa;--steel:#c9d2e3;--coral:#b64b21;--blue:#6c50ae}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Noto Sans KR",system-ui,sans-serif;font-size:clamp(15px,1.16vw,20px);letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+button,input{font:inherit;cursor:pointer;color:inherit}
+button{border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible{outline:3px solid #d47c25;outline-offset:4px}
+.shell{max-width:1760px;margin:auto;padding:clamp(18px,2.15vw,44px) clamp(20px,4.3vw,78px) 30px}
+.mast,.tag,.foot,.topline,.ticks,.scrub,.plotHead,.controls,.identity{display:flex;align-items:center;justify-content:space-between;gap:.8em}
+.identity{font-size:.84em;font-weight:700;letter-spacing:.08em}
+.identity .mark{display:inline-block;background:var(--ink);padding:.56em .95em;border-radius:8px;color:white;font-family:Consolas,monospace;letter-spacing:.13em}
+.mast .key{font-size:.88em;color:var(--mute)}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:.48em;margin:1.55em 0 1.4em}
+nav button{text-align:left;padding:.8em .05em;border-top:3px solid var(--steel);font-size:.96em;font-weight:700;color:var(--mute)}
+nav button[aria-current]{border-color:var(--sea);color:var(--sea)}
+nav .n{margin-right:.72em;font:600 .96em Consolas,monospace}
+.topline{align-items:flex-end;margin:.3em 0 1.5em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,3.07vw,56px);letter-spacing:-.058em;line-height:1.25}
+h2{font-size:clamp(22px,2vw,38px);line-height:1.30;letter-spacing:-.05em}
+.options{display:flex;align-items:center;gap:.3em;white-space:nowrap;background:#dee4f0;padding:.3em;border-radius:24px}
+.options button{font-size:.91em;font-weight:700;padding:.56em 1.05em;border-radius:19px;color:#42585d}
+.options button[aria-pressed=true]{color:white;background:var(--sea)}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(12px,1.65vw,30px);align-items:stretch}
+#visual,aside{border-radius:22px;overflow:hidden}
+#visual{position:relative;background:#173342;color:white;height:clamp(380px,30vw,542px);padding:1.35em 1.65em;display:flex;flex-direction:column;justify-content:space-between}
+#visual.showchart{background:white;border:1px solid var(--steel);color:var(--ink);padding:1.7em 2em}
+aside{display:flex;flex-direction:column;background:#e3f3ec;border:1px solid #ccdbee;padding:clamp(22px,2.3vw,42px);justify-content:space-between;gap:1em}
+.tag{color:var(--sea);font-weight:700;font-size:.9em}
+.tag em{font:600 .96em Consolas,monospace;letter-spacing:.04em}
+aside p{font-size:clamp(17px,1.4vw,24px);line-height:1.65;margin-top:.93em;color:#304763}
+#stat{border-top:1px solid #afc2e0;padding-top:1.03em;font-size:1em;font-weight:700;color:#184e4a;line-height:1.48}
+.ticks{font-size:.87em;color:#c1ddd9}
+.tick{font-family:Consolas,monospace;letter-spacing:.03em}
+#status{color:white;font-weight:bold}
+#sketch{width:100%;flex:1;min-height:0}
+.scrub{font-size:.88em;justify-content:flex-start;color:#ebfbf6}
+#scrub{min-width:0;flex:1;accent-color:#69ddff}
+#play{width:4.1em;background:#e7fff7;color:#144441;font-weight:700;padding:.45em .65em;border-radius:7px}
+#plot{height:100%;display:flex;flex-direction:column;justify-content:space-evenly;gap:1.15em}
+.plotHead{font-weight:700;color:var(--mute);border-bottom:1px solid var(--steel);padding-bottom:1em}
+.bar{display:grid;grid-template-columns:minmax(96px,7.2em) minmax(0,1fr) 4.1em 7.9em;align-items:center;gap:.55em}
+.bar strong{font-size:1.07em;text-align:right}
+.bar b{font-size:.98em}
+.bar .count{text-align:right;color:var(--mute);font:600 .98em Consolas,monospace;white-space:nowrap}
+.bg{height:1.08em;background:#e6ebf2;border-radius:.22em;overflow:hidden}
+.fg{display:block;height:100%;background:var(--ink);border-radius:.22em}
+.fg.teal{background:var(--sea)}
+.fg.red{background:var(--coral)}
+.fg.blue{background:var(--blue)}
+.foot{margin-top:1.4em;border-top:1px solid var(--steel);padding-top:1em;color:var(--mute);font-size:.9em;line-height:1.5}
+.controls{white-space:nowrap;font-weight:bold}
+.controls button{padding:.43em .95em;border-radius:20px;border:1px solid #acb9cf;background:white}
+.controls #next{background:var(--ink);border-color:var(--ink);color:white}
+.controls span{font-family:Consolas,monospace;color:var(--ink)}
+[hidden]{display:none!important}
+@media(min-width:1100px) and (min-height:800px){.shell{padding-top:2.5vw}nav{margin:1.65em 0 1.35em}.topline{margin:.4em 0 1.65em}}
+@media(max-width:1160px){main{grid-template-columns:1.55fr 1fr}.topline{align-items:flex-start;flex-direction:column}.shell{padding-inline:2.8vw}.options{align-self:flex-start}nav button{font-size:.88em}.bar{grid-template-columns:6.4em minmax(0,1fr) 4em 7.5em}#visual.showchart{padding:1.25em}}
+@media(max-width:900px){main{grid-template-columns:1fr}.mast .key{display:none}nav{grid-template-columns:repeat(3,1fr);gap:.5em}nav button{padding:.55em 0}.foot{flex-wrap:wrap}.controls{width:100%}#visual{height:auto;min-height:340px}.ticks{flex-wrap:wrap}#sketch{height:clamp(200px,48vw,340px);flex:auto}.shell{padding:20px 4vw}aside p{font-size:17px}#plot{min-height:290px}.options{flex-wrap:wrap}.options button{font-size:.86em}.topline{margin-bottom:.8em}}
+@media(max-width:500px){body{font-size:14px}h1{font-size:25px}.shell{padding:16px 14px}#visual,#visual.showchart{padding:14px;min-height:242px;border-radius:14px}nav{margin:20px 0 12px}nav button{font-size:.83em;letter-spacing:-.05em}nav .n{margin-right:.33em}.mast .identity{font-size:.79em}#sketch{height:48vw;min-height:148px}.scrub{gap:6px;font-size:.83em}.options{gap:1px;white-space:normal;border-radius:16px}.options button{padding:.55em .68em}.bar{grid-template-columns:1fr 4em 7.4em;gap:5px}.bar b{font-size:.93em}.bar .bg{grid-row:2;grid-column:1/4;height:.6em}.bar strong{grid-column:2;grid-row:1}.bar .count{grid-column:3;grid-row:1}aside{padding:18px;border-radius:14px}aside p{font-size:16px}.foot{margin-top:18px}#plot{min-height:245px;gap:1em}.ticks{font-size:.8em}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div class="identity"><span class="mark">TR01</span>주차장 공간 연구 <span> / </span> 시계의 연속성</div><span class="key">← → 장면 이동　·　오프라인 시연</span></header>
+<nav id="tabs" aria-label="장"></nav>
+<div class="topline"><h1 id="title" aria-live="polite"></h1><div class="options" id="choice" aria-label="조건"></div></div>
+<main>
+ <section id="visual" aria-label="결과 도식">
+  <div class="ticks" id="ticks"><span id="status"></span><span class="tick" id="position"></span></div>
+  <svg id="sketch" viewBox="0 0 720 392" role="img" aria-label="앞뒤 두 시간대의 가상 시계 이동">
+   <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#50648d"/></pattern>
+    <symbol id="car" viewBox="-41 -24 82 48">
+     <rect x="-30" y="-23" width="15" height="46" rx="3" fill="#041a22"/><rect x="15" y="-23" width="15" height="46" rx="3" fill="#041a22"/>
+     <rect x="-40" y="-19" rx="10" width="80" height="38" fill="#f7f1de" stroke="#fff" stroke-width="1.5"/>
+     <path d="M-26,-14 L-17,-15 L12,-15 L24,-10 L24,10 L12,15 L-17,15 L-26,14 Z" fill="#355562"/>
+     <rect x="-15" y="-12" width="26" height="24" rx="4" fill="#c7d7d6"/>
+     <path d="M31,-6 L37,0 L31,6" fill="none" stroke="#124c53" stroke-width="3"/>
+     <path d="M38,-15 v8 M38,7 v8" stroke="#ffe17b" stroke-width="4"/>
+     <path d="M-38,-14 v7 M-38,7 v7" stroke="#df6e4d" stroke-width="4"/>
+     <circle cx="0" cy="0" r="4" fill="#0a3442"/>
+    </symbol>
+   </defs>
+   <rect width="720" height="392" fill="url(#dots)" rx="15"/>
+   <g id="trace"></g>
+  </svg>
+  <div class="scrub" id="range"><button id="play">재생</button><input aria-label="합성 경로 재생 위치" id="scrub" type="range" min="0" max="95" value="77"><span>합성 예시</span></div>
+  <div id="plot" hidden></div>
+ </section>
+ <aside><div class="tag"><span id="kind"></span><em id="code"></em></div><div><h2 id="headline"></h2><p id="body"></p></div><div id="stat"></div></aside>
+</main>
+<footer class="foot"><span id="foot">도식은 합성 예시입니다. 원본 영상·개별 주행 기록은 포함하지 않았습니다.</span>
+<div class="controls"><button id="prev" aria-label="이전 장면">← 이전</button><span id="idx"></span><button id="next" aria-label="다음 장면">다음 →</button></div></footer>
+</div>
+<script>
+"use strict";
+const study=[{"name":"두 구간","options":[{"label":"시계 유지","title":"다음 차가 지나가도 시차가 같을까?","headline":"첫 시차를 고정하고 다시 본다","body":"두 가상 화면에서 같은 움직임의 시각이 두 틱 차이 난다. 그 차이를 보정하고 나중 구간에서도 같은 위치에서 같은 방향으로 지나가는지 확인한다.","stat":"한 틱은 0.2초  /  그림은 첫 시차를 보정한 상태","rows":null,"axis":"유효 정합률","note":"적중 / 양성","track":{"first":2,"peaks":0,"pooled":2,"rival":0,"second":2,"verdicts":[1,1,1,1],"votes":28,"weight":7195}},{"label":"시계 급변","title":"중간에만 1.2초 어긋나면","headline":"먼저 본 움직임에 끌리면 놓친다","body":"첫 구간은 2틱, 후속은 8틱 차이다. 첫 구간에 지지가 더 많아 단순 합산은 2틱을 승인한다. 후속 구간만 따로 시험하면 이 승인을 막는다.","stat":"가상 경로  /  첫 구간 90개, 후속 28개 표본","rows":null,"axis":"유효 정합률","note":"적중 / 양성","track":{"first":2,"peaks":355,"pooled":2,"rival":7195,"second":8,"verdicts":[1,1,0,0],"votes":0,"weight":0}},{"label":"관측 공백","title":"후속 화면에 이동이 안 보인다면","headline":"모르는 상태를 그대로 둔다","body":"첫 구간에서 시각을 정확히 맞춰도 뒤의 시계가 그대로라고 단정할 수 없다. 이동이 안 보이면 승인하지 않는다. 차가 사라졌다는 뜻도 아니다.","stat":"관측 공백과 실제 이탈은 다르다","rows":null,"axis":"유효 정합률","note":"적중 / 양성","track":{"first":2,"peaks":355,"pooled":2,"rival":0,"second":0,"verdicts":[1,1,0,0],"votes":0,"weight":0}}]},{"name":"주 시험","options":[{"label":"정상","title":"새로 시험한 8월 주차장 12편","headline":"정상 48쌍 중 42쌍의 위치와 시차가 맞았다","body":"같은 장소의 공개 수치 자료를 세 개의 모의 화면으로 만들었다. 실제 겹치는 두 쌍을 편마다 두 기본 배치로 시험했다.","stat":"정상은 위치 1.25m와 시차 0.2초 이내가 조건","rows":[{"label":"첫 구간","value":0.9375,"display":"93.8%","note":"45/48","mood":"dark"},{"label":"단순 합산","value":1.0,"display":"100.0%","note":"48/48","mood":"red"},{"label":"두 번 승인","value":0.875,"display":"87.5%","note":"42/48","mood":"dark"},{"label":"후속 검사","value":0.875,"display":"87.5%","note":"42/48","mood":"teal"}],"axis":"정상 적중률","note":"적중 / 정상","track":null},{"label":"음성","title":"같이 쓰면 안 되는 조합을 만들었다","headline":"후속 검사의 오승인은 0건이다","body":"공간 분리, 시간 구간 교환, 중간 시계 급변을 따로 시험했다. 중간 고장은 첫 구간만 보는 기준이 알 수 없으므로 두 구간 합산과도 비교한다.","stat":"음성 168건  /  같은 차와 화면이 반복된다","rows":[{"label":"첫 구간","value":0.5357142857142857,"display":"53.6%","note":"90/168","mood":"dark"},{"label":"단순 합산","value":0.4523809523809524,"display":"45.2%","note":"76/168","mood":"red"},{"label":"두 번 승인","value":0.0,"display":"0.0%","note":"0/168","mood":"dark"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/168","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null},{"label":"정밀도","title":"승인한 시계만 따로 확인했다","headline":"승인 42건 중 42건 적중","body":"정상 입력에서 틀린 승인과 음성에서의 승인 모두 실패다. 적게 승인하면 정밀도가 오를 수 있어 정상 적중률과 함께 본다.","stat":"실제 고장 빈도에 따라 승인 정밀도도 달라진다","rows":[{"label":"첫 구간","value":0.3333333333333333,"display":"33.3%","note":"45/135","mood":"dark"},{"label":"단순 합산","value":0.3870967741935484,"display":"38.7%","note":"48/124","mood":"red"},{"label":"두 번 승인","value":1.0,"display":"100.0%","note":"42/42","mood":"dark"},{"label":"후속 검사","value":1.0,"display":"100.0%","note":"42/42","mood":"teal"}],"axis":"승인 정밀도","note":"적중 / 승인","track":null}]},{"name":"고장 대조","options":[{"label":"시계 급변","title":"두 번째 시계가 ±1.2초 바뀌었다","headline":"두 구간을 합치면 고장이 가려진다","body":"서로 겹치는 두 화면의 후속 시계만 앞당기거나 늦췄다. 시차가 두 구간에서 모두 맞아야 하므로 한 고정값을 승인하면 실패다.","stat":"강한 첫 구간과 약한 후속 구간이 섞일 수 있다","rows":[{"label":"첫 구간","value":0.9375,"display":"93.8%","note":"90/96","mood":"dark"},{"label":"단순 합산","value":0.78125,"display":"78.1%","note":"75/96","mood":"red"},{"label":"두 번 승인","value":0.0,"display":"0.0%","note":"0/96","mood":"dark"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/96","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null},{"label":"구간 교환","title":"한 카메라의 두 구간을 바꿔 보았다","headline":"같은 경로라도 시각은 다르다","body":"첫 구간과 그보다 94초 뒤의 구간을 한쪽에서만 뒤집었다. 초기의 정차 배열과 지도상 위치는 그대로다. 같은 길을 지나간 다른 차가 섞일 수 있다.","stat":"겹친 48개 화면 쌍의 시간 대조","rows":[{"label":"첫 구간","value":0.0,"display":"0.0%","note":"0/48","mood":"dark"},{"label":"단순 합산","value":0.0,"display":"0.0%","note":"0/48","mood":"red"},{"label":"두 번 승인","value":0.0,"display":"0.0%","note":"0/48","mood":"dark"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/48","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null},{"label":"분리","title":"좌우의 두 영역은 겹치지 않는다","headline":"정차 배열이 닮아도 공통 시야는 아니다","body":"양쪽 끝의 모의 화면은 같은 주차장에 있지만 서로 보지 못한다. 이 쌍은 같은 시각의 관측이어도 하나의 공간으로 정합해 승인하면 안 된다.","stat":"서로 다른 장소를 확정하는 검사는 아니다","rows":[{"label":"첫 구간","value":0.0,"display":"0.0%","note":"0/24","mood":"dark"},{"label":"단순 합산","value":0.041666666666666664,"display":"4.2%","note":"1/24","mood":"red"},{"label":"두 번 승인","value":0.0,"display":"0.0%","note":"0/24","mood":"dark"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/24","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null}]},{"name":"보류 이유","options":[{"label":"원인","title":"정상이어도 무엇이 부족했을까?","headline":"정상 6쌍은 적중하지 못했다","body":"공간부터 첫 제안과 후속 증거까지 처음 막힌 곳만 집계했다. 반드시 이 이유 하나만 없애면 성공한다는 뜻은 아니다.","stat":"모든 막대의 분모는 정상 48건","rows":[{"label":"공간","value":0.0,"display":"0.0%","note":"0/48","mood":"dark"},{"label":"첫 구간","value":0.0625,"display":"6.2%","note":"3/48","mood":"dark"},{"label":"후속 지지","value":0.0625,"display":"6.2%","note":"3/48","mood":"red"},{"label":"경쟁·시차","value":0.0,"display":"0.0%","note":"0/48","mood":"red"}],"axis":"사유별 비율","note":"건수 / 정상","track":null},{"label":"두 방법","title":"두 번의 승인과 후속 반증은 다르다","headline":"두 방식이 같은 42쌍을 승인했다","body":"두 번 승인은 각 구간에서 따로 최선의 시차를 찾는다. 후속 검사는 처음 제안 근처가 근거리 경쟁과 355개 먼 시간 이동을 이기는지 본다.","stat":"이번에는 간단한 방식과 후속 검사가 동률이다","rows":[{"label":"함께 승인","value":0.875,"display":"87.5%","note":"42/48","mood":"teal"},{"label":"두 번만","value":0.0,"display":"0.0%","note":"0/48","mood":"dark"},{"label":"후속만","value":0.0,"display":"0.0%","note":"0/48","mood":"teal"},{"label":"함께 유보","value":0.125,"display":"12.5%","note":"6/48","mood":"dark"}],"axis":"정상 쌍의 승인","note":"건수 / 정상","track":null},{"label":"차량 대조","title":"두 구간에 같은 차가 반복됐을까?","headline":"새 차량이 지지한 쌍 42/42","body":"모든 판정이 끝난 후에만 원본 차량을 확인했다. 후속 근거 중 이전과 다른 원본 차량이 있는지, 같은 원본 차량도 있는지 따로 봤다.","stat":"두 조건은 중복 가능  /  차량 재식별률이 아니다","rows":[{"label":"새 차량","value":1.0,"display":"100.0%","note":"42/42","mood":"teal"},{"label":"이전 차량","value":0.23809523809523808,"display":"23.8%","note":"10/42","mood":"dark"}],"axis":"근거를 제공한 차량","note":"쌍 / 정상 승인","track":null}]},{"name":"추가 시험","options":[{"label":"작은 변화","title":"시계 변화가 ±0.6초라면","headline":"작은 급변도 고정값으로는 맞지 않는다","body":"두 구간의 시차가 세 틱 벌어지면 각각 한 틱까지 허용해도 동시에 맞는 값은 없다. 이 시험은 본 판정과 분리했다.","stat":"별도 96건  /  ±1.2초 실험과 합산하지 않는다","rows":[{"label":"첫 구간","value":0.9375,"display":"93.8%","note":"90/96","mood":"dark"},{"label":"단순 합산","value":0.7083333333333334,"display":"70.8%","note":"68/96","mood":"red"},{"label":"두 번 승인","value":0.0,"display":"0.0%","note":"0/96","mood":"dark"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/96","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null},{"label":"6월 회귀","title":"이전의 두 실패를 다시 점검했다","headline":"기존 두 오승인 중 2건 보류","body":"전 연구의 시간 오승인 두 건은 이미 알고 있었다. 관측과 첫 구간 판정이 그대로인지 확인한 뒤 후속 검사가 이를 막는지 봤다.","stat":"기존 6월 7편  /  8월의 새 시험과 분리","rows":[{"label":"이전 방식","value":0.07142857142857142,"display":"7.1%","note":"2/28","mood":"red"},{"label":"후속 검사","value":0.0,"display":"0.0%","note":"0/28","mood":"teal"}],"axis":"오승인율 · 낮을수록 좋음","note":"오승인 / 음성","track":null},{"label":"구간 편차","title":"8월 전반부와 후반부를 나눴다","headline":"같은 날에도 이동 근거가 다르다","body":"각각 여섯 편으로 나눠 정상 화면의 적중을 확인했다. 한 편씩 통째로 빼고도 판정이 유지되는지 별도로 검사했다.","stat":"한 편 제외 시 최저 38/44  /  최고 40/44","rows":[{"label":"전반","value":0.7916666666666666,"display":"79.2%","note":"19/24","mood":"teal"},{"label":"후반","value":0.9583333333333334,"display":"95.8%","note":"23/24","mood":"teal"}],"axis":"정상 적중률","note":"적중 / 정상","track":null}]},{"name":"판정","options":[{"label":"사전 기준","title":"오승인과 놓친 정상 쌍을 함께 본다","headline":"세부 조건 9개 중 9개 충족","body":"고장을 잘 막아도 정상 관측을 모두 보류하면 쓸 수 없다. 원래 맞춘 첫 구간 중 70% 이상이 남는지 별도 비교했다.","stat":"세부 조건을 전부 만족해야 연구 후보로 채택","rows":[{"label":"정상 적중","value":0.875,"display":"87.5%","note":"42/48","mood":"teal"},{"label":"첫 적중 보존","value":0.9333333333333333,"display":"93.3%","note":"42/45","mood":"teal"},{"label":"승인 정밀도","value":1.0,"display":"100.0%","note":"42/42","mood":"dark"}],"axis":"성공 비율","note":"분자 / 분모","track":null},{"label":"적용 범위","title":"카메라 정합은 차량 신원이 아니다","headline":"현장에서는 별도 검증이 필요하다","body":"한 장소의 모의 관측이다. 실제 카메라의 가림이나 검출기, 연속적인 시계 변화는 시험하지 않았다. 이 결과만으로 중복 차량을 차감하지 않는다.","stat":"실제 세 CCTV와 Jetson의 성능은 미검증","rows":[{"label":"첫 구간","value":0.9375,"display":"93.8%","note":"45/48","mood":"dark"},{"label":"후속 검사","value":0.875,"display":"87.5%","note":"42/48","mood":"teal"}],"axis":"정상 적중률","note":"적중 / 정상","track":null}]}];
+const el=s=>document.getElementById(s);
+const steps=study.flatMap((a,i)=>a.options.map((o,j)=>[i,j]));
+let page=0,option=0,timer=null;
+function stop(){clearInterval(timer);timer=null;el('play').textContent='재생'}
+function move(t){
+ const ex=study[0].options[option].track;
+ let drawing='';
+ const tag=(x,y,s,c,z=19,where='middle')=>'<text text-anchor="'+where+'" font-size="'+z+'" x="'+x+'" y="'+y+'" fill="'+c+'" font-weight="bold">'+s+'</text>';
+ const rule=(x,y,u,v,c,w=2,d='')=>'<path d="M'+x+' '+y+' L'+u+' '+v+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-dasharray="'+d+'"/>';
+ const car=(x,y)=>'<use href="#car" x="'+(x-25)+'" y="'+(y-15)+'" width="50" height="30"/>';
+ const n=Math.min(1,t/81);
+ function windowPanel(y,late){
+   const color=late&&option!==0?'#ffb389':'#79edcd';
+   const noCar=late&&option===2;
+   const first=ex.first;
+   const lag=late?ex.second:ex.first;
+   const x=170+n*476;
+   const shift=late?(lag-first)*476/27:0;
+   drawing+='<rect x="10" y="'+y+'" width="700" height="151" fill="#203451" rx="16"/>';
+   drawing+=tag(34,y+34,late?'후속 관측':'첫 제안','#eaf5ff',20,'start');
+   drawing+=tag(682,y+34,noCar?'이동 없음':'시차 +'+lag+'틱',color,20,'end');
+   for(let k=0;k<2;k++){
+     const py=y+69+k*51,col=k?color:'#82d5ff',px=k?x-shift:x;
+     drawing+=tag(50,py+6,k?'B':'A',col);
+     drawing+=rule(100,py,677,py,'#90aac8',1.5,'4 7');
+     if(k&&noCar){
+       drawing+=tag(330,py-6,'관측 근거 없음',color,17);
+     }else if(px>=170){
+       drawing+=rule(170,py,px,py,col,3);
+       drawing+=car(px,py);
+     }
+   }
+   drawing+=rule(x,y+87,x,y+139,'#70dfff',1.8,'3 6');
+   if(late&&option===1&&n>.34){
+      drawing+=rule(x-shift,y+93,x,y+93,color,2);
+      drawing+=tag(x-shift*.5,y+88,'6틱',color,16);
+   }
+ }
+ windowPanel(8,false);
+ windowPanel(177,true);
+ drawing+=tag(360,370,['같은 시차 · 두 구간 모두 통과','중간에 1.2초 차이 · 승인 보류','두 번째 근거가 없어 승인 보류'][option],'#effdff',22);
+ el('trace').innerHTML=drawing;
+ el('position').textContent='첫 제안 +'+ex.first+'틱으로 비교';
+ el('status').textContent=['시계 유지','시계 급변','관측 공백'][option];
+ el('status').style.color='#f1fbff';
+ el('scrub').value=t;
+}
+function show(i,j){
+ stop(); page=i;option=j;
+ let v=study[i].options[j],n=steps.findIndex(x=>x[0]===i&&x[1]===j);
+ const two=x=>String(x).padStart(2,'0');
+ el('tabs').innerHTML=study.map((x,k)=>'<button data-page="'+k+'" '+(k===i?'aria-current="page"':'')+'><span class="n">'+two(k+1)+'</span>'+x.name+'</button>').join('');
+ el('choice').innerHTML=study[i].options.map((x,k)=>'<button data-option="'+k+'" aria-pressed="'+(j===k)+'">'+x.label+'</button>').join('');
+ el('title').textContent=v.title;el('headline').textContent=v.headline;el('body').textContent=v.body;el('stat').textContent=v.stat;
+ el('kind').textContent=i===0?'가상 입력 실험':'공개 주차장 주석 기준';
+ el('code').textContent='TR01  /  '+two(i+1)+'.'+(j+1);
+ el('idx').textContent=two(n+1)+' / '+two(steps.length);
+ el('foot').textContent=i===0?"공개 주차장과 무관한 합성 예입니다. 시간 구간별로 이동 길이를 맞춰 그렸습니다.":'공개 주차장의 수치 주석을 투영한 모의 관측입니다. 실제 세 CCTV의 검출 성능이 아닙니다.';
+ for(const k of ['ticks','sketch','range'])el(k).style.display=i===0?'':'none';
+ el('plot').hidden=i===0;
+ el('visual').classList.toggle('showchart',i>0);
+ if(i===0){el('plot').innerHTML='';move(80)}
+ else{
+ el('plot').innerHTML='<div class="plotHead"><span>'+v.axis+'</span><span>'+v.note+'</span></div>'+v.rows.map(v=>'<div class="bar"><b>'+v.label+'</b><div class="bg"><span style="width:'+(v.value*100)+'%" class="fg '+v.mood+'"></span></div><strong>'+v.display+'</strong><span class="count">'+v.note+'</span></div>').join('')}
+}
+function navigate(d){let k=steps.findIndex(x=>x[0]===page&&x[1]===option);show(...steps[(k+d+steps.length)%steps.length])}
+el('tabs').onclick=e=>{let q=e.target.closest('button');if(q)show(+q.dataset.page,0)};
+el('choice').onclick=e=>{let q=e.target.closest('button');if(q)show(page,+q.dataset.option)};
+el('next').onclick=()=>navigate(1);el('prev').onclick=()=>navigate(-1);
+el('scrub').oninput=e=>{stop();move(+e.target.value)};
+el('play').onclick=()=>{if(timer!==null){stop();return}let t=+el('scrub').value;let replay=t>=80&&t<95;if(t>=95)t=0;el('play').textContent="멈춤";timer=setInterval(()=>{move(t++);if(t>95){if(replay){t=0;replay=false}else stop()}},100)};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight')navigate(1);if(e.key==='ArrowLeft')navigate(-1)});
+show(0,0)
+</script>
+</body>
+</html>
