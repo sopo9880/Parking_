@@ -1,0 +1,146 @@
+{
+  "arm": "O",
+  "control": "7afd17bc6b5fa824de4f62fe4785a55bfb155aaaf2c1e07fa66e840249724ed8",
+  "draws_agree": true,
+  "run": {
+    "arm": "D",
+    "batch": 12,
+    "code": {
+      "PROTOCOL_ko.md": "e9bc3a89c28f7a4cbd520d0f021e1705cd2af05fc085a795caec4cceba9d4d5a",
+      "data_ds.py": "0555db93e750b97f3d29fab4d1000af91f2ddcb92996e83419a45e466535c651",
+      "pyramid.py": "684b96ee894270dfa58d812307b5b0e04b8b6aa63fe4face42e78245d287400f",
+      "train_ds.py": "c70bccd355e7d728bf4f9190bf5a0bb2e65ffdf444af30ea1f39d0081e2ef5e2"
+    },
+    "env": {
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "numpy": "2.5.2",
+      "opencv": "5.0.0",
+      "python": "3.12.10",
+      "scipy": "1.18.1",
+      "torch": "2.11.0+cu128",
+      "ultralytics": "8.4.191"
+    },
+    "init": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "log_stride": 200,
+    "loss_cls_giou_positive": [
+      [
+        0.6519756317138672,
+        0.35034987330436707,
+        889.6399536132812
+      ],
+      [
+        0.32353562116622925,
+        0.25131651759147644,
+        889.0349731445312
+      ],
+      [
+        0.2782801389694214,
+        0.2041756957769394,
+        900.7899780273438
+      ],
+      [
+        0.2613005042076111,
+        0.1814439743757248,
+        861.5
+      ],
+      [
+        0.2334732711315155,
+        0.16648384928703308,
+        879.3800048828125
+      ],
+      [
+        0.22668839991092682,
+        0.15291815996170044,
+        834.8899536132812
+      ],
+      [
+        0.20795713365077972,
+        0.14155162870883942,
+        919.2999877929688
+      ],
+      [
+        0.19905135035514832,
+        0.13289375603199005,
+        869.6300048828125
+      ],
+      [
+        0.19156694412231445,
+        0.12498849630355835,
+        928.3999633789062
+      ],
+      [
+        0.18491187691688538,
+        0.12040465325117111,
+        868.8099975585938
+      ],
+      [
+        0.17766430974006653,
+        0.11551197618246078,
+        895.5499877929688
+      ],
+      [
+        0.18125276267528534,
+        0.11589594930410385,
+        866.2649536132812
+      ]
+    ],
+    "params": 11423493,
+    "peak_mb": 793.5517578125,
+    "samples": "8c64971a6a1f99a30e04cbe24c873fc77cbd5da248c69c9f4ae2d59129bdd3ba",
+    "seed": 731729,
+    "split": "c8b858b1b5344ce6b118c0f8452bf90159be64ca74585720a577c7a81d4a85fc",
+    "step_seconds_cumulative": [
+      27.937,
+      35.838,
+      43.597,
+      51.125,
+      58.713,
+      66.283,
+      73.955,
+      81.612,
+      89.25,
+      96.919,
+      104.517,
+      112.087
+    ],
+    "steps": 2400,
+    "used": {
+      "cnr": {
+        "images": 731,
+        "source": "a1255e9ab9abfcc25606548a894e952de85027d1bf3fbad4c542143f216ea41a",
+        "targets": 17531
+      },
+      "pk": {
+        "images": 1532,
+        "source": "fa673f6dc269a0c1417649b3384b1d7caaf0e8a6dd1b793cf4e93dba9ab47126",
+        "targets": 99157
+      }
+    },
+    "weights": "e04405de4f2a342108ce847a4f447caa8dd043c2223b387701e7560b38a56f5e"
+  },
+  "split": {
+    "alias": "O uses the unchanged D function in a separate directory",
+    "cameras": {
+      "cnr-camera-1": 153,
+      "cnr-camera-3": 154,
+      "cnr-camera-5": 156,
+      "cnr-camera-7": 112,
+      "cnr-camera-9": 156
+    },
+    "code": {
+      "PROTOCOL_ko.md": "e9bc3a89c28f7a4cbd520d0f021e1705cd2af05fc085a795caec4cceba9d4d5a",
+      "data_ds.py": "0555db93e750b97f3d29fab4d1000af91f2ddcb92996e83419a45e466535c651"
+    },
+    "days": 10,
+    "decoded": "6984b888328baec1b0fdc992a6cc6fc8a41a1a4a4418c376da7e0d40f6d7dee0",
+    "extra_code": {
+      "CROSSOVER_ko.md": "9a75fcf837c6ffb1c7e82806b4ff66bdc6b17b63f2cd6ccbf0750430bd61d207",
+      "odd_ds.py": "df4fae81d2d3acbd0b9e01b53cebedb046bfb83b68885ed1d598070e7ff01bcf"
+    },
+    "parent": "ac474cd30fa50dda85643fdfe5cd6aaa25c44f3715250e414146ea10646106b9",
+    "pool": 928,
+    "private": "14657ca56d4fee8c761945fa6ae2c43a1956b29edee1f0fb4f12dda62d495b3a",
+    "selected": 731
+  }
+}
