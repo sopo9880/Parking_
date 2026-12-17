@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>AB01 | 같은 차를 두 번 세지 않으려면</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#132e36;--dim:#446068;--pale:#e1eae6;--cool:#007567;--mint:#87f1c1;--coral:#fb946e;--hot:#a83a1d;--paper:#f5f4ed;--cv:#fffefa;--line:#c6d4ce;font-size:clamp(15px,1.22vw,23px)}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif;background:var(--paper);color:var(--ink);word-break:keep-all;line-height:1.5}
+body,button{font-variant-numeric:tabular-nums}button{cursor:pointer;color:inherit;background:none;border:none;font:inherit;font-weight:700;padding:.4rem .95rem;border-radius:3px}button:hover{background:#d8e7df}button:focus-visible{outline:3px solid #bb431d;outline-offset:2px}
+header,footer,.row,.tab,.options,nav,.line,.key,.duo,.tabrow{display:flex;align-items:center;gap:.65rem}
+header,footer{justify-content:space-between}header{height:4.7rem;border-bottom:1px solid var(--line)}.brand{font-size:1.18rem;font-weight:900;letter-spacing:-.045em;white-space:nowrap}.brand b{letter-spacing:.09em;background:var(--ink);color:var(--mint);padding:.28rem .55rem;border-radius:4px;margin-right:.45rem}.wrap{width:min(91.5vw,1680px);margin:auto}
+nav{gap:.12rem;font-size:.9rem}nav button[aria-current=true]{color:white;background:var(--ink)}.eyebrow,.tiny,.dim,small{font-weight:700;color:var(--dim)}.eyebrow{font-size:.83rem;color:var(--cool);letter-spacing:.09em;margin:1.5rem 0 .5rem}.tiny,small{font-size:.84rem}.row,.line,.tabrow{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:2.35rem;letter-spacing:-.075em;line-height:1.24;margin:0 0 .5rem}h2{font-size:1.18rem;letter-spacing:-.04em}.sub{color:var(--dim);font-size:1rem}.options{background:#e0e7e1;padding:.23rem;gap:.1rem;flex-wrap:wrap}.options button{font-size:.93rem;padding:.4rem .75rem}.options button[aria-pressed=true]{background:var(--cv);box-shadow:0 1px 5px #0e453327;color:var(--cool)}
+.tabrow{margin:1.25rem 0 .75rem;min-height:2.65rem}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:1rem;min-height:19rem}.panel{background:var(--cv);border:1px solid var(--line);padding:1.4rem 1.55rem;border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;gap:.8rem}.dark{background:#143941;color:white;border:1px solid var(--ink)}.dark .tiny,.dark small,.dark .dim{color:#bdd2d2}.dark h2{color:#f7fbfa}.dark b,.dark strong{color:var(--mint)}
+.num{font-size:3.8rem;line-height:1.14;font-weight:800;letter-spacing:-.055em;font-family:Arial,sans-serif}.num i{font-style:normal;font-size:1.18rem;margin-left:.45rem;letter-spacing:-.025em;font-family:"Malgun Gothic",sans-serif}.accent{color:var(--cool)}.hot{color:var(--hot)}.dark .hot{color:var(--coral)}.highlight{color:var(--mint)}.meter{height:.75rem;display:flex;background:#e3e7e3;border-radius:2px;overflow:hidden;flex:1}.meter span{display:block;height:100%;background:var(--cool)}.dark .meter{background:#375960}.dark .meter span{background:var(--mint)}.dark .meter .alarm,.meter .alarm{background:var(--coral)}
+.line{display:grid;grid-template-columns:7.5rem 1fr 5rem;gap:.85rem;line-height:1.3rem}.line strong{text-align:right;font-size:1.25rem}.bars{display:grid;gap:.97rem;margin:.3rem 0}.duo{align-items:start;justify-content:space-between}.duo>div{flex:1}.duo .num{font-size:2.5rem}.tag{padding:.2rem .55rem;background:#d6f1e5;color:#075849;font-size:.85rem;font-weight:800;border-radius:4px;white-space:nowrap}
+.note{border-left:.26rem solid #d8744a;padding:.1rem .85rem;margin:1.1rem 0 1.3rem;font-size:1rem;font-weight:650;line-height:1.55}.dot{width:.72rem;height:.72rem;border-radius:100%;background:#4bc491;display:inline-block}.dot.o{background:var(--coral)}.map{display:grid;grid-template-columns:4rem repeat(2,1fr);align-items:center;gap:.65rem;text-align:center;margin:.5rem 0}.cell{padding:.55rem;font-weight:bold;background:#355962;color:white;border-radius:5px}.cell.s{background:#f8bc9d;color:#4d2315}.cell.m{background:var(--mint);color:#15362e}
+footer{border-top:1px solid var(--line);padding-top:.75rem;margin-bottom:.6rem}.pager button{border:1px solid var(--line);padding:.28rem .9rem;background:#fffefa}.pager button:hover{background:var(--pale)}.pager{justify-content:flex-end;font-size:.9rem}.pager b{min-width:3.9rem;text-align:center}
+svg{display:block;width:100%;max-height:12rem}a{color:inherit}button[disabled]{cursor:default}
+@media(max-width:1050px){.wrap{width:94vw}nav button{padding:.4rem .55rem}.grid{grid-template-columns:1.18fr 1fr}.panel{padding:1.15rem}.brand{font-size:1.05rem}.num{font-size:3rem}.line{grid-template-columns:6.7rem 1fr 4.4rem}}
+@media(max-width:830px){header{height:auto;align-items:flex-start;padding:1.15rem 0 .75rem;flex-direction:column;gap:.8rem}nav{display:flex;flex-wrap:wrap;gap:.3rem}nav button{padding:.4rem .5rem}.grid{grid-template-columns:1fr}.tabrow{flex-direction:column;align-items:start}.eyebrow{margin:1rem 0 .4rem}h1{font-size:2.05rem}.panel{padding:1.2rem}.options{flex-wrap:wrap}.options button{padding:.4rem .55rem}.duo .num{font-size:2.25rem}.line{grid-template-columns:6rem 1fr 4.25rem;gap:.4rem}.line strong{font-size:1.15rem}footer{flex-wrap:wrap;margin-bottom:1.4rem}footer .tiny{order:2}footer .pager{width:100%;justify-content:space-between}.wrap{width:91vw}.num{font-size:3.1rem}}
+@media(max-width:420px){.key{flex-wrap:wrap}.grid{gap:.7rem}.panel{padding:1rem}.row{gap:.45rem}h1{font-size:1.85rem}.brand{font-size:1rem}.duo .num{font-size:2.1rem}.num i{font-size:1rem}.tiny,small{font-size:.83rem}.cell{font-size:.9rem;padding:.45rem .3rem}}
+</style>
+<div class="wrap">
+<header><div class="brand"><b>AB01</b>세 화면의 차량 수와 위치</div><nav aria-label="장면"></nav></header>
+<main aria-live="polite"></main>
+<footer><div class="tiny">익명 집계와 합성 예시만 표시합니다. 현장 사진이나 차량 ID는 없습니다.</div><div class="row pager"><button id="prev">← 이전</button><b id="counter"></b><button id="next">다음 →</button></div></footer>
+</div>
+<script type="application/json" id="stats">{"n":11664,"pairs":205740,"gain":696,"seen":16,"ids":36,"times":394,"pairIds":61,"summary":[[2504,0,1212],[1808,0,1092]],"factor":[[1548,1549],[860,0]],"chain":[[22,20,7,0,0,0],[74352,69777,14782,1241,1110,860]],"stress":[860,544,57,220],"site":[2901,78204,0],"invalid":201}</script>
+<script>
+const d=JSON.parse(document.getElementById('stats').textContent);
+const names=['결과','차량 대응','대수 범위','실제 도로','시차·잡음','현장 판단'];
+const main=document.querySelector('main'),nav=document.querySelector('nav'),counter=document.getElementById('counter');
+const f=x=>Number(x).toLocaleString('ko-KR');
+const tiny=t=>'<p class="tiny">'+t+'</p>';
+const num=(v,unit='',color='')=>'<div class="num '+color+'">'+v+(unit?'<i>'+unit+'</i>':'')+'</div>';
+function bars(rows,max,hi=-1){return '<div class="bars">'+rows.map(([label,n],i)=>'<div class="line"><span>'+label+'</span><div class="meter"><span class="'+(i===hi?'alarm':'')+'" style="width:'+100*n/max+'%"></span></div><strong>'+f(n)+'</strong></div>').join('')+'</div>'}
+function card(dark,content){return '<section class="panel '+(dark?'dark':'')+'">'+content+'</section>'}
+function box(label,value,unit=''){return '<div>'+tiny(label)+num(value,unit)+'</div>'}
+function duo(...items){return '<div class="duo">'+items.join('')+'</div>'}
+function head(a,b=''){return '<div class="row"><h2>'+a+'</h2>'+(b?'<span class="tag">'+b+'</span>':'')+'</div>'}
+function pathDiagram(isMoving){
+ let s='<svg viewBox="0 0 620 224" role="img" aria-label="세 시점에서 두 화면의 이동을 비교하는 설명용 합성 그림">';
+ for(let k=0;k<2;k++){
+ let y=58+108*k;
+ s+='<rect x="0" y="'+(y-41)+'" width="620" height="81" rx="10" fill="#244c54"/><text x="18" y="'+(y+6)+'" fill="#eafff8" font-weight="700" font-size="20">화면 '+(k?'B':'A')+'</text><path d="M110 '+y+' H590" stroke="#86a6a4" stroke-dasharray="12 9" stroke-width="2"/>';
+ for(let i=0;i<3;i++){
+ let x= k&&!isMoving ? 343+i*2:149+168*i, off=k&&!isMoving ? 0 : k*17;
+ let color= k&&!isMoving ? '#fb946e' : '#87f1c1';
+ s+='<g transform="translate('+(x+off)+' '+y+')" opacity="'+[.3,.62,1][i]+'"><rect x="-29" y="-17" width="58" height="34" rx="8" fill="'+color+'"/><path d="M-12 -13 H10 L16 -9 V9 L10 13 H-12Z" fill="#123841"/><rect x="-6" y="-12" width="12" height="24" fill="'+color+'"/><path d="M24 -12 V-5 M24 5 V12" stroke="white" stroke-width="4"/></g>';
+ }
+ }
+ return s+'</svg>'
+}
+let scene=0, step=0;
+function draw(n,j=0){
+ scene=(n+names.length)%names.length;step=j;
+ nav.innerHTML=names.map((x,i)=>'<button data-scene="'+i+'" aria-current="'+(i===scene)+'">'+x+'</button>').join('');
+ counter.innerText='0'+(scene+1)+' / 06';
+ let title,sub,label,opts,left,right,note;
+ if(scene===0){
+ title='추가로 맞힌 696쌍, 반복을 빼면 차량 ID는 36개';
+ sub='합성 중첩 장면에서 세 화면을 묶어 셌습니다. 같은 차량이 여러 화면과 시각에서 반복됩니다.';
+ label=f(d.n)+'묶음 · 같은 ID인지 주석으로 확인';opts=['궤적 추가 P','기존 방식 D'];
+ let r=d.summary[j];
+ left=card(true,head('추가 정답을 다시 센 기준','합성 자료')+bars([['세 화면 조합',d.gain],['화면 쌍·시각',d.times],['화면 쌍·ID',d.pairIds],['장면별 ID',d.ids]],d.gain,3)+tiny('장면별 ID 중 '+d.seen+'개는 개발 구간에도 있었습니다. 696대가 새로 발견된 것은 아닙니다.'));
+ right=card(false,head(j?'보수적 위치 연결 D':'이동 궤적을 더한 P')+num(f(r[0]),'맞은 짝','accent')+duo(box('잘못 합친 짝',f(r[1])),box('수량·위치 모두 일치',f(r[2])))+tiny('정답 '+f(d.pairs)+'쌍 중 '+(100*r[0]/d.pairs).toFixed(2)+'%만 찾았습니다.'));
+ note='수량과 위치를 함께 맞힌 묶음은 1,092개에서 1,212개로 늘었지만, 늘어난 120개는 모두 한 도시에서 나왔습니다.';
+ } else if(scene===1){
+ title='세 번 위치가 맞아도, 두 차가 모두 움직였을까?';
+ sub='한 화면의 차와 다른 화면의 차가 같은 곳에 보이는지, 1초 전부터 세 번 확인했습니다.';
+ label='설명용 그림 · 카메라 두 대';opts=['위치만 확인','두 화면 모두 이동'];
+ let r=d.factor[j], total=r[0]+r[1];
+ left=card(true,head('1초 전 → 0.5초 전 → 현재','합성 예시')+pathDiagram(j)+tiny(j?'두 이동 경로가 양방향으로 맞을 때만 후보로 남깁니다.':'위치가 비슷해도 한쪽만 움직이면 같은 차로 보기 어렵습니다.'));
+ right=card(false,head('같은 위치 허용 폭에서 비교')+duo(box('맞은 짝',f(r[0])),box('틀린 짝',f(r[1])))+'<div><div class="meter"><span style="width:'+100*r[0]/total+'%"></span><span class="alarm" style="flex:1"></span></div></div>'+tiny('합성 중첩 자료 · 세 번째 화면을 합치기 전 · 허용 폭은 화면 가로의 1.25%입니다.'));
+ note='이동까지 요구하면 오연결은 사라졌지만, 맞는 짝도 1,548개에서 860개로 줄었습니다. 정지 차량에 적용하기 어렵습니다.';
+ }else if(scene===2){
+ title='같은 차일 수 없는 관측을 가려내면?';sub='세 화면에 두 개씩 보이는 가상의 관측입니다. 움직임을 구분하고, 일치가 확인된 두 쌍만 고정해 보세요.';
+ label='직접 비교 · 실제 현장 대수 아님';opts=['구분 전','정지·이동 구분','두 쌍 연결'];
+ let marks=[['이동','이동'],['정지','정지'],['이동','정지']];
+ let grid=marks.map((row,i)=>'<b>화면 '+['A','B','C'][i]+'</b>'+row.map((m,q)=>'<div class="cell '+(!j?'':m==='이동'?'m':'s')+'">'+(!j?'미상':m)+(j===2?([[' ①',''],[' ②',''],[' ①',' ②']][i][q]):'')+'</div>').join('')).join('');
+ left=card(true,head('화면별 관측','가상 입력')+'<div class="map">'+grid+'</div>'+tiny(j===2?'같은 원 번호는 한 대입니다. 한 화면의 두 차를 하나로 합치지 않습니다.':'화면에서 보이지 않는 차가 추가로 있을 수 있습니다.'));
+ right=card(false,head('관측으로 가능한 대수')+num(['2 ~ 6','4 ~ 6','4'][j],'대','accent')+'<p>'+['두 대가 세 화면에 모두 잡혔거나, 전부 다른 차일 수 있습니다.','A의 이동 두 대와 B의 정지 두 대가 다르다면 적어도 네 대입니다.','C의 두 관측을 각각 A와 B에 연결하면 네 대만 남습니다.'][j]+'</p>');
+ note='하지만 합성 중첩 '+f(d.invalid)+'묶음에서 같은 ID가 한쪽은 이동, 다른 쪽은 정지로 나왔습니다. 대수가 범위에 들어와도 연결 가정은 틀렸습니다.';
+ }else if(scene===3){
+ title='실제 도로에서는 어디서 막혔나?';sub='같은 차량 ID가 두 화면에 기록된 시각을 기준으로, 앞의 조건을 모두 만족한 경우만 아래 단계에 남겼습니다.';
+ label='세 번째 화면의 중복을 제외한 쌍·시각';opts=['실제 도로','합성 중첩'];
+ let a=d.chain[j];
+ left=card(true,head('확인 가능한 짝')+bars(['두 화면에 보임','과거에도 보임','양쪽 이동','현재 위치 일치','세 시점 일치','엄격한 이동 짝'].map((x,i)=>[x,a[i]]),a[0],3));
+ right=card(false,head(j?'합성 교통 · O':'실제 교차로')+num(f(a[3])+' / '+f(a[2]),'','accent')+'<p>'+(j?'합성에서도 두 화면 모두 움직이는 짝 대부분을 같은 위치로 옮기지 못했습니다.':'양쪽 이동으로 표시된 일곱 쌍 중 현재 위치부터 맞춘 쌍은 없었습니다.')+'</p>'+tiny('매 단계의 단위는 차량 대수가 아니라 화면 쌍과 시각입니다.'));
+ note='실제 도로는 같은 시간에 같은 차가 보인 사례가 적습니다. 합계만 쓰면 2,148묶음 중 2,104개가 맞아도 중복 차량은 하나도 찾지 못합니다.';
+ }else if(scene===4){
+ title='0.3초만 어긋나도 860쌍 중 57쌍 수준';sub='합성 중첩의 동일한 시각 범위에서, 기존 위치 변환은 유지하고 관측의 시각이나 좌표만 바꿨습니다.';
+ label='엄격한 이동 조건 V · 개별 민감도 비교';opts=['시차','좌표 잡음'];
+ left=card(true,head('맞은 화면 쌍·시각')+bars(j?[['기준',d.stress[0]],['좌표 잡음',d.stress[3]]]:[['기준',d.stress[0]],['0.1초 어긋남',d.stress[1]],['0.3초 어긋남',d.stress[2]]],d.stress[0],j?1:2)+tiny(j?'가로 864픽셀 기준 표준편차 2픽셀을 매 점과 축에 독립적으로 더했습니다.':'두 번째 화면의 기록만 각각 더 이른 시각의 자료로 바꿨습니다.'));
+ let v=d.stress[j?3:2];right=card(false,head('기준 대비 정답 쌍 수')+num((100*v/d.stress[0]).toFixed(1)+'%','','hot')+'<p>오연결 0건을 유지해도 맞는 짝을 대거 놓칠 수 있습니다.</p>'+tiny('동일한 차의 전후 추적률이나 실제 현장 성능은 아닙니다.'));
+ note='시각부터 독립적으로 확인해야 합니다. 위치 허용 폭을 넓혀 숫자를 맞추는 방식으로는 같은 차인지 보장할 수 없습니다.';
+ }else{
+ title='현장에서는 화면 간 차감을 하지 않습니다';sub='개별 화면 안의 검출 위치는 남기고, 카메라 사이의 공통 위치와 시설 전체 고유 대수는 미확인으로 둡니다.';
+ label='현장 5 Hz · '+f(d.site[0])+'시점 · 저장된 검출만 사용';opts=[];
+ left=card(true,head('동기와 겹침을 확인한 화면 쌍')+num('0 / 3','','highlight')+'<p>두 화면이 동시에 같은 차를 본다는 독립 증거가 없습니다.</p>'+tiny('겹치지 않는다고 결론 내린 것도 아닙니다.'));
+ right=card(false,head('현장 검출 기록')+duo(box('관측 상자 수',f(d.site[1])),box('범위가 좁아진 시점',f(d.site[2])))+'<p>모든 상자가 실제 차 한 대씩이라는 가정도 검증하지 못했습니다.</p>'+tiny('자동 구획이나 시설 대수를 확정하지 않습니다.'));
+ note='다음 검증에는 동기 시각이 확인된 원본 채널, 화면별 독립 대수, 같은 시각에 겹친 차량과 보이지 않는 구역의 별도 기록이 필요합니다.';
+ }
+ main.innerHTML='<div class="eyebrow">PARKING RESEARCH &nbsp; / &nbsp; 0'+(scene+1)+' &nbsp; '+names[scene]+'</div><h1>'+title+'</h1><p class="sub">'+sub+'</p><div class="tabrow"><b>'+label+'</b>'+(opts.length?'<div class="options">'+opts.map((v,i)=>'<button data-choice="'+i+'" aria-pressed="'+(i===step)+'">'+v+'</button>').join('')+'</div>':'<span class="tag">고유 대수 보류</span>')+'</div><div class="grid">'+left+right+'</div><p class="note">'+note+'</p>';
+}
+document.addEventListener('click',e=>{let x=e.target.closest('button');if(!x)return;if(x.hasAttribute('data-choice'))draw(scene,+x.dataset.choice);else{draw(x.hasAttribute('data-scene')?+x.dataset.scene:scene+(x.id==='next'?1:-1));window.scrollTo(0,0)}});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){draw(scene+(e.key==='ArrowRight'?1:-1));window.scrollTo(0,0)}});
+draw(0);
+</script>
+</html>
