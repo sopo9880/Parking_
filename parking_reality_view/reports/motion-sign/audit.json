@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "reference_episodes": 45,
+    "scored_arms": 140,
+    "streams": 16,
+    "time_identity_cells": 1491034,
+    "vehicle_frames": 1394780
+  },
+  "discrepancies": 0,
+  "result": "verified",
+  "statistics": {
+    "paired_intervals": 3,
+    "repetitions": 20000,
+    "tolerance": 1e-12
+  },
+  "test": {
+    "reference_episodes": 319,
+    "scored_arms": 780,
+    "streams": 156,
+    "time_identity_cells": 7683655,
+    "vehicle_frames": 7054581
+  }
+}

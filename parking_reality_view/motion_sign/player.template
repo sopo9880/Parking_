@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>MS01 | 중심점으로 후진을 읽다</title>
+<style>
+:root{--ink:#152c33;--mute:#4a646c;--sea:#006b62;--light:#dae8e5;--gold:#ffd172;--paper:#f7f6f0;--steel:#d4ddd9;--coral:#a94530;--blue:#426aa3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Noto Sans KR",system-ui,sans-serif;font-size:clamp(15px,1.16vw,20px);letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+button,input{font:inherit;cursor:pointer;color:inherit}
+button{border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible{outline:3px solid #d47c25;outline-offset:4px}
+.shell{max-width:1760px;margin:auto;padding:clamp(18px,2.15vw,44px) clamp(20px,4.3vw,78px) 30px}
+.mast,.tag,.foot,.topline,.ticks,.scrub,.plotHead,.controls,.identity{display:flex;align-items:center;justify-content:space-between;gap:.8em}
+.identity{font-size:.84em;font-weight:700;letter-spacing:.08em}
+.identity .mark{display:inline-block;background:var(--ink);padding:.56em .95em;border-radius:8px;color:white;font-family:Consolas,monospace;letter-spacing:.13em}
+.mast .key{font-size:.88em;color:var(--mute)}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:.48em;margin:1.55em 0 1.4em}
+nav button{text-align:left;padding:.8em .05em;border-top:3px solid var(--steel);font-size:.96em;font-weight:700;color:var(--mute)}
+nav button[aria-current]{border-color:var(--sea);color:var(--sea)}
+nav .n{margin-right:.72em;font:600 .96em Consolas,monospace}
+.topline{align-items:flex-end;margin:.3em 0 1.5em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,3.07vw,56px);letter-spacing:-.058em;line-height:1.25}
+h2{font-size:clamp(22px,2vw,38px);line-height:1.30;letter-spacing:-.05em}
+.options{display:flex;align-items:center;gap:.3em;white-space:nowrap;background:#e3e7e1;padding:.3em;border-radius:24px}
+.options button{font-size:.91em;font-weight:700;padding:.56em 1.05em;border-radius:19px;color:#42585d}
+.options button[aria-pressed=true]{color:white;background:var(--sea)}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(12px,1.65vw,30px);align-items:stretch}
+#visual,aside{border-radius:22px;overflow:hidden}
+#visual{position:relative;background:#132f37;color:white;height:clamp(380px,30vw,542px);padding:1.35em 1.65em;display:flex;flex-direction:column;justify-content:space-between}
+#visual.showchart{background:white;border:1px solid var(--steel);color:var(--ink);padding:1.7em 2em}
+aside{display:flex;flex-direction:column;background:#e1ebe6;border:1px solid #cad9d3;padding:clamp(22px,2.3vw,42px);justify-content:space-between;gap:1em}
+.tag{color:var(--sea);font-weight:700;font-size:.9em}
+.tag em{font:600 .96em Consolas,monospace;letter-spacing:.04em}
+aside p{font-size:clamp(17px,1.4vw,24px);line-height:1.65;margin-top:.93em;color:#28474d}
+#stat{border-top:1px solid #b0c5c0;padding-top:1.03em;font-size:1em;font-weight:700;color:#0c5752;line-height:1.48}
+.ticks{font-size:.87em;color:#c1ddd9}
+.tick{font-family:Consolas,monospace;letter-spacing:.03em}
+#status{color:white;font-weight:bold}
+#sketch{width:100%;flex:1;min-height:0}
+.scrub{font-size:.88em;justify-content:flex-start;color:#ebfbf6}
+#scrub{min-width:0;flex:1;accent-color:#75e0bf}
+#play{width:4.1em;background:#e7fff7;color:#144441;font-weight:700;padding:.45em .65em;border-radius:7px}
+#plot{height:100%;display:flex;flex-direction:column;justify-content:space-evenly;gap:1.15em}
+.plotHead{font-weight:700;color:var(--mute);border-bottom:1px solid var(--steel);padding-bottom:1em}
+.bar{display:grid;grid-template-columns:minmax(96px,7.2em) minmax(0,1fr) 4.2em 6.8em;align-items:center;gap:.55em}
+.bar strong{font-size:1.07em;text-align:right}
+.bar b{font-size:.98em}
+.bar .count{text-align:right;color:var(--mute);font:600 .98em Consolas,monospace;white-space:nowrap}
+.bg{height:1.08em;background:#e8edeb;border-radius:.22em;overflow:hidden}
+.fg{display:block;height:100%;background:var(--ink);border-radius:.22em}
+.fg.teal{background:var(--sea)}
+.fg.red{background:var(--coral)}
+.fg.blue{background:var(--blue)}
+.foot{margin-top:1.4em;border-top:1px solid var(--steel);padding-top:1em;color:var(--mute);font-size:.9em;line-height:1.5}
+.controls{white-space:nowrap;font-weight:bold}
+.controls button{padding:.43em .95em;border-radius:20px;border:1px solid #b9c7c4;background:white}
+.controls #next{background:var(--ink);border-color:var(--ink);color:white}
+.controls span{font-family:Consolas,monospace;color:var(--ink)}
+[hidden]{display:none!important}
+@media(min-width:1100px) and (min-height:800px){.shell{padding-top:2.5vw}nav{margin:1.65em 0 1.35em}.topline{margin:.4em 0 1.65em}}
+@media(max-width:1160px){main{grid-template-columns:1.55fr 1fr}.topline{align-items:flex-start;flex-direction:column}.shell{padding-inline:2.8vw}.options{align-self:flex-start}nav button{font-size:.88em}.bar{grid-template-columns:6.4em minmax(0,1fr) 3.8em 6.3em}#visual.showchart{padding:1.25em}}
+@media(max-width:900px){main{grid-template-columns:1fr}.mast .key{display:none}nav{grid-template-columns:repeat(3,1fr);gap:.5em}nav button{padding:.55em 0}.foot{flex-wrap:wrap}.controls{width:100%}#visual{height:auto;min-height:340px}.ticks{flex-wrap:wrap}#sketch{height:clamp(200px,48vw,340px);flex:auto}.shell{padding:20px 4vw}aside p{font-size:17px}#plot{min-height:290px}.options{flex-wrap:wrap}.options button{font-size:.86em}.topline{margin-bottom:.8em}}
+@media(max-width:500px){body{font-size:14px}h1{font-size:25px}.shell{padding:16px 14px}#visual,#visual.showchart{padding:14px;min-height:242px;border-radius:14px}nav{margin:20px 0 12px}nav button{font-size:.83em;letter-spacing:-.05em}nav .n{margin-right:.33em}.mast .identity{font-size:.79em}#sketch{height:48vw;min-height:148px}.scrub{gap:6px;font-size:.83em}.options{gap:1px;white-space:normal;border-radius:16px}.options button{padding:.55em .68em}.bar{grid-template-columns:1fr 4em 6.4em;gap:5px}.bar b{font-size:.93em}.bar .bg{grid-row:2;grid-column:1/4;height:.6em}.bar strong{grid-column:2;grid-row:1}.bar .count{grid-column:3;grid-row:1}aside{padding:18px;border-radius:14px}aside p{font-size:16px}.foot{margin-top:18px}#plot{min-height:245px;gap:1em}.ticks{font-size:.8em}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div class="identity"><span class="mark">MS01</span>주차장 행동 연구 <span> / </span> 후진 구간 판독</div><span class="key">← → 장면 이동　·　오프라인 시연</span></header>
+<nav id="tabs" aria-label="장"></nav>
+<div class="topline"><h1 id="title" aria-live="polite"></h1><div class="options" id="choice" aria-label="조건"></div></div>
+<main>
+ <section id="visual" aria-label="결과 도식">
+  <div class="ticks" id="ticks"><span id="status"></span><span class="tick" id="position"></span></div>
+  <svg id="sketch" viewBox="0 0 720 392" role="img" aria-label="직접 만든 가상 차와 중심점 경로">
+   <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#51737b"/></pattern>
+    <symbol id="car" viewBox="-41 -24 82 48">
+     <rect x="-30" y="-23" width="15" height="46" rx="3" fill="#041a22"/><rect x="15" y="-23" width="15" height="46" rx="3" fill="#041a22"/>
+     <rect x="-40" y="-19" rx="10" width="80" height="38" fill="#f7f1de" stroke="#fff" stroke-width="1.5"/>
+     <path d="M-26,-14 L-17,-15 L12,-15 L24,-10 L24,10 L12,15 L-17,15 L-26,14 Z" fill="#355562"/>
+     <rect x="-15" y="-12" width="26" height="24" rx="4" fill="#c7d7d6"/>
+     <path d="M31,-6 L37,0 L31,6" fill="none" stroke="#124c53" stroke-width="3"/>
+     <path d="M38,-15 v8 M38,7 v8" stroke="#ffe17b" stroke-width="4"/>
+     <path d="M-38,-14 v7 M-38,7 v7" stroke="#df6e4d" stroke-width="4"/>
+     <circle cx="0" cy="0" r="4" fill="#0a3442"/>
+    </symbol>
+   </defs>
+   <rect width="720" height="392" fill="url(#dots)" rx="15"/>
+   <g id="trace"></g>
+  </svg>
+  <div class="scrub" id="range"><button id="play">재생</button><input aria-label="합성 경로 재생 위치" id="scrub" type="range" min="0" max="95" value="77"><span>합성 예시</span></div>
+  <div id="plot" hidden></div>
+ </section>
+ <aside><div class="tag"><span id="kind"></span><em id="code"></em></div><div><h2 id="headline"></h2><p id="body"></p></div><div id="stat"></div></aside>
+</main>
+<footer class="foot"><span id="foot">도식은 합성 예시입니다. 원본 영상·개별 주행 기록은 포함하지 않았습니다.</span>
+<div class="controls"><button id="prev" aria-label="이전 장면">← 이전</button><span id="idx"></span><button id="next" aria-label="다음 장면">다음 →</button></div></footer>
+</div>
+<script>
+"use strict";
+const study=@@DATA@@;
+const el=s=>document.getElementById(s);
+const steps=study.flatMap((a,i)=>a.options.map((o,j)=>[i,j]));
+let page=0,option=0,timer=null;
+function stop(){clearInterval(timer);timer=null;el('play').textContent='재생'}
+function move(t){
+ const h=study[0].options[option].track;
+ const [x,y]=h.xy[t],yaw=h.theta[t]*180/Math.PI;
+ const col={'1':'#62e0b1','-1':'#ffb06a','0':'#dbe8ee','2':'#b8bce4'};
+ const name={'1':'전진 추정','-1':'후진 추정','0':'이동 근거 약함','2':'미확인'};
+ let content='';
+ const path=h.xy.map(v=>v.join(',')).join(' ');
+ function line(off,label,theta){
+  content+='<g transform="translate(0 '+off+')"><polyline points="'+path+'" fill="none" stroke="#75979b" stroke-dasharray="6 9" stroke-width="3" stroke-linecap="round"/>';
+  for(let j=1;j<=t;j++){
+   const a=h.xy[j-1],b=h.xy[j];
+   const lineoff=option===0?(h.m[j]===-1?10:-10):0;
+   content+='<line x1="'+a[0]+'" x2="'+b[0]+'" y1="'+(a[1]+lineoff)+'" y2="'+(b[1]+lineoff)+'" stroke="'+col[h.m[j]]+'" stroke-linecap="round" stroke-width="6"/>';
+  }
+  let q=option===2?95:option===1?360:95;
+  if(option!==1)content+='<text x="'+q+'" y="127" font-size="20" font-weight="bold" fill="#b5d1d4">'+label+'</text>';
+  content+='<g transform="translate('+x+' '+y+') rotate('+theta+')"><use href="#car" x="-48" y="-28" width="96" height="56"/></g></g>';
+ }
+ if(option===2){line(-91,"가정 A　앞으로 이동",0);line(91,"가정 B　뒤로 이동",180)}
+ else if(option===1){line(0,"",yaw);content+='<text x="308" y="205" fill="#cbe1df" font-size="22" text-anchor="middle" font-weight="bold">한 방향으로 회전</text>'}
+ else{line(0,"출발",0);content+='<text x="622" y="127" fill="#c5ddd8" font-size="20" text-anchor="end" font-weight="bold">정지 후 되짚기</text><text x="95" y="297" fill="#62e0b1" font-size="21" font-weight="bold">전진 추정　→</text><text x="622" y="297" text-anchor="end" fill="#ffb06a" font-size="21" font-weight="bold">←　후진 추정</text>'}
+ el('trace').innerHTML=content;
+ el('position').textContent=(t/5).toFixed(1)+' 초 / 19.0 초';
+ el('status').textContent='M 판독　·　'+name[h.m[t]];
+ el('status').style.color=col[h.m[t]];
+ el('scrub').value=t;
+}
+function show(i,j){
+ stop(); page=i;option=j;
+ let v=study[i].options[j],n=steps.findIndex(x=>x[0]===i&&x[1]===j);
+ const two=x=>String(x).padStart(2,'0');
+ el('tabs').innerHTML=study.map((x,k)=>'<button data-page="'+k+'" '+(k===i?'aria-current="page"':'')+'><span class="n">'+two(k+1)+'</span>'+x.name+'</button>').join('');
+ el('choice').innerHTML=study[i].options.map((x,k)=>'<button data-option="'+k+'" aria-pressed="'+(j===k)+'">'+x.label+'</button>').join('');
+ el('title').textContent=v.title;el('headline').textContent=v.headline;el('body').textContent=v.body;el('stat').textContent=v.stat;
+ el('kind').textContent=i===0?'직접 만든 경로':i===4&&j===0?'개발용 세 화면 집계':'공개 주차장 주석 기준';
+ el('code').textContent='MS01  /  '+two(i+1)+'.'+(j+1);
+ el('idx').textContent=two(n+1)+' / '+two(steps.length);
+ el('foot').textContent=i===0?'차체는 설명용입니다. 판독기는 중심점의 위치와 시각만 받습니다.':i===4?'개발 화면에서는 실제 후진 여부를 채점하지 않았습니다.':'공개 DLP 수치 주석을 가상 화면에 투영했습니다. 기어 기록과는 다릅니다.';
+ for(const k of ['ticks','sketch','range'])el(k).style.display=i===0?'':'none';
+ el('plot').hidden=i===0;
+ el('visual').classList.toggle('showchart',i>0);
+ if(i===0){el('plot').innerHTML='';move(j===0?80:67)}
+ else{
+ el('plot').innerHTML='<div class="plotHead"><span>'+v.axis+'</span><span>'+v.note+'</span></div>'+v.rows.map(v=>'<div class="bar"><b>'+v.label+'</b><div class="bg"><span style="width:'+(v.value*100)+'%" class="fg '+v.mood+'"></span></div><strong>'+v.display+'</strong><span class="count">'+v.note+'</span></div>').join('')}
+}
+function navigate(d){let k=steps.findIndex(x=>x[0]===page&&x[1]===option);show(...steps[(k+d+steps.length)%steps.length])}
+el('tabs').onclick=e=>{let q=e.target.closest('button');if(q)show(+q.dataset.page,0)};
+el('choice').onclick=e=>{let q=e.target.closest('button');if(q)show(page,+q.dataset.option)};
+el('next').onclick=()=>navigate(1);el('prev').onclick=()=>navigate(-1);
+el('scrub').oninput=e=>{stop();move(+e.target.value)};
+el('play').onclick=()=>{if(timer!==null){stop();return}let t=+el('scrub').value;if(t>=95)t=0;el('play').textContent="멈춤";timer=setInterval(()=>{move(t++);if(t>95)stop()},100)};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight')navigate(1);if(e.key==='ArrowLeft')navigate(-1)});
+show(0,0)
+</script>
+</body>
+</html>

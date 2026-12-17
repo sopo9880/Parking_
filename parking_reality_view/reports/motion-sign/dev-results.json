@@ -1,0 +1,3617 @@
+{
+  "pooled": {
+    "K": {
+      "A": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            31
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            14
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.6666666666666666,
+        "false_forward": 205,
+        "fp": 17,
+        "fp_class": {
+          "forward": 7,
+          "fragment": 6,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 31,
+        "in_episodes": 1570,
+        "links": 1330019,
+        "miss": 14,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 24,
+          "within_1s": 25
+        },
+        "point_score": {
+          "f1": 0.671830985915493,
+          "fp": 645,
+          "hit": 954,
+          "miss": 287,
+          "n": 1241,
+          "precision": 0.5966228893058161,
+          "pred": 1599,
+          "recall": 0.7687348912167606
+        },
+        "precision": 0.6458333333333334,
+        "pred": 48,
+        "recall": 0.6888888888888889,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 233,
+          "forward": 410,
+          "hit": 954,
+          "obstacle": 0,
+          "stationary": 2
+        },
+        "static": 1382189,
+        "strict_f1": 0.5591397849462365,
+        "strict_hits": 26,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "C": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            21
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            9
+          ],
+          "mid": [
+            17,
+            9
+          ],
+          "short": [
+            11,
+            3
+          ]
+        },
+        "f1": 0.35,
+        "false_forward": 561,
+        "fp": 54,
+        "fp_class": {
+          "forward": 36,
+          "fragment": 13,
+          "identity": 0,
+          "other": 5,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            2
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            19
+          ]
+        },
+        "hit": 21,
+        "in_episodes": 1555,
+        "links": 1330019,
+        "miss": 24,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -1,
+          "prior": 13,
+          "within_1s": 17
+        },
+        "point_score": {
+          "f1": 0.41788958770090845,
+          "fp": 1023,
+          "hit": 598,
+          "miss": 643,
+          "n": 1241,
+          "precision": 0.3689080814312153,
+          "pred": 1621,
+          "recall": 0.48186946011281223
+        },
+        "precision": 0.28,
+        "pred": 75,
+        "recall": 0.4666666666666667,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 206,
+          "forward": 812,
+          "hit": 598,
+          "obstacle": 2,
+          "stationary": 3
+        },
+        "static": 1382189,
+        "strict_f1": 0.25,
+        "strict_hits": 15,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "F": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            0
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            0
+          ],
+          "mid": [
+            17,
+            0
+          ],
+          "short": [
+            11,
+            0
+          ]
+        },
+        "f1": 0.0,
+        "false_forward": 1159,
+        "fp": 0,
+        "fp_class": {
+          "forward": 0,
+          "fragment": 0,
+          "identity": 0,
+          "other": 0,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            0
+          ]
+        },
+        "hit": 0,
+        "in_episodes": 0,
+        "links": 1330019,
+        "miss": 45,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": null,
+          "median_tick": null,
+          "prior": 0,
+          "within_1s": 0
+        },
+        "point_score": {
+          "f1": 0.0,
+          "fp": 0,
+          "hit": 0,
+          "miss": 1241,
+          "n": 1241,
+          "precision": null,
+          "pred": 0,
+          "recall": 0.0
+        },
+        "precision": null,
+        "pred": 0,
+        "recall": 0.0,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 0,
+          "forward": 0,
+          "hit": 0,
+          "obstacle": 0,
+          "stationary": 0
+        },
+        "static": 1382189,
+        "strict_f1": 0.0,
+        "strict_hits": 0,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "M": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7741935483870968,
+        "false_forward": 47,
+        "fp": 12,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1232,
+        "links": 1330019,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8084935897435898,
+          "fp": 246,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.80398406374502,
+          "pred": 1255,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.75,
+        "pred": 48,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 228,
+          "forward": 14,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6236559139784946,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 190,
+        "withheld": 103
+      },
+      "T": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            37
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7872340425531915,
+        "false_forward": 109,
+        "fp": 12,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 37,
+        "in_episodes": 1280,
+        "links": 1330019,
+        "miss": 8,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 28,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8235294117647058,
+          "fp": 259,
+          "hit": 1050,
+          "miss": 191,
+          "n": 1241,
+          "precision": 0.8021390374331551,
+          "pred": 1309,
+          "recall": 0.8460918614020951
+        },
+        "precision": 0.7551020408163265,
+        "pred": 49,
+        "recall": 0.8222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 241,
+          "forward": 14,
+          "hit": 1050,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6382978723404256,
+        "strict_hits": 30,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "T8": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            37
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7872340425531915,
+        "false_forward": 109,
+        "fp": 12,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 37,
+        "in_episodes": 1280,
+        "links": 1330019,
+        "miss": 8,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 28,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8235294117647058,
+          "fp": 259,
+          "hit": 1050,
+          "miss": 191,
+          "n": 1241,
+          "precision": 0.8021390374331551,
+          "pred": 1309,
+          "recall": 0.8460918614020951
+        },
+        "precision": 0.7551020408163265,
+        "pred": 49,
+        "recall": 0.8222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 241,
+          "forward": 14,
+          "hit": 1050,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6382978723404256,
+        "strict_hits": 30,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 12,
+        "withheld": 0
+      },
+      "TM": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7741935483870968,
+        "false_forward": 47,
+        "fp": 12,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1232,
+        "links": 1330019,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8084935897435898,
+          "fp": 246,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.80398406374502,
+          "pred": 1255,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.75,
+        "pred": 48,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 228,
+          "forward": 14,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6236559139784946,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 190,
+        "withheld": 103
+      },
+      "U": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7659574468085106,
+        "false_forward": 150,
+        "fp": 13,
+        "fp_class": {
+          "forward": 2,
+          "fragment": 7,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1239,
+        "links": 1330019,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8049461507778221,
+          "fp": 257,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.7969984202211691,
+          "pred": 1266,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.7346938775510204,
+        "pred": 49,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 237,
+          "forward": 16,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6170212765957447,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      }
+    },
+    "N": {
+      "A": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            31
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            14
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.6739130434782609,
+        "false_forward": 205,
+        "fp": 16,
+        "fp_class": {
+          "forward": 7,
+          "fragment": 6,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 31,
+        "in_episodes": 1563,
+        "links": 1329767,
+        "miss": 14,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 24,
+          "within_1s": 25
+        },
+        "point_score": {
+          "f1": 0.6742049469964664,
+          "fp": 635,
+          "hit": 954,
+          "miss": 287,
+          "n": 1241,
+          "precision": 0.6003775959723097,
+          "pred": 1589,
+          "recall": 0.7687348912167606
+        },
+        "precision": 0.6595744680851063,
+        "pred": 47,
+        "recall": 0.6888888888888889,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 223,
+          "forward": 410,
+          "hit": 954,
+          "obstacle": 0,
+          "stationary": 2
+        },
+        "static": 1382189,
+        "strict_f1": 0.5652173913043478,
+        "strict_hits": 26,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "C": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            21
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            9
+          ],
+          "mid": [
+            17,
+            9
+          ],
+          "short": [
+            11,
+            3
+          ]
+        },
+        "f1": 0.35294117647058826,
+        "false_forward": 560,
+        "fp": 53,
+        "fp_class": {
+          "forward": 37,
+          "fragment": 12,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            2
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            19
+          ]
+        },
+        "hit": 21,
+        "in_episodes": 1540,
+        "links": 1329767,
+        "miss": 24,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -1,
+          "prior": 14,
+          "within_1s": 17
+        },
+        "point_score": {
+          "f1": 0.42197957027122224,
+          "fp": 999,
+          "hit": 599,
+          "miss": 642,
+          "n": 1241,
+          "precision": 0.37484355444305384,
+          "pred": 1598,
+          "recall": 0.48267526188557613
+        },
+        "precision": 0.28378378378378377,
+        "pred": 74,
+        "recall": 0.4666666666666667,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 185,
+          "forward": 809,
+          "hit": 599,
+          "obstacle": 2,
+          "stationary": 3
+        },
+        "static": 1382189,
+        "strict_f1": 0.25210084033613445,
+        "strict_hits": 15,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "F": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            0
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            0
+          ],
+          "mid": [
+            17,
+            0
+          ],
+          "short": [
+            11,
+            0
+          ]
+        },
+        "f1": 0.0,
+        "false_forward": 1159,
+        "fp": 0,
+        "fp_class": {
+          "forward": 0,
+          "fragment": 0,
+          "identity": 0,
+          "other": 0,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            0
+          ]
+        },
+        "hit": 0,
+        "in_episodes": 0,
+        "links": 1329767,
+        "miss": 45,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": null,
+          "median_tick": null,
+          "prior": 0,
+          "within_1s": 0
+        },
+        "point_score": {
+          "f1": 0.0,
+          "fp": 0,
+          "hit": 0,
+          "miss": 1241,
+          "n": 1241,
+          "precision": null,
+          "pred": 0,
+          "recall": 0.0
+        },
+        "precision": null,
+        "pred": 0,
+        "recall": 0.0,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 0,
+          "forward": 0,
+          "hit": 0,
+          "obstacle": 0,
+          "stationary": 0
+        },
+        "static": 1382189,
+        "strict_f1": 0.0,
+        "strict_hits": 0,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "M": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.782608695652174,
+        "false_forward": 47,
+        "fp": 11,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1225,
+        "links": 1329767,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8117457763475463,
+          "fp": 236,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.8104417670682731,
+          "pred": 1245,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.7659574468085106,
+        "pred": 47,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 218,
+          "forward": 14,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6304347826086957,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 199,
+        "withheld": 103
+      },
+      "T": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            37
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7956989247311828,
+        "false_forward": 109,
+        "fp": 11,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 37,
+        "in_episodes": 1273,
+        "links": 1329767,
+        "miss": 8,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 28,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8267716535433071,
+          "fp": 249,
+          "hit": 1050,
+          "miss": 191,
+          "n": 1241,
+          "precision": 0.8083140877598153,
+          "pred": 1299,
+          "recall": 0.8460918614020951
+        },
+        "precision": 0.7708333333333334,
+        "pred": 48,
+        "recall": 0.8222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 231,
+          "forward": 14,
+          "hit": 1050,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6451612903225806,
+        "strict_hits": 30,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "T8": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            37
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7956989247311828,
+        "false_forward": 109,
+        "fp": 11,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            31
+          ]
+        },
+        "hit": 37,
+        "in_episodes": 1273,
+        "links": 1329767,
+        "miss": 8,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 28,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8267716535433071,
+          "fp": 249,
+          "hit": 1050,
+          "miss": 191,
+          "n": 1241,
+          "precision": 0.8083140877598153,
+          "pred": 1299,
+          "recall": 0.8460918614020951
+        },
+        "precision": 0.7708333333333334,
+        "pred": 48,
+        "recall": 0.8222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 231,
+          "forward": 14,
+          "hit": 1050,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6451612903225806,
+        "strict_hits": 30,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 12,
+        "withheld": 0
+      },
+      "TM": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.782608695652174,
+        "false_forward": 47,
+        "fp": 11,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 7,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1225,
+        "links": 1329767,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8117457763475463,
+          "fp": 236,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.8104417670682731,
+          "pred": 1245,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.7659574468085106,
+        "pred": 47,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 218,
+          "forward": 14,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6304347826086957,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 199,
+        "withheld": 103
+      },
+      "U": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            36
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            9
+          ]
+        },
+        "f1": 0.7741935483870968,
+        "false_forward": 150,
+        "fp": 12,
+        "fp_class": {
+          "forward": 2,
+          "fragment": 7,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            6
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            30
+          ]
+        },
+        "hit": 36,
+        "in_episodes": 1232,
+        "links": 1329767,
+        "miss": 9,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 27,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8081698037645174,
+          "fp": 247,
+          "hit": 1009,
+          "miss": 232,
+          "n": 1241,
+          "precision": 0.803343949044586,
+          "pred": 1256,
+          "recall": 0.8130539887187752
+        },
+        "precision": 0.75,
+        "pred": 48,
+        "recall": 0.8,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 227,
+          "forward": 16,
+          "hit": 1009,
+          "obstacle": 0,
+          "stationary": 4
+        },
+        "static": 1382189,
+        "strict_f1": 0.6236559139784946,
+        "strict_hits": 29,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "W0": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            21
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            10
+          ],
+          "mid": [
+            17,
+            10
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.5526315789473685,
+        "false_forward": 255,
+        "fp": 10,
+        "fp_class": {
+          "forward": 2,
+          "fragment": 7,
+          "identity": 0,
+          "other": 1,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            21
+          ]
+        },
+        "hit": 21,
+        "in_episodes": 738,
+        "links": 1329767,
+        "miss": 24,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -1,
+          "prior": 12,
+          "within_1s": 19
+        },
+        "point_score": {
+          "f1": 0.6452251360712519,
+          "fp": 128,
+          "hit": 652,
+          "miss": 589,
+          "n": 1241,
+          "precision": 0.8358974358974359,
+          "pred": 780,
+          "recall": 0.5253827558420628
+        },
+        "precision": 0.6774193548387096,
+        "pred": 31,
+        "recall": 0.4666666666666667,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 104,
+          "forward": 24,
+          "hit": 652,
+          "obstacle": 0,
+          "stationary": 0
+        },
+        "static": 1382189,
+        "strict_f1": 0.47368421052631576,
+        "strict_hits": 18,
+        "suppressed": 79,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 490,
+        "withheld": 184
+      },
+      "W2": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            22
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            10
+          ],
+          "mid": [
+            17,
+            10
+          ],
+          "short": [
+            11,
+            2
+          ]
+        },
+        "f1": 0.5866666666666667,
+        "false_forward": 295,
+        "fp": 8,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 5,
+          "identity": 0,
+          "other": 2,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            1
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            21
+          ]
+        },
+        "hit": 22,
+        "in_episodes": 817,
+        "links": 1329767,
+        "miss": 23,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 19,
+          "within_1s": 20
+        },
+        "point_score": {
+          "f1": 0.6573628488931665,
+          "fp": 154,
+          "hit": 683,
+          "miss": 558,
+          "n": 1241,
+          "precision": 0.8160095579450418,
+          "pred": 837,
+          "recall": 0.5503626107977437
+        },
+        "precision": 0.7333333333333333,
+        "pred": 30,
+        "recall": 0.4888888888888889,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 138,
+          "forward": 14,
+          "hit": 683,
+          "obstacle": 0,
+          "stationary": 2
+        },
+        "static": 1382189,
+        "strict_f1": 0.5333333333333333,
+        "strict_hits": 20,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 453,
+        "withheld": 181
+      },
+      "W8": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            25
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            12
+          ],
+          "mid": [
+            17,
+            10
+          ],
+          "short": [
+            11,
+            3
+          ]
+        },
+        "f1": 0.625,
+        "false_forward": 243,
+        "fp": 10,
+        "fp_class": {
+          "forward": 2,
+          "fragment": 6,
+          "identity": 0,
+          "other": 2,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            4
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            21
+          ]
+        },
+        "hit": 25,
+        "in_episodes": 891,
+        "links": 1329767,
+        "miss": 20,
+        "missed_observations": 71,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1330905,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 19,
+          "within_1s": 21
+        },
+        "point_score": {
+          "f1": 0.6846511627906977,
+          "fp": 173,
+          "hit": 736,
+          "miss": 505,
+          "n": 1241,
+          "precision": 0.8096809680968097,
+          "pred": 909,
+          "recall": 0.5930701047542305
+        },
+        "precision": 0.7142857142857143,
+        "pred": 35,
+        "recall": 0.5555555555555556,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 145,
+          "forward": 25,
+          "hit": 736,
+          "obstacle": 0,
+          "stationary": 3
+        },
+        "static": 1382189,
+        "strict_f1": 0.5,
+        "strict_hits": 20,
+        "suppressed": 11,
+        "switches": 0,
+        "tracks": 1138,
+        "uncertain": 1421,
+        "unknown": 334,
+        "withheld": 180
+      }
+    },
+    "Q": {
+      "A": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            28
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            14
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            2
+          ]
+        },
+        "f1": 0.6746987951807228,
+        "false_forward": 225,
+        "fp": 10,
+        "fp_class": {
+          "forward": 6,
+          "fragment": 1,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            28
+          ]
+        },
+        "hit": 28,
+        "in_episodes": 1660,
+        "links": 1393894,
+        "miss": 17,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 28,
+          "within_1s": 25
+        },
+        "point_score": {
+          "f1": 0.6953232462173315,
+          "fp": 656,
+          "hit": 1011,
+          "miss": 230,
+          "n": 1241,
+          "precision": 0.6064787042591482,
+          "pred": 1667,
+          "recall": 0.814665592264303
+        },
+        "precision": 0.7368421052631579,
+        "pred": 38,
+        "recall": 0.6222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 224,
+          "forward": 431,
+          "hit": 1011,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.6265060240963856,
+        "strict_hits": 26,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "C": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            21
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            10
+          ],
+          "mid": [
+            17,
+            8
+          ],
+          "short": [
+            11,
+            3
+          ]
+        },
+        "f1": 0.3925233644859813,
+        "false_forward": 607,
+        "fp": 41,
+        "fp_class": {
+          "forward": 34,
+          "fragment": 3,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            3
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            18
+          ]
+        },
+        "hit": 21,
+        "in_episodes": 1637,
+        "links": 1393894,
+        "miss": 24,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -1,
+          "prior": 17,
+          "within_1s": 17
+        },
+        "point_score": {
+          "f1": 0.4333448157078884,
+          "fp": 1033,
+          "hit": 629,
+          "miss": 612,
+          "n": 1241,
+          "precision": 0.37845968712394706,
+          "pred": 1662,
+          "recall": 0.5068493150684932
+        },
+        "precision": 0.3387096774193548,
+        "pred": 62,
+        "recall": 0.4666666666666667,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 188,
+          "forward": 843,
+          "hit": 629,
+          "obstacle": 0,
+          "stationary": 2
+        },
+        "static": 1382189,
+        "strict_f1": 0.3364485981308411,
+        "strict_hits": 18,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "F": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            0
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            0
+          ],
+          "mid": [
+            17,
+            0
+          ],
+          "short": [
+            11,
+            0
+          ]
+        },
+        "f1": 0.0,
+        "false_forward": 1236,
+        "fp": 0,
+        "fp_class": {
+          "forward": 0,
+          "fragment": 0,
+          "identity": 0,
+          "other": 0,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            0
+          ]
+        },
+        "hit": 0,
+        "in_episodes": 0,
+        "links": 1393894,
+        "miss": 45,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": null,
+          "median_tick": null,
+          "prior": 0,
+          "within_1s": 0
+        },
+        "point_score": {
+          "f1": 0.0,
+          "fp": 0,
+          "hit": 0,
+          "miss": 1241,
+          "n": 1241,
+          "precision": null,
+          "pred": 0,
+          "recall": 0.0
+        },
+        "precision": null,
+        "pred": 0,
+        "recall": 0.0,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 0,
+          "forward": 0,
+          "hit": 0,
+          "obstacle": 0,
+          "stationary": 0
+        },
+        "static": 1382189,
+        "strict_f1": 0.0,
+        "strict_hits": 0,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "M": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            32
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.7901234567901234,
+        "false_forward": 54,
+        "fp": 4,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 1,
+          "identity": 0,
+          "other": 2,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            5
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            27
+          ]
+        },
+        "hit": 32,
+        "in_episodes": 1295,
+        "links": 1393894,
+        "miss": 13,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 31,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8423122296500196,
+          "fp": 231,
+          "hit": 1071,
+          "miss": 170,
+          "n": 1241,
+          "precision": 0.8225806451612904,
+          "pred": 1302,
+          "recall": 0.863013698630137
+        },
+        "precision": 0.8888888888888888,
+        "pred": 36,
+        "recall": 0.7111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 216,
+          "forward": 14,
+          "hit": 1071,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.7160493827160493,
+        "strict_hits": 29,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 193,
+        "withheld": 111
+      },
+      "T": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            33
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.7951807228915663,
+        "false_forward": 122,
+        "fp": 5,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 1,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            5
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            28
+          ]
+        },
+        "hit": 33,
+        "in_episodes": 1352,
+        "links": 1393894,
+        "miss": 12,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 32,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8569230769230769,
+          "fp": 245,
+          "hit": 1114,
+          "miss": 127,
+          "n": 1241,
+          "precision": 0.8197203826342899,
+          "pred": 1359,
+          "recall": 0.8976631748589847
+        },
+        "precision": 0.868421052631579,
+        "pred": 38,
+        "recall": 0.7333333333333333,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 230,
+          "forward": 14,
+          "hit": 1114,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.7228915662650602,
+        "strict_hits": 30,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "T8": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            33
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            16
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.8048780487804879,
+        "false_forward": 122,
+        "fp": 4,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 1,
+          "identity": 0,
+          "other": 2,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            5
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            28
+          ]
+        },
+        "hit": 33,
+        "in_episodes": 1346,
+        "links": 1393894,
+        "miss": 12,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": -2,
+          "prior": 32,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8589051657671549,
+          "fp": 239,
+          "hit": 1114,
+          "miss": 127,
+          "n": 1241,
+          "precision": 0.8233555062823356,
+          "pred": 1353,
+          "recall": 0.8976631748589847
+        },
+        "precision": 0.8918918918918919,
+        "pred": 37,
+        "recall": 0.7333333333333333,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 224,
+          "forward": 14,
+          "hit": 1114,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.7317073170731707,
+        "strict_hits": 30,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 20,
+        "withheld": 0
+      },
+      "TM": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            32
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.7901234567901234,
+        "false_forward": 54,
+        "fp": 4,
+        "fp_class": {
+          "forward": 1,
+          "fragment": 1,
+          "identity": 0,
+          "other": 2,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            5
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            27
+          ]
+        },
+        "hit": 32,
+        "in_episodes": 1295,
+        "links": 1393894,
+        "miss": 13,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 31,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8423122296500196,
+          "fp": 231,
+          "hit": 1071,
+          "miss": 170,
+          "n": 1241,
+          "precision": 0.8225806451612904,
+          "pred": 1302,
+          "recall": 0.863013698630137
+        },
+        "precision": 0.8888888888888888,
+        "pred": 36,
+        "recall": 0.7111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 216,
+          "forward": 14,
+          "hit": 1071,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.7160493827160493,
+        "strict_hits": 29,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 193,
+        "withheld": 111
+      },
+      "U": {
+        "by_source": {
+          "missing": [
+            0,
+            0
+          ],
+          "split": [
+            0,
+            0
+          ],
+          "whole": [
+            45,
+            32
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            15
+          ],
+          "mid": [
+            17,
+            12
+          ],
+          "short": [
+            11,
+            5
+          ]
+        },
+        "f1": 0.7710843373493976,
+        "false_forward": 165,
+        "fp": 6,
+        "fp_class": {
+          "forward": 2,
+          "fragment": 1,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            5
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            27
+          ]
+        },
+        "hit": 32,
+        "in_episodes": 1308,
+        "links": 1393894,
+        "miss": 13,
+        "missed_observations": 0,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1394780,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": -2.0,
+          "prior": 31,
+          "within_1s": 29
+        },
+        "point_score": {
+          "f1": 0.8380281690140845,
+          "fp": 244,
+          "hit": 1071,
+          "miss": 170,
+          "n": 1241,
+          "precision": 0.8144486692015209,
+          "pred": 1315,
+          "recall": 0.863013698630137
+        },
+        "precision": 0.8421052631578947,
+        "pred": 38,
+        "recall": 0.7111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 227,
+          "forward": 16,
+          "hit": 1071,
+          "obstacle": 0,
+          "stationary": 1
+        },
+        "static": 1382189,
+        "strict_f1": 0.6987951807228916,
+        "strict_hits": 29,
+        "suppressed": 5,
+        "switches": 0,
+        "tracks": 886,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      }
+    },
+    "S": {
+      "A": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            14
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            8
+          ],
+          "mid": [
+            17,
+            7
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.15023474178403756,
+        "false_forward": 366,
+        "fp": 152,
+        "fp_class": {
+          "forward": 17,
+          "fragment": 15,
+          "identity": 0,
+          "other": 6,
+          "static": 114
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            16
+          ]
+        },
+        "hit": 16,
+        "in_episodes": 1781,
+        "links": 1091308,
+        "miss": 29,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2.0,
+          "median_tick": 0.0,
+          "prior": 7,
+          "within_1s": 13
+        },
+        "point_score": {
+          "f1": 0.053432710476590387,
+          "fp": 17302,
+          "hit": 509,
+          "miss": 732,
+          "n": 1241,
+          "precision": 0.02857784515187244,
+          "pred": 17811,
+          "recall": 0.4101531023368251
+        },
+        "precision": 0.09523809523809523,
+        "pred": 168,
+        "recall": 0.35555555555555557,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 114,
+          "forward": 580,
+          "hit": 509,
+          "obstacle": 16245,
+          "stationary": 363
+        },
+        "static": 1382189,
+        "strict_f1": 0.13145539906103287,
+        "strict_hits": 14,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "C": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            8
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            5
+          ],
+          "mid": [
+            17,
+            5
+          ],
+          "short": [
+            11,
+            0
+          ]
+        },
+        "f1": 0.11627906976744186,
+        "false_forward": 607,
+        "fp": 117,
+        "fp_class": {
+          "forward": 23,
+          "fragment": 10,
+          "identity": 0,
+          "other": 3,
+          "static": 81
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            10
+          ]
+        },
+        "hit": 10,
+        "in_episodes": 1004,
+        "links": 1091308,
+        "miss": 35,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 1.0,
+          "median_tick": -0.5,
+          "prior": 5,
+          "within_1s": 9
+        },
+        "point_score": {
+          "f1": 0.02475979305247598,
+          "fp": 20139,
+          "hit": 268,
+          "miss": 973,
+          "n": 1241,
+          "precision": 0.0131327485666683,
+          "pred": 20407,
+          "recall": 0.21595487510072522
+        },
+        "precision": 0.07874015748031496,
+        "pred": 127,
+        "recall": 0.2222222222222222,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 84,
+          "forward": 317,
+          "hit": 268,
+          "obstacle": 19266,
+          "stationary": 472
+        },
+        "static": 1382189,
+        "strict_f1": 0.08139534883720931,
+        "strict_hits": 7,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "F": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            0
+          ],
+          "whole": [
+            36,
+            0
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            0
+          ],
+          "mid": [
+            17,
+            0
+          ],
+          "short": [
+            11,
+            0
+          ]
+        },
+        "f1": 0.0,
+        "false_forward": 875,
+        "fp": 0,
+        "fp_class": {
+          "forward": 0,
+          "fragment": 0,
+          "identity": 0,
+          "other": 0,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            0
+          ]
+        },
+        "hit": 0,
+        "in_episodes": 0,
+        "links": 1091308,
+        "miss": 45,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": null,
+          "median_tick": null,
+          "prior": 0,
+          "within_1s": 0
+        },
+        "point_score": {
+          "f1": 0.0,
+          "fp": 0,
+          "hit": 0,
+          "miss": 1241,
+          "n": 1241,
+          "precision": null,
+          "pred": 0,
+          "recall": 0.0
+        },
+        "precision": null,
+        "pred": 0,
+        "recall": 0.0,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 0,
+          "forward": 0,
+          "hit": 0,
+          "obstacle": 0,
+          "stationary": 0
+        },
+        "static": 1382189,
+        "strict_f1": 0.0,
+        "strict_hits": 0,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "M": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            13
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            7
+          ],
+          "mid": [
+            17,
+            7
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.36585365853658536,
+        "false_forward": 346,
+        "fp": 22,
+        "fp_class": {
+          "forward": 3,
+          "fragment": 16,
+          "identity": 0,
+          "other": 3,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            1
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            14
+          ]
+        },
+        "hit": 15,
+        "in_episodes": 487,
+        "links": 1091308,
+        "miss": 30,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": 0,
+          "prior": 6,
+          "within_1s": 12
+        },
+        "point_score": {
+          "f1": 0.4714747039827772,
+          "fp": 179,
+          "hit": 438,
+          "miss": 803,
+          "n": 1241,
+          "precision": 0.7098865478119936,
+          "pred": 617,
+          "recall": 0.35294117647058826
+        },
+        "precision": 0.40540540540540543,
+        "pred": 37,
+        "recall": 0.3333333333333333,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 81,
+          "forward": 18,
+          "hit": 438,
+          "obstacle": 29,
+          "stationary": 51
+        },
+        "static": 1382189,
+        "strict_f1": 0.2926829268292683,
+        "strict_hits": 12,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 44459,
+        "withheld": 91
+      },
+      "T": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            12
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            6
+          ],
+          "mid": [
+            17,
+            7
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.17834394904458598,
+        "false_forward": 443,
+        "fp": 98,
+        "fp_class": {
+          "forward": 8,
+          "fragment": 17,
+          "identity": 0,
+          "other": 5,
+          "static": 68
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            14
+          ]
+        },
+        "hit": 14,
+        "in_episodes": 1055,
+        "links": 1091308,
+        "miss": 31,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 1.5,
+          "median_tick": 0.0,
+          "prior": 6,
+          "within_1s": 12
+        },
+        "point_score": {
+          "f1": 0.04901015372397754,
+          "fp": 15956,
+          "hit": 432,
+          "miss": 809,
+          "n": 1241,
+          "precision": 0.026360751769587503,
+          "pred": 16388,
+          "recall": 0.34810636583400484
+        },
+        "precision": 0.125,
+        "pred": 112,
+        "recall": 0.3111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 93,
+          "forward": 213,
+          "hit": 432,
+          "obstacle": 15290,
+          "stationary": 360
+        },
+        "static": 1382189,
+        "strict_f1": 0.14012738853503184,
+        "strict_hits": 11,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      },
+      "T8": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            12
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            6
+          ],
+          "mid": [
+            17,
+            7
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.2978723404255319,
+        "false_forward": 443,
+        "fp": 35,
+        "fp_class": {
+          "forward": 8,
+          "fragment": 17,
+          "identity": 0,
+          "other": 4,
+          "static": 6
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            14
+          ]
+        },
+        "hit": 14,
+        "in_episodes": 721,
+        "links": 1091308,
+        "miss": 31,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 1.5,
+          "median_tick": 0.0,
+          "prior": 6,
+          "within_1s": 12
+        },
+        "point_score": {
+          "f1": 0.33116136450747413,
+          "fp": 936,
+          "hit": 432,
+          "miss": 809,
+          "n": 1241,
+          "precision": 0.3157894736842105,
+          "pred": 1368,
+          "recall": 0.34810636583400484
+        },
+        "precision": 0.2857142857142857,
+        "pred": 49,
+        "recall": 0.3111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 93,
+          "forward": 213,
+          "hit": 432,
+          "obstacle": 529,
+          "stationary": 101
+        },
+        "static": 1382189,
+        "strict_f1": 0.23404255319148937,
+        "strict_hits": 11,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 43014,
+        "withheld": 0
+      },
+      "TM": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            12
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            6
+          ],
+          "mid": [
+            17,
+            7
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.32941176470588235,
+        "false_forward": 352,
+        "fp": 26,
+        "fp_class": {
+          "forward": 5,
+          "fragment": 17,
+          "identity": 0,
+          "other": 4,
+          "static": 0
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            0
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            14
+          ]
+        },
+        "hit": 14,
+        "in_episodes": 601,
+        "links": 1091308,
+        "miss": 31,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 1.5,
+          "median_tick": 0.0,
+          "prior": 6,
+          "within_1s": 12
+        },
+        "point_score": {
+          "f1": 0.4339527875439478,
+          "fp": 318,
+          "hit": 432,
+          "miss": 809,
+          "n": 1241,
+          "precision": 0.576,
+          "pred": 750,
+          "recall": 0.34810636583400484
+        },
+        "precision": 0.35,
+        "pred": 40,
+        "recall": 0.3111111111111111,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 78,
+          "forward": 133,
+          "hit": 432,
+          "obstacle": 44,
+          "stationary": 63
+        },
+        "static": 1382189,
+        "strict_f1": 0.25882352941176473,
+        "strict_hits": 11,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 44459,
+        "withheld": 91
+      },
+      "U": {
+        "by_source": {
+          "missing": [
+            3,
+            0
+          ],
+          "split": [
+            6,
+            2
+          ],
+          "whole": [
+            36,
+            15
+          ]
+        },
+        "cars": 84,
+        "covered": 1394780,
+        "duration": {
+          "long": [
+            17,
+            8
+          ],
+          "mid": [
+            17,
+            8
+          ],
+          "short": [
+            11,
+            1
+          ]
+        },
+        "f1": 0.2956521739130435,
+        "false_forward": 396,
+        "fp": 53,
+        "fp_class": {
+          "forward": 3,
+          "fragment": 17,
+          "identity": 0,
+          "other": 4,
+          "static": 29
+        },
+        "frames": 7075,
+        "fwd": 9929,
+        "history": {
+          "later": [
+            7,
+            1
+          ],
+          "none": [
+            5,
+            0
+          ],
+          "prior": [
+            33,
+            16
+          ]
+        },
+        "hit": 17,
+        "in_episodes": 701,
+        "links": 1091308,
+        "miss": 28,
+        "missed_observations": 250,
+        "mixed": 0,
+        "n": 45,
+        "observations": 1104140,
+        "obstacles": 802,
+        "onset": {
+          "median_abs_tick": 2,
+          "median_tick": 0,
+          "prior": 7,
+          "within_1s": 14
+        },
+        "point_score": {
+          "f1": 0.06251223491027733,
+          "fp": 13605,
+          "hit": 479,
+          "miss": 762,
+          "n": 1241,
+          "precision": 0.03401022436807725,
+          "pred": 14084,
+          "recall": 0.3859790491539081
+        },
+        "precision": 0.24285714285714285,
+        "pred": 70,
+        "recall": 0.37777777777777777,
+        "rev": 1241,
+        "samples": {
+          "ambiguous": 97,
+          "forward": 18,
+          "hit": 479,
+          "obstacle": 13184,
+          "stationary": 306
+        },
+        "static": 1382189,
+        "strict_f1": 0.24347826086956523,
+        "strict_hits": 14,
+        "suppressed": 116,
+        "switches": 28,
+        "tracks": 12832,
+        "uncertain": 1421,
+        "unknown": 0,
+        "withheld": 0
+      }
+    }
+  }
+}

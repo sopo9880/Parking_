@@ -1,0 +1,53 @@
+{
+  "errors": {
+    "M": {
+      "ambiguous": {
+        "below_speed": 1564,
+        "unavailable": 7
+      },
+      "extra": {
+        "below_minimum_episode": 14,
+        "competition": 3,
+        "no_reverse": 34,
+        "weak_overlap": 30
+      },
+      "extras_no_reverse_or_forward": {
+        "all_ambiguous": 33
+      },
+      "miss": {
+        "competition": 8,
+        "no_reverse_points": 41,
+        "partial_points_only": 5,
+        "weak_overlap": 27
+      }
+    },
+    "T": {
+      "ambiguous": {
+        "below_speed": 1954,
+        "unavailable": 8
+      },
+      "extra": {
+        "below_minimum_episode": 17,
+        "competition": 3,
+        "no_reverse": 54,
+        "weak_overlap": 35
+      },
+      "extras_no_reverse_or_forward": {
+        "all_ambiguous": 46
+      },
+      "miss": {
+        "competition": 8,
+        "no_reverse_points": 13,
+        "partial_points_only": 5,
+        "weak_overlap": 31
+      }
+    }
+  },
+  "identity_changes": {
+    "both_static": 1180,
+    "one_or_more_mobile_sources": 0,
+    "pairs_in_scenes": 1,
+    "same_static_centers": 0
+  },
+  "post_hoc": true
+}

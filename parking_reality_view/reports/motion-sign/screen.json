@@ -1,0 +1,45 @@
+{
+  "choices": 17,
+  "dimensions": [
+    [
+      1600,
+      900
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1050,
+      780
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      660
+    ]
+  ],
+  "errors": 0,
+  "keyboard": true,
+  "network": 0,
+  "play": true,
+  "slider": true,
+  "states": 102,
+  "video": {
+    "audio": false,
+    "codec": "h264",
+    "decoded": true,
+    "fps": 30,
+    "frames": 4050,
+    "height": 900,
+    "seconds": 135,
+    "width": 1600
+  }
+}
