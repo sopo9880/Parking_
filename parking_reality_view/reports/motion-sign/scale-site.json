@@ -1,0 +1,14 @@
+{
+  "comparisons": 6,
+  "eligible": 3,
+  "ground_truth": null,
+  "identical": 6,
+  "joined": 3,
+  "normalized": 24,
+  "raw": 40,
+  "scaled": [
+    24,
+    24
+  ],
+  "views": 3
+}
