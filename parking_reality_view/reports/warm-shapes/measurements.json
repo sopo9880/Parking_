@@ -1,0 +1,248 @@
+{
+ "blocks": [
+  {
+   "block": 0,
+   "arm": "O",
+   "entry_ms": 55.7506,
+   "import_ms": 1507.5105,
+   "setup_ms": 161.4653,
+   "pre_ms": [],
+   "real_ms": [
+    3599.7603,
+    1294.3946,
+    17.5764,
+    21.1842,
+    30.2381,
+    19.7922
+   ],
+   "total_first_ms": 5324.5629
+  },
+  {
+   "block": 0,
+   "arm": "S",
+   "entry_ms": 66.457,
+   "import_ms": 1466.4095,
+   "setup_ms": 155.8673,
+   "pre_ms": [
+    3353.4671
+   ],
+   "real_ms": [
+    1325.2164,
+    19.5077,
+    17.2279,
+    24.286,
+    31.0601,
+    20.2915
+   ],
+   "total_first_ms": 6367.6026
+  },
+  {
+   "block": 0,
+   "arm": "D",
+   "entry_ms": 55.3022,
+   "import_ms": 1412.097,
+   "setup_ms": 158.5367,
+   "pre_ms": [
+    3388.531,
+    1381.1746
+   ],
+   "real_ms": [
+    33.7076,
+    22.5038,
+    18.0765,
+    23.301,
+    27.6538,
+    20.2225
+   ],
+   "total_first_ms": 6429.5506
+  },
+  {
+   "block": 1,
+   "arm": "S",
+   "entry_ms": 66.3377,
+   "import_ms": 1503.6988,
+   "setup_ms": 160.8245,
+   "pre_ms": [
+    3867.4943
+   ],
+   "real_ms": [
+    1497.9616,
+    20.3158,
+    19.5819,
+    23.1819,
+    32.8661,
+    21.5866
+   ],
+   "total_first_ms": 7096.4492
+  },
+  {
+   "block": 1,
+   "arm": "D",
+   "entry_ms": 60.3855,
+   "import_ms": 1716.9781,
+   "setup_ms": 163.9325,
+   "pre_ms": [
+    3288.2671,
+    1423.9778
+   ],
+   "real_ms": [
+    37.8861,
+    23.6536,
+    21.9772,
+    23.4513,
+    32.5887,
+    22.1826
+   ],
+   "total_first_ms": 6691.6373
+  },
+  {
+   "block": 1,
+   "arm": "O",
+   "entry_ms": 58.1539,
+   "import_ms": 1483.4479,
+   "setup_ms": 163.0481,
+   "pre_ms": [],
+   "real_ms": [
+    3449.717,
+    1267.7674,
+    19.4855,
+    21.167,
+    28.1933,
+    19.7688
+   ],
+   "total_first_ms": 5154.4447
+  },
+  {
+   "block": 2,
+   "arm": "D",
+   "entry_ms": 55.5867,
+   "import_ms": 1448.994,
+   "setup_ms": 154.8319,
+   "pre_ms": [
+    3339.1621,
+    1390.8935
+   ],
+   "real_ms": [
+    39.912,
+    25.1051,
+    20.9709,
+    23.1079,
+    33.0685,
+    23.999
+   ],
+   "total_first_ms": 6429.591
+  },
+  {
+   "block": 2,
+   "arm": "O",
+   "entry_ms": 80.3902,
+   "import_ms": 1515.331,
+   "setup_ms": 166.3544,
+   "pre_ms": [],
+   "real_ms": [
+    3539.8739,
+    1237.7114,
+    19.0436,
+    25.8637,
+    37.5134,
+    21.9392
+   ],
+   "total_first_ms": 5302.0249
+  },
+  {
+   "block": 2,
+   "arm": "S",
+   "entry_ms": 56.0166,
+   "import_ms": 1555.793,
+   "setup_ms": 160.918,
+   "pre_ms": [
+    3311.7944
+   ],
+   "real_ms": [
+    1385.1673,
+    22.52,
+    20.0216,
+    23.3406,
+    31.4865,
+    21.8436
+   ],
+   "total_first_ms": 6469.8274
+  }
+ ],
+ "matched": [
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ ],
+ "nonempty": [
+  5,
+  5,
+  5
+ ],
+ "counts": [
+  37,
+  37,
+  37
+ ],
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "shape_order": [
+  "wide",
+  "square",
+  "wide",
+  "square",
+  "wide",
+  "square"
+ ],
+ "code": {
+  "PROTOCOL_ko.md": "1ac34f169ea220d83f52a5ba81ce1b304bba40adc26ec49943ac54de742d974d",
+  "worker.py": "3952668b7fffa7976d506bf226035336c9cd04cfad3c3db54cc4db790f8aab5c",
+  "prepare.py": "41942eb2640ac9d7556804ab68b6de21bf614576aaefdc6c288e3477dae2d975",
+  "study.py": "f449311fc3dd02e17ea161c7a6389e16f4e4f87fa3f29b43215d40ab050c9214",
+  "stat_wps.py": "42a7216410903c3d40cc9d70fee6915e94542cfb6c014cdd3ae2ed78b665bdef"
+ }
+}

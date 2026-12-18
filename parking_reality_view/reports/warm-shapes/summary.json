@@ -1,0 +1,38 @@
+{
+ "by": {
+  "O": {
+   "first": 3539.8739,
+   "second": 1267.7674,
+   "steady": 21.175600000000003,
+   "total": 5302.0249,
+   "pre": 0,
+   "worst_first": 3599.7603
+  },
+  "S": {
+   "first": 1385.1673,
+   "second": 20.3158,
+   "steady": 22.512749999999997,
+   "total": 6469.8274,
+   "pre": 3353.4671,
+   "worst_first": 1497.9616
+  },
+  "D": {
+   "first": 37.8861,
+   "second": 23.6536,
+   "steady": 23.20445,
+   "total": 6429.591,
+   "pre": 4730.0556,
+   "worst_first": 39.912
+  }
+ },
+ "match": 36,
+ "criteria": [
+  true,
+  true,
+  true,
+  false,
+  true,
+  true
+ ],
+ "passed": 5
+}
