@@ -1,0 +1,478 @@
+{
+ "code": {
+  "PROTOCOL_ko.md": "9544285afde2b269b427aeba2ca2f967b9a1df4768327f8787990a9a021b485b",
+  "cluster.py": "a5c46565849e46fb8c9f28369edf528b274831fa96db3977d6b4c60c390d891c",
+  "observe.py": "2b77ee1373015baaf770aae49145f59878e3ffc297b6ab3e35ee2be73611e8dc"
+ },
+ "cases": [
+  {
+   "tag": "public-A",
+   "case": "two",
+   "methods": {
+    "F": {
+     "n": 24,
+     "source": 2,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 24,
+     "truth": 132,
+     "correct": 100,
+     "false": 0,
+     "rare": 0
+    },
+    "G": {
+     "n": 24,
+     "source": 2,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 13,
+     "truth": 132,
+     "correct": 24,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 24,
+     "source": 2,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 8,
+     "truth": 132,
+     "correct": 12,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-A",
+   "case": "three",
+   "methods": {
+    "F": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 2,
+     "covered": 36,
+     "truth": 198,
+     "correct": 143,
+     "false": 80,
+     "rare": 0
+    },
+    "G": {
+     "n": 36,
+     "source": 3,
+     "groups": 4,
+     "mixed": 0,
+     "covered": 19,
+     "truth": 198,
+     "correct": 39,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 14,
+     "truth": 198,
+     "correct": 27,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-A",
+   "case": "rare",
+   "methods": {
+    "F": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 2,
+     "covered": 27,
+     "truth": 135,
+     "correct": 98,
+     "false": 19,
+     "rare": 1
+    },
+    "G": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 13,
+     "truth": 135,
+     "correct": 24,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 27,
+     "source": 3,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 8,
+     "truth": 135,
+     "correct": 12,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-A",
+   "case": "four",
+   "methods": {
+    "F": {
+     "n": 48,
+     "source": 4,
+     "groups": 3,
+     "mixed": 2,
+     "covered": 48,
+     "truth": 264,
+     "correct": 170,
+     "false": 238,
+     "rare": 0
+    },
+    "G": {
+     "n": 48,
+     "source": 4,
+     "groups": 6,
+     "mixed": 0,
+     "covered": 28,
+     "truth": 264,
+     "correct": 55,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 48,
+     "source": 4,
+     "groups": 4,
+     "mixed": 0,
+     "covered": 18,
+     "truth": 264,
+     "correct": 33,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-B",
+   "case": "two",
+   "methods": {
+    "F": {
+     "n": 24,
+     "source": 2,
+     "groups": 3,
+     "mixed": 3,
+     "covered": 24,
+     "truth": 132,
+     "correct": 52,
+     "false": 60,
+     "rare": 0
+    },
+    "G": {
+     "n": 24,
+     "source": 2,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 13,
+     "truth": 132,
+     "correct": 24,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 24,
+     "source": 2,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 10,
+     "truth": 132,
+     "correct": 21,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-B",
+   "case": "three",
+   "methods": {
+    "F": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 3,
+     "covered": 36,
+     "truth": 198,
+     "correct": 93,
+     "false": 153,
+     "rare": 0
+    },
+    "G": {
+     "n": 36,
+     "source": 3,
+     "groups": 5,
+     "mixed": 0,
+     "covered": 23,
+     "truth": 198,
+     "correct": 45,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 14,
+     "truth": 198,
+     "correct": 27,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-B",
+   "case": "rare",
+   "methods": {
+    "F": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 2,
+     "covered": 27,
+     "truth": 135,
+     "correct": 61,
+     "false": 66,
+     "rare": 1
+    },
+    "G": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 13,
+     "truth": 135,
+     "correct": 24,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 27,
+     "source": 3,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 10,
+     "truth": 135,
+     "correct": 21,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "public-B",
+   "case": "four",
+   "methods": {
+    "F": {
+     "n": 48,
+     "source": 4,
+     "groups": 3,
+     "mixed": 3,
+     "covered": 48,
+     "truth": 264,
+     "correct": 123,
+     "false": 366,
+     "rare": 0
+    },
+    "G": {
+     "n": 48,
+     "source": 4,
+     "groups": 6,
+     "mixed": 0,
+     "covered": 32,
+     "truth": 264,
+     "correct": 81,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 48,
+     "source": 4,
+     "groups": 5,
+     "mixed": 0,
+     "covered": 23,
+     "truth": 264,
+     "correct": 43,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "archive",
+   "case": "two",
+   "methods": {
+    "F": {
+     "n": 24,
+     "source": 2,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 24,
+     "truth": 132,
+     "correct": 112,
+     "false": 0,
+     "rare": 0
+    },
+    "G": {
+     "n": 24,
+     "source": 2,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 24,
+     "truth": 132,
+     "correct": 132,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 24,
+     "source": 2,
+     "groups": 2,
+     "mixed": 0,
+     "covered": 24,
+     "truth": 132,
+     "correct": 132,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "archive",
+   "case": "three",
+   "methods": {
+    "F": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 36,
+     "truth": 198,
+     "correct": 198,
+     "false": 0,
+     "rare": 0
+    },
+    "G": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 36,
+     "truth": 198,
+     "correct": 198,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 36,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 36,
+     "truth": 198,
+     "correct": 198,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  },
+  {
+   "tag": "archive",
+   "case": "rare",
+   "methods": {
+    "F": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 27,
+     "truth": 135,
+     "correct": 135,
+     "false": 0,
+     "rare": 3
+    },
+    "G": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 27,
+     "truth": 135,
+     "correct": 135,
+     "false": 0,
+     "rare": 3
+    },
+    "T": {
+     "n": 27,
+     "source": 3,
+     "groups": 3,
+     "mixed": 0,
+     "covered": 27,
+     "truth": 135,
+     "correct": 135,
+     "false": 0,
+     "rare": 3
+    }
+   }
+  },
+  {
+   "tag": "archive",
+   "case": "four",
+   "methods": {
+    "F": {
+     "n": 48,
+     "source": 4,
+     "groups": 3,
+     "mixed": 2,
+     "covered": 48,
+     "truth": 264,
+     "correct": 217,
+     "false": 282,
+     "rare": 0
+    },
+    "G": {
+     "n": 48,
+     "source": 4,
+     "groups": 5,
+     "mixed": 0,
+     "covered": 45,
+     "truth": 264,
+     "correct": 214,
+     "false": 0,
+     "rare": 0
+    },
+    "T": {
+     "n": 48,
+     "source": 4,
+     "groups": 4,
+     "mixed": 0,
+     "covered": 40,
+     "truth": 264,
+     "correct": 204,
+     "false": 0,
+     "rare": 0
+    }
+   }
+  }
+ ],
+ "checks": 21465
+}

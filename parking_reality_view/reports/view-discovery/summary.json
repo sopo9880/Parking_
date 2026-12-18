@@ -1,0 +1,40 @@
+{
+ "criteria": [
+  true,
+  true,
+  false,
+  false,
+  false,
+  false
+ ],
+ "passed": 2,
+ "aggregates": {
+  "F": {
+   "correct": 1502,
+   "false": 1264,
+   "truth": 2187,
+   "covered": 405,
+   "n": 405,
+   "rare": 5,
+   "mixed": 19
+  },
+  "G": {
+   "correct": 995,
+   "false": 0,
+   "truth": 2187,
+   "covered": 286,
+   "n": 405,
+   "rare": 3,
+   "mixed": 0
+  },
+  "T": {
+   "correct": 865,
+   "false": 0,
+   "truth": 2187,
+   "covered": 232,
+   "n": 405,
+   "rare": 3,
+   "mixed": 0
+  }
+ }
+}
