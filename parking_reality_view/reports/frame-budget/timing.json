@@ -1,0 +1,53 @@
+{
+ "24": {
+  "adaptive": {
+   "median_ms": 7.9349,
+   "p90_ms": 8.659189999999999,
+   "rounds": 8
+  },
+  "allocation_only": {
+   "median_ms": 0.11895,
+   "p90_ms": 0.13194999999999998,
+   "rounds": 8
+  },
+  "uniform": {
+   "median_ms": 2.3217499999999998,
+   "p90_ms": 2.40569,
+   "rounds": 8
+  }
+ },
+ "48": {
+  "adaptive": {
+   "median_ms": 16.351550000000003,
+   "p90_ms": 16.78161,
+   "rounds": 8
+  },
+  "allocation_only": {
+   "median_ms": 0.27549999999999997,
+   "p90_ms": 0.2942,
+   "rounds": 8
+  },
+  "uniform": {
+   "median_ms": 4.7584,
+   "p90_ms": 5.93028,
+   "rounds": 8
+  }
+ },
+ "6": {
+  "adaptive": {
+   "median_ms": 2.0362999999999998,
+   "p90_ms": 2.53983,
+   "rounds": 8
+  },
+  "allocation_only": {
+   "median_ms": 0.040499999999999994,
+   "p90_ms": 0.050019999999999995,
+   "rounds": 8
+  },
+  "uniform": {
+   "median_ms": 0.66515,
+   "p90_ms": 0.87423,
+   "rounds": 8
+  }
+ }
+}
