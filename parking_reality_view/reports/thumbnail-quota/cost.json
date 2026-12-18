@@ -1,0 +1,1 @@
+{"byte_equivalent_grayscale_72x58_times_3":12528,"local_measured_triples":242,"ms":{"features_rank_3_ms":{"p50":0.1639,"p95":0.2855299999999999},"load_decode_resize_3_ms":{"p50":0.99265,"p95":1.613675}},"worker_threads":1}
