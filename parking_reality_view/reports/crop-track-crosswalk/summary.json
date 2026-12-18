@@ -1,0 +1,56 @@
+{
+ "gates": {
+  "coverage": true,
+  "each70": true,
+  "no_conflict": false,
+  "shape95": true,
+  "shift": true,
+  "vs_time": true
+ },
+ "total": {
+  "N": {
+   "ans": 1171,
+   "contradicted": 1156,
+   "coverage": 1.0,
+   "n": 1171,
+   "shape": 0,
+   "shifted": 1,
+   "supported": 0.0,
+   "time": 15,
+   "unique_frame_shape": 0
+  },
+  "S": {
+   "ans": 1046,
+   "contradicted": 45,
+   "coverage": 0.8932536293766012,
+   "n": 1171,
+   "shape": 1000,
+   "shifted": 1,
+   "supported": 0.9560229445506692,
+   "time": 1001,
+   "unique_frame_shape": 991
+  },
+  "T": {
+   "ans": 387,
+   "contradicted": 18,
+   "coverage": 0.3304867634500427,
+   "n": 1171,
+   "shape": 357,
+   "shifted": 0,
+   "supported": 0.9224806201550387,
+   "time": 369,
+   "unique_frame_shape": 357
+  },
+  "V": {
+   "ans": 822,
+   "contradicted": 38,
+   "coverage": 0.7019641332194705,
+   "n": 1171,
+   "shape": 783,
+   "shifted": 0,
+   "supported": 0.9525547445255474,
+   "time": 784,
+   "unique_frame_shape": 776
+  }
+ }
+}
