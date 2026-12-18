@@ -1,0 +1,4 @@
+def calc(c):
+ def sums(m,k):return sum(b['methods'][m][k] for b in c)
+ t=lambda b:b['methods']['T'];site=next(t(b) for b in c if b['tag']=='archive' and b['case']=='three');pub=[t(b) for b in c if b['tag']!='archive' and b['case']=='three'];bal=[t(b) for b in c if b['case']!='rare'];rare=[t(b) for b in c if b['case']=='rare'];cs=[sums('T','false')==0,site['correct']>=.9*site['truth'],sum(v['correct'] for v in pub)>=.8*sum(v['truth'] for v in pub),all(v['groups']==v['source'] for v in bal),sum(v['rare'] for v in rare)>=6 and not any(v['false'] for v in rare),sums('G','false')-sums('T','false')>=1 and sums('T','correct')>=.95*sums('G','correct')];return dict(criteria=cs,passed=sum(cs),aggregates={m:{k:sums(m,k) for k in ('correct','false','truth','covered','n','rare','mixed')} for m in 'FGT'})
+
