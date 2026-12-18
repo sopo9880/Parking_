@@ -1,0 +1,350 @@
+{
+ "criteria": [
+  true,
+  true,
+  false,
+  true,
+  true,
+  false
+ ],
+ "scores": {
+  "12-clean": {
+   "D": {
+    "amb_recall": 0.8333333333333334,
+    "f1": 0.9047619047619048,
+    "precision": 0.9090909090909091,
+    "recall": 0.9004739336492891
+   },
+   "T": {
+    "amb_recall": 0.4895833333333333,
+    "f1": 0.7476190476190476,
+    "precision": 0.7511961722488039,
+    "recall": 0.7440758293838863
+   },
+   "U": {
+    "amb_recall": 0.6145833333333334,
+    "f1": 0.7806267806267806,
+    "precision": 0.9785714285714285,
+    "recall": 0.6492890995260664
+   },
+   "V": {
+    "amb_recall": 0.875,
+    "f1": 0.9238095238095239,
+    "precision": 0.9282296650717703,
+    "recall": 0.919431279620853
+   }
+  },
+  "12-shift": {
+   "D": {
+    "amb_recall": 0.7422680412371134,
+    "f1": 0.8557692307692307,
+    "precision": 0.8682926829268293,
+    "recall": 0.8436018957345972
+   },
+   "T": {
+    "amb_recall": 0.35051546391752575,
+    "f1": 0.6746987951807228,
+    "precision": 0.6862745098039216,
+    "recall": 0.6635071090047393
+   },
+   "U": {
+    "amb_recall": 0.31958762886597936,
+    "f1": 0.52,
+    "precision": 0.8764044943820225,
+    "recall": 0.3696682464454976
+   },
+   "V": {
+    "amb_recall": 0.7525773195876289,
+    "f1": 0.8585131894484412,
+    "precision": 0.8689320388349514,
+    "recall": 0.8483412322274881
+   }
+  },
+  "4-clean": {
+   "D": {
+    "amb_recall": 0.9285714285714286,
+    "f1": 0.9690265486725663,
+    "precision": 0.9690265486725663,
+    "recall": 0.9690265486725663
+   },
+   "T": {
+    "amb_recall": 0.826530612244898,
+    "f1": 0.9247787610619469,
+    "precision": 0.9247787610619469,
+    "recall": 0.9247787610619469
+   },
+   "U": {
+    "amb_recall": 0.9897959183673469,
+    "f1": 0.9865470852017937,
+    "precision": 1.0,
+    "recall": 0.9734513274336283
+   },
+   "V": {
+    "amb_recall": 0.9897959183673469,
+    "f1": 0.995575221238938,
+    "precision": 0.995575221238938,
+    "recall": 0.995575221238938
+   }
+  },
+  "4-shift": {
+   "D": {
+    "amb_recall": 0.7474747474747475,
+    "f1": 0.8893805309734514,
+    "precision": 0.8893805309734514,
+    "recall": 0.8893805309734514
+   },
+   "T": {
+    "amb_recall": 0.6666666666666666,
+    "f1": 0.8539823008849557,
+    "precision": 0.8539823008849557,
+    "recall": 0.8539823008849557
+   },
+   "U": {
+    "amb_recall": 0.5959595959595959,
+    "f1": 0.7318435754189944,
+    "precision": 0.9924242424242424,
+    "recall": 0.5796460176991151
+   },
+   "V": {
+    "amb_recall": 0.9696969696969697,
+    "f1": 0.9867256637168141,
+    "precision": 0.9867256637168141,
+    "recall": 0.9867256637168141
+   }
+  }
+ },
+ "totals": {
+  "12-clean": {
+   "D": {
+    "amb": 98,
+    "amb_pred": 96,
+    "amb_tp": 80,
+    "amb_true": 96,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 5,
+    "pred": 209,
+    "ties": 1,
+    "tp": 190,
+    "truth": 211
+   },
+   "T": {
+    "amb": 98,
+    "amb_pred": 96,
+    "amb_tp": 47,
+    "amb_true": 96,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 5,
+    "pred": 209,
+    "ties": 0,
+    "tp": 157,
+    "truth": 211
+   },
+   "U": {
+    "amb": 98,
+    "amb_pred": 62,
+    "amb_tp": 59,
+    "amb_true": 96,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 0,
+    "pred": 140,
+    "ties": 0,
+    "tp": 137,
+    "truth": 211
+   },
+   "V": {
+    "amb": 98,
+    "amb_pred": 96,
+    "amb_tp": 84,
+    "amb_true": 96,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 5,
+    "pred": 209,
+    "ties": 0,
+    "tp": 194,
+    "truth": 211
+   }
+  },
+  "12-shift": {
+   "D": {
+    "amb": 99,
+    "amb_pred": 95,
+    "amb_tp": 72,
+    "amb_true": 97,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 6,
+    "pred": 205,
+    "ties": 3,
+    "tp": 178,
+    "truth": 211
+   },
+   "T": {
+    "amb": 99,
+    "amb_pred": 94,
+    "amb_tp": 34,
+    "amb_true": 97,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 6,
+    "pred": 204,
+    "ties": 0,
+    "tp": 140,
+    "truth": 211
+   },
+   "U": {
+    "amb": 99,
+    "amb_pred": 42,
+    "amb_tp": 31,
+    "amb_true": 97,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 0,
+    "pred": 89,
+    "ties": 0,
+    "tp": 78,
+    "truth": 211
+   },
+   "V": {
+    "amb": 99,
+    "amb_pred": 96,
+    "amb_tp": 73,
+    "amb_true": 97,
+    "entries": 238,
+    "exits": 237,
+    "long": 3,
+    "open_pred": 6,
+    "pred": 206,
+    "ties": 0,
+    "tp": 179,
+    "truth": 211
+   }
+  },
+  "4-clean": {
+   "D": {
+    "amb": 101,
+    "amb_pred": 98,
+    "amb_tp": 91,
+    "amb_true": 98,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 0,
+    "tp": 219,
+    "truth": 226
+   },
+   "T": {
+    "amb": 101,
+    "amb_pred": 98,
+    "amb_tp": 81,
+    "amb_true": 98,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 0,
+    "tp": 209,
+    "truth": 226
+   },
+   "U": {
+    "amb": 101,
+    "amb_pred": 97,
+    "amb_tp": 97,
+    "amb_true": 98,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 0,
+    "pred": 220,
+    "ties": 0,
+    "tp": 220,
+    "truth": 226
+   },
+   "V": {
+    "amb": 101,
+    "amb_pred": 98,
+    "amb_tp": 97,
+    "amb_true": 98,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 0,
+    "tp": 225,
+    "truth": 226
+   }
+  },
+  "4-shift": {
+   "D": {
+    "amb": 101,
+    "amb_pred": 99,
+    "amb_tp": 74,
+    "amb_true": 99,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 1,
+    "tp": 201,
+    "truth": 226
+   },
+   "T": {
+    "amb": 101,
+    "amb_pred": 99,
+    "amb_tp": 66,
+    "amb_true": 99,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 0,
+    "tp": 193,
+    "truth": 226
+   },
+   "U": {
+    "amb": 101,
+    "amb_pred": 60,
+    "amb_tp": 59,
+    "amb_true": 99,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 0,
+    "pred": 132,
+    "ties": 0,
+    "tp": 131,
+    "truth": 226
+   },
+   "V": {
+    "amb": 101,
+    "amb_pred": 99,
+    "amb_tp": 96,
+    "amb_true": 99,
+    "entries": 234,
+    "exits": 237,
+    "long": 0,
+    "open_pred": 1,
+    "pred": 226,
+    "ties": 0,
+    "tp": 223,
+    "truth": 226
+   }
+  }
+ }
+}

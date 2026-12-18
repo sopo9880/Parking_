@@ -1,0 +1,2 @@
+# DXH01
+PROTOCOL_ko.md defines the blind-band simulation and preregistered criteria. The handoff associator receives only anonymous exit and entrance readings, not cross-camera IDs. Raw DLP positions, individual tracks and event records are excluded. Run test_handoff.py for generated cases; verify.py reconstructs all published aggregates and checks the video with ffprobe/ffmpeg. Re-running the raw experiment requires the locally fingerprinted DLP corpus.
