@@ -1,0 +1,292 @@
+{
+ "clip_ci_B_minus_E_pp": [
+  5.534,
+  6.433
+ ],
+ "criteria": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "decisions_rechecked": 213600,
+ "regimes": {
+  "burst": {
+   "A": {
+    "age90": 7,
+    "coverage": 97.875,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 8470,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10453,
+    "skew90": 6
+   },
+   "B": {
+    "age90": 6,
+    "coverage": 94.457,
+    "distance90_cm": 61,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 24422,
+    "queries": 10680,
+    "reports": 10088,
+    "skew90": 1
+   },
+   "E": {
+    "age90": 7,
+    "coverage": 83.099,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 8875,
+    "skew90": 0
+   },
+   "N": {
+    "age90": 6,
+    "coverage": 97.875,
+    "distance90_cm": 199,
+    "hidden": 0,
+    "over1": 7902,
+    "pair_obs": 24422,
+    "queries": 10680,
+    "reports": 10453,
+    "skew90": 5
+   }
+  },
+  "clock": {
+   "A": {
+    "age90": 6,
+    "coverage": 99.12,
+    "distance90_cm": null,
+    "hidden": 64,
+    "over1": 8064,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10586,
+    "skew90": 5
+   },
+   "B": {
+    "age90": 7,
+    "coverage": 98.895,
+    "distance90_cm": 269,
+    "hidden": 5220,
+    "over1": 5220,
+    "pair_obs": 25384,
+    "queries": 10680,
+    "reports": 10562,
+    "skew90": 4
+   },
+   "E": {
+    "age90": 7,
+    "coverage": 95.562,
+    "distance90_cm": null,
+    "hidden": 4895,
+    "over1": 4895,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10206,
+    "skew90": 4
+   },
+   "N": {
+    "age90": 5,
+    "coverage": 99.12,
+    "distance90_cm": 166,
+    "hidden": 26,
+    "over1": 7236,
+    "pair_obs": 25384,
+    "queries": 10680,
+    "reports": 10586,
+    "skew90": 4
+   }
+  },
+  "jitter": {
+   "A": {
+    "age90": 6,
+    "coverage": 99.991,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 8215,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10679,
+    "skew90": 5
+   },
+   "B": {
+    "age90": 5,
+    "coverage": 99.981,
+    "distance90_cm": 54,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 25976,
+    "queries": 10680,
+    "reports": 10678,
+    "skew90": 1
+   },
+   "E": {
+    "age90": 6,
+    "coverage": 99.438,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10620,
+    "skew90": 0
+   },
+   "N": {
+    "age90": 5,
+    "coverage": 99.991,
+    "distance90_cm": 168,
+    "hidden": 0,
+    "over1": 7319,
+    "pair_obs": 25976,
+    "queries": 10680,
+    "reports": 10679,
+    "skew90": 4
+   }
+  },
+  "outage": {
+   "A": {
+    "age90": 6,
+    "coverage": 76.507,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 6327,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 8171,
+    "skew90": 5
+   },
+   "B": {
+    "age90": 5,
+    "coverage": 75.712,
+    "distance90_cm": 54,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 19650,
+    "queries": 10680,
+    "reports": 8086,
+    "skew90": 1
+   },
+   "E": {
+    "age90": 6,
+    "coverage": 74.504,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 7957,
+    "skew90": 0
+   },
+   "N": {
+    "age90": 5,
+    "coverage": 76.507,
+    "distance90_cm": 171,
+    "hidden": 0,
+    "over1": 5674,
+    "pair_obs": 19650,
+    "queries": 10680,
+    "reports": 8171,
+    "skew90": 4
+   }
+  },
+  "primary": {
+   "A": {
+    "age90": 7,
+    "coverage": 98.933,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 16685,
+    "pair_obs": 0,
+    "queries": 21360,
+    "reports": 21132,
+    "skew90": 5
+   },
+   "B": {
+    "age90": 6,
+    "coverage": 97.219,
+    "distance90_cm": 57,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 50398,
+    "queries": 21360,
+    "reports": 20766,
+    "skew90": 1
+   },
+   "E": {
+    "age90": 7,
+    "coverage": 91.269,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 0,
+    "queries": 21360,
+    "reports": 19495,
+    "skew90": 0
+   },
+   "N": {
+    "age90": 5,
+    "coverage": 98.933,
+    "distance90_cm": 184,
+    "hidden": 0,
+    "over1": 15221,
+    "pair_obs": 50398,
+    "queries": 21360,
+    "reports": 21132,
+    "skew90": 4
+   }
+  },
+  "steady": {
+   "A": {
+    "age90": 2,
+    "coverage": 100.0,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 4587,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10680,
+    "skew90": 2
+   },
+   "B": {
+    "age90": 2,
+    "coverage": 100.0,
+    "distance90_cm": 33,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 26631,
+    "queries": 10680,
+    "reports": 10680,
+    "skew90": 1
+   },
+   "E": {
+    "age90": 2,
+    "coverage": 100.0,
+    "distance90_cm": null,
+    "hidden": 0,
+    "over1": 0,
+    "pair_obs": 0,
+    "queries": 10680,
+    "reports": 10680,
+    "skew90": 0
+   },
+   "N": {
+    "age90": 2,
+    "coverage": 100.0,
+    "distance90_cm": 99,
+    "hidden": 0,
+    "over1": 3520,
+    "pair_obs": 26631,
+    "queries": 10680,
+    "reports": 10680,
+    "skew90": 2
+   }
+  }
+ }
+}
