@@ -12,7 +12,7 @@ def motion(a,b):
     return np.array([[np.quantile(mag[y*h//R:(y+1)*h//R,x*w//C:(x+1)*w//C],.9) for x in range(C)] for y in range(R)])
 def grow(a):return cv2.dilate(a.astype(float),np.ones((3,3),np.uint8))
 def hold(a,tie):
-    ids=np.lexsort((tie,-np.asarray(a).ravel()))[:36];z=np.zeros(R*C,bool);z[ids]=True;return z.reshape(R,C)
+    ids=np.lexsort((tie,-np.asarray(a,float).ravel()))[:36];z=np.zeros(R*C,bool);z[ids]=True;return z.reshape(R,C)
 class State:
     def __init__(self):self.d=deque(maxlen=4);self.f=deque(maxlen=4);self.pre=None;self.last=None
     def step(self,gray,cnt,alarm,tie):
