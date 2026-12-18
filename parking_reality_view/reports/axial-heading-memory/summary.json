@@ -1,0 +1,328 @@
+{
+ "gates": {
+  "all_vs_initial": false,
+  "bad_start": false,
+  "coverage": false,
+  "reverse_gain_base": false,
+  "still_vs_T": false,
+  "stress_reverse": true
+ },
+ "pool": {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 119023,
+     "answered_accuracy": 0.9200574678843585,
+     "hit": 109508,
+     "rate_all": 0.5927714234677031,
+     "total": 184739,
+     "wrong_half": 9515
+    },
+    "M": {
+     "ans": 51015,
+     "answered_accuracy": 0.8880525335685583,
+     "hit": 45304,
+     "rate_all": 0.24523246309658492,
+     "total": 184739,
+     "wrong_half": 5711
+    },
+    "T": {
+     "ans": 119023,
+     "answered_accuracy": 0.5720322962788704,
+     "hit": 68085,
+     "rate_all": 0.36854697708659245,
+     "total": 184739,
+     "wrong_half": 50938
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 9515,
+     "answered_accuracy": 0.0,
+     "hit": 0,
+     "rate_all": 0.0,
+     "total": 27393,
+     "wrong_half": 9515
+    },
+    "M": {
+     "ans": 4755,
+     "answered_accuracy": 0.7152471083070452,
+     "hit": 3401,
+     "rate_all": 0.12415580622786844,
+     "total": 27393,
+     "wrong_half": 1354
+    },
+    "T": {
+     "ans": 9515,
+     "answered_accuracy": 0.43552285864424595,
+     "hit": 4144,
+     "rate_all": 0.15127952396597671,
+     "total": 27393,
+     "wrong_half": 5371
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 39961,
+     "answered_accuracy": 0.9182202647581392,
+     "hit": 36693,
+     "rate_all": 0.9180824179948458,
+     "total": 39967,
+     "wrong_half": 3268
+    },
+    "M": {
+     "ans": 39157,
+     "answered_accuracy": 0.9964501877059019,
+     "hit": 39018,
+     "rate_all": 0.9762554107138389,
+     "total": 39967,
+     "wrong_half": 139
+    },
+    "T": {
+     "ans": 39961,
+     "answered_accuracy": 0.9996496584169565,
+     "hit": 39947,
+     "rate_all": 0.9994995871594065,
+     "total": 39967,
+     "wrong_half": 14
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 4539,
+     "answered_accuracy": 0.8841154439303811,
+     "hit": 4013,
+     "rate_all": 0.6707337456125689,
+     "total": 5983,
+     "wrong_half": 526
+    },
+    "M": {
+     "ans": 3196,
+     "answered_accuracy": 0.5366082603254068,
+     "hit": 1715,
+     "rate_all": 0.2866454955707839,
+     "total": 5983,
+     "wrong_half": 1481
+    },
+    "T": {
+     "ans": 4539,
+     "answered_accuracy": 0.5203789380920908,
+     "hit": 2362,
+     "rate_all": 0.3947852248036102,
+     "total": 5983,
+     "wrong_half": 2177
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 3465,
+     "answered_accuracy": 0.7792207792207793,
+     "hit": 2700,
+     "rate_all": 0.7774258566081198,
+     "total": 3473,
+     "wrong_half": 765
+    },
+    "M": {
+     "ans": 2907,
+     "answered_accuracy": 0.13175094599243206,
+     "hit": 383,
+     "rate_all": 0.11027929743737402,
+     "total": 3473,
+     "wrong_half": 2524
+    },
+    "T": {
+     "ans": 3465,
+     "answered_accuracy": 0.004617604617604618,
+     "hit": 16,
+     "rate_all": 0.004606968039159228,
+     "total": 3473,
+     "wrong_half": 3449
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 71058,
+     "answered_accuracy": 0.9302541585746855,
+     "hit": 66102,
+     "rate_all": 0.48850099027461646,
+     "total": 135316,
+     "wrong_half": 4956
+    },
+    "M": {
+     "ans": 5755,
+     "answered_accuracy": 0.7277150304083406,
+     "hit": 4188,
+     "rate_all": 0.030949776818705844,
+     "total": 135316,
+     "wrong_half": 1567
+    },
+    "T": {
+     "ans": 71058,
+     "answered_accuracy": 0.36252075769090036,
+     "hit": 25760,
+     "rate_all": 0.19036920984953737,
+     "total": 135316,
+     "wrong_half": 45298
+    }
+   }
+  },
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 135894,
+     "answered_accuracy": 0.711429496519346,
+     "hit": 96679,
+     "rate_all": 0.5233275052912487,
+     "total": 184739,
+     "wrong_half": 32873
+    },
+    "M": {
+     "ans": 41672,
+     "answered_accuracy": 0.8286859282011902,
+     "hit": 34533,
+     "rate_all": 0.18692858573446863,
+     "total": 184739,
+     "wrong_half": 4939
+    },
+    "T": {
+     "ans": 135894,
+     "answered_accuracy": 0.5607385167851413,
+     "hit": 76201,
+     "rate_all": 0.41247922745061955,
+     "total": 184739,
+     "wrong_half": 54746
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 19339,
+     "answered_accuracy": 0.31645896892290193,
+     "hit": 6120,
+     "rate_all": 0.2234147409922243,
+     "total": 27393,
+     "wrong_half": 12830
+    },
+    "M": {
+     "ans": 3862,
+     "answered_accuracy": 0.6597617814603832,
+     "hit": 2548,
+     "rate_all": 0.09301646406016136,
+     "total": 27393,
+     "wrong_half": 1145
+    },
+    "T": {
+     "ans": 19339,
+     "answered_accuracy": 0.473344019856249,
+     "hit": 9154,
+     "rate_all": 0.3341729638958858,
+     "total": 27393,
+     "wrong_half": 9593
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 32082,
+     "answered_accuracy": 0.800043638177171,
+     "hit": 25667,
+     "rate_all": 0.642204818975655,
+     "total": 39967,
+     "wrong_half": 4782
+    },
+    "M": {
+     "ans": 31261,
+     "answered_accuracy": 0.9361504750327885,
+     "hit": 29265,
+     "rate_all": 0.7322290889984236,
+     "total": 39967,
+     "wrong_half": 144
+    },
+    "T": {
+     "ans": 32082,
+     "answered_accuracy": 0.9394987843650645,
+     "hit": 30141,
+     "rate_all": 0.7541471714164185,
+     "total": 39967,
+     "wrong_half": 31
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 3964,
+     "answered_accuracy": 0.801715438950555,
+     "hit": 3178,
+     "rate_all": 0.5311716530168812,
+     "total": 5983,
+     "wrong_half": 579
+    },
+    "M": {
+     "ans": 2885,
+     "answered_accuracy": 0.46135181975736567,
+     "hit": 1331,
+     "rate_all": 0.22246364699983287,
+     "total": 5983,
+     "wrong_half": 1468
+    },
+    "T": {
+     "ans": 3964,
+     "answered_accuracy": 0.40010090817356203,
+     "hit": 1586,
+     "rate_all": 0.26508440581648,
+     "total": 5983,
+     "wrong_half": 2276
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 2728,
+     "answered_accuracy": 0.7943548387096774,
+     "hit": 2167,
+     "rate_all": 0.623956233803628,
+     "total": 3473,
+     "wrong_half": 429
+    },
+    "M": {
+     "ans": 2172,
+     "answered_accuracy": 0.18922651933701656,
+     "hit": 411,
+     "rate_all": 0.11834149150590267,
+     "total": 3473,
+     "wrong_half": 1736
+    },
+    "T": {
+     "ans": 2728,
+     "answered_accuracy": 0.007331378299120235,
+     "hit": 20,
+     "rate_all": 0.005758710048949035,
+     "total": 3473,
+     "wrong_half": 2705
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 97120,
+     "answered_accuracy": 0.6761429159802307,
+     "hit": 65667,
+     "rate_all": 0.4852862928256821,
+     "total": 135316,
+     "wrong_half": 27083
+    },
+    "M": {
+     "ans": 5354,
+     "answered_accuracy": 0.6585730295106462,
+     "hit": 3526,
+     "rate_all": 0.02605752460906323,
+     "total": 135316,
+     "wrong_half": 1591
+    },
+    "T": {
+     "ans": 97120,
+     "answered_accuracy": 0.45772240527182867,
+     "hit": 44454,
+     "rate_all": 0.32851990895385613,
+     "total": 135316,
+     "wrong_half": 49734
+    }
+   }
+  }
+ }
+}

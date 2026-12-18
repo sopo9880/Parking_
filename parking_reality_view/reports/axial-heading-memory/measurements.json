@@ -1,0 +1,2966 @@
+[
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 11174,
+     "hit": 8773,
+     "total": 14756,
+     "wrong_half": 2401
+    },
+    "M": {
+     "ans": 3087,
+     "hit": 2554,
+     "total": 14756,
+     "wrong_half": 533
+    },
+    "T": {
+     "ans": 11174,
+     "hit": 5791,
+     "total": 14756,
+     "wrong_half": 5383
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2401,
+     "hit": 0,
+     "total": 3604,
+     "wrong_half": 2401
+    },
+    "M": {
+     "ans": 302,
+     "hit": 150,
+     "total": 3604,
+     "wrong_half": 152
+    },
+    "T": {
+     "ans": 2401,
+     "hit": 164,
+     "total": 3604,
+     "wrong_half": 2237
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2196,
+     "hit": 2045,
+     "total": 2197,
+     "wrong_half": 151
+    },
+    "M": {
+     "ans": 2142,
+     "hit": 2127,
+     "total": 2197,
+     "wrong_half": 15
+    },
+    "T": {
+     "ans": 2196,
+     "hit": 2195,
+     "total": 2197,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 360,
+     "hit": 313,
+     "total": 529,
+     "wrong_half": 47
+    },
+    "M": {
+     "ans": 268,
+     "hit": 125,
+     "total": 529,
+     "wrong_half": 143
+    },
+    "T": {
+     "ans": 360,
+     "hit": 140,
+     "total": 529,
+     "wrong_half": 220
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 331,
+     "hit": 249,
+     "total": 331,
+     "wrong_half": 82
+    },
+    "M": {
+     "ans": 274,
+     "hit": 42,
+     "total": 331,
+     "wrong_half": 232
+    },
+    "T": {
+     "ans": 331,
+     "hit": 1,
+     "total": 331,
+     "wrong_half": 330
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 8287,
+     "hit": 6166,
+     "total": 11699,
+     "wrong_half": 2121
+    },
+    "M": {
+     "ans": 403,
+     "hit": 260,
+     "total": 11699,
+     "wrong_half": 143
+    },
+    "T": {
+     "ans": 8287,
+     "hit": 3455,
+     "total": 11699,
+     "wrong_half": 4832
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 11463,
+     "hit": 7163,
+     "total": 14756,
+     "wrong_half": 3848
+    },
+    "M": {
+     "ans": 2597,
+     "hit": 1987,
+     "total": 14756,
+     "wrong_half": 484
+    },
+    "T": {
+     "ans": 11463,
+     "hit": 6320,
+     "total": 14756,
+     "wrong_half": 4751
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2763,
+     "hit": 512,
+     "total": 3604,
+     "wrong_half": 2220
+    },
+    "M": {
+     "ans": 268,
+     "hit": 131,
+     "total": 3604,
+     "wrong_half": 131
+    },
+    "T": {
+     "ans": 2763,
+     "hit": 993,
+     "total": 3604,
+     "wrong_half": 1720
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 1780,
+     "hit": 1573,
+     "total": 2197,
+     "wrong_half": 103
+    },
+    "M": {
+     "ans": 1721,
+     "hit": 1609,
+     "total": 2197,
+     "wrong_half": 9
+    },
+    "T": {
+     "ans": 1780,
+     "hit": 1668,
+     "total": 2197,
+     "wrong_half": 5
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 357,
+     "hit": 297,
+     "total": 529,
+     "wrong_half": 42
+    },
+    "M": {
+     "ans": 264,
+     "hit": 99,
+     "total": 529,
+     "wrong_half": 159
+    },
+    "T": {
+     "ans": 357,
+     "hit": 116,
+     "total": 529,
+     "wrong_half": 233
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 256,
+     "hit": 202,
+     "total": 331,
+     "wrong_half": 42
+    },
+    "M": {
+     "ans": 202,
+     "hit": 43,
+     "total": 331,
+     "wrong_half": 157
+    },
+    "T": {
+     "ans": 256,
+     "hit": 2,
+     "total": 331,
+     "wrong_half": 254
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 9070,
+     "hit": 5091,
+     "total": 11699,
+     "wrong_half": 3661
+    },
+    "M": {
+     "ans": 410,
+     "hit": 236,
+     "total": 11699,
+     "wrong_half": 159
+    },
+    "T": {
+     "ans": 9070,
+     "hit": 4534,
+     "total": 11699,
+     "wrong_half": 4259
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 7301,
+     "hit": 7198,
+     "total": 8100,
+     "wrong_half": 103
+    },
+    "M": {
+     "ans": 2755,
+     "hit": 2346,
+     "total": 8100,
+     "wrong_half": 409
+    },
+    "T": {
+     "ans": 7301,
+     "hit": 3813,
+     "total": 8100,
+     "wrong_half": 3488
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 103,
+     "hit": 0,
+     "total": 640,
+     "wrong_half": 103
+    },
+    "M": {
+     "ans": 99,
+     "hit": 69,
+     "total": 640,
+     "wrong_half": 30
+    },
+    "T": {
+     "ans": 103,
+     "hit": 74,
+     "total": 640,
+     "wrong_half": 29
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2087,
+     "hit": 2013,
+     "total": 2087,
+     "wrong_half": 74
+    },
+    "M": {
+     "ans": 2047,
+     "hit": 2038,
+     "total": 2087,
+     "wrong_half": 9
+    },
+    "T": {
+     "ans": 2087,
+     "hit": 2087,
+     "total": 2087,
+     "wrong_half": 0
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 184,
+     "hit": 182,
+     "total": 238,
+     "wrong_half": 2
+    },
+    "M": {
+     "ans": 173,
+     "hit": 83,
+     "total": 238,
+     "wrong_half": 90
+    },
+    "T": {
+     "ans": 184,
+     "hit": 89,
+     "total": 238,
+     "wrong_half": 95
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 252,
+     "hit": 230,
+     "total": 252,
+     "wrong_half": 22
+    },
+    "M": {
+     "ans": 215,
+     "hit": 27,
+     "total": 252,
+     "wrong_half": 188
+    },
+    "T": {
+     "ans": 252,
+     "hit": 0,
+     "total": 252,
+     "wrong_half": 252
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 4778,
+     "hit": 4773,
+     "total": 5523,
+     "wrong_half": 5
+    },
+    "M": {
+     "ans": 320,
+     "hit": 198,
+     "total": 5523,
+     "wrong_half": 122
+    },
+    "T": {
+     "ans": 4778,
+     "hit": 1637,
+     "total": 5523,
+     "wrong_half": 3141
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 6401,
+     "hit": 5972,
+     "total": 8100,
+     "wrong_half": 36
+    },
+    "M": {
+     "ans": 2249,
+     "hit": 1789,
+     "total": 8100,
+     "wrong_half": 345
+    },
+    "T": {
+     "ans": 6401,
+     "hit": 3622,
+     "total": 8100,
+     "wrong_half": 2534
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 455,
+     "hit": 426,
+     "total": 640,
+     "wrong_half": 0
+    },
+    "M": {
+     "ans": 77,
+     "hit": 46,
+     "total": 640,
+     "wrong_half": 27
+    },
+    "T": {
+     "ans": 455,
+     "hit": 191,
+     "total": 640,
+     "wrong_half": 248
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 1683,
+     "hit": 1549,
+     "total": 2087,
+     "wrong_half": 36
+    },
+    "M": {
+     "ans": 1645,
+     "hit": 1531,
+     "total": 2087,
+     "wrong_half": 16
+    },
+    "T": {
+     "ans": 1683,
+     "hit": 1581,
+     "total": 2087,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 158,
+     "hit": 148,
+     "total": 238,
+     "wrong_half": 0
+    },
+    "M": {
+     "ans": 140,
+     "hit": 58,
+     "total": 238,
+     "wrong_half": 75
+    },
+    "T": {
+     "ans": 158,
+     "hit": 67,
+     "total": 238,
+     "wrong_half": 84
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 211,
+     "hit": 200,
+     "total": 252,
+     "wrong_half": 0
+    },
+    "M": {
+     "ans": 174,
+     "hit": 28,
+     "total": 252,
+     "wrong_half": 144
+    },
+    "T": {
+     "ans": 211,
+     "hit": 1,
+     "total": 252,
+     "wrong_half": 210
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 4349,
+     "hit": 4075,
+     "total": 5523,
+     "wrong_half": 0
+    },
+    "M": {
+     "ans": 290,
+     "hit": 172,
+     "total": 5523,
+     "wrong_half": 110
+    },
+    "T": {
+     "ans": 4349,
+     "hit": 1973,
+     "total": 5523,
+     "wrong_half": 2239
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 12776,
+     "hit": 12133,
+     "total": 17058,
+     "wrong_half": 643
+    },
+    "M": {
+     "ans": 4912,
+     "hit": 4247,
+     "total": 17058,
+     "wrong_half": 665
+    },
+    "T": {
+     "ans": 12776,
+     "hit": 7099,
+     "total": 17058,
+     "wrong_half": 5677
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 643,
+     "hit": 0,
+     "total": 2605,
+     "wrong_half": 643
+    },
+    "M": {
+     "ans": 571,
+     "hit": 434,
+     "total": 2605,
+     "wrong_half": 137
+    },
+    "T": {
+     "ans": 643,
+     "hit": 469,
+     "total": 2605,
+     "wrong_half": 174
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3645,
+     "hit": 3241,
+     "total": 3645,
+     "wrong_half": 404
+    },
+    "M": {
+     "ans": 3563,
+     "hit": 3552,
+     "total": 3645,
+     "wrong_half": 11
+    },
+    "T": {
+     "ans": 3645,
+     "hit": 3642,
+     "total": 3645,
+     "wrong_half": 3
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 634,
+     "hit": 541,
+     "total": 764,
+     "wrong_half": 93
+    },
+    "M": {
+     "ans": 358,
+     "hit": 161,
+     "total": 764,
+     "wrong_half": 197
+    },
+    "T": {
+     "ans": 634,
+     "hit": 316,
+     "total": 764,
+     "wrong_half": 318
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 372,
+     "hit": 303,
+     "total": 374,
+     "wrong_half": 69
+    },
+    "M": {
+     "ans": 313,
+     "hit": 34,
+     "total": 374,
+     "wrong_half": 279
+    },
+    "T": {
+     "ans": 372,
+     "hit": 1,
+     "total": 374,
+     "wrong_half": 371
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 8125,
+     "hit": 8048,
+     "total": 12275,
+     "wrong_half": 77
+    },
+    "M": {
+     "ans": 678,
+     "hit": 500,
+     "total": 12275,
+     "wrong_half": 178
+    },
+    "T": {
+     "ans": 8125,
+     "hit": 3140,
+     "total": 12275,
+     "wrong_half": 4985
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 12640,
+     "hit": 10382,
+     "total": 17058,
+     "wrong_half": 1558
+    },
+    "M": {
+     "ans": 4048,
+     "hit": 3237,
+     "total": 17058,
+     "wrong_half": 601
+    },
+    "T": {
+     "ans": 12640,
+     "hit": 6286,
+     "total": 17058,
+     "wrong_half": 5955
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 1639,
+     "hit": 1230,
+     "total": 2605,
+     "wrong_half": 330
+    },
+    "M": {
+     "ans": 468,
+     "hit": 323,
+     "total": 2605,
+     "wrong_half": 131
+    },
+    "T": {
+     "ans": 1639,
+     "hit": 936,
+     "total": 2605,
+     "wrong_half": 646
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2903,
+     "hit": 2442,
+     "total": 3645,
+     "wrong_half": 308
+    },
+    "M": {
+     "ans": 2830,
+     "hit": 2662,
+     "total": 3645,
+     "wrong_half": 7
+    },
+    "T": {
+     "ans": 2903,
+     "hit": 2736,
+     "total": 3645,
+     "wrong_half": 0
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 530,
+     "hit": 446,
+     "total": 764,
+     "wrong_half": 46
+    },
+    "M": {
+     "ans": 344,
+     "hit": 124,
+     "total": 764,
+     "wrong_half": 208
+    },
+    "T": {
+     "ans": 530,
+     "hit": 141,
+     "total": 764,
+     "wrong_half": 377
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 300,
+     "hit": 250,
+     "total": 374,
+     "wrong_half": 31
+    },
+    "M": {
+     "ans": 246,
+     "hit": 43,
+     "total": 374,
+     "wrong_half": 199
+    },
+    "T": {
+     "ans": 300,
+     "hit": 6,
+     "total": 374,
+     "wrong_half": 293
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 8907,
+     "hit": 7244,
+     "total": 12275,
+     "wrong_half": 1173
+    },
+    "M": {
+     "ans": 628,
+     "hit": 408,
+     "total": 12275,
+     "wrong_half": 187
+    },
+    "T": {
+     "ans": 8907,
+     "hit": 3403,
+     "total": 12275,
+     "wrong_half": 5285
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 11772,
+     "hit": 11283,
+     "total": 16298,
+     "wrong_half": 489
+    },
+    "M": {
+     "ans": 4146,
+     "hit": 3372,
+     "total": 16298,
+     "wrong_half": 774
+    },
+    "T": {
+     "ans": 11772,
+     "hit": 4753,
+     "total": 16298,
+     "wrong_half": 7019
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 489,
+     "hit": 0,
+     "total": 3010,
+     "wrong_half": 489
+    },
+    "M": {
+     "ans": 469,
+     "hit": 318,
+     "total": 3010,
+     "wrong_half": 151
+    },
+    "T": {
+     "ans": 489,
+     "hit": 343,
+     "total": 3010,
+     "wrong_half": 146
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3025,
+     "hit": 2683,
+     "total": 3025,
+     "wrong_half": 342
+    },
+    "M": {
+     "ans": 2944,
+     "hit": 2928,
+     "total": 3025,
+     "wrong_half": 16
+    },
+    "T": {
+     "ans": 3025,
+     "hit": 3024,
+     "total": 3025,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 499,
+     "hit": 470,
+     "total": 598,
+     "wrong_half": 29
+    },
+    "M": {
+     "ans": 338,
+     "hit": 135,
+     "total": 598,
+     "wrong_half": 203
+    },
+    "T": {
+     "ans": 499,
+     "hit": 225,
+     "total": 598,
+     "wrong_half": 274
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 449,
+     "hit": 351,
+     "total": 449,
+     "wrong_half": 98
+    },
+    "M": {
+     "ans": 378,
+     "hit": 44,
+     "total": 449,
+     "wrong_half": 334
+    },
+    "T": {
+     "ans": 449,
+     "hit": 1,
+     "total": 449,
+     "wrong_half": 448
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 7799,
+     "hit": 7779,
+     "total": 12226,
+     "wrong_half": 20
+    },
+    "M": {
+     "ans": 486,
+     "hit": 265,
+     "total": 12226,
+     "wrong_half": 221
+    },
+    "T": {
+     "ans": 7799,
+     "hit": 1503,
+     "total": 12226,
+     "wrong_half": 6296
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 12308,
+     "hit": 8905,
+     "total": 16298,
+     "wrong_half": 2787
+    },
+    "M": {
+     "ans": 3312,
+     "hit": 2505,
+     "total": 16298,
+     "wrong_half": 642
+    },
+    "T": {
+     "ans": 12308,
+     "hit": 5770,
+     "total": 16298,
+     "wrong_half": 6133
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2065,
+     "hit": 638,
+     "total": 3010,
+     "wrong_half": 1389
+    },
+    "M": {
+     "ans": 368,
+     "hit": 236,
+     "total": 3010,
+     "wrong_half": 118
+    },
+    "T": {
+     "ans": 2065,
+     "hit": 1107,
+     "total": 3010,
+     "wrong_half": 888
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2411,
+     "hit": 1926,
+     "total": 3025,
+     "wrong_half": 355
+    },
+    "M": {
+     "ans": 2323,
+     "hit": 2157,
+     "total": 3025,
+     "wrong_half": 21
+    },
+    "T": {
+     "ans": 2411,
+     "hit": 2257,
+     "total": 3025,
+     "wrong_half": 2
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 419,
+     "hit": 365,
+     "total": 598,
+     "wrong_half": 32
+    },
+    "M": {
+     "ans": 294,
+     "hit": 103,
+     "total": 598,
+     "wrong_half": 187
+    },
+    "T": {
+     "ans": 419,
+     "hit": 128,
+     "total": 598,
+     "wrong_half": 287
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 346,
+     "hit": 264,
+     "total": 449,
+     "wrong_half": 65
+    },
+    "M": {
+     "ans": 266,
+     "hit": 46,
+     "total": 449,
+     "wrong_half": 218
+    },
+    "T": {
+     "ans": 346,
+     "hit": 0,
+     "total": 449,
+     "wrong_half": 346
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 9132,
+     "hit": 6350,
+     "total": 12226,
+     "wrong_half": 2335
+    },
+    "M": {
+     "ans": 429,
+     "hit": 199,
+     "total": 12226,
+     "wrong_half": 216
+    },
+    "T": {
+     "ans": 9132,
+     "hit": 3385,
+     "total": 12226,
+     "wrong_half": 5498
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 2721,
+     "hit": 2547,
+     "total": 4011,
+     "wrong_half": 174
+    },
+    "M": {
+     "ans": 1315,
+     "hit": 1106,
+     "total": 4011,
+     "wrong_half": 209
+    },
+    "T": {
+     "ans": 2721,
+     "hit": 1929,
+     "total": 4011,
+     "wrong_half": 792
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 174,
+     "hit": 0,
+     "total": 416,
+     "wrong_half": 174
+    },
+    "M": {
+     "ans": 162,
+     "hit": 98,
+     "total": 416,
+     "wrong_half": 64
+    },
+    "T": {
+     "ans": 174,
+     "hit": 107,
+     "total": 416,
+     "wrong_half": 67
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 1002,
+     "hit": 894,
+     "total": 1002,
+     "wrong_half": 108
+    },
+    "M": {
+     "ans": 978,
+     "hit": 972,
+     "total": 1002,
+     "wrong_half": 6
+    },
+    "T": {
+     "ans": 1002,
+     "hit": 1001,
+     "total": 1002,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 112,
+     "hit": 90,
+     "total": 154,
+     "wrong_half": 22
+    },
+    "M": {
+     "ans": 98,
+     "hit": 41,
+     "total": 154,
+     "wrong_half": 57
+    },
+    "T": {
+     "ans": 112,
+     "hit": 42,
+     "total": 154,
+     "wrong_half": 70
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 131,
+     "hit": 97,
+     "total": 131,
+     "wrong_half": 34
+    },
+    "M": {
+     "ans": 116,
+     "hit": 11,
+     "total": 131,
+     "wrong_half": 105
+    },
+    "T": {
+     "ans": 131,
+     "hit": 0,
+     "total": 131,
+     "wrong_half": 131
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 1476,
+     "hit": 1466,
+     "total": 2724,
+     "wrong_half": 10
+    },
+    "M": {
+     "ans": 123,
+     "hit": 82,
+     "total": 2724,
+     "wrong_half": 41
+    },
+    "T": {
+     "ans": 1476,
+     "hit": 886,
+     "total": 2724,
+     "wrong_half": 590
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 2961,
+     "hit": 2006,
+     "total": 4011,
+     "wrong_half": 817
+    },
+    "M": {
+     "ans": 1067,
+     "hit": 831,
+     "total": 4011,
+     "wrong_half": 172
+    },
+    "T": {
+     "ans": 2961,
+     "hit": 1627,
+     "total": 4011,
+     "wrong_half": 1229
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 188,
+     "hit": 0,
+     "total": 416,
+     "wrong_half": 188
+    },
+    "M": {
+     "ans": 125,
+     "hit": 69,
+     "total": 416,
+     "wrong_half": 52
+    },
+    "T": {
+     "ans": 188,
+     "hit": 76,
+     "total": 416,
+     "wrong_half": 107
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 798,
+     "hit": 607,
+     "total": 1002,
+     "wrong_half": 139
+    },
+    "M": {
+     "ans": 772,
+     "hit": 712,
+     "total": 1002,
+     "wrong_half": 4
+    },
+    "T": {
+     "ans": 798,
+     "hit": 738,
+     "total": 1002,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 104,
+     "hit": 77,
+     "total": 154,
+     "wrong_half": 22
+    },
+    "M": {
+     "ans": 85,
+     "hit": 36,
+     "total": 154,
+     "wrong_half": 48
+    },
+    "T": {
+     "ans": 104,
+     "hit": 39,
+     "total": 154,
+     "wrong_half": 65
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 103,
+     "hit": 74,
+     "total": 131,
+     "wrong_half": 26
+    },
+    "M": {
+     "ans": 87,
+     "hit": 10,
+     "total": 131,
+     "wrong_half": 77
+    },
+    "T": {
+     "ans": 103,
+     "hit": 0,
+     "total": 131,
+     "wrong_half": 103
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 1956,
+     "hit": 1248,
+     "total": 2724,
+     "wrong_half": 630
+    },
+    "M": {
+     "ans": 123,
+     "hit": 73,
+     "total": 2724,
+     "wrong_half": 43
+    },
+    "T": {
+     "ans": 1956,
+     "hit": 850,
+     "total": 2724,
+     "wrong_half": 1060
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 4237,
+     "hit": 4074,
+     "total": 9804,
+     "wrong_half": 163
+    },
+    "M": {
+     "ans": 2238,
+     "hit": 2095,
+     "total": 9804,
+     "wrong_half": 143
+    },
+    "T": {
+     "ans": 4237,
+     "hit": 3122,
+     "total": 9804,
+     "wrong_half": 1115
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 163,
+     "hit": 0,
+     "total": 1381,
+     "wrong_half": 163
+    },
+    "M": {
+     "ans": 138,
+     "hit": 69,
+     "total": 1381,
+     "wrong_half": 69
+    },
+    "T": {
+     "ans": 163,
+     "hit": 81,
+     "total": 1381,
+     "wrong_half": 82
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 1903,
+     "hit": 1822,
+     "total": 1904,
+     "wrong_half": 81
+    },
+    "M": {
+     "ans": 1864,
+     "hit": 1858,
+     "total": 1904,
+     "wrong_half": 6
+    },
+    "T": {
+     "ans": 1903,
+     "hit": 1903,
+     "total": 1904,
+     "wrong_half": 0
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 106,
+     "hit": 82,
+     "total": 190,
+     "wrong_half": 24
+    },
+    "M": {
+     "ans": 78,
+     "hit": 55,
+     "total": 190,
+     "wrong_half": 23
+    },
+    "T": {
+     "ans": 106,
+     "hit": 58,
+     "total": 190,
+     "wrong_half": 48
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 104,
+     "hit": 56,
+     "total": 105,
+     "wrong_half": 48
+    },
+    "M": {
+     "ans": 87,
+     "hit": 11,
+     "total": 105,
+     "wrong_half": 76
+    },
+    "T": {
+     "ans": 104,
+     "hit": 0,
+     "total": 105,
+     "wrong_half": 104
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 2124,
+     "hit": 2114,
+     "total": 7605,
+     "wrong_half": 10
+    },
+    "M": {
+     "ans": 209,
+     "hit": 171,
+     "total": 7605,
+     "wrong_half": 38
+    },
+    "T": {
+     "ans": 2124,
+     "hit": 1161,
+     "total": 7605,
+     "wrong_half": 963
+    }
+   }
+  },
+  "period": "AM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 6385,
+     "hit": 3564,
+     "total": 9804,
+     "wrong_half": 2588
+    },
+    "M": {
+     "ans": 1795,
+     "hit": 1586,
+     "total": 9804,
+     "wrong_half": 113
+    },
+    "T": {
+     "ans": 6385,
+     "hit": 3508,
+     "total": 9804,
+     "wrong_half": 2648
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 987,
+     "hit": 0,
+     "total": 1381,
+     "wrong_half": 987
+    },
+    "M": {
+     "ans": 105,
+     "hit": 57,
+     "total": 1381,
+     "wrong_half": 43
+    },
+    "T": {
+     "ans": 987,
+     "hit": 272,
+     "total": 1381,
+     "wrong_half": 700
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 1520,
+     "hit": 1111,
+     "total": 1904,
+     "wrong_half": 347
+    },
+    "M": {
+     "ans": 1482,
+     "hit": 1391,
+     "total": 1904,
+     "wrong_half": 12
+    },
+    "T": {
+     "ans": 1520,
+     "hit": 1436,
+     "total": 1904,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 99,
+     "hit": 46,
+     "total": 190,
+     "wrong_half": 44
+    },
+    "M": {
+     "ans": 62,
+     "hit": 36,
+     "total": 190,
+     "wrong_half": 22
+    },
+    "T": {
+     "ans": 99,
+     "hit": 36,
+     "total": 190,
+     "wrong_half": 59
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 78,
+     "hit": 40,
+     "total": 105,
+     "wrong_half": 35
+    },
+    "M": {
+     "ans": 60,
+     "hit": 12,
+     "total": 105,
+     "wrong_half": 47
+    },
+    "T": {
+     "ans": 78,
+     "hit": 0,
+     "total": 105,
+     "wrong_half": 78
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 4688,
+     "hit": 2367,
+     "total": 7605,
+     "wrong_half": 2162
+    },
+    "M": {
+     "ans": 191,
+     "hit": 147,
+     "total": 7605,
+     "wrong_half": 32
+    },
+    "T": {
+     "ans": 4688,
+     "hit": 2036,
+     "total": 7605,
+     "wrong_half": 2510
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 15586,
+     "hit": 15142,
+     "total": 23870,
+     "wrong_half": 444
+    },
+    "M": {
+     "ans": 6707,
+     "hit": 6215,
+     "total": 23870,
+     "wrong_half": 492
+    },
+    "T": {
+     "ans": 15586,
+     "hit": 10046,
+     "total": 23870,
+     "wrong_half": 5540
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 444,
+     "hit": 0,
+     "total": 1506,
+     "wrong_half": 444
+    },
+    "M": {
+     "ans": 270,
+     "hit": 205,
+     "total": 1506,
+     "wrong_half": 65
+    },
+    "T": {
+     "ans": 444,
+     "hit": 381,
+     "total": 1506,
+     "wrong_half": 63
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 5145,
+     "hit": 5004,
+     "total": 5145,
+     "wrong_half": 141
+    },
+    "M": {
+     "ans": 5046,
+     "hit": 5034,
+     "total": 5145,
+     "wrong_half": 12
+    },
+    "T": {
+     "ans": 5145,
+     "hit": 5142,
+     "total": 5145,
+     "wrong_half": 3
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 485,
+     "hit": 448,
+     "total": 646,
+     "wrong_half": 37
+    },
+    "M": {
+     "ans": 383,
+     "hit": 297,
+     "total": 646,
+     "wrong_half": 86
+    },
+    "T": {
+     "ans": 485,
+     "hit": 332,
+     "total": 646,
+     "wrong_half": 153
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 342,
+     "hit": 305,
+     "total": 343,
+     "wrong_half": 37
+    },
+    "M": {
+     "ans": 280,
+     "hit": 57,
+     "total": 343,
+     "wrong_half": 223
+    },
+    "T": {
+     "ans": 342,
+     "hit": 1,
+     "total": 343,
+     "wrong_half": 341
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 9614,
+     "hit": 9385,
+     "total": 17736,
+     "wrong_half": 229
+    },
+    "M": {
+     "ans": 998,
+     "hit": 827,
+     "total": 17736,
+     "wrong_half": 171
+    },
+    "T": {
+     "ans": 9614,
+     "hit": 4571,
+     "total": 17736,
+     "wrong_half": 5043
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 17581,
+     "hit": 14552,
+     "total": 23870,
+     "wrong_half": 2045
+    },
+    "M": {
+     "ans": 5441,
+     "hit": 4716,
+     "total": 23870,
+     "wrong_half": 410
+    },
+    "T": {
+     "ans": 17581,
+     "hit": 10564,
+     "total": 23870,
+     "wrong_half": 6318
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 1031,
+     "hit": 587,
+     "total": 1506,
+     "wrong_half": 403
+    },
+    "M": {
+     "ans": 217,
+     "hit": 146,
+     "total": 1506,
+     "wrong_half": 51
+    },
+    "T": {
+     "ans": 1031,
+     "hit": 811,
+     "total": 1506,
+     "wrong_half": 155
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 4102,
+     "hit": 3467,
+     "total": 5145,
+     "wrong_half": 401
+    },
+    "M": {
+     "ans": 3999,
+     "hit": 3732,
+     "total": 5145,
+     "wrong_half": 17
+    },
+    "T": {
+     "ans": 4102,
+     "hit": 3837,
+     "total": 5145,
+     "wrong_half": 6
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 419,
+     "hit": 334,
+     "total": 646,
+     "wrong_half": 64
+    },
+    "M": {
+     "ans": 330,
+     "hit": 238,
+     "total": 646,
+     "wrong_half": 79
+    },
+    "T": {
+     "ans": 419,
+     "hit": 246,
+     "total": 646,
+     "wrong_half": 159
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 263,
+     "hit": 234,
+     "total": 343,
+     "wrong_half": 15
+    },
+    "M": {
+     "ans": 211,
+     "hit": 59,
+     "total": 343,
+     "wrong_half": 149
+    },
+    "T": {
+     "ans": 263,
+     "hit": 1,
+     "total": 343,
+     "wrong_half": 261
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 12797,
+     "hit": 10517,
+     "total": 17736,
+     "wrong_half": 1565
+    },
+    "M": {
+     "ans": 901,
+     "hit": 687,
+     "total": 17736,
+     "wrong_half": 165
+    },
+    "T": {
+     "ans": 12797,
+     "hit": 6480,
+     "total": 17736,
+     "wrong_half": 5892
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 11009,
+     "hit": 10099,
+     "total": 13438,
+     "wrong_half": 910
+    },
+    "M": {
+     "ans": 5629,
+     "hit": 5094,
+     "total": 13438,
+     "wrong_half": 535
+    },
+    "T": {
+     "ans": 11009,
+     "hit": 6610,
+     "total": 13438,
+     "wrong_half": 4399
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 910,
+     "hit": 0,
+     "total": 1439,
+     "wrong_half": 910
+    },
+    "M": {
+     "ans": 267,
+     "hit": 211,
+     "total": 1439,
+     "wrong_half": 56
+    },
+    "T": {
+     "ans": 910,
+     "hit": 212,
+     "total": 1439,
+     "wrong_half": 698
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 4610,
+     "hit": 4405,
+     "total": 4610,
+     "wrong_half": 205
+    },
+    "M": {
+     "ans": 4536,
+     "hit": 4532,
+     "total": 4610,
+     "wrong_half": 4
+    },
+    "T": {
+     "ans": 4610,
+     "hit": 4609,
+     "total": 4610,
+     "wrong_half": 1
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 373,
+     "hit": 328,
+     "total": 491,
+     "wrong_half": 45
+    },
+    "M": {
+     "ans": 257,
+     "hit": 129,
+     "total": 491,
+     "wrong_half": 128
+    },
+    "T": {
+     "ans": 373,
+     "hit": 198,
+     "total": 491,
+     "wrong_half": 175
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 349,
+     "hit": 320,
+     "total": 349,
+     "wrong_half": 29
+    },
+    "M": {
+     "ans": 289,
+     "hit": 47,
+     "total": 349,
+     "wrong_half": 242
+    },
+    "T": {
+     "ans": 349,
+     "hit": 2,
+     "total": 349,
+     "wrong_half": 347
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 5677,
+     "hit": 5046,
+     "total": 7988,
+     "wrong_half": 631
+    },
+    "M": {
+     "ans": 547,
+     "hit": 386,
+     "total": 7988,
+     "wrong_half": 161
+    },
+    "T": {
+     "ans": 5677,
+     "hit": 1801,
+     "total": 7988,
+     "wrong_half": 3876
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 10057,
+     "hit": 7660,
+     "total": 13438,
+     "wrong_half": 1894
+    },
+    "M": {
+     "ans": 4610,
+     "hit": 3907,
+     "total": 13438,
+     "wrong_half": 449
+    },
+    "T": {
+     "ans": 10057,
+     "hit": 5831,
+     "total": 13438,
+     "wrong_half": 3853
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 968,
+     "hit": 0,
+     "total": 1439,
+     "wrong_half": 968
+    },
+    "M": {
+     "ans": 240,
+     "hit": 162,
+     "total": 1439,
+     "wrong_half": 68
+    },
+    "T": {
+     "ans": 968,
+     "hit": 331,
+     "total": 1439,
+     "wrong_half": 614
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3727,
+     "hit": 3176,
+     "total": 4610,
+     "wrong_half": 345
+    },
+    "M": {
+     "ans": 3655,
+     "hit": 3430,
+     "total": 4610,
+     "wrong_half": 2
+    },
+    "T": {
+     "ans": 3727,
+     "hit": 3498,
+     "total": 4610,
+     "wrong_half": 2
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 300,
+     "hit": 219,
+     "total": 491,
+     "wrong_half": 63
+    },
+    "M": {
+     "ans": 229,
+     "hit": 102,
+     "total": 491,
+     "wrong_half": 119
+    },
+    "T": {
+     "ans": 300,
+     "hit": 120,
+     "total": 491,
+     "wrong_half": 167
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 268,
+     "hit": 230,
+     "total": 349,
+     "wrong_half": 23
+    },
+    "M": {
+     "ans": 205,
+     "hit": 54,
+     "total": 349,
+     "wrong_half": 149
+    },
+    "T": {
+     "ans": 268,
+     "hit": 3,
+     "total": 349,
+     "wrong_half": 265
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 5762,
+     "hit": 4035,
+     "total": 7988,
+     "wrong_half": 1463
+    },
+    "M": {
+     "ans": 521,
+     "hit": 321,
+     "total": 7988,
+     "wrong_half": 179
+    },
+    "T": {
+     "ans": 5762,
+     "hit": 2210,
+     "total": 7988,
+     "wrong_half": 3419
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 10479,
+     "hit": 8905,
+     "total": 18524,
+     "wrong_half": 1574
+    },
+    "M": {
+     "ans": 5234,
+     "hit": 4830,
+     "total": 18524,
+     "wrong_half": 404
+    },
+    "T": {
+     "ans": 10479,
+     "hit": 5999,
+     "total": 18524,
+     "wrong_half": 4480
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 1574,
+     "hit": 0,
+     "total": 2944,
+     "wrong_half": 1574
+    },
+    "M": {
+     "ans": 452,
+     "hit": 331,
+     "total": 2944,
+     "wrong_half": 121
+    },
+    "T": {
+     "ans": 1574,
+     "hit": 619,
+     "total": 2944,
+     "wrong_half": 955
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 4360,
+     "hit": 4079,
+     "total": 4360,
+     "wrong_half": 281
+    },
+    "M": {
+     "ans": 4283,
+     "hit": 4274,
+     "total": 4360,
+     "wrong_half": 9
+    },
+    "T": {
+     "ans": 4360,
+     "hit": 4360,
+     "total": 4360,
+     "wrong_half": 0
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 446,
+     "hit": 408,
+     "total": 580,
+     "wrong_half": 38
+    },
+    "M": {
+     "ans": 283,
+     "hit": 190,
+     "total": 580,
+     "wrong_half": 93
+    },
+    "T": {
+     "ans": 446,
+     "hit": 219,
+     "total": 580,
+     "wrong_half": 227
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 276,
+     "hit": 214,
+     "total": 276,
+     "wrong_half": 62
+    },
+    "M": {
+     "ans": 222,
+     "hit": 37,
+     "total": 276,
+     "wrong_half": 185
+    },
+    "T": {
+     "ans": 276,
+     "hit": 5,
+     "total": 276,
+     "wrong_half": 271
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 5397,
+     "hit": 4204,
+     "total": 13308,
+     "wrong_half": 1193
+    },
+    "M": {
+     "ans": 446,
+     "hit": 329,
+     "total": 13308,
+     "wrong_half": 117
+    },
+    "T": {
+     "ans": 5397,
+     "hit": 1415,
+     "total": 13308,
+     "wrong_half": 3982
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 13542,
+     "hit": 8777,
+     "total": 18524,
+     "wrong_half": 4184
+    },
+    "M": {
+     "ans": 4314,
+     "hit": 3693,
+     "total": 18524,
+     "wrong_half": 401
+    },
+    "T": {
+     "ans": 13542,
+     "hit": 7753,
+     "total": 18524,
+     "wrong_half": 5283
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2259,
+     "hit": 598,
+     "total": 2944,
+     "wrong_half": 1615
+    },
+    "M": {
+     "ans": 348,
+     "hit": 243,
+     "total": 2944,
+     "wrong_half": 88
+    },
+    "T": {
+     "ans": 2259,
+     "hit": 908,
+     "total": 2944,
+     "wrong_half": 1292
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3531,
+     "hit": 2728,
+     "total": 4360,
+     "wrong_half": 648
+    },
+    "M": {
+     "ans": 3449,
+     "hit": 3250,
+     "total": 4360,
+     "wrong_half": 12
+    },
+    "T": {
+     "ans": 3531,
+     "hit": 3335,
+     "total": 4360,
+     "wrong_half": 3
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 379,
+     "hit": 300,
+     "total": 580,
+     "wrong_half": 63
+    },
+    "M": {
+     "ans": 287,
+     "hit": 141,
+     "total": 580,
+     "wrong_half": 138
+    },
+    "T": {
+     "ans": 379,
+     "hit": 159,
+     "total": 580,
+     "wrong_half": 211
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 214,
+     "hit": 164,
+     "total": 276,
+     "wrong_half": 31
+    },
+    "M": {
+     "ans": 168,
+     "hit": 38,
+     "total": 276,
+     "wrong_half": 124
+    },
+    "T": {
+     "ans": 214,
+     "hit": 1,
+     "total": 276,
+     "wrong_half": 212
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 9418,
+     "hit": 5585,
+     "total": 13308,
+     "wrong_half": 3442
+    },
+    "M": {
+     "ans": 410,
+     "hit": 264,
+     "total": 13308,
+     "wrong_half": 127
+    },
+    "T": {
+     "ans": 9418,
+     "hit": 4258,
+     "total": 13308,
+     "wrong_half": 4857
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 12404,
+     "hit": 11779,
+     "total": 17594,
+     "wrong_half": 625
+    },
+    "M": {
+     "ans": 4758,
+     "hit": 4119,
+     "total": 17594,
+     "wrong_half": 639
+    },
+    "T": {
+     "ans": 12404,
+     "hit": 6823,
+     "total": 17594,
+     "wrong_half": 5581
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 625,
+     "hit": 0,
+     "total": 2997,
+     "wrong_half": 625
+    },
+    "M": {
+     "ans": 531,
+     "hit": 431,
+     "total": 2997,
+     "wrong_half": 100
+    },
+    "T": {
+     "ans": 625,
+     "hit": 513,
+     "total": 2997,
+     "wrong_half": 112
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3714,
+     "hit": 3302,
+     "total": 3714,
+     "wrong_half": 412
+    },
+    "M": {
+     "ans": 3644,
+     "hit": 3627,
+     "total": 3714,
+     "wrong_half": 17
+    },
+    "T": {
+     "ans": 3714,
+     "hit": 3712,
+     "total": 3714,
+     "wrong_half": 2
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 428,
+     "hit": 376,
+     "total": 543,
+     "wrong_half": 52
+    },
+    "M": {
+     "ans": 319,
+     "hit": 141,
+     "total": 543,
+     "wrong_half": 178
+    },
+    "T": {
+     "ans": 428,
+     "hit": 197,
+     "total": 543,
+     "wrong_half": 231
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 378,
+     "hit": 325,
+     "total": 379,
+     "wrong_half": 53
+    },
+    "M": {
+     "ans": 325,
+     "hit": 34,
+     "total": 379,
+     "wrong_half": 291
+    },
+    "T": {
+     "ans": 378,
+     "hit": 4,
+     "total": 379,
+     "wrong_half": 374
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 7884,
+     "hit": 7776,
+     "total": 12958,
+     "wrong_half": 108
+    },
+    "M": {
+     "ans": 470,
+     "hit": 317,
+     "total": 12958,
+     "wrong_half": 153
+    },
+    "T": {
+     "ans": 7884,
+     "hit": 2910,
+     "total": 12958,
+     "wrong_half": 4974
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 13183,
+     "hit": 9404,
+     "total": 17594,
+     "wrong_half": 3224
+    },
+    "M": {
+     "ans": 3887,
+     "hit": 3116,
+     "total": 17594,
+     "wrong_half": 572
+    },
+    "T": {
+     "ans": 13183,
+     "hit": 7509,
+     "total": 17594,
+     "wrong_half": 5193
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 1966,
+     "hit": 226,
+     "total": 2997,
+     "wrong_half": 1731
+    },
+    "M": {
+     "ans": 433,
+     "hit": 318,
+     "total": 2997,
+     "wrong_half": 89
+    },
+    "T": {
+     "ans": 1966,
+     "hit": 1065,
+     "total": 2997,
+     "wrong_half": 818
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2982,
+     "hit": 2378,
+     "total": 3714,
+     "wrong_half": 460
+    },
+    "M": {
+     "ans": 2910,
+     "hit": 2718,
+     "total": 3714,
+     "wrong_half": 15
+    },
+    "T": {
+     "ans": 2982,
+     "hit": 2799,
+     "total": 3714,
+     "wrong_half": 3
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 369,
+     "hit": 304,
+     "total": 543,
+     "wrong_half": 51
+    },
+    "M": {
+     "ans": 297,
+     "hit": 100,
+     "total": 543,
+     "wrong_half": 190
+    },
+    "T": {
+     "ans": 369,
+     "hit": 122,
+     "total": 543,
+     "wrong_half": 240
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 303,
+     "hit": 269,
+     "total": 379,
+     "wrong_half": 26
+    },
+    "M": {
+     "ans": 247,
+     "hit": 37,
+     "total": 379,
+     "wrong_half": 209
+    },
+    "T": {
+     "ans": 303,
+     "hit": 5,
+     "total": 379,
+     "wrong_half": 298
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 9529,
+     "hit": 6453,
+     "total": 12958,
+     "wrong_half": 2687
+    },
+    "M": {
+     "ans": 433,
+     "hit": 261,
+     "total": 12958,
+     "wrong_half": 158
+    },
+    "T": {
+     "ans": 9529,
+     "hit": 4583,
+     "total": 12958,
+     "wrong_half": 4652
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 11882,
+     "hit": 10698,
+     "total": 21090,
+     "wrong_half": 1184
+    },
+    "M": {
+     "ans": 5531,
+     "hit": 4946,
+     "total": 21090,
+     "wrong_half": 585
+    },
+    "T": {
+     "ans": 11882,
+     "hit": 6406,
+     "total": 21090,
+     "wrong_half": 5476
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 1184,
+     "hit": 0,
+     "total": 3364,
+     "wrong_half": 1184
+    },
+    "M": {
+     "ans": 776,
+     "hit": 556,
+     "total": 3364,
+     "wrong_half": 220
+    },
+    "T": {
+     "ans": 1184,
+     "hit": 609,
+     "total": 3364,
+     "wrong_half": 575
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 4522,
+     "hit": 3967,
+     "total": 4524,
+     "wrong_half": 555
+    },
+    "M": {
+     "ans": 4435,
+     "hit": 4409,
+     "total": 4524,
+     "wrong_half": 26
+    },
+    "T": {
+     "ans": 4522,
+     "hit": 4522,
+     "total": 4524,
+     "wrong_half": 0
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 481,
+     "hit": 428,
+     "total": 642,
+     "wrong_half": 53
+    },
+    "M": {
+     "ans": 347,
+     "hit": 170,
+     "total": 642,
+     "wrong_half": 177
+    },
+    "T": {
+     "ans": 481,
+     "hit": 237,
+     "total": 642,
+     "wrong_half": 244
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 325,
+     "hit": 177,
+     "total": 327,
+     "wrong_half": 148
+    },
+    "M": {
+     "ans": 276,
+     "hit": 28,
+     "total": 327,
+     "wrong_half": 248
+    },
+    "T": {
+     "ans": 325,
+     "hit": 1,
+     "total": 327,
+     "wrong_half": 324
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 6554,
+     "hit": 6126,
+     "total": 15597,
+     "wrong_half": 428
+    },
+    "M": {
+     "ans": 473,
+     "hit": 339,
+     "total": 15597,
+     "wrong_half": 134
+    },
+    "T": {
+     "ans": 6554,
+     "hit": 1646,
+     "total": 15597,
+     "wrong_half": 4908
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 14840,
+     "hit": 10233,
+     "total": 21090,
+     "wrong_half": 3958
+    },
+    "M": {
+     "ans": 4510,
+     "hit": 3814,
+     "total": 21090,
+     "wrong_half": 467
+    },
+    "T": {
+     "ans": 14840,
+     "hit": 9132,
+     "total": 21090,
+     "wrong_half": 5143
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2502,
+     "hit": 967,
+     "total": 3364,
+     "wrong_half": 1466
+    },
+    "M": {
+     "ans": 619,
+     "hit": 418,
+     "total": 3364,
+     "wrong_half": 172
+    },
+    "T": {
+     "ans": 2502,
+     "hit": 1353,
+     "total": 3364,
+     "wrong_half": 1063
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3655,
+     "hit": 2772,
+     "total": 4524,
+     "wrong_half": 715
+    },
+    "M": {
+     "ans": 3563,
+     "hit": 3344,
+     "total": 4524,
+     "wrong_half": 19
+    },
+    "T": {
+     "ans": 3655,
+     "hit": 3447,
+     "total": 4524,
+     "wrong_half": 3
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 406,
+     "hit": 340,
+     "total": 642,
+     "wrong_half": 49
+    },
+    "M": {
+     "ans": 288,
+     "hit": 135,
+     "total": 642,
+     "wrong_half": 146
+    },
+    "T": {
+     "ans": 406,
+     "hit": 177,
+     "total": 642,
+     "wrong_half": 219
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 259,
+     "hit": 161,
+     "total": 327,
+     "wrong_half": 89
+    },
+    "M": {
+     "ans": 203,
+     "hit": 32,
+     "total": 327,
+     "wrong_half": 169
+    },
+    "T": {
+     "ans": 259,
+     "hit": 1,
+     "total": 327,
+     "wrong_half": 258
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 10520,
+     "hit": 6960,
+     "total": 15597,
+     "wrong_half": 3105
+    },
+    "M": {
+     "ans": 456,
+     "hit": 303,
+     "total": 15597,
+     "wrong_half": 133
+    },
+    "T": {
+     "ans": 10520,
+     "hit": 5507,
+     "total": 15597,
+     "wrong_half": 4663
+    }
+   }
+  }
+ },
+ {
+  "base": {
+   "all": {
+    "I": {
+     "ans": 7682,
+     "hit": 6877,
+     "total": 20196,
+     "wrong_half": 805
+    },
+    "M": {
+     "ans": 4703,
+     "hit": 4380,
+     "total": 20196,
+     "wrong_half": 323
+    },
+    "T": {
+     "ans": 7682,
+     "hit": 5694,
+     "total": 20196,
+     "wrong_half": 1988
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 805,
+     "hit": 0,
+     "total": 3487,
+     "wrong_half": 805
+    },
+    "M": {
+     "ans": 718,
+     "hit": 529,
+     "total": 3487,
+     "wrong_half": 189
+    },
+    "T": {
+     "ans": 805,
+     "hit": 572,
+     "total": 3487,
+     "wrong_half": 233
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 3752,
+     "hit": 3238,
+     "total": 3754,
+     "wrong_half": 514
+    },
+    "M": {
+     "ans": 3675,
+     "hit": 3667,
+     "total": 3754,
+     "wrong_half": 8
+    },
+    "T": {
+     "ans": 3752,
+     "hit": 3750,
+     "total": 3754,
+     "wrong_half": 2
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 431,
+     "hit": 347,
+     "total": 608,
+     "wrong_half": 84
+    },
+    "M": {
+     "ans": 294,
+     "hit": 188,
+     "total": 608,
+     "wrong_half": 106
+    },
+    "T": {
+     "ans": 431,
+     "hit": 309,
+     "total": 608,
+     "wrong_half": 122
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 156,
+     "hit": 73,
+     "total": 157,
+     "wrong_half": 83
+    },
+    "M": {
+     "ans": 132,
+     "hit": 11,
+     "total": 157,
+     "wrong_half": 121
+    },
+    "T": {
+     "ans": 156,
+     "hit": 0,
+     "total": 157,
+     "wrong_half": 156
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 3343,
+     "hit": 3219,
+     "total": 15677,
+     "wrong_half": 124
+    },
+    "M": {
+     "ans": 602,
+     "hit": 514,
+     "total": 15677,
+     "wrong_half": 88
+    },
+    "T": {
+     "ans": 3343,
+     "hit": 1635,
+     "total": 15677,
+     "wrong_half": 1708
+    }
+   }
+  },
+  "period": "PM",
+  "stress": {
+   "all": {
+    "I": {
+     "ans": 14533,
+     "hit": 8061,
+     "total": 20196,
+     "wrong_half": 5934
+    },
+    "M": {
+     "ans": 3842,
+     "hit": 3352,
+     "total": 20196,
+     "wrong_half": 283
+    },
+    "T": {
+     "ans": 14533,
+     "hit": 8279,
+     "total": 20196,
+     "wrong_half": 5706
+    }
+   },
+   "first_reverse": {
+    "I": {
+     "ans": 2516,
+     "hit": 936,
+     "total": 3487,
+     "wrong_half": 1533
+    },
+    "M": {
+     "ans": 594,
+     "hit": 399,
+     "total": 3487,
+     "wrong_half": 175
+    },
+    "T": {
+     "ans": 2516,
+     "hit": 1111,
+     "total": 3487,
+     "wrong_half": 1342
+    }
+   },
+   "forward": {
+    "I": {
+     "ans": 2990,
+     "hit": 1938,
+     "total": 3754,
+     "wrong_half": 925
+    },
+    "M": {
+     "ans": 2912,
+     "hit": 2729,
+     "total": 3754,
+     "wrong_half": 10
+    },
+    "T": {
+     "ans": 2990,
+     "hit": 2809,
+     "total": 3754,
+     "wrong_half": 4
+    }
+   },
+   "other": {
+    "I": {
+     "ans": 424,
+     "hit": 302,
+     "total": 608,
+     "wrong_half": 103
+    },
+    "M": {
+     "ans": 265,
+     "hit": 159,
+     "total": 608,
+     "wrong_half": 97
+    },
+    "T": {
+     "ans": 424,
+     "hit": 235,
+     "total": 608,
+     "wrong_half": 175
+    }
+   },
+   "reverse": {
+    "I": {
+     "ans": 127,
+     "hit": 79,
+     "total": 157,
+     "wrong_half": 46
+    },
+    "M": {
+     "ans": 103,
+     "hit": 9,
+     "total": 157,
+     "wrong_half": 94
+    },
+    "T": {
+     "ans": 127,
+     "hit": 0,
+     "total": 157,
+     "wrong_half": 127
+    }
+   },
+   "still": {
+    "I": {
+     "ans": 10992,
+     "hit": 5742,
+     "total": 15677,
+     "wrong_half": 4860
+    },
+    "M": {
+     "ans": 562,
+     "hit": 455,
+     "total": 15677,
+     "wrong_half": 82
+    },
+    "T": {
+     "ans": 10992,
+     "hit": 5235,
+     "total": 15677,
+     "wrong_half": 5400
+    }
+   }
+  }
+ }
+]
