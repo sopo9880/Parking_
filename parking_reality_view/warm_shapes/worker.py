@@ -13,5 +13,5 @@ ims=[np.load(s/f'{i}.npy',allow_pickle=False) for i in range(6)];ww=[np.full_lik
 def action(pic):
  t0=clock();out=net.predict(pic,imgsz=960,conf=.25,iou=.60,classes=[2,3,5,7],device=0,batch=1,quantize=16,rect=True,verbose=False,save=False,retina_masks=True,nms=False)[0];box=out.boxes.data.detach().cpu().numpy();torch.cuda.synchronize();t1=clock();assert net.predictor.model.fp16
  vals=sorted(tuple([*np.rint(v[:4].astype(float)*100).astype(int).tolist(),int(round(float(v[4])*10000)),int(v[5])]) for v in box);return [t0,t1],hashlib.sha256(json.dumps(vals,separators=(',',':')).encode()).hexdigest(),len(vals)
-pre=[action(im)[0] for im in ww[:{'O':0,'S':1,'D':2}[arm]];calls=[action(x) for x in ims];finish=clock();obj=dict(block=block,arm=arm,start=start,entry=entry,imports=imports,ready=ready,pre=pre,calls=calls,finish=finish,device=torch.cuda.get_device_name());(s/f'{block}_{arm}.json').write_text(json.dumps(obj),'utf8')
+pre=[action(im)[0] for im in ww[:{'O':0,'S':1,'D':2}[arm]]];calls=[action(x) for x in ims];finish=clock();obj=dict(block=block,arm=arm,start=start,entry=entry,imports=imports,ready=ready,pre=pre,calls=calls,finish=finish,device=torch.cuda.get_device_name());(s/f'{block}_{arm}.json').write_text(json.dumps(obj),'utf8')
 
