@@ -1,6 +1,6 @@
 import unittest
 from trip import nearest,triplets,sample
-from aggregate import calc
+from crp_aggregate import calc
 class Triple(unittest.TestCase):
  def test_tie(self):self.assertIsNone(nearest([0,120],60))
  def test_edges(self):self.assertEqual(nearest([0,80],100),80);self.assertEqual(nearest([0,80],-20),0)

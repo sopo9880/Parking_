@@ -1,6 +1,7 @@
 # Preserve all frozen observation-module digests; replace only the aggregate formatter.
-import study,aggregate
+from crp_aggregate import calc
+import study
 if __name__=='__main__':
- study.calc=aggregate.calc
+ study.calc=calc
  study.score()
 
