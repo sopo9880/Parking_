@@ -1,0 +1,10 @@
+{
+  "prediction_sets": 252,
+  "predictions": 344,
+  "local_correct_also_affine": 12,
+  "local_correct_not_affine": 1,
+  "affine_correct_not_local": 31,
+  "primary_pairs": 36,
+  "label_assignments_rebuilt": 9,
+  "mismatches": 0
+}
