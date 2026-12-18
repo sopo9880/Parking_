@@ -1,0 +1,2 @@
+# PXC01
+Run test_layout.py and verify.py on CPU with numpy, OpenCV and ffmpeg. The original local GPU study produced 13 square-canvas inferences per bundle, independently checking the contents of each unchanged target region. Reproduction of raw observations requires the pinned local YOLO26m-seg model and the pre-existing public CNR, UFPR05 and NDIS images and annotations. Nothing here constructs a site identity or combines counts across real views.
