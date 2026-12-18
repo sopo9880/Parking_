@@ -1,0 +1,1350 @@
+{
+ "code": {
+  "PROTOCOL_ko.md": "6cf5136dd27f82faa8c14ce87c0b6edf7a9177cba2e2e3a764738909288cdb31",
+  "study.py": "fc7a5e1b3ed8aef5fa871bea08dc8353570d12d3da4ef1d21c9318665f788134",
+  "tar_stats.py": "a0e1f91de0c8057fc10ee462ba8f6e8793a101318c6960184883f6747af6c96c",
+  "tile.py": "9ac637c4f6116e44a98a9570e0a1a64f280768aff67d5076823f1ac1dcd097c8"
+ },
+ "groups": {
+  "epfl": [
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 23,
+       "wrong": 37
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 43,
+       "wrong": 17
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 3,
+       "wrong": 57
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 38,
+       "n": 60,
+       "silent": 22,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 37,
+       "n": 60,
+       "silent": 23,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 38,
+       "n": 60,
+       "silent": 22,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 37,
+       "n": 60,
+       "silent": 23,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 36,
+       "n": 60,
+       "silent": 24,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 37,
+       "n": 60,
+       "silent": 23,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 60,
+       "n": 60,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     15,
+     15,
+     15,
+     15
+    ],
+    "n": 60
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 23,
+       "wrong": 37
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 37,
+       "wrong": 23
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 3,
+       "wrong": 57
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 36,
+       "n": 60,
+       "silent": 24,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 32,
+       "n": 60,
+       "silent": 26,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 32,
+       "n": 60,
+       "silent": 25,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 31,
+       "n": 60,
+       "silent": 29,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 31,
+       "n": 60,
+       "silent": 29,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 31,
+       "n": 60,
+       "silent": 27,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 60,
+       "n": 60,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     15,
+     15,
+     15,
+     15
+    ],
+    "n": 60
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 31,
+       "wrong": 29
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 37,
+       "wrong": 23
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 8,
+       "wrong": 52
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 34,
+       "n": 60,
+       "silent": 26,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 30,
+       "n": 60,
+       "silent": 30,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 31,
+       "n": 60,
+       "silent": 28,
+       "wrong": 1
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 32,
+       "n": 60,
+       "silent": 28,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 31,
+       "n": 60,
+       "silent": 29,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 31,
+       "n": 60,
+       "silent": 28,
+       "wrong": 1
+      },
+      "X": {
+       "identified": 60,
+       "n": 60,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 57,
+       "wrong": 3
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 56,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     15,
+     15,
+     15,
+     15
+    ],
+    "n": 60
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 26,
+       "wrong": 34
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 39,
+       "wrong": 21
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 4,
+       "wrong": 56
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 37,
+       "n": 60,
+       "silent": 23,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 31,
+       "n": 60,
+       "silent": 27,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 33,
+       "n": 60,
+       "silent": 25,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 34,
+       "n": 60,
+       "silent": 26,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 33,
+       "n": 60,
+       "silent": 27,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 33,
+       "n": 60,
+       "silent": 26,
+       "wrong": 1
+      },
+      "X": {
+       "identified": 60,
+       "n": 60,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 55,
+       "wrong": 5
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     15,
+     15,
+     15,
+     15
+    ],
+    "n": 60
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 19,
+       "wrong": 41
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 37,
+       "wrong": 23
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 3,
+       "wrong": 57
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 39,
+       "n": 60,
+       "silent": 21,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 35,
+       "n": 60,
+       "silent": 25,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 35,
+       "n": 60,
+       "silent": 25,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 59,
+       "wrong": 1
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 36,
+       "n": 60,
+       "silent": 24,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 36,
+       "n": 60,
+       "silent": 24,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 36,
+       "n": 60,
+       "silent": 24,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 60,
+       "n": 60,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 0,
+       "n": 60,
+       "silent": 58,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 0,
+       "n": 60,
+       "silent": 60,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     15,
+     15,
+     15,
+     15
+    ],
+    "n": 60
+   }
+  ],
+  "field": [
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 29,
+       "wrong": 12
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 33,
+       "wrong": 8
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 21,
+       "wrong": 20
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 12,
+       "n": 41,
+       "silent": 29,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 11,
+       "n": 41,
+       "silent": 30,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 12,
+       "n": 41,
+       "silent": 29,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 40,
+       "wrong": 1
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 40,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 12,
+       "n": 41,
+       "silent": 29,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 12,
+       "n": 41,
+       "silent": 29,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 12,
+       "n": 41,
+       "silent": 29,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 41,
+       "n": 41,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     11,
+     10,
+     10,
+     10
+    ],
+    "n": 41
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 20,
+       "wrong": 21
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 13,
+       "wrong": 28
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 21,
+       "n": 41,
+       "silent": 20,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 19,
+       "n": 41,
+       "silent": 22,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 21,
+       "n": 41,
+       "silent": 20,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 20,
+       "n": 41,
+       "silent": 21,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 19,
+       "n": 41,
+       "silent": 22,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 20,
+       "n": 41,
+       "silent": 21,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 41,
+       "n": 41,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 36,
+       "wrong": 5
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 36,
+       "wrong": 5
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     10,
+     11,
+     10,
+     10
+    ],
+    "n": 41
+   },
+   {
+    "arms": {
+     "F": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 21,
+       "wrong": 20
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 17,
+       "wrong": 24
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "J": {
+      "D": {
+       "identified": 19,
+       "n": 41,
+       "silent": 22,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 18,
+       "n": 41,
+       "silent": 23,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 18,
+       "n": 41,
+       "silent": 22,
+       "wrong": 1
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "L": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 39,
+       "wrong": 2
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 40,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "P": {
+      "D": {
+       "identified": 19,
+       "n": 41,
+       "silent": 22,
+       "wrong": 0
+      },
+      "M": {
+       "identified": 18,
+       "n": 41,
+       "silent": 23,
+       "wrong": 0
+      },
+      "R": {
+       "identified": 19,
+       "n": 41,
+       "silent": 22,
+       "wrong": 0
+      },
+      "X": {
+       "identified": 41,
+       "n": 41,
+       "silent": 0,
+       "wrong": 0
+      }
+     },
+     "Q": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 40,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     },
+     "U": {
+      "D": {
+       "identified": 0,
+       "n": 41,
+       "silent": 37,
+       "wrong": 4
+      },
+      "M": {
+       "identified": 0,
+       "n": 41,
+       "silent": 40,
+       "wrong": 1
+      },
+      "R": {
+       "identified": 0,
+       "n": 41,
+       "silent": 38,
+       "wrong": 3
+      },
+      "X": {
+       "identified": 0,
+       "n": 41,
+       "silent": 41,
+       "wrong": 0
+      }
+     }
+    },
+    "location": [
+     10,
+     10,
+     11,
+     10
+    ],
+    "n": 41
+   }
+  ]
+ }
+}
