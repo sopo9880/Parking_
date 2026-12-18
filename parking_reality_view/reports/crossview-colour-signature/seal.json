@@ -1,0 +1,16 @@
+{
+ "all_query_crops": 1171,
+ "bytes_received": 39072019,
+ "code": {
+  "appearance.py": "799d697331b71048bf0f217b3b971c30835e67a58c5ee4436aeb371b2bb1c50b",
+  "protocol.md": "25e0c8c5929e565ed7eafeb5bf78c474a8c519d0a89dda4042d8b8c7db238c7a",
+  "run.py": "80b94437f8f42062438c28993ad049f65b59a416456a171a9d771f938857cf24"
+ },
+ "crop_selection_hash": "0612b1f0d6cff36c2b265956cb33245f54dab9d930cf95d4994286c250fa5d48",
+ "decoded_digest": "78c2716dda8cdc6b6e6ee706c64b913db07f679c7f44b00d63ae94d78ccbecfb",
+ "development": 261,
+ "evaluation": 571,
+ "index": "66f4388426cbdd02fd81ee8682abcae14bd9a6437a7f9c76a952a390bd5f9752",
+ "ranks_hash": "2b7e263c049146999bb088e3785cf26b5d1c9dba5dab6f9a3b70893ca00e17d6",
+ "selected": 832
+}
