@@ -1,0 +1,3 @@
+# 검산
+[CamVid 원저자 배포](https://github.com/alexgkendall/SegNet-Tutorial/tree/bb68b64e72cb004b3ed927fee0f5624dd8097498/CamVid), [SegFormer 모델 카드](https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512), [Depth Anything V2 Small](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf). 사전 커밋 3f516b1. 101장×2모델 출력의 클래스 1·2위와 차이, 상대깊이 봉인 후에만 공식 종류 대조. 스냅샷은 protocol.md. 결과 봉인 671d1620fadf1bf2fadbc1076dcef9b049258c9bd9669ea8a70c66ea2cd8e3dc.
+주 절차가 가중 최소제곱을 쓰는 반면, 독립 검산은 정규방정식으로 202개 평면을 재적합하고 12×3 혼동행렬로 1,055,810개 후보·방법 판정을 재구성했다. 불일치 0. 이름순 첫·중간·마지막 3장×2 모델의 픽셀 출력도 일치. 검산 포함 모델당 104장. 게시 자료에 원본·개별 좌표·가중치 없음. 총 7개 단위시험 및 200프레임 완전 디코딩은 verify.py로 확인 가능하다.
