@@ -5,12 +5,13 @@ from own import *
 P=Path(__file__).resolve().parent;R=P.parent;O=R/'reports/overlap-pixel-ownership';S=Path(os.environ['LOCALAPPDATA'])/'ParkingOverlapPixelOwnership01'
 sys.path.insert(0,str(R/'observation_map'))
 from io_public import inventory,group,LAB
-from registry import open_packet,get_refs
+from registry import open_packet
+from scope import get_refs
 from geometry import blob,polygon,boxes_xyxy,allowed,bb,match
 def hs(b):return hashlib.sha256(b).hexdigest()
 def rd(p):return json.loads(p.read_bytes())
 def wr(p,x):p.parent.mkdir(exist_ok=True,parents=True);p.write_bytes((json.dumps(x,sort_keys=True,separators=(',',':'))+'\n').encode())
-def code():return {n:hs((P/n).read_bytes())for n in ('own.py','study.py','protocol.md')}
+def code():return {n:hs((P/n).read_bytes())for n in ('own.py','study.py','scope.py','protocol.md')}
 def pick(rows):
  pool=defaultdict(list)
  for i,r in enumerate(rows):pool[group(r)].append((hs(('OPO01 '+r['pixel']).encode()),i))
