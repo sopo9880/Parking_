@@ -36,6 +36,6 @@ def fit():
     if t is None:continue
     b,g,m,size=t;rr=[residual(b[u],g[v]) for u,v in m.items()];a.extend(rr);dev[k]=dev.get(k,0)+len(m)
  q,rank=quantile(a);assert sum(z<q for z in a)<rank<=sum(z<=q for z in a)
- code={n:sha((P/n).read_bytes()) for n in ['bet_math.py','bet_io.py','score.py']};seal=dict(q=q,rank=rank,n=len(a),less=sum(z<q for z in a),le=sum(z<=q for z in a),by=dev,fp=fp,split=sha(canonical(sorted((i,rows[i]['pixel']) for i in chosen))),code=code)
+ code={n:sha((P/n).read_bytes()) for n in ['bet_math.py','bet_io.py','score.py']};seal=dict(q=q,rank=rank,n=len(a),less=int(sum(z<q for z in a)),le=int(sum(z<=q for z in a)),by=dev,fp=fp,split=sha(canonical(sorted((i,rows[i]['pixel']) for i in chosen))),code=code)
  put(S/'seal.json',canonical(seal));put(O/'calibration.json',canonical(seal));print('sealed',dev,q,rank,flush=True)
 if __name__=='__main__':fit()
