@@ -1,0 +1,18 @@
+{
+  "prediction_sets": 1512,
+  "records": 506,
+  "mismatches": 0,
+  "why_direct_not_confirmed": {
+    "primary": {
+      "one_leg": 4,
+      "neither_leg": 62
+    },
+    "all": {
+      "one_leg": 18,
+      "neither_leg": 403,
+      "disagree": 11,
+      "temporal_witness": 12,
+      "affine_only": 9
+    }
+  }
+}

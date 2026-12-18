@@ -1,0 +1,8485 @@
+{
+  "summary": {
+    "primary": {
+      "D": {
+        "n": 66,
+        "answered_pairs": 13,
+        "end_same": 43,
+        "third_absent": 66,
+        "end_unverified": 21,
+        "end_different": 2
+      },
+      "Q": {
+        "n": 0,
+        "answered_pairs": 0
+      },
+      "W": {
+        "n": 0,
+        "answered_pairs": 0
+      },
+      "G": {
+        "n": 0,
+        "answered_pairs": 0
+      },
+      "N": {
+        "n": 0,
+        "answered_pairs": 0
+      },
+      "E": {
+        "n": 2,
+        "answered_pairs": 2,
+        "end_same": 1,
+        "third_same": 1,
+        "end_unverified": 1,
+        "third_unverified": 1
+      }
+    },
+    "all": {
+      "D": {
+        "n": 453,
+        "answered_pairs": 92,
+        "end_same": 304,
+        "third_absent": 453,
+        "end_unverified": 128,
+        "end_different": 21
+      },
+      "Q": {
+        "n": 12,
+        "answered_pairs": 7,
+        "end_same": 11,
+        "third_absent": 12,
+        "end_unverified": 1
+      },
+      "W": {
+        "n": 12,
+        "answered_pairs": 7,
+        "end_same": 10,
+        "third_same": 10,
+        "end_unverified": 2,
+        "third_unverified": 2
+      },
+      "G": {
+        "n": 21,
+        "answered_pairs": 9,
+        "end_same": 19,
+        "third_same": 19,
+        "end_unverified": 2,
+        "third_unverified": 2
+      },
+      "N": {
+        "n": 0,
+        "answered_pairs": 0
+      },
+      "E": {
+        "n": 8,
+        "answered_pairs": 7,
+        "end_same": 2,
+        "third_same": 2,
+        "end_unverified": 5,
+        "third_unverified": 5,
+        "end_different": 1,
+        "third_different": 1
+      }
+    }
+  },
+  "criteria": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "distinct_endpoints_all_configurations": {
+    "E": 8,
+    "D": 81,
+    "W": 12,
+    "G": 21,
+    "Q": 12
+  },
+  "pairs": [
+    {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 3,
+          "end_unverified": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 4,
+          "third_absent": 5,
+          "end_same": 1,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 2,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 3,
+          "end_unverified": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 2,
+          "end_unverified": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "end_different": 1,
+          "third_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 9,
+          "end_same": 7,
+          "n": 9,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 3,
+          "end_unverified": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 3,
+          "end_unverified": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 2,
+          "end_unverified": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 3,
+          "end_unverified": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_different": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 1,
+      "primary": true,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 10,
+          "end_unverified": 2,
+          "n": 10,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 2,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_same": 3,
+          "third_same": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "end_same": 2,
+          "third_same": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_same": 3,
+          "third_same": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 10,
+          "end_unverified": 2,
+          "n": 10,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 4,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 3,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 10,
+          "end_unverified": 2,
+          "n": 10,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 7,
+          "third_absent": 9,
+          "end_unverified": 2,
+          "n": 9,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 7,
+          "third_absent": 9,
+          "end_unverified": 2,
+          "n": 9,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 7,
+          "third_absent": 9,
+          "end_unverified": 2,
+          "n": 9,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_different": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 4,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "end_same": 1,
+          "third_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "end_same": 1,
+          "third_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 2,
+          "third_absent": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "end_same": 2,
+          "third_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_unverified": 1,
+          "third_unverified": 1,
+          "end_same": 2,
+          "third_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_unverified": 1,
+          "third_absent": 3,
+          "end_same": 2,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "E": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_same": 3,
+          "third_same": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_same": 3,
+          "third_same": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 3,
+          "third_absent": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 13,
+          "end_unverified": 5,
+          "n": 13,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_same": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 2,
+          "third_absent": 4,
+          "end_same": 2,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 5,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 6,
+          "third_absent": 6,
+          "n": 6,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 4,
+          "third_absent": 5,
+          "end_unverified": 1,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_same": 2,
+          "third_same": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 3,
+          "n": 3,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "end_same": 1,
+          "third_same": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "G": {
+          "end_same": 2,
+          "third_same": 2,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 9,
+          "third_absent": 12,
+          "end_unverified": 3,
+          "n": 12,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "end_same": 1,
+          "third_absent": 1,
+          "n": 1,
+          "answered_pairs": 1
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 3,
+          "third_absent": 4,
+          "end_unverified": 1,
+          "n": 4,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_unverified": 1,
+          "third_absent": 2,
+          "end_same": 1,
+          "n": 2,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 6,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "c": 9,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 8,
+          "third_absent": 11,
+          "end_unverified": 3,
+          "n": 11,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "c": 8,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "c": 7,
+      "primary": false,
+      "by": {
+        "W": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "G": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "N": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "D": {
+          "end_same": 5,
+          "third_absent": 5,
+          "n": 5,
+          "answered_pairs": 1
+        },
+        "Q": {
+          "n": 0,
+          "answered_pairs": 0
+        },
+        "E": {
+          "n": 0,
+          "answered_pairs": 0
+        }
+      }
+    }
+  ],
+  "frozen_sha256": "c5e8ad7d56f85edb69cf2254cd3bbd6011a62dd7a5643bfce473b16bfd35a8c0"
+}
