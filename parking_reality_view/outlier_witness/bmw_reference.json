@@ -1,0 +1,438 @@
+{
+ "real": {
+  "Z": {
+   "E": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 56402,
+    "fp": 0,
+    "strong_hit": 52118
+   },
+   "H": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 56926,
+    "fp": 0,
+    "strong_hit": 52119
+   },
+   "P": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 0,
+    "strong_hit": 52119
+   },
+   "U": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 0,
+    "strong_hit": 52119
+   }
+  },
+  "B": {
+   "E": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 53125,
+    "fp": 0,
+    "strong_hit": 51992
+   },
+   "H": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 53265,
+    "fp": 0,
+    "strong_hit": 52003
+   },
+   "P": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 54570,
+    "fp": 0,
+    "strong_hit": 52113
+   },
+   "U": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   }
+  },
+  "X": {
+   "E": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 53181,
+    "fp": 912,
+    "strong_hit": 51983
+   },
+   "H": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 53403,
+    "fp": 3770,
+    "strong_hit": 52002
+   },
+   "P": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 54978,
+    "fp": 14061,
+    "strong_hit": 52114
+   },
+   "U": {
+    "windows": 221305,
+    "moving": 59248,
+    "slow": 162057,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   }
+  }
+ },
+ "strata": {
+  "am": {
+   "Z": {
+    "E": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 20340,
+     "fp": 0,
+     "strong_hit": 18560
+    },
+    "H": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 20551,
+     "fp": 0,
+     "strong_hit": 18561
+    },
+    "P": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 0,
+     "strong_hit": 18561
+    },
+    "U": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 0,
+     "strong_hit": 18561
+    }
+   },
+   "B": {
+    "E": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 18990,
+     "fp": 0,
+     "strong_hit": 18509
+    },
+    "H": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 19043,
+     "fp": 0,
+     "strong_hit": 18515
+    },
+    "P": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 19589,
+     "fp": 0,
+     "strong_hit": 18560
+    },
+    "U": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    }
+   },
+   "X": {
+    "E": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 19015,
+     "fp": 363,
+     "strong_hit": 18509
+    },
+    "H": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 19100,
+     "fp": 1437,
+     "strong_hit": 18516
+    },
+    "P": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 19744,
+     "fp": 5417,
+     "strong_hit": 18560
+    },
+    "U": {
+     "windows": 83907,
+     "moving": 21462,
+     "slow": 62445,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    }
+   }
+  },
+  "pm": {
+   "Z": {
+    "E": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 36062,
+     "fp": 0,
+     "strong_hit": 33558
+    },
+    "H": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 36375,
+     "fp": 0,
+     "strong_hit": 33558
+    },
+    "P": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 0,
+     "strong_hit": 33558
+    },
+    "U": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 0,
+     "strong_hit": 33558
+    }
+   },
+   "B": {
+    "E": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 34135,
+     "fp": 0,
+     "strong_hit": 33483
+    },
+    "H": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 34222,
+     "fp": 0,
+     "strong_hit": 33488
+    },
+    "P": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 34981,
+     "fp": 0,
+     "strong_hit": 33553
+    },
+    "U": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    }
+   },
+   "X": {
+    "E": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 34166,
+     "fp": 549,
+     "strong_hit": 33474
+    },
+    "H": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 34303,
+     "fp": 2333,
+     "strong_hit": 33486
+    },
+    "P": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 35234,
+     "fp": 8644,
+     "strong_hit": 33554
+    },
+    "U": {
+     "windows": 137398,
+     "moving": 37786,
+     "slow": 99612,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    }
+   }
+  }
+ },
+ "synthetic": {
+  "ten": {
+   "E": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 3200,
+    "tp": 0,
+    "fp": 0,
+    "strong_hit": 0
+   },
+   "H": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 3200,
+    "tp": 3200,
+    "fp": 0,
+    "strong_hit": 3200
+   },
+   "P": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 3200,
+    "tp": 3200,
+    "fp": 0,
+    "strong_hit": 3200
+   },
+   "U": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 3200,
+    "tp": 3200,
+    "fp": 0,
+    "strong_hit": 3200
+   }
+  },
+  "five": {
+   "E": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 0,
+    "tp": 0,
+    "fp": 0,
+    "strong_hit": 0
+   },
+   "H": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 0,
+    "tp": 0,
+    "fp": 0,
+    "strong_hit": 0
+   },
+   "P": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 0,
+    "tp": 3092,
+    "fp": 0,
+    "strong_hit": 0
+   },
+   "U": {
+    "windows": 3200,
+    "moving": 3200,
+    "slow": 0,
+    "strong": 0,
+    "tp": 3200,
+    "fp": 0,
+    "strong_hit": 0
+   }
+  }
+ },
+ "checks": 7709,
+ "tracks": 497,
+ "code": {
+  "PROTOCOL_ko.md": "2368c9ad1a581e34ed95b0f34d9406d0831ef778e8515ca766819825747af7ac",
+  "witness.py": "8f1dbde62abe1683dbfc894bede79eaadaf82053aa85339a57bc4c57132881fa",
+  "study.py": "1ef57f3e3bf43cfb83ca251ffca37acd61f8a1f2a807323362083a8245eb1d38",
+  "bm_stats.py": "102169299f870bbdf2f3bb13a89dc91c34d04b53fbc0275e7568bb40c44a2758"
+ }
+}

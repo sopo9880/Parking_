@@ -8,7 +8,7 @@ def main():
     for k,v in m.items():
         assert v['windows']==v['slow']+v['moving']==221305;assert v['strong_hit']<=v['strong']<=v['moving'] and v['tp']<=v['moving'] and v['fp']<=v['slow'];assert all(n==sum(d['strata'][s][a][k][t] for s in ('am','pm')) for t,n in v.items())
     for t in ('tp','fp','strong_hit'):assert m['D'][t]<=m['C'][t]<=m['N'][t]<=m['P'][t]
- old=json.loads((P.parent/'reports/motion-witness/measurements.json').read_bytes())['real']['B']['P'];assert old==d['pooled']['B']['P']
+ old=json.loads((P/'bmw_reference.json').read_bytes())['real']['B']['P'];assert old==d['pooled']['B']['P']
  for n,h in d['code'].items():assert hashlib.sha256((P/n).read_bytes()).hexdigest()==h
  for line in (O/'sha256sums.txt').read_text().splitlines():
     h,n=line.split('  ',1);assert hashlib.sha256((O/n).read_bytes()).hexdigest()==h
