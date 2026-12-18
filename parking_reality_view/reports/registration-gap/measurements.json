@@ -1,0 +1,91 @@
+{
+ "counts": {
+  "setup": {
+   "pos": {
+    "n": 396,
+    "O": 72,
+    "S": 111,
+    "I": 100,
+    "A": 97,
+    "addAI": 1,
+    "loseIA": 4,
+    "addSO": 49,
+    "loseOS": 10,
+    "large": 0
+   },
+   "neg": {
+    "n": 864,
+    "O": 0,
+    "S": 0,
+    "I": 0,
+    "A": 0,
+    "addAI": 0,
+    "loseIA": 0,
+    "addSO": 0,
+    "loseOS": 0,
+    "large": 0
+   }
+  },
+  "later": {
+   "pos": {
+    "n": 180,
+    "O": 24,
+    "S": 26,
+    "I": 18,
+    "A": 19,
+    "addAI": 2,
+    "loseIA": 1,
+    "addSO": 7,
+    "loseOS": 5,
+    "large": 0
+   },
+   "neg": {
+    "n": 360,
+    "O": 0,
+    "S": 0,
+    "I": 0,
+    "A": 0,
+    "addAI": 0,
+    "loseIA": 0,
+    "addSO": 0,
+    "loseOS": 0,
+    "large": 0
+   }
+  },
+  "shift": {
+   "pos": {
+    "n": 18,
+    "O": 0,
+    "S": 0,
+    "I": 0,
+    "A": 18,
+    "addAI": 18,
+    "loseIA": 0,
+    "addSO": 0,
+    "loseOS": 0,
+    "large": 18
+   },
+   "neg": {
+    "n": 0,
+    "O": 0,
+    "S": 0,
+    "I": 0,
+    "A": 0,
+    "addAI": 0,
+    "loseIA": 0,
+    "addSO": 0,
+    "loseOS": 0,
+    "large": 0
+   }
+  }
+ },
+ "code": {
+  "PROTOCOL_ko.md": "f31efae1f48b3426e488d30733102ee442792aab6ab468ce5b0c5053eaad256d",
+  "observe.py": "b531c4fef0bcd1caa888249ce77df5cfb15fb383ab4646972d871eddebbd852d",
+  "rg_math.py": "c981f2bc4e15503d48650a166804558cbe696b90fefcd8823052e628a50866fd"
+ },
+ "synthetic_ok": 18,
+ "new": 3,
+ "newlarge": 0,
+ "checks": 1818
+}
