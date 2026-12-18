@@ -1,0 +1,58 @@
+{
+ "clips": 12,
+ "code": {
+  "axis.py": "2ea94d4c9e358e5b11bf16ea4228f20b60d9baf6ce68cec7cca17dd6c97e844e",
+  "protocol.md": "8850d9e03c9636bc023a8dc5703fd9280697c8b913f6bd2a4d6a9865c0081498",
+  "run.py": "874324630ed2dd44537074f3a72f698f6e7bf79ef24585e15d20226ddcb5f9b7"
+ },
+ "outputs": {
+  "12": {
+   "base": "59c7d8ba422d3596956d8da04891a236099d588bc53950fff508677c08200373",
+   "stress": "c9d60e2804555fc2088f12fed5bffbab7fda65953672df351bebae46bb72213b"
+  },
+  "13": {
+   "base": "784d25d21f84583559096eaf55c1f25c8e6c3838ae2b2d7eb23ad3313044589b",
+   "stress": "80b5bb9dcab3dd4d6618bfd3e83ab054983abf3a3fe912cd644586b0fcc39c7f"
+  },
+  "14": {
+   "base": "419dee000e70e6f7ef34842a013bf37541a2ffb41ec869e1efb45b30fbb76b84",
+   "stress": "33fd555260ac750c2360a6de2986e2502151f6de7e88eb599065fb12ac78cf5d"
+  },
+  "16": {
+   "base": "52372600fb930aad71983f6067578651703c09b66d1426e34541f966cca6bb0a",
+   "stress": "45be69e55a9379e7b5f028d095dc844ed813ab18ff3bc277ba6bceb8c08b572b"
+  },
+  "18": {
+   "base": "86934416cf950b26e9ffa46eba6ea8bdd82cdb1f981832035b3bd6dd192adf2e",
+   "stress": "35134473f6f0a459af2a30b0b424371b23dbac45f87b2c1d698f0d4c3b5ab2f9"
+  },
+  "20": {
+   "base": "82d33c57e68b3943fa56016991f82ee725046a1d8be749de44073563f395a3d1",
+   "stress": "ea9ff1f40ce2db52166e71fcd0658b7fe4f034e6d8df5bd2328df741b06a7880"
+  },
+  "22": {
+   "base": "2e60a127ef124e5aa205ccdb4b3c89b88f8228ae3a9d48b2c990c43b5ab25fe0",
+   "stress": "7524e16e5d5d9510b9f7fa3ccbac4aa1a0c7a43bff3108123a5ab9e588b35a00"
+  },
+  "23": {
+   "base": "e63028f522cfc6dd9b7a68419e4275fbe9ee5acdd3f1913c3b1225ee963837e3",
+   "stress": "5c87ee62297a7a4ff38dfdbda5c96e26a4facf3a577ca1852d5a22e052f0e575"
+  },
+  "26": {
+   "base": "69eb9f7d2256ef47b1c595c7ad0b4be31bd349e1b12aa22ffe9bd7e3bac24eb4",
+   "stress": "ea5510ae9b77e8654edb832c6cd06d1011bc8fd89bbebb288b8d9588c7005a30"
+  },
+  "27": {
+   "base": "d1dae70faf793a9fab870f45e73307ac04ab436bd9b7c46f0070336d8894f566",
+   "stress": "7c34b5d169532641f507df073c0688b90e406ce69f2b1467233843cc68ed86d5"
+  },
+  "29": {
+   "base": "3b5a4059f9f1bffd65ff9ec6d0242a73b363cf613bfa48d7f35af08745a64e64",
+   "stress": "76630b584536057cd813e4133c8d3befcf7ec4d53b6af200205b3b5c574a3d5a"
+  },
+  "30": {
+   "base": "a0b3b8e657ec2e035e094ab51ae6c693a8c45e7247f12a2d4d45abb7c5fc8f21",
+   "stress": "6a9072af7ef80b5e6ed9e33db492195ad5204e37124e2da935e8984c70be8538"
+  }
+ }
+}
