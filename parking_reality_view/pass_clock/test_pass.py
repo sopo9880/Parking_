@@ -17,7 +17,7 @@ class Test(unittest.TestCase):
     x,y=self.simple();h,_=fit(x[:4],y[:4],4);self.assertEqual(h['A'],0);self.assertIsNone(h['B'])
  def test_asymmetry_witness(self):
     # 3s A->B, 1s B->A, zero clock; same anonymous readings as symmetric 2s delays and +1s B clock
-    a=self.simple(5,-5);b=self.simple();aa=fit(*a,4)[0]['B'];bb=fit(*stamp(*b,5),4)[0]['B'];self.assertEqual(aa,bb);self.assertEqual(aa,5)
+    a=self.simple(5,-5);b=stamp(*a,-5);self.assertTrue(all(y[0]-x[0]==10 for x,y in zip(*b)));self.assertEqual(a,stamp(*b,5));self.assertEqual(fit(*a,4)[0]['B'],5)
  def test_ambiguity(self):
     x=[(0,-1,0.,None),(5,-1,1.,None)];y=[(20,1,.5)];self.assertEqual(pairs(x,y),[])
 if __name__=='__main__':unittest.main()

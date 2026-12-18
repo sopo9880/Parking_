@@ -1,0 +1,2 @@
+# PTC01
+The calibration module uses only sparse anonymous exit/entrance records. Read PROTOCOL_ko.md first. verify.py reconstructs aggregates, checks the held-out denominators and decodes the synthetic film; test_pass.py includes two generative clock/physical-delay worlds that give exactly identical observer records. The optional full study uses the pre-existing DLP public numeric corpus and the preceding DXH01 passage simulator. No original images, identifiers or trajectories are included.

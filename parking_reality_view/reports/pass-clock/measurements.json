@@ -1,0 +1,3290 @@
+{
+ "code": {
+  "PROTOCOL_ko.md": "1ad1294bbece7df34e7ce42f4a307f2eeeb17bc6a1afbd4079d29531a287d209",
+  "calibrate.py": "20863383330494b40bc75bb80861c53970a5a37fea1abab0f24ec44c51d7a19d",
+  "pt_stats.py": "995c7e4f54ca3733a48243666894cf2f7b3a11955856994ce5eb4e0f14ff5404",
+  "study.py": "96f51acdb4bb34177685143bebb435b3ef1be10e1eeb8c4feff4d220fa32413a"
+ },
+ "data": {
+  "12-lead": [
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 11
+     },
+     "B": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 11
+     },
+     "V": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 6
+     },
+     "B": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 6
+     },
+     "V": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 6
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 7
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 7
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 3
+     },
+     "B": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 3
+     },
+     "V": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 3
+     },
+     "Z": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 3
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": -2,
+     "B": 10,
+     "V": 15,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 1,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 2,
+     "B": 12,
+     "V": 21,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 17
+     },
+     "V": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 5,
+      "tp": 0,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 11,
+     "B": 15,
+     "V": 21,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 8,
+      "tp": 8,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 12
+     },
+     "B": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 12
+     },
+     "V": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 12
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 3,
+      "truth": 12
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 11
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 11
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 10
+     },
+     "B": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 10
+     },
+     "V": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 10
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 10
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 10
+   }
+  ],
+  "12-loss": [
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     }
+    },
+    "pairs": 5,
+    "right_pairs": 5,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "B": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "V": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "B": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "V": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -22,
+     "B": -10,
+     "V": -5,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -18,
+     "B": -8,
+     "V": 1,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 17
+     },
+     "V": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -9,
+     "B": -4,
+     "V": 1,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 8,
+      "tp": 8,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": -10
+   }
+  ],
+  "12-reverse": [
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "B": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "V": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 6
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "B": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "V": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 3
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -2,
+     "B": 10,
+     "V": 15,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 17
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 2,
+     "B": 12,
+     "V": 21,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     },
+     "B": {
+      "pred": 9,
+      "tp": 7,
+      "truth": 17
+     },
+     "V": {
+      "pred": 9,
+      "tp": 2,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 11,
+     "B": 15,
+     "V": 21,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 11
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 11
+     },
+     "V": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 12
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 10
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 10
+   }
+  ],
+  "12-zero": [
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 8,
+      "truth": 11
+     },
+     "B": {
+      "pred": 9,
+      "tp": 8,
+      "truth": 11
+     },
+     "V": {
+      "pred": 9,
+      "tp": 8,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 8,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "B": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "V": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 3
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 3
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 3
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 3
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -12,
+     "B": 0,
+     "V": 5,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -8,
+     "B": 2,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 17
+     },
+     "V": {
+      "pred": 14,
+      "tp": 14,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 10,
+      "tp": 9,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": 1,
+     "B": 6,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 8,
+      "tp": 8,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 8,
+      "tp": 8,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 12
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 12
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 12
+     },
+     "Z": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 12
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     },
+     "B": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     },
+     "V": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 2,
+      "truth": 10
+     },
+     "B": {
+      "pred": 3,
+      "tp": 2,
+      "truth": 10
+     },
+     "V": {
+      "pred": 3,
+      "tp": 2,
+      "truth": 10
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 2,
+      "truth": 10
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 0
+   }
+  ],
+  "4-lead": [
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 9,
+     "B": 11,
+     "V": 10,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 8,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 6
+     }
+    },
+    "pairs": 5,
+    "right_pairs": 5,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 7
+     },
+     "B": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 7
+     },
+     "V": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 4
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 4
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 4
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 7,
+     "B": 10,
+     "V": 12,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 8,
+     "B": 10,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 11,
+      "tp": 10,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 11,
+     "B": 12,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "V": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": 15,
+     "B": 14,
+     "V": 12,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 13
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 13
+     },
+     "V": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 11,
+      "tp": 10,
+      "truth": 13
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     },
+     "B": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     },
+     "V": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": 10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 13
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 13
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 13
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 10
+   }
+  ],
+  "4-loss": [
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -11,
+     "B": -9,
+     "V": -10,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -12,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     }
+    },
+    "pairs": 5,
+    "right_pairs": 5,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -13,
+     "B": -10,
+     "V": -8,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -12,
+     "B": -10,
+     "V": -9,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 6,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -7,
+     "B": -6,
+     "V": -9,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "V": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     }
+    },
+    "pairs": 6,
+    "right_pairs": 6,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": -5,
+     "B": -6,
+     "V": -8,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 13
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 13
+     },
+     "V": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 13
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": -10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": -10
+   }
+  ],
+  "4-reverse": [
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "B": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "V": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 9,
+     "B": 11,
+     "V": 10,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "B": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "V": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 8,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 1,
+      "truth": 6
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 6
+     }
+    },
+    "pairs": 5,
+    "right_pairs": 5,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 7,
+     "B": 10,
+     "V": 12,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 17
+     },
+     "B": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 17
+     },
+     "V": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 8,
+     "B": 10,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 1,
+      "truth": 17
+     },
+     "B": {
+      "pred": 6,
+      "tp": 0,
+      "truth": 17
+     },
+     "V": {
+      "pred": 6,
+      "tp": 0,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 6,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 11,
+     "B": 12,
+     "V": 11,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "B": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "V": {
+      "pred": 0,
+      "tp": 0,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": 15,
+     "B": 14,
+     "V": 12,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 13
+     },
+     "B": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 13
+     },
+     "V": {
+      "pred": 1,
+      "tp": 0,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 5,
+      "tp": 5,
+      "truth": 13
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 10
+   },
+   {
+    "applied_test_shift": -10,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "B": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "V": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 9,
+      "tp": 9,
+      "truth": 13
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 10
+   }
+  ],
+  "4-zero": [
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "B": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "V": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     },
+     "Z": {
+      "pred": 2,
+      "tp": 2,
+      "truth": 2
+     }
+    },
+    "pairs": 1,
+    "right_pairs": 1,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "B": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "V": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 4,
+      "tp": 4,
+      "truth": 4
+     }
+    },
+    "pairs": 2,
+    "right_pairs": 2,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -1,
+     "B": 1,
+     "V": 0,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "B": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "V": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 10,
+      "tp": 10,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -2,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     },
+     "B": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     },
+     "V": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     },
+     "Z": {
+      "pred": 6,
+      "tp": 6,
+      "truth": 6
+     }
+    },
+    "pairs": 5,
+    "right_pairs": 5,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "B": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "V": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     },
+     "Z": {
+      "pred": 7,
+      "tp": 7,
+      "truth": 7
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "B": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "V": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     },
+     "Z": {
+      "pred": 3,
+      "tp": 3,
+      "truth": 4
+     }
+    },
+    "pairs": 3,
+    "right_pairs": 3,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -3,
+     "B": 0,
+     "V": 2,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     }
+    },
+    "pairs": 12,
+    "right_pairs": 12,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": -2,
+     "B": 1,
+     "V": 1,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "B": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "V": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     },
+     "Z": {
+      "pred": 17,
+      "tp": 17,
+      "truth": 17
+     }
+    },
+    "pairs": 8,
+    "right_pairs": 8,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": 1,
+     "B": 3,
+     "V": 1,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "V": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": 5,
+     "B": 4,
+     "V": 2,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 13
+     },
+     "B": {
+      "pred": 12,
+      "tp": 12,
+      "truth": 13
+     },
+     "V": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "B": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "V": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     },
+     "Z": {
+      "pred": 11,
+      "tp": 11,
+      "truth": 11
+     }
+    },
+    "pairs": 7,
+    "right_pairs": 7,
+    "truth_shift": 0
+   },
+   {
+    "applied_test_shift": 0,
+    "hat": {
+     "A": null,
+     "B": null,
+     "V": null,
+     "Z": 0
+    },
+    "m": {
+     "A": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "B": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "V": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     },
+     "Z": {
+      "pred": 13,
+      "tp": 13,
+      "truth": 13
+     }
+    },
+    "pairs": 4,
+    "right_pairs": 4,
+    "truth_shift": 0
+   }
+  ]
+ }
+}
