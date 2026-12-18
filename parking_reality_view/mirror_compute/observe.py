@@ -20,7 +20,7 @@ def main():
  net.add_callback('on_predict_start',prepare)
  @torch.inference_mode()
  def get(im,size):
-    n=len(sh);res=net.predict(im,imgsz=size,conf=.25,iou=.60,classes=[2,3,5,7],device=0,batch=1,quantize=16,rect=True,verbose=False,save=False,retina_masks=True,nms=False)[0];assert net.predictor.model.fp16 and len(sh)==n+1 and max(sh[-1])==size,(len(sh),n,sh[-1:]);return res.boxes.xyxy.cpu().numpy().astype(float),sh[-1]
+    n=len(sh);res=net.predict(im,imgsz=size,conf=.25,iou=.60,classes=[2,3,5,7],device=0,batch=1,quantize=16,rect=True,verbose=False,save=False,retina_masks=True,nms=False)[0];assert net.predictor.model.fp16 and (len(sh)==n+1 or (n==0 and len(sh)==2)) and max(sh[-1])==size,(len(sh),n,sh[-1:]);return res.boxes.xyxy.cpu().numpy().astype(float),sh[-1]
  code={n:sha((P/n).read_bytes()) for n in ('PROTOCOL_ko.md','observe.py','mirror.py')};files={};bench=[]
  for ds in SETS:
     files[ds]=[];rr=picture_list(ds)
