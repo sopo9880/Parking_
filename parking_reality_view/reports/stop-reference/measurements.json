@@ -1,0 +1,262 @@
+{
+ "real": {
+  "A": {
+   "long": 1165,
+   "valid": 2210427,
+   "positive": 1631987,
+   "candidate": 346,
+   "merge": 104,
+   "avoid": 23,
+   "good": 242,
+   "bad_good": 0,
+   "seen": 85,
+   "censored": 304,
+   "unknown": 0
+  },
+  "T": {
+   "long": 506,
+   "valid": 2210427,
+   "positive": 1643268,
+   "candidate": 326,
+   "merge": 53,
+   "avoid": 22,
+   "good": 273,
+   "bad_good": 0,
+   "seen": 226,
+   "censored": 305,
+   "unknown": 0
+  },
+  "N": {
+   "long": 526,
+   "valid": 2210427,
+   "positive": 1647048,
+   "candidate": 334,
+   "merge": 50,
+   "avoid": 28,
+   "good": 284,
+   "bad_good": 0,
+   "seen": 249,
+   "censored": 306,
+   "unknown": 0
+  },
+  "M": {
+   "long": 456,
+   "valid": 2210427,
+   "positive": 1633720,
+   "candidate": 305,
+   "merge": 48,
+   "avoid": 15,
+   "good": 257,
+   "bad_good": 0,
+   "seen": 212,
+   "censored": 303,
+   "unknown": 0
+  }
+ },
+ "strata": {
+  "am": {
+   "A": {
+    "long": 97,
+    "valid": 838030,
+    "positive": 630061,
+    "candidate": 122,
+    "merge": 36,
+    "avoid": 14,
+    "good": 86,
+    "bad_good": 0,
+    "seen": 33,
+    "censored": 126,
+    "unknown": 0
+   },
+   "T": {
+    "long": 204,
+    "valid": 838030,
+    "positive": 633200,
+    "candidate": 119,
+    "merge": 25,
+    "avoid": 12,
+    "good": 94,
+    "bad_good": 0,
+    "seen": 78,
+    "censored": 129,
+    "unknown": 0
+   },
+   "N": {
+    "long": 212,
+    "valid": 838030,
+    "positive": 634744,
+    "candidate": 124,
+    "merge": 24,
+    "avoid": 15,
+    "good": 100,
+    "bad_good": 0,
+    "seen": 88,
+    "censored": 129,
+    "unknown": 0
+   },
+   "M": {
+    "long": 187,
+    "valid": 838030,
+    "positive": 629441,
+    "candidate": 115,
+    "merge": 23,
+    "avoid": 8,
+    "good": 92,
+    "bad_good": 0,
+    "seen": 76,
+    "censored": 127,
+    "unknown": 0
+   }
+  },
+  "pm": {
+   "A": {
+    "long": 1068,
+    "valid": 1372397,
+    "positive": 1001926,
+    "candidate": 224,
+    "merge": 68,
+    "avoid": 9,
+    "good": 156,
+    "bad_good": 0,
+    "seen": 52,
+    "censored": 178,
+    "unknown": 0
+   },
+   "T": {
+    "long": 302,
+    "valid": 1372397,
+    "positive": 1010068,
+    "candidate": 207,
+    "merge": 28,
+    "avoid": 10,
+    "good": 179,
+    "bad_good": 0,
+    "seen": 148,
+    "censored": 176,
+    "unknown": 0
+   },
+   "N": {
+    "long": 314,
+    "valid": 1372397,
+    "positive": 1012304,
+    "candidate": 210,
+    "merge": 26,
+    "avoid": 13,
+    "good": 184,
+    "bad_good": 0,
+    "seen": 161,
+    "censored": 177,
+    "unknown": 0
+   },
+   "M": {
+    "long": 269,
+    "valid": 1372397,
+    "positive": 1004279,
+    "candidate": 190,
+    "merge": 25,
+    "avoid": 7,
+    "good": 165,
+    "bad_good": 0,
+    "seen": 136,
+    "censored": 176,
+    "unknown": 0
+   }
+  }
+ },
+ "vs": {
+  "T": {
+   "union": 1653605,
+   "both": 1621650,
+   "match": 153
+  },
+  "N": {
+   "union": 1656347,
+   "both": 1622688,
+   "match": 148
+  },
+  "M": {
+   "union": 1647026,
+   "both": 1618681,
+   "match": 163
+  }
+ },
+ "synthetic": {
+  "clean": {
+   "A": {
+    "tp": 101824,
+    "fp": 0,
+    "fn": 0,
+    "tn": 25600
+   },
+   "T": {
+    "tp": 100032,
+    "fp": 512,
+    "fn": 1792,
+    "tn": 25088
+   },
+   "N": {
+    "tp": 100032,
+    "fp": 512,
+    "fn": 1792,
+    "tn": 25088
+   },
+   "M": {
+    "tp": 100544,
+    "fp": 1024,
+    "fn": 1280,
+    "tn": 24576
+   }
+  },
+  "jitter": {
+   "A": {
+    "tp": 10631,
+    "fp": 482,
+    "fn": 91193,
+    "tn": 25118
+   },
+   "T": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 101818,
+    "tn": 25600
+   },
+   "N": {
+    "tp": 100024,
+    "fp": 494,
+    "fn": 1800,
+    "tn": 25106
+   },
+   "M": {
+    "tp": 69,
+    "fp": 0,
+    "fn": 101755,
+    "tn": 25600
+   }
+  },
+  "cycle": {
+   "A": {
+    "positives": 0,
+    "valid": 491
+   },
+   "T": {
+    "positives": 0,
+    "valid": 491
+   },
+   "N": {
+    "positives": 491,
+    "valid": 491
+   },
+   "M": {
+    "positives": 0,
+    "valid": 491
+   }
+  }
+ },
+ "tracks": 497,
+ "code": {
+  "PROTOCOL_ko.md": "c36aec911b7053a42fc0533b29186c6749d3fc447837f114a7326cefed51eb34",
+  "definitions.py": "d414adb1c91bd522dafcbd1b1986f0e2c8ff8657050c8d6f1746324b9b1b33da",
+  "study.py": "486abe2f48e299348e4445d0a3ee177e9ec594368d3fd6e1a31d288086641624",
+  "ds_stats.py": "d9492901c50ddaeefd2991e217b145a8a8e9256db0a5bb047762de0b235e7264"
+ }
+}
