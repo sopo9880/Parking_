@@ -34,7 +34,7 @@ def main():
                     if i not in gp:alt[2,val]+=1
                 assert np.array_equal(alt,mat);mats[k]+=mat;mc[k]+=sum(v[i]==y[j] for i,j in pairs);abst[k]+=int(sum(v==2))
             n+=1;hit+=len(pairs);nt+=len(y);npred+=len(p);out+=len(pp)-len(p)
-        d['groups'][g]=dict(selected=len(rs),scored=n,matched=hit,truth=nt,pred=npred,outside=out,matrix={k:m.tolist() for k,m in mats.items()},matched_correct=mc,abstains=abst);print('scored',g,n,flush=True)
+        d['groups'][g]=dict(selected=len(rs),scored=n,matched=hit,truth=nt,pred=npred,outside=out,matrix={k:m.tolist() for k,m in mats.items()},matched_correct={k:int(v) for k,v in mc.items()},abstains=abst);print('scored',g,n,flush=True)
     assert d['differences']==0;put(OUT/'measurements.json',canonical(d));s=calc(d);put(OUT/'summary.json',canonical(s));put(OUT/'seal.json',canonical(dict(seal,archives=archives)))
     for k,a in s['methods'].items():print(k,a,flush=True)
     print(s['criteria'],s['wins'],flush=True)
