@@ -1,0 +1,62 @@
+{
+ "gates": {
+  "joint_precision": false,
+  "joint_top5": false,
+  "local_global_top5": false,
+  "local_median": false,
+  "local_raw_top5": true,
+  "wins": false
+ },
+ "total": {
+  "G": {
+   "answers": 516,
+   "median": 38.5,
+   "n": 516,
+   "pairs": 31794,
+   "positive": 218,
+   "top1": 4,
+   "top10": 25,
+   "top5": 13
+  },
+  "J": {
+   "answers": 516,
+   "median": 31.0,
+   "n": 516,
+   "pairs": 31794,
+   "positive": 218,
+   "top1": 0,
+   "top10": 18,
+   "top5": 5
+  },
+  "R": {
+   "answers": 516,
+   "median": 40.0,
+   "n": 516,
+   "pairs": 31794,
+   "positive": 218,
+   "top1": 0,
+   "top10": 6,
+   "top5": 1
+  },
+  "S": {
+   "answers": 516,
+   "median": 34.0,
+   "n": 516,
+   "pairs": 31794,
+   "positive": 218,
+   "top1": 3,
+   "top10": 43,
+   "top5": 21
+  },
+  "T": {
+   "answers": 516,
+   "median": 28.0,
+   "n": 516,
+   "pairs": 31794,
+   "positive": 218,
+   "top1": 0,
+   "top10": 0,
+   "top5": 0
+  }
+ }
+}
