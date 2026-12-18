@@ -5,7 +5,8 @@ os.environ.update(YOLO_OFFLINE='true',YOLO_AUTOINSTALL='false',YOLO_VERBOSE='fal
 from zw_data import *
 from witness import cores,undo,screened,agree
 from density_math import pred
-from fit_predict import INIT,HASH
+INIT=Path(os.environ.get('DS_INIT',Path.home()/'.cache/torch/hub/checkpoints/resnet18-f37072fd.pth'))
+HASH='f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec'
 from ultralytics import YOLO
 from torchvision.models import resnet18
 from torch.nn import functional as F
