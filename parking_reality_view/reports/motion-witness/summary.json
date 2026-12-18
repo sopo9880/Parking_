@@ -1,0 +1,11 @@
+{
+ "criteria": [
+  true,
+  true,
+  false,
+  true,
+  true,
+  true
+ ],
+ "passed": 5
+}
