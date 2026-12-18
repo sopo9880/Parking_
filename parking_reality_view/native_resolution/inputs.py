@@ -4,6 +4,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 sys.path.insert(0,str(ROOT/'observation_map'))
 from io_public import inventory,group,sha,canonical,put,LAB,SRC
+sys.path.insert(0,str(HERE))
 STORE=Path(os.environ.get('NR01_STORE',Path(os.environ['LOCALAPPDATA'])/'ParkingNativeResolution20261218'))
 OUT=ROOT/'reports'/'native-resolution'
 def selected(rows):
