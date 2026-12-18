@@ -1,0 +1,278 @@
+{
+  "development": {
+    "A": {
+      "count_exact": 87,
+      "empty_truth": 0,
+      "fn50": 2970,
+      "fp50": 382,
+      "hit50": 9734,
+      "identical_miss": 757,
+      "joint50": 78,
+      "joint75": 63,
+      "known": 475,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 475,
+      "pred": 10116,
+      "rate": {
+        "count_exact": 0.1831578947368421,
+        "joint50": 0.16421052631578947,
+        "joint75": 0.13263157894736843
+      },
+      "truth": 12704
+    },
+    "B": {
+      "count_exact": 50,
+      "empty_truth": 0,
+      "fn50": 23,
+      "fp50": 40,
+      "hit50": 218,
+      "identical_miss": 11,
+      "joint50": 48,
+      "joint75": 40,
+      "known": 96,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 96,
+      "pred": 258,
+      "rate": {
+        "count_exact": 0.5208333333333334,
+        "joint50": 0.5,
+        "joint75": 0.4166666666666667
+      },
+      "truth": 241
+    },
+    "C": {
+      "count_exact": 48,
+      "empty_truth": 0,
+      "fn50": 9,
+      "fp50": 9,
+      "hit50": 190,
+      "identical_miss": 8,
+      "joint50": 47,
+      "joint75": 42,
+      "known": 59,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 59,
+      "pred": 199,
+      "rate": {
+        "count_exact": 0.8135593220338984,
+        "joint50": 0.7966101694915254,
+        "joint75": 0.711864406779661
+      },
+      "truth": 199
+    },
+    "F": {
+      "count_exact": 46,
+      "empty_truth": 0,
+      "fn50": 5,
+      "fp50": 1,
+      "hit50": 131,
+      "identical_miss": 5,
+      "joint50": 46,
+      "joint75": 41,
+      "known": 52,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 52,
+      "pred": 132,
+      "rate": {
+        "count_exact": 0.8846153846153846,
+        "joint50": 0.8846153846153846,
+        "joint75": 0.7884615384615384
+      },
+      "truth": 136
+    },
+    "G": {
+      "count_exact": 54,
+      "empty_truth": 0,
+      "fn50": 37,
+      "fp50": 40,
+      "hit50": 646,
+      "identical_miss": 24,
+      "joint50": 51,
+      "joint75": 46,
+      "known": 96,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 96,
+      "pred": 686,
+      "rate": {
+        "count_exact": 0.5625,
+        "joint50": 0.53125,
+        "joint75": 0.4791666666666667
+      },
+      "truth": 683
+    },
+    "R": {
+      "count_exact": 16,
+      "empty_truth": 0,
+      "fn50": 640,
+      "fp50": 80,
+      "hit50": 2038,
+      "identical_miss": 163,
+      "joint50": 13,
+      "joint75": 9,
+      "known": 96,
+      "missing": 0,
+      "nonground_empty": 0,
+      "planned": 96,
+      "pred": 2118,
+      "rate": {
+        "count_exact": 0.16666666666666666,
+        "joint50": 0.13541666666666666,
+        "joint75": 0.09375
+      },
+      "truth": 2678
+    }
+  },
+  "gates": {
+    "F_coverage": true,
+    "F_each": false,
+    "F_precision": false,
+    "G_vs_A": true,
+    "G_vs_B": false,
+    "G_wins": false
+  },
+  "group_wins": 3,
+  "heldout": {
+    "A": {
+      "count_exact": 278,
+      "empty_truth": 1,
+      "fn50": 13390,
+      "fp50": 1075,
+      "hit50": 25064,
+      "identical_miss": 4032,
+      "joint50": 198,
+      "joint75": 167,
+      "known": 1330,
+      "missing": 13,
+      "nonground_empty": 1,
+      "planned": 1343,
+      "pred": 26139,
+      "rate": {
+        "count_exact": 0.20902255639097744,
+        "joint50": 0.14887218045112782,
+        "joint75": 0.1255639097744361
+      },
+      "truth": 38454
+    },
+    "B": {
+      "count_exact": 135,
+      "empty_truth": 1,
+      "fn50": 79,
+      "fp50": 109,
+      "hit50": 767,
+      "identical_miss": 45,
+      "joint50": 122,
+      "joint75": 113,
+      "known": 261,
+      "missing": 11,
+      "nonground_empty": 1,
+      "planned": 272,
+      "pred": 876,
+      "rate": {
+        "count_exact": 0.5172413793103449,
+        "joint50": 0.4674329501915709,
+        "joint75": 0.4329501915708812
+      },
+      "truth": 846
+    },
+    "C": {
+      "count_exact": 101,
+      "empty_truth": 0,
+      "fn50": 39,
+      "fp50": 65,
+      "hit50": 704,
+      "identical_miss": 36,
+      "joint50": 93,
+      "joint75": 85,
+      "known": 168,
+      "missing": 6,
+      "nonground_empty": 0,
+      "planned": 174,
+      "pred": 769,
+      "rate": {
+        "count_exact": 0.6011904761904762,
+        "joint50": 0.5535714285714286,
+        "joint75": 0.5059523809523809
+      },
+      "truth": 743
+    },
+    "F": {
+      "count_exact": 93,
+      "empty_truth": 0,
+      "fn50": 29,
+      "fp50": 50,
+      "hit50": 566,
+      "identical_miss": 29,
+      "joint50": 88,
+      "joint75": 81,
+      "known": 149,
+      "missing": 6,
+      "nonground_empty": 0,
+      "planned": 155,
+      "pred": 616,
+      "rate": {
+        "count_exact": 0.6241610738255033,
+        "joint50": 0.5906040268456376,
+        "joint75": 0.5436241610738255
+      },
+      "truth": 595
+    },
+    "G": {
+      "count_exact": 126,
+      "empty_truth": 0,
+      "fn50": 221,
+      "fp50": 112,
+      "hit50": 2796,
+      "identical_miss": 105,
+      "joint50": 114,
+      "joint75": 99,
+      "known": 266,
+      "missing": 6,
+      "nonground_empty": 0,
+      "planned": 272,
+      "pred": 2908,
+      "rate": {
+        "count_exact": 0.47368421052631576,
+        "joint50": 0.42857142857142855,
+        "joint75": 0.37218045112781956
+      },
+      "truth": 3017
+    },
+    "R": {
+      "count_exact": 61,
+      "empty_truth": 1,
+      "fn50": 2779,
+      "fp50": 213,
+      "hit50": 5069,
+      "identical_miss": 865,
+      "joint50": 40,
+      "joint75": 35,
+      "known": 268,
+      "missing": 4,
+      "nonground_empty": 1,
+      "planned": 272,
+      "pred": 5282,
+      "rate": {
+        "count_exact": 0.22761194029850745,
+        "joint50": 0.14925373134328357,
+        "joint75": 0.13059701492537312
+      },
+      "truth": 7848
+    }
+  },
+  "heldout_groups": [
+    "ufpr05",
+    "cam8",
+    "cam3",
+    "cam2",
+    "cam6",
+    "cam9",
+    "cam5",
+    "day",
+    "night"
+  ]
+}

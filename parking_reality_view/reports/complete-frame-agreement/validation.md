@@ -1,0 +1,6 @@
+# 자료와 검산
+공개 CNRPark-EXT 1,420장, PKLot UFPR05 256장, NDISPark 주·야 142장. 1,818장 픽셀과 공개 예측 패킷 SHA 대조; 개발 CNR 1·4·7, 평가 나머지 여섯 카메라·UFPR05·NDIS 주야. CNR의 주석 문서 없는 13장을 빈 주차장으로 넣지 않았다. 12개 그룹 모두의 원래 Y(960), V(960), H(Y와 같은 가중치, 1536) 전체 화면 상자만으로 선택하고 그 해시와 코드를 커밋한 뒤 공개 주석을 읽었다. 기존 연구에서 사용한 공개 자료로서 완전히 미개봉인 외부 검증은 아니다. 반복되는 차량·장면을 독립 표본처럼 세어 통계적 유의성을 주장하지 않는다.
+ 
+평가는 제공자의 주석 직사각형 안에 중심이 있는 상자끼리만 실시한다. 각 검출기에 대해 두 IoU 문턱의 헝가리안 최대 일대일 대응 수를 별도 증가 경로 알고리즘으로 전수 대조했다(1,805장×3×2=10,830회). 자료 소유 PC에서 전량 재현: 상속된 VM01/OM01 코드 및 공개 데이터 캐시 환경에서 `python -B parking_reality_view/complete_frame_agreement/run.py freeze` 다음 `score`. 저장소만으로 예측할 수는 없다. 저장소 독립 점검: `python -B parking_reality_view/complete_frame_agreement/verify.py` (NumPy, SciPy, ffprobe). 단위시험은 가능한 3×3 이분 그래프 512개와 빈 영상·동률·상자 순열을 포함. 합성 영상은 960×540, 20fps, 200프레임.
+ 
+[1차 자료·라이선스·검출 모형](../vehicle-masks/validation.md): [MetaPKLot 공개 주석](https://github.com/DSBD-Research/MetaPKLot-Dataset/tree/9218800c4eb2b7c1b17b51c8cdb07ad51686f8a2), [CNR](https://cnrpark.it/), [PKLot](https://web.inf.ufpr.br/vri/databases/parking-lot-database/), [NDISPark](https://doi.org/10.5281/zenodo.6560823). 정확한 대수는 주석에 기록된 차량 수이며, 시설 전체·시야 밖 차량·세 CCTV 통합 대수가 아니다. 현장 원본·사진별 검출 좌표·가중치는 포함하지 않는다.
