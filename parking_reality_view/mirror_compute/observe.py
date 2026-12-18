@@ -7,7 +7,7 @@ from mirror import np,flip,combine
 import json,cv2
 ST=Path(os.environ.get('MRC01_STORE',Path(os.environ['LOCALAPPDATA'])/'ParkingMirrorCompute20261218'));OUT=ROOT/'reports/mirror-compute'
 os.environ.update(YOLO_CONFIG_DIR=str(ST/'ultralytics'))
-PRIOR='9a8d0446ad503078640b7ab5e65ce94b19fcc2c39cf4d73db9be77c48dc27aff'
+PRIOR='9a8d0446ad503078640b7ab5e65ce94b19fc72c39cf4d73db9be77c48dc27aff'
 def main():
  import torch,ultralytics
  from ultralytics import YOLO
