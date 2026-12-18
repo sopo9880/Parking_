@@ -1,7 +1,6 @@
 from spio import *
 from collections import Counter,defaultdict
-def metrics(c):
- tp,fp,fn=c;return [tp/max(1,tp+fp+fn),tp/max(1,tp+fp),tp/max(1,tp+fn)]
+from measures import metrics
 def main():
  f=D/'frozen.json';assert sha(f)==(D/'seal.txt').read_text();man=json.loads(f.read_bytes());times=json.loads((D/'times.json').read_bytes());result={};crit=[]
  for sect in ('test','val'):

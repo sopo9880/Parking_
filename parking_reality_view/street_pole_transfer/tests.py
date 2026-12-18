@@ -1,5 +1,5 @@
 import unittest,numpy as np
-from score import metrics
+from measures import metrics
 class T(unittest.TestCase):
  def test_ind(self):self.assertEqual(metrics([2,1,2]),[.4,2/3,.5])
  def test_blank(self):self.assertEqual(metrics([0,0,0]),[0,0,0])
