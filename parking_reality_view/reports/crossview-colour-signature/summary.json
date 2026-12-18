@@ -1,0 +1,52 @@
+{
+ "gates": {
+  "all_top1": false,
+  "conditional_top1": false,
+  "vs_chance": true,
+  "vs_mean": false,
+  "vs_uncorrected": false,
+  "wins": false
+ },
+ "total": {
+  "A": {
+   "median_rank": 44.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "random5": 39.23101604278072,
+   "top1": 47,
+   "top10": 248,
+   "top5": 149
+  },
+  "D": {
+   "median_rank": 44.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "random5": 39.23101604278072,
+   "top1": 49,
+   "top10": 225,
+   "top5": 145
+  },
+  "H": {
+   "median_rank": 43.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "random5": 39.23101604278072,
+   "top1": 48,
+   "top10": 234,
+   "top5": 148
+  },
+  "S": {
+   "median_rank": 61.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "random5": 39.23101604278072,
+   "top1": 15,
+   "top10": 120,
+   "top5": 63
+  }
+ }
+}
