@@ -3,12 +3,15 @@ from vf_stats import calc
 sys.path.insert(0,str(ROOT/'bay_anchor'))
 from anchor_data import data_for
 def main():
- rows,gp=cohorts();s=read(STORE/'seal.json');wp=STORE/'decisions.json';assert sha(wp)==s['hash'];allr=read(wp);d=dict(by={},excluded={},checks=0,polygons=0);dig={}
+ rows,gp=cohorts();s=read(STORE/'seal.json');wp=STORE/'decisions.json';assert sha(wp)==s['hash'];allr=read(wp);d=dict(by={},excluded={},checks=0,polygons=0,missing_labels={});dig={}
  with (SRC/'public-private.bin').open('rb') as f:
     for g,(tr,te,nat) in gp.items():
         rec=[(rows[i]['pixel'],i,str(rows[i]['key']),0) for i in te];lab,dig[g]=data_for(g,rec,'cars');z={k:dict(rows=0,yes=0,bad=0,good=0,plain=0) for k in 'SVCHR'};ng=0
         for i in te:
-            r=rows[i];im=image(f,r);gg=grid(im.shape);wh=r['size'];ww,hh=wh;mask=np.zeros((hh,ww),np.uint8);zone,annotations=lab[str(r['key'])]
+            r=rows[i];
+            if str(r['key']) not in lab:
+                ng+=16;d['missing_labels'][g]=d['missing_labels'].get(g,0)+1;continue
+            im=image(f,r);gg=grid(im.shape);wh=r['size'];ww,hh=wh;mask=np.zeros((hh,ww),np.uint8);zone,annotations=lab[str(r['key'])]
             for a in annotations:
                 assert a.get('iscrowd',0)==0 and isinstance(a['segmentation'],list)
                 for poly in a['segmentation']:
