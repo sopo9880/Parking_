@@ -1,0 +1,10 @@
+{
+ "code": {
+  "cycle.py": "ed79645a645545bf37770bc2d84457109fa6c5035790d2b850c8dda3249ef297",
+  "protocol.md": "4aba48a115eb5f2f193027aeeaaaeee58602f95ede9336186aa5eeebf8c1fc34",
+  "run.py": "669e355f1604ad45b201491945c3c2f44d6d57edf3b0e374977ec7693ac37439"
+ },
+ "groups": 24,
+ "parent": "b653256b2f8b8756b8e0b6d6ccb0861e68d1b66db8bd187c207e0e2c168ec8e4",
+ "pred": "b09a6f371ec6e3d6bdb2e1531e4522bc66af52995ecc285fed126990814b1ae4"
+}
