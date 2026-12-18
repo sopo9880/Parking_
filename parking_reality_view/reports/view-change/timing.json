@@ -1,0 +1,22 @@
+{
+ "background_guard_fit": {
+  "p50_ms": 0.216,
+  "p90_ms": 0.27
+ },
+ "guard_fit": {
+  "p50_ms": 0.287,
+  "p90_ms": 0.338
+ },
+ "raw_fit": {
+  "p50_ms": 0.142,
+  "p90_ms": 0.174
+ },
+ "reference_SIFT": {
+  "p50_ms": 52.715,
+  "p90_ms": 54.285
+ },
+ "target_SIFT_and_match": {
+  "p50_ms": 64.371,
+  "p90_ms": 67.984
+ }
+}
