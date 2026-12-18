@@ -1,0 +1,361 @@
+{
+ "tracks": 497,
+ "pooled": {
+  "B": {
+   "P": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 54570,
+    "fp": 0,
+    "strong_hit": 52113
+   },
+   "N": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 54154,
+    "fp": 0,
+    "strong_hit": 52112
+   },
+   "D": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 53458,
+    "fp": 0,
+    "strong_hit": 52076
+   },
+   "C": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 53458,
+    "fp": 0,
+    "strong_hit": 52076
+   }
+  },
+  "S": {
+   "P": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   },
+   "N": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   },
+   "D": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 54433,
+    "fp": 0,
+    "strong_hit": 52111
+   },
+   "C": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 54433,
+    "fp": 0,
+    "strong_hit": 52111
+   }
+  },
+  "T": {
+   "P": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   },
+   "N": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   },
+   "D": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   },
+   "C": {
+    "windows": 221305,
+    "slow": 162057,
+    "moving": 59248,
+    "strong": 52119,
+    "tp": 59248,
+    "fp": 162057,
+    "strong_hit": 52119
+   }
+  }
+ },
+ "strata": {
+  "am": {
+   "B": {
+    "P": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19589,
+     "fp": 0,
+     "strong_hit": 18560
+    },
+    "N": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19423,
+     "fp": 0,
+     "strong_hit": 18559
+    },
+    "D": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19126,
+     "fp": 0,
+     "strong_hit": 18540
+    },
+    "C": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19126,
+     "fp": 0,
+     "strong_hit": 18540
+    }
+   },
+   "S": {
+    "P": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    },
+    "N": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    },
+    "D": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19537,
+     "fp": 0,
+     "strong_hit": 18558
+    },
+    "C": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 19537,
+     "fp": 0,
+     "strong_hit": 18558
+    }
+   },
+   "T": {
+    "P": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    },
+    "N": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    },
+    "D": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    },
+    "C": {
+     "windows": 83907,
+     "slow": 62445,
+     "moving": 21462,
+     "strong": 18561,
+     "tp": 21462,
+     "fp": 62445,
+     "strong_hit": 18561
+    }
+   }
+  },
+  "pm": {
+   "B": {
+    "P": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34981,
+     "fp": 0,
+     "strong_hit": 33553
+    },
+    "N": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34731,
+     "fp": 0,
+     "strong_hit": 33553
+    },
+    "D": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34332,
+     "fp": 0,
+     "strong_hit": 33536
+    },
+    "C": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34332,
+     "fp": 0,
+     "strong_hit": 33536
+    }
+   },
+   "S": {
+    "P": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    },
+    "N": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    },
+    "D": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34896,
+     "fp": 0,
+     "strong_hit": 33553
+    },
+    "C": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 34896,
+     "fp": 0,
+     "strong_hit": 33553
+    }
+   },
+   "T": {
+    "P": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    },
+    "N": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    },
+    "D": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    },
+    "C": {
+     "windows": 137398,
+     "slow": 99612,
+     "moving": 37786,
+     "strong": 33558,
+     "tp": 37786,
+     "fp": 99612,
+     "strong_hit": 33558
+    }
+   }
+  }
+ },
+ "checked": 5499,
+ "mismatches": 0,
+ "code": {
+  "graph.py": "059aa9a6a030fecc95a1231b1ebe00f9c612d346c55ccfbdd43a5e2292cf665a",
+  "study.py": "095463071032a48d1ebe4b94b79439980e719af26d8e87f1362bedb44b73720c",
+  "stats.py": "5040b95610810093a31a4e9043e63ca2bd0b8f35efadc4150eed0c30ce234be0",
+  "PROTOCOL_ko.md": "62e205ae840d04b4024f3efcfffefdac8f9b8bc1ef20a06ec512e086b56c3ba8"
+ }
+}
