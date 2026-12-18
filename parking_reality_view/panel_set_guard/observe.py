@@ -15,7 +15,7 @@ def freeze(name,x):
 def feature(im):
  h,w=im.shape[:2];v=cv2.resize(im,(640,round(640*h/w)),interpolation=cv2.INTER_AREA);g=cv2.cvtColor(v,cv2.COLOR_BGR2GRAY);return features(cv2.resize(g,(640,400),interpolation=cv2.INTER_AREA),'O')
 def main():
- cv2.setNumThreads(1);bs,site=source('site');site=sorted(site,key=lambda r:r['tick']);assert len({r['tick'] for r in site})==166;assert len({v for r in site for v in r['pixel']})==498;bp,pub=source('public');ids=sorted((r for r in pub if r['source']=='cnr'),key=lambda r:r['pixel'])[:124];assert len({r['pixel'] for r in ids})==124;refs=[[],[],[]];rows={};extra=[]
+ cv2.setNumThreads(1);bs,site=source('site');site=sorted(site,key=lambda r:r['pts']);assert len({r['pts'] for r in site})==166 and all(isinstance(r['pts'],(int,float)) for r in site);assert len({v for r in site for v in r['pixel']})==498;bp,pub=source('public');ids=sorted((r for r in pub if r['source']=='cnr'),key=lambda r:r['pixel'])[:124];assert len({r['pixel'] for r in ids})==124;refs=[[],[],[]];rows={};extra=[]
  def run(q):
     votes=[[evidence(*matches(r,q,True)) for r in them] for them in refs];return [choice(votes)[2],[max(v[1] for v in group) for group in votes]]
  with bs.open('rb') as f:
