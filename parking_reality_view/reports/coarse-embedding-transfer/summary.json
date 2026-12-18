@@ -1,0 +1,48 @@
+{
+ "gates": {
+  "all_top1": false,
+  "camera_wins": false,
+  "conditional_top1": false,
+  "vs8x6": false,
+  "vs_RGB": false,
+  "vs_gray": false
+ },
+ "total": {
+  "A": {
+   "median": 44.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "top1": 47,
+   "top10": 248,
+   "top5": 149
+  },
+  "C": {
+   "median": 36.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "top1": 128,
+   "top10": 308,
+   "top5": 230
+  },
+  "G": {
+   "median": 38.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "top1": 113,
+   "top10": 287,
+   "top5": 199
+  },
+  "L": {
+   "median": 34.0,
+   "n": 1713,
+   "pairs": 243056,
+   "positive": 1116,
+   "top1": 105,
+   "top10": 300,
+   "top5": 218
+  }
+ }
+}
