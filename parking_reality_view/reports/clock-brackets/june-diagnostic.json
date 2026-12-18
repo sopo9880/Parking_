@@ -1,0 +1,139 @@
+{
+ "mismatches": 0,
+ "rechecked_decisions": 172480,
+ "regimes": {
+  "ahead": {
+   "G_after": 3068,
+   "G_before": 2930,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 0,
+   "G_queue_audited_rejects": 0,
+   "G_without_timely_panel": 0,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 5998,
+    "M": 6124,
+    "P": 5001,
+    "R": 3047
+   }
+  },
+  "back": {
+   "G_after": 3067,
+   "G_before": 2930,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 0,
+   "G_queue_audited_rejects": 0,
+   "G_without_timely_panel": 0,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 5997,
+    "M": 6112,
+    "P": 4937,
+    "R": 3039
+   }
+  },
+  "bounce": {
+   "G_after": 3063,
+   "G_before": 2919,
+   "G_false_by_first_half": [
+    3,
+    3
+   ],
+   "G_no_joint_interval": 0,
+   "G_queue_audited_rejects": 0,
+   "G_without_timely_panel": 0,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 5976,
+    "M": 6050,
+    "P": 4994,
+    "R": 6144
+   }
+  },
+  "echo_gap": {
+   "G_after": 2531,
+   "G_before": 2832,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 144,
+   "G_queue_audited_rejects": 797,
+   "G_without_timely_panel": 653,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 5363,
+    "M": 5613,
+    "P": 4937,
+    "R": 3039
+   }
+  },
+  "normal": {
+   "G_after": 3081,
+   "G_before": 2930,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 0,
+   "G_queue_audited_rejects": 0,
+   "G_without_timely_panel": 0,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 6011,
+    "M": 6146,
+    "P": 5022,
+    "R": 6155
+   }
+  },
+  "queue": {
+   "G_after": 21,
+   "G_before": 2930,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 2641,
+   "G_queue_audited_rejects": 3209,
+   "G_without_timely_panel": 568,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 2951,
+    "M": 5258,
+    "P": 2583,
+    "R": 5782
+   }
+  },
+  "sparse": {
+   "G_after": 2092,
+   "G_before": 2035,
+   "G_false_by_first_half": [
+    0,
+    0
+   ],
+   "G_no_joint_interval": 289,
+   "G_queue_audited_rejects": 2033,
+   "G_without_timely_panel": 1744,
+   "queries_after": 3150,
+   "queries_before": 3010,
+   "usable": {
+    "G": 4127,
+    "M": 6107,
+    "P": 4937,
+    "R": 3039
+   }
+  }
+ }
+}
