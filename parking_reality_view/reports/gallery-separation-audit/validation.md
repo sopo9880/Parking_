@@ -1,0 +1,6 @@
+# 자료와 점검
+Lin, Lockyer, Starwit Technologies GmbH, University of Bath Research Data Archive, [RoundaboutHD](https://doi.org/10.15125/BATH-01574); [저자 논문](https://arxiv.org/html/2507.08729v2). 공식 공개 ZIP의 고정 중앙 색인에서 query 1,171, test 23,225, train 41,126개 JPEG 구성원을 대조했다. 서로 같은 CRC32와 크기만으로 암호학적 동일성을 선언하지 않았다. [CCG01](../causal-crop-gallery/validation.md)에서 이미 바이트를 검증한 공개 질의 중 각 분할/카메라별 3개를 고정 해시순으로 선택, 비교 대상 ZIP 멤버만 공식 배포처에서 제한된 byte-range로 받아 query SHA-256과 대조했다. test 표본 총 415,327바이트, train 표본 298,729바이트(헤더 여유 포함). 사진·대응 파일명·식별자·개별 시각은 공개하지 않았다.
+ 
+K 외의 대조군은 사진 내용이나 query 차량 번호를 후보 선택에 사용하지 않는다. 순서는 같은 카메라 선호 여부 → 프레임 차이 → gallery CRC와 색인순(동률 규칙)이다. B/W에서의 크기·CRC 비교는 파일 중복을 제거하는 용도로만 사용했다. 모든 query×test 27,196,475개 후보 조합을 대상으로 상위5를 먼저 봉인했다. 각 방법의 상위 다섯을 별도 최소값 반복으로 확인하고, 전체 후보 수, 같은 카메라에서 정답을 찾은 수 및 기준 ID를 독립 검산했다. Y는 의도적으로 시간을 어긋나게 한 대조이며 성능 향상을 주장하지 않는다. W가 B보다 일부 값이 높은 것은 제거가 항상 위험을 단조 감소시킨다는 보장이 없음을 보여 준다.
+ 
+같은 공개 자료 캐시: `python -B parking_reality_view/gallery_separation_audit/run.py audit`, `freeze`, `score`. 저장소만 있다면 `python -B parking_reality_view/gallery_separation_audit/verify.py`로 파일 지문 표본·후보 분모·마스킹·단위시험 9개·200프레임 합성 영상을 검산한다. 이 개수만으로 공인 분할 오류, 누군가의 모델 학습 중복, 실제 운용 성능을 단정하지 않는다.
