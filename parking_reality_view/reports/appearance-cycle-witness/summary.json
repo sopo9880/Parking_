@@ -1,0 +1,77 @@
+{
+ "gates": {
+  "coverage": false,
+  "keeps_hits": false,
+  "precision": false,
+  "vs_equal_budget": false,
+  "vs_mutual": false,
+  "witness_true": false
+ },
+ "total": {
+  "A": {
+   "answered": 3426,
+   "coverage": 1.0,
+   "hit": 256,
+   "hit_without_witness": 100,
+   "n": 3426,
+   "positive": 2232,
+   "precision": 0.07472270869819031,
+   "target_and_witness": 1500,
+   "triple_hit": 10,
+   "wrong_absent": 1194,
+   "wrong_present": 1976
+  },
+  "M": {
+   "answered": 680,
+   "coverage": 0.198482194979568,
+   "hit": 176,
+   "hit_without_witness": 68,
+   "n": 3426,
+   "positive": 2232,
+   "precision": 0.25882352941176473,
+   "target_and_witness": 1500,
+   "triple_hit": 6,
+   "wrong_absent": 210,
+   "wrong_present": 294
+  },
+  "P": {
+   "answered": 42,
+   "coverage": 0.012259194395796848,
+   "hit": 22,
+   "hit_without_witness": 10,
+   "n": 3426,
+   "positive": 2232,
+   "precision": 0.5238095238095238,
+   "target_and_witness": 1500,
+   "triple_hit": 3,
+   "wrong_absent": 13,
+   "wrong_present": 7
+  },
+  "T": {
+   "answered": 302,
+   "coverage": 0.08814944541739637,
+   "hit": 98,
+   "hit_without_witness": 30,
+   "n": 3426,
+   "positive": 2232,
+   "precision": 0.32450331125827814,
+   "target_and_witness": 1500,
+   "triple_hit": 4,
+   "wrong_absent": 82,
+   "wrong_present": 122
+  },
+  "U": {
+   "answered": 42,
+   "coverage": 0.012259194395796848,
+   "hit": 12,
+   "hit_without_witness": 2,
+   "n": 3426,
+   "positive": 2232,
+   "precision": 0.2857142857142857,
+   "target_and_witness": 1500,
+   "triple_hit": 0,
+   "wrong_absent": 12,
+   "wrong_present": 18
+  }
+ }
+}
