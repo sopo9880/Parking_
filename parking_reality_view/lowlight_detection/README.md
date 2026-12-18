@@ -1,0 +1,2 @@
+# LLD01
+Public annotated NDIS-Park daylight and night photographs; no site imagery. The code locally transforms the source image and runs a pinned YOLO26m-seg detector once per condition. PROTOCOL_ko.md describes all fixed image settings. verify.py and test_light.py run on a CPU with OpenCV, numpy and ffmpeg from the publishable aggregates; optional raw reproduction requires the existing local weights and image corpus, neither redistributed.
