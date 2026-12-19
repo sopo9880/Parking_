@@ -1,0 +1,290 @@
+{
+ "id": "IEO01",
+ "site": {
+  "panels": [
+   {
+    "expired": 71,
+    "births": 77,
+    "behavior_unknown": 770,
+    "not_mapped_prior": 3302,
+    "observations": 10038,
+    "links": 9961,
+    "memory_only": 659,
+    "behavior_stationary": 8932,
+    "relinks": 200,
+    "mapped_prior": 6736,
+    "behavior_motion_uncertain": 222,
+    "behavior_through": 114,
+    "route_cells": 41,
+    "repeat_stop_cells": 5,
+    "unknown_cells": 148,
+    "all_cells": 192
+   },
+   {
+    "expired": 348,
+    "births": 361,
+    "behavior_unknown": 2408,
+    "not_mapped_prior": 7831,
+    "observations": 32640,
+    "links": 32279,
+    "memory_only": 2823,
+    "relinks": 607,
+    "behavior_stationary": 29348,
+    "mapped_prior": 24809,
+    "behavior_through": 145,
+    "behavior_motion_uncertain": 739,
+    "route_cells": 40,
+    "repeat_stop_cells": 30,
+    "unknown_cells": 132,
+    "all_cells": 192
+   },
+   {
+    "expired": 271,
+    "births": 284,
+    "behavior_unknown": 2766,
+    "not_mapped_prior": 10411,
+    "observations": 25840,
+    "links": 25556,
+    "behavior_stationary": 22293,
+    "memory_only": 2624,
+    "relinks": 710,
+    "mapped_prior": 15429,
+    "behavior_motion_uncertain": 718,
+    "behavior_through": 63,
+    "route_cells": 30,
+    "repeat_stop_cells": 29,
+    "unknown_cells": 145,
+    "all_cells": 192
+   }
+  ],
+  "stream": {
+   "roi_bytes": 972219148,
+   "dense_equivalent_bytes": 28770982272,
+   "masks": 68518,
+   "nonempty": 68518,
+   "parity_checked": 0,
+   "joint_observed": 2461
+  },
+  "timing": {
+   "decode": {
+    "50": 1.256,
+    "95": 1.8191,
+    "99": 2.2405
+   },
+   "infer": {
+    "50": 17.7207,
+    "95": 22.7833,
+    "99": 25.2335
+   },
+   "masks": {
+    "50": 2.6637,
+    "95": 5.0191,
+    "99": 6.261
+   },
+   "engine": {
+    "50": 0.5162,
+    "95": 0.8805,
+    "99": 1.3491
+   },
+   "bundle": {
+    "50": 67.0605,
+    "95": 82.7402,
+    "99": 91.9209
+   }
+  },
+  "timing_n": {
+   "decode": 7383,
+   "infer": 7383,
+   "masks": 7383,
+   "engine": 7383,
+   "bundle": 2461
+  },
+  "elapsed_processing_s": 167.1834466009168,
+  "peak_alloc_B": 188726784,
+  "peak_reserved_B": 239075328,
+  "peak_wset_B": 2265145344,
+  "versions": {
+   "torch": "2.11.0+cu128",
+   "vision": "8.4.191",
+   "opencv": "5.0.0",
+   "device": "NVIDIA GeForce RTX 5060 Ti",
+   "precision": "FP16",
+   "tools": {
+    "onnx": false,
+    "onnxruntime": false,
+    "tensorrt": false,
+    "torch_tensorrt": false,
+    "onnxscript": false
+   }
+  }
+ },
+ "field_counts": {
+  "full": {
+   "pool": {
+    "n": 372,
+    "reported": 372,
+    "absolute_error": 449,
+    "mae": 1.206989247311828,
+    "exact": 105,
+    "changes": 31,
+    "change_observed": 31,
+    "signed_hit": 16,
+    "stable": 338,
+    "stable_observed": 338,
+    "false_change": 193
+   },
+   "views": [
+    {
+     "n": 124,
+     "reported": 124,
+     "absolute_error": 261,
+     "mae": 2.1048387096774195,
+     "exact": 0,
+     "changes": 14,
+     "change_observed": 14,
+     "signed_hit": 9,
+     "stable": 109,
+     "stable_observed": 109,
+     "false_change": 32
+    },
+    {
+     "n": 124,
+     "reported": 124,
+     "absolute_error": 87,
+     "mae": 0.7016129032258065,
+     "exact": 57,
+     "changes": 15,
+     "change_observed": 15,
+     "signed_hit": 7,
+     "stable": 108,
+     "stable_observed": 108,
+     "false_change": 83
+    },
+    {
+     "n": 124,
+     "reported": 124,
+     "absolute_error": 101,
+     "mae": 0.8145161290322581,
+     "exact": 48,
+     "changes": 2,
+     "change_observed": 2,
+     "signed_hit": 0,
+     "stable": 121,
+     "stable_observed": 121,
+     "false_change": 78
+    }
+   ],
+   "bundles": 124,
+   "all_known": 124,
+   "joint": 0,
+   "sum_match": 13,
+   "cancelled": 13
+  },
+  "late": {
+   "pool": {
+    "n": 282,
+    "reported": 282,
+    "absolute_error": 354,
+    "mae": 1.2553191489361701,
+    "exact": 74,
+    "changes": 16,
+    "change_observed": 16,
+    "signed_hit": 8,
+    "stable": 263,
+    "stable_observed": 263,
+    "false_change": 151
+   },
+   "views": [
+    {
+     "n": 94,
+     "reported": 94,
+     "absolute_error": 201,
+     "mae": 2.1382978723404253,
+     "exact": 0,
+     "changes": 6,
+     "change_observed": 6,
+     "signed_hit": 4,
+     "stable": 87,
+     "stable_observed": 87,
+     "false_change": 25
+    },
+    {
+     "n": 94,
+     "reported": 94,
+     "absolute_error": 72,
+     "mae": 0.7659574468085106,
+     "exact": 39,
+     "changes": 9,
+     "change_observed": 9,
+     "signed_hit": 4,
+     "stable": 84,
+     "stable_observed": 84,
+     "false_change": 68
+    },
+    {
+     "n": 94,
+     "reported": 94,
+     "absolute_error": 81,
+     "mae": 0.8617021276595744,
+     "exact": 35,
+     "changes": 1,
+     "change_observed": 1,
+     "signed_hit": 0,
+     "stable": 92,
+     "stable_observed": 92,
+     "false_change": 58
+    }
+   ],
+   "bundles": 94,
+   "all_known": 94,
+   "joint": 0,
+   "sum_match": 11,
+   "cancelled": 11
+  }
+ },
+ "detector_count_disagreement": {
+  "B": {
+   "compared": 372,
+   "distinct_count": 272
+  },
+  "F": {
+   "compared": 372,
+   "distinct_count": 367
+  }
+ },
+ "public_epfl": {
+  "all_with_missing_as_empty": {
+   "images": 126,
+   "truth": 331,
+   "proposals": 626,
+   "tp": 303,
+   "fp": 323,
+   "fn": 28,
+   "count_equal": 33,
+   "all_location_and_count": 33,
+   "observed_exact_location_count": 27,
+   "unknown": 6
+  },
+  "explicitly_annotated": {
+   "images": 113,
+   "truth": 331,
+   "proposals": 612,
+   "tp": 303,
+   "fp": 309,
+   "fn": 28,
+   "count_equal": 27,
+   "all_location_and_count": 27,
+   "observed_exact_location_count": 27,
+   "unknown": 0
+  }
+ },
+ "public_mask_parity": {
+  "roi_bytes": 2004446,
+  "dense_equivalent_bytes": 64903680,
+  "masks": 626,
+  "nonempty": 626,
+  "parity_checked": 626
+ },
+ "coverage": "archived three-panel video; 2 Hz per panel; not independent site or hardware",
+ "seal": "d067ded33be587e617a841b99175b0d6142bdb2b1f9c85da72c1f97f745dbe57"
+}

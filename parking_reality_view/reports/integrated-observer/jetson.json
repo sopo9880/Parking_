@@ -1,0 +1,59 @@
+{
+ "status": "미검증(연구 PC 기반 사전 점검)",
+ "hardware_tested": "RTX 5060 Ti only",
+ "jetson_hardware_tested": false,
+ "pc": {
+  "torch": "2.11.0+cu128",
+  "vision": "8.4.191",
+  "opencv": "5.0.0",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "precision": "FP16",
+  "tools": {
+   "onnx": false,
+   "onnxruntime": false,
+   "tensorrt": false,
+   "torch_tensorrt": false,
+   "onnxscript": false
+  }
+ },
+ "pc_timing_ms": {
+  "decode": {
+   "50": 1.256,
+   "95": 1.8191,
+   "99": 2.2405
+  },
+  "infer": {
+   "50": 17.7207,
+   "95": 22.7833,
+   "99": 25.2335
+  },
+  "masks": {
+   "50": 2.6637,
+   "95": 5.0191,
+   "99": 6.261
+  },
+  "engine": {
+   "50": 0.5162,
+   "95": 0.8805,
+   "99": 1.3491
+  },
+  "bundle": {
+   "50": 67.0605,
+   "95": 82.7402,
+   "99": 91.9209
+  }
+ },
+ "pc_gpu_peak_allocated_B": 188726784,
+ "pc_gpu_peak_reserved_B": 239075328,
+ "pc_process_peak_working_set_B": 2265145344,
+ "actual_mask_roi_bytes": 972219148,
+ "dense_mask_equivalent_bytes": 28770982272,
+ "requirements_not_results": {
+  "panel_hz": 2,
+  "panels": 3,
+  "bundle_p95_ms": 500,
+  "shared_memory_goal_GiB": 6,
+  "power": "within chosen board power profile; unmeasured",
+  "duration_min": 30
+ }
+}

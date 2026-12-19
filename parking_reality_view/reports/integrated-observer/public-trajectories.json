@@ -1,0 +1,100 @@
+[
+ {
+  "scene": 13,
+  "synthetic_steps": 160,
+  "tracking_space": {
+   "comparable_links": 34505,
+   "same_reference_vehicle": 34505,
+   "classified_still": 33510,
+   "still_under_half_annotation_unit": 33510,
+   "classified_through": 302,
+   "through_over_one_annotation_unit": 271,
+   "held_stop_visits": 12487,
+   "held_stop_still_under_half": 12465,
+   "held_route_visits": 1504,
+   "held_route_motion_over_one": 60
+  },
+  "cells": {
+   "expired": 0,
+   "births": 219,
+   "behavior_unknown": 876,
+   "not_mapped_prior": 1938,
+   "observations": 34724,
+   "links": 34505,
+   "behavior_stationary": 33510,
+   "mapped_prior": 32786,
+   "behavior_through": 302,
+   "behavior_motion_uncertain": 36,
+   "route_cells": 16,
+   "repeat_stop_cells": 54,
+   "unknown_cells": 129,
+   "all_cells": 192
+  }
+ },
+ {
+  "scene": 17,
+  "synthetic_steps": 160,
+  "tracking_space": {
+   "comparable_links": 38934,
+   "same_reference_vehicle": 38934,
+   "classified_still": 37385,
+   "still_under_half_annotation_unit": 37385,
+   "classified_through": 664,
+   "through_over_one_annotation_unit": 547,
+   "held_route_visits": 1085,
+   "held_route_motion_over_one": 129,
+   "held_stop_visits": 13872,
+   "held_stop_still_under_half": 13800
+  },
+  "cells": {
+   "expired": 1,
+   "births": 247,
+   "behavior_unknown": 988,
+   "not_mapped_prior": 2423,
+   "observations": 39181,
+   "links": 38934,
+   "behavior_stationary": 37385,
+   "mapped_prior": 36758,
+   "behavior_through": 664,
+   "behavior_motion_uncertain": 144,
+   "memory_only": 16,
+   "route_cells": 31,
+   "repeat_stop_cells": 57,
+   "unknown_cells": 113,
+   "all_cells": 192
+  }
+ },
+ {
+  "scene": 23,
+  "synthetic_steps": 160,
+  "tracking_space": {
+   "comparable_links": 48020,
+   "same_reference_vehicle": 48020,
+   "classified_still": 46262,
+   "still_under_half_annotation_unit": 46262,
+   "classified_through": 694,
+   "through_over_one_annotation_unit": 617,
+   "held_stop_visits": 17450,
+   "held_stop_still_under_half": 17400,
+   "held_route_visits": 2095,
+   "held_route_motion_over_one": 115
+  },
+  "cells": {
+   "expired": 3,
+   "births": 304,
+   "behavior_unknown": 1216,
+   "not_mapped_prior": 2332,
+   "observations": 48324,
+   "links": 48020,
+   "behavior_stationary": 46262,
+   "mapped_prior": 45992,
+   "behavior_through": 694,
+   "behavior_motion_uncertain": 152,
+   "memory_only": 36,
+   "route_cells": 33,
+   "repeat_stop_cells": 74,
+   "unknown_cells": 100,
+   "all_cells": 192
+  }
+ }
+]
