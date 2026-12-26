@@ -114,7 +114,7 @@ def challenge(locked,d):
     ext=references(other)
     tally=Counter()
     area=Counter()
-    def count(tag,r,hw,refs,vis,p,d,sample):
+    def count(tag,r,hw,refs,vis,p,d,sample,ideal=None):
         entries=refs.get((r['source'],r['key']))
         if entries is None:
             return
@@ -129,6 +129,11 @@ def challenge(locked,d):
             shown=vis*coco.decode(mask)
             visible=int(shown.sum(dtype=np.int64))
             area[tag]+=int(before<=4*visible<=3*before)
+            if ideal is not None:
+                exact=int((ideal*coco.decode(mask)).sum(dtype=np.int64))
+                tally['ties_affected_targets']+=int(exact!=visible)
+                tally['ties_affected_eligibility']+=int((before<=4*visible<=3*before)!=(before<=4*exact<=3*before))
+                tally['ideal_strip_partial']+=int(before<=4*exact<=3*before)
             if sample:
                 chosen.append(shown)
         if sample:
@@ -154,12 +159,23 @@ def challenge(locked,d):
         p,v=batch[0]
         tally.update(consistency(p,v,hw,i%40==0))
         w=hw[1]
-        # Equivalent pixel-centre test using integer arithmetic.
+        # Integer rule, with explicit tie audit. Only exact boundary centres
+        # need the float64 rounding used by the frozen detector input.
         cols=np.arange(w,dtype=np.int64)*2+1
         vis=np.ones(w,np.uint8)
+        ties=[]
         for j in range(1,6):
-            vis[np.abs(24*cols-8*j*w)<w]=0
-        count('strips',photos[key],hw,gt,vis[None,:],p,v,i%40==0)
+            dist=np.abs(24*cols-8*j*w)
+            vis[dist<w]=0
+            ties.extend((j,int(x)) for x in np.flatnonzero(dist==w))
+        ideal=vis.copy()
+        for j,x in ties:
+            if abs((x+.5)/w-j/6)<1/48:
+                vis[x]=0
+        tally['tie_columns_different']+=int(np.count_nonzero(ideal!=vis))
+        from records import visible as detector_visibility
+        assert np.array_equal(vis,detector_visibility(w))
+        count('strips',photos[key],hw,gt,vis[None,:],p,v,i%40==0,ideal[None,:])
     for i,(r,row) in enumerate(zip(other,edge_rows(),strict=True)):
         a,b=r['crop']
         vis=np.zeros((720,1),np.uint8)
@@ -169,7 +185,7 @@ def challenge(locked,d):
             tally.update(consistency(p,v,(h,1280),i%40==0))
         count('edge',r,(720,1280),ext,vis,p,v,i%40==0)
     for tag,arm in [('strips',d['public']['controlled']),('edge',d['extra']['camera_boundary'])]:
-        assert all(area[tag]==arm['pool'][a]['partial'] for a in ARMS)
+        assert all(area[tag]==arm['pool'][a]['partial'] for a in ARMS),(tag,area,arm['pool']['A']['partial'])
         tally[tag+'_visible_targets']=area[tag]
     for source in ['points','road']:
         for i,_,hw,views in parts(locked,source):
