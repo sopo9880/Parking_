@@ -39,7 +39,7 @@ def recheck(c,p,d,x,hw):
         t.update(now_removed=int(discard is not None),previously_removed=int(removed),
                  both_removed=int(removed and discard is not None),
                  same_representative=int(removed and discard is not None and discard not in d['idx']['V']))
-    for _,_,st,redo,drop in ids.values():
+    for st,redo,drop in ids.values():
         composition(c['all_hot'],st,redo)
         c['all_hot']['removed']+=int(drop is not None)
     for ix,ref,ov,ov2,st in x['result']['extra']:

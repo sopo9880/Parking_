@@ -98,6 +98,21 @@ class Counts(TestCase):
         stages.diag_bins(c,[[0,0,10,10]],set(),b,b,dict(rpn=r,raw=d))
         self.assertEqual(c['class_score'],1)
 
+    def test_recheck_counts_one_overlapping_pair_once(self):
+        from panel_eval import recheck
+        from rules import decide
+        from compare import policy
+        h,w=(240,300)
+        a,b=(10,15,90,48),(12,15,90,48)
+        p={k:packs([a,b] if k=='SN' else [a])for k in ('SE','SN','H','X')}
+        d=decide(p,(h,w))
+        t=dict(packs([a]),conditioned=packs([a,b,a])['m'])
+        x=dict(T=t,result=policy(p,d,t,(h,w)))
+        counts=defaultdict(Counter)
+        recheck(counts,p,d,x,(h,w))
+        self.assertEqual((counts['all_hot']['n'],counts['all_hot']['removed']),(1,1))
+        self.assertEqual(counts['all_hot']['one'],1)
+
 
 if __name__=='__main__':
     main()
