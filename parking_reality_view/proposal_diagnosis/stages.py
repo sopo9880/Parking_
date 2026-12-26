@@ -223,7 +223,9 @@ def public(refs,kind,older):
             for a in BEFORE:
                 ref=full[name][a]
                 for k,n in score[name][a].items():
-                    assert n==ref[k],(name,k,n,ref[k])
+                    # IVE01 edge tables stored both integers but not this derived rate.
+                    value=ratio(ref['small_hit50'],ref['small']) if k=='small_rate50' else ref[k]
+                    assert n==value,(name,k,n,value)
                 target=challenge[name][a]
                 mapping=({'post50':'partial_hit','pre50':'clear_hit','post75':'visible75','kept50':'survive'}
                          if kind=='public' else {})
