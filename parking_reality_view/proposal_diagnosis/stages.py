@@ -18,8 +18,8 @@ def diag_bins(acc,target,final,mat,bf,bank):
     gt=np.asarray(target,float).reshape(-1,4)
     if not len(gt):
         return
-    proposals=decode(bank['rpn'],5)
-    pre=decode(bank['raw'])
+    proposals=decode(bank['rpn'],5).astype(float)
+    pre=decode(bank['raw']).astype(float)
     near=g.bb(proposals[:,:4],gt)>=.50
     qualified=near & (proposals[:,4]>.25)[:,None]
     flags=(near.any(0),qualified.any(0),(g.bb(pre,gt)>=.50).any(0),
