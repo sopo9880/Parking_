@@ -48,7 +48,7 @@ def canvas(p,title,subtitle,foot):
     draw=ImageDraw.Draw(im)
     draw.rectangle((0,0,20,H),fill=GREEN)
     put(74,61,'PARKING    /    MHP01          •          검출 출력 방식 비교',23,GREEN)
-    put(1526,61,f'{p:02}   /   04',24,SLATE,True,'rm')
+    put(1526,61,f'{p:02}   /   05',24,SLATE,True,'rm')
     put(73,139,title,48,width=1425)
     put(76,210,subtitle,26,SLATE,False,width=1444)
     rule(253)
@@ -130,8 +130,37 @@ def page3(r,t):
     return im
 
 
-def page4(r,t):
-    im=canvas(4,'세 화면을 처리하는 비용과 적용 판단',
+def overlap(r,t):
+    im=canvas(4,'합계만 보면 놓치는 좌하 화면의 과다 검출',
+           '원본 패널 R   /   일대일 → 일대다 + NMS   /   카메라별 평균 절대 오차와 세 화면 합계의 오차',
+           '같은 차종에서 상자 IoU ≤ 0.60, 차체 마스크 IoU > 0.60인 경우입니다. 차량별 독립 정답이 없어 중복 확정은 보류합니다.')
+    colors=(BLUE,GREEN)
+    put(75,304,'화면당 오차 (대)',24,SLATE)
+    vals=[(k,[r['site']['R'+a]['camera'][k]['mae'] for a in ARM[:2]]) for k in
+          ('top_left','bottom_left','bottom_right')]
+    vals.append(('sum',[r['site']['R'+a]['all']['sum_mae'] for a in ARM[:2]]))
+    for i,((k,v),label) in enumerate(zip(vals,['좌상','좌하','우하','합계 오차'])):
+        y=381+i*107
+        put(75,y,label,27)
+        for j,n in enumerate(v):
+            yy=y-18+36*j
+            put(245,yy,ARM[j],22,colors[j])
+            bar(296,yy,410,n,2.2,colors[j],t,18)
+            put(820,yy,f'{n:.3f}',24,INK,True,'rm')
+        if i==2:
+            rule(y+53,75,845)
+    draw.rectangle((911,291,1526,752),fill='#e6eef4')
+    put(952,350,'좌하에서 두 검출의 차체가 겹친 시점',26,SLATE)
+    x=r['diagnosis']['pair_overlap']['RS']['bottom_left']
+    put(949,449,f"{x['exception_over']} / {x['exception_frames']}시점 과다 집계",43,RED)
+    put(952,528,'이 구간에 같은 차종의 추가 검출이',27,INK,False)
+    put(952,579,f"총 {x['exception_boxes']}회 있었습니다.",27,INK,False)
+    put(952,686,'집계 횟수에는 같은 차량의 반복 관측이 포함됩니다.',20,SLATE,False)
+    return im
+
+
+def page5(r,t):
+    im=canvas(5,'세 화면을 처리하는 비용과 적용 판단',
               'RTX 5060 Ti   /   FP16, 한 장씩 순차 처리   /   세 화면 한 묶음의 지연 p95   단위 ms',
               'R은 메모리에서 읽는 단계부터 측정했습니다. 원본 해독·보정은 별도 준비 비용이며 실시간 카메라 지연은 미측정입니다.')
     speed=r['speed']
@@ -160,7 +189,9 @@ def main():
     data=(R/'metrics.json').read_bytes()
     assert hashlib.sha256(data).hexdigest()==json.loads((R/'checks.json').read_bytes())['metrics_sha256']
     r=json.loads(data)
-    seq=[page1,page2,page3,page4]
+    r['diagnosis']=json.loads((R/'diagnostic.json').read_bytes())
+    assert r['diagnosis']['metrics_sha256']==hashlib.sha256(data).hexdigest()
+    seq=[page1,page2,page3,overlap,page5]
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-s',f'{W}x{H}','-pix_fmt','rgb24',
          '-r',str(FPS),'-i','pipe:0','-an','-vcodec','libx264','-threads','4','-crf','18',
          '-pix_fmt','yuv420p','-movflags','+faststart',str(R/'MHP01.mp4')]
@@ -168,7 +199,7 @@ def main():
     try:
         for j,fn in enumerate(seq):
             still=fn(r,1)
-            still.save(R/(('field','changes','transfer','processing')[j]+'.png'))
+            still.save(R/(('field','changes','transfer','overlap','processing')[j]+'.png'))
             raw=still.tobytes()
             for frame in range(STAY*FPS):
                 ratio=min((frame+1)/12,1)

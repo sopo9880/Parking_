@@ -1,0 +1,15 @@
+{
+  "id": "MHP01",
+  "metrics_sha256": "5f2a9b16e5b42a01e9c9502f4b3a5dd6ef0abd4dd5e15cf58a9b0bb9284a2228",
+  "history_tables": 84,
+  "boxes_image_arms": 9816,
+  "mask_image_arms_checked": {
+    "pk_camera": 26,
+    "cnr": 142,
+    "ndis": 16
+  },
+  "skipped_no_annotation": {
+    "cnr": 13,
+    "epfl": 77
+  }
+}

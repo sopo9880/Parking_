@@ -29,6 +29,7 @@ python -B -u "$P/prepare.py"
 python -B -u "$P/predict.py"
 python -B -u "$P/score.py"
 python -B -u "$P/audit.py"
+python -B -u "$P/diagnose.py"
 python -B "$P/demo.py"
 python -B "$P/check_bundle.py" --seal
 python -B "$P/check_bundle.py"

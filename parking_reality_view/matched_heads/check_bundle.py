@@ -13,9 +13,9 @@ P=Path(__file__).resolve().parent
 BASE=P.parent.parent
 R=P.parent/'reports/matched-heads'
 SRC=set('.gitattributes protocol.md lab.py prepare.py sensor.py predict.py sealed.py metrics.py '
-        'score.py audit.py test_metrics.py demo.py check_bundle.py'.split())
+        'score.py audit.py test_metrics.py demo.py check_bundle.py diagnose.py'.split())
 FILES=set('.gitattributes README.md reproduction.md journal.md checks.json metrics.json field.csv '
-          'transfer.csv field.png changes.png transfer.png processing.png MHP01.mp4 sha256sums.txt'.split())
+          'transfer.csv field.png changes.png overlap.png transfer.png processing.png MHP01.mp4 diagnostic.json sha256sums.txt'.split())
 
 
 def digest(p):
@@ -40,6 +40,7 @@ def audit():
     d=json.loads((R/'metrics.json').read_bytes())
     ck=json.loads((R/'checks.json').read_bytes())
     assert ck['metrics_sha256']==digest(R/'metrics.json')
+    assert json.loads((R/'diagnostic.json').read_bytes())['metrics_sha256']==ck['metrics_sha256']
     assert d['replay']['checked']==7383
     assert d['preparation']['checked_anchor_panels']==372
     assert d['versions']['device'].endswith('5060 Ti')
@@ -52,7 +53,7 @@ def audit():
         assert r['ae']==sum(c['ae'] for c in v['camera'].values())
         assert r['ae']==v['first30']['ae']+v['rest94']['ae']
     assert ck['history_tables']==6*len(d['site'])
-    assert ck['boxes_image_arms_checked']==4*sum(q['SE']['images'] for q in d['public'].values())
+    assert ck['boxes_image_arms']==4*sum(q['SE']['images'] for q in d['public'].values())
     for v in d['public'].values():
         assert len({v[k]['truth'] for k in ('SE','SN','BE','BN')})==1
     gate=d['gates']
@@ -70,7 +71,7 @@ def audit():
             else:
                 view=d['public'][src][row['arm']]
             assert all(row[k]==str(v) or (v is None and not row[k]) for k,v in view.items())
-    for name in ['field.png','changes.png','transfer.png','processing.png','MHP01.mp4']:
+    for name in ['field.png','changes.png','transfer.png','overlap.png','processing.png','MHP01.mp4']:
         q=json.loads(subprocess.check_output(['ffprobe','-v','error','-count_frames',
                      '-show_entries','stream=codec_name,width,height,nb_read_frames,duration',
                      '-of','json',str(R/name)]))['streams']
@@ -78,7 +79,7 @@ def audit():
         c=q[0]
         assert (c['width'],c['height'])==(1600,900)
         if name.endswith('mp4'):
-            assert c['codec_name']=='h264' and int(c['nb_read_frames'])==336 and float(c['duration'])==28
+            assert c['codec_name']=='h264' and int(c['nb_read_frames'])==420 and float(c['duration'])==35
         else:
             assert c['codec_name']=='png' and int(c['nb_read_frames'])==1
 
@@ -106,7 +107,7 @@ def main():
     if sys.argv[1:]:
         seal.write_bytes(content)
     assert content==seal.read_bytes()
-    print('MHP01 verified',len(entries),'files, 100 CSV records and 336 H.264 frames')
+    print('MHP01 verified',len(entries),'files, 100 CSV records and 420 H.264 frames')
 
 
 if __name__=='__main__':
