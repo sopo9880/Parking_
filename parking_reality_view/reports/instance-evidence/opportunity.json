@@ -1,0 +1,597 @@
+{
+  "metrics_sha256": "29cd4f6e979ec02f18b0da55cb8cf87ea577a2e4d78506ab44f8c26a9c4c565a",
+  "loss_partition": {
+    "pk_camera": {
+      "all": {
+        "total": 11857,
+        "missing_V": 6268,
+        "retained_V": 5589,
+        "lost": 0,
+        "outside_cues": 2841,
+        "recovered": 1209,
+        "no_H_mask50": 2213,
+        "pixel_conflict": 5
+      },
+      "small": {
+        "total": 673,
+        "missing_V": 619,
+        "retained_V": 54,
+        "lost": 0,
+        "recovered": 169,
+        "no_H_mask50": 445,
+        "pixel_conflict": 5
+      }
+    },
+    "pool": {
+      "all": {
+        "total": 51158,
+        "missing_V": 15665,
+        "retained_V": 35493,
+        "lost": 0,
+        "outside_cues": 7435,
+        "recovered": 3070,
+        "no_H_mask50": 4971,
+        "pixel_conflict": 189
+      },
+      "small": {
+        "total": 2871,
+        "missing_V": 2210,
+        "retained_V": 661,
+        "lost": 0,
+        "recovered": 719,
+        "no_H_mask50": 1337,
+        "pixel_conflict": 27,
+        "outside_cues": 127
+      }
+    },
+    "cnr": {
+      "all": {
+        "total": 35999,
+        "missing_V": 8105,
+        "retained_V": 27894,
+        "lost": 0,
+        "no_H_mask50": 2196,
+        "recovered": 1233,
+        "pixel_conflict": 140,
+        "outside_cues": 4536
+      },
+      "small": {
+        "total": 2113,
+        "missing_V": 1516,
+        "retained_V": 597,
+        "lost": 0,
+        "no_H_mask50": 823,
+        "recovered": 546,
+        "pixel_conflict": 20,
+        "outside_cues": 127
+      }
+    },
+    "ndis": {
+      "all": {
+        "total": 3302,
+        "missing_V": 1292,
+        "retained_V": 2010,
+        "lost": 0,
+        "no_H_mask50": 562,
+        "recovered": 628,
+        "pixel_conflict": 44,
+        "outside_cues": 58
+      },
+      "small": {
+        "total": 85,
+        "missing_V": 75,
+        "retained_V": 10,
+        "lost": 0,
+        "no_H_mask50": 69,
+        "recovered": 4,
+        "pixel_conflict": 2
+      }
+    }
+  },
+  "condition": {
+    "ufpr05": {
+      "n": 256,
+      "gt": 11857,
+      "small": 673,
+      "v": 5589,
+      "s": 6798,
+      "small_v": 54,
+      "small_s": 223
+    },
+    "cam8": {
+      "n": 155,
+      "gt": 5293,
+      "small": 396,
+      "v": 3654,
+      "s": 3814,
+      "small_v": 95,
+      "small_s": 186
+    },
+    "cam1": {
+      "n": 159,
+      "gt": 3940,
+      "small": 137,
+      "v": 3048,
+      "s": 3415,
+      "small_v": 15,
+      "small_s": 110
+    },
+    "cam3": {
+      "n": 158,
+      "gt": 3024,
+      "small": 132,
+      "v": 2826,
+      "s": 2846,
+      "small_v": 72,
+      "small_s": 85
+    },
+    "cam4": {
+      "n": 157,
+      "gt": 3994,
+      "small": 191,
+      "v": 3286,
+      "s": 3329,
+      "small_v": 128,
+      "small_s": 143
+    },
+    "cam2": {
+      "n": 161,
+      "gt": 1841,
+      "small": 91,
+      "v": 1751,
+      "s": 1787,
+      "small_v": 36,
+      "small_s": 60
+    },
+    "cam6": {
+      "n": 146,
+      "gt": 4717,
+      "small": 152,
+      "v": 3462,
+      "s": 3604,
+      "small_v": 41,
+      "small_s": 68
+    },
+    "cam9": {
+      "n": 153,
+      "gt": 3526,
+      "small": 414,
+      "v": 2784,
+      "s": 2969,
+      "small_v": 113,
+      "small_s": 266
+    },
+    "cam5": {
+      "n": 159,
+      "gt": 4894,
+      "small": 204,
+      "v": 3626,
+      "s": 3721,
+      "small_v": 18,
+      "small_s": 44
+    },
+    "cam7": {
+      "n": 159,
+      "gt": 4770,
+      "small": 396,
+      "v": 3457,
+      "s": 3642,
+      "small_v": 79,
+      "small_s": 181
+    },
+    "day": {
+      "n": 112,
+      "gt": 2577,
+      "small": 67,
+      "v": 1548,
+      "s": 2057,
+      "small_v": 8,
+      "small_s": 12
+    },
+    "night": {
+      "n": 30,
+      "gt": 725,
+      "small": 18,
+      "v": 462,
+      "s": 581,
+      "small_v": 2,
+      "small_s": 2
+    }
+  },
+  "accepted_cues": {
+    "1": {
+      "issued": 1277,
+      "assigned": 1194,
+      "new_target": 1194,
+      "new_small": 104
+    },
+    "3": {
+      "issued": 679,
+      "assigned": 506,
+      "new_target": 506,
+      "new_small": 416
+    },
+    "4": {
+      "issued": 803,
+      "assigned": 763,
+      "new_target": 763,
+      "new_small": 35
+    },
+    "7": {
+      "issued": 155,
+      "assigned": 118,
+      "new_target": 118,
+      "new_small": 101
+    },
+    "2": {
+      "issued": 283,
+      "assigned": 259,
+      "new_target": 259,
+      "new_small": 23
+    },
+    "6": {
+      "issued": 131,
+      "assigned": 121,
+      "new_target": 121,
+      "new_small": 0
+    },
+    "5": {
+      "issued": 131,
+      "assigned": 109,
+      "new_target": 109,
+      "new_small": 40
+    }
+  },
+  "box_public": {
+    "all": {
+      "n": 11557,
+      "in_S": 3457,
+      "small_cue": 2315,
+      "edge_cue": 1366,
+      "neighbor_cue": 1789,
+      "assigned": 10613,
+      "assigned_new_target": 10601,
+      "two": 10518,
+      "one": 915,
+      "none": 83,
+      "shared": 41
+    },
+    "below25": {
+      "n": 11148,
+      "in_S": 3457,
+      "small_cue": 2298,
+      "edge_cue": 1317,
+      "neighbor_cue": 1380,
+      "assigned": 10559,
+      "assigned_new_target": 10559,
+      "two": 10503,
+      "one": 617,
+      "none": 28
+    },
+    "25_to_50": {
+      "n": 363,
+      "in_S": 0,
+      "small_cue": 13,
+      "edge_cue": 39,
+      "neighbor_cue": 363,
+      "assigned": 42,
+      "assigned_new_target": 40,
+      "one": 281,
+      "none": 51,
+      "shared": 16,
+      "two": 15
+    },
+    "50_to_60": {
+      "n": 43,
+      "in_S": 0,
+      "small_cue": 4,
+      "edge_cue": 9,
+      "neighbor_cue": 43,
+      "assigned": 10,
+      "assigned_new_target": 2,
+      "one": 17,
+      "shared": 22,
+      "none": 4
+    },
+    "gt60": {
+      "n": 3,
+      "in_S": 0,
+      "small_cue": 0,
+      "edge_cue": 1,
+      "neighbor_cue": 3,
+      "assigned": 2,
+      "assigned_new_target": 0,
+      "shared": 3
+    }
+  },
+  "field_support": {
+    "top_left": {
+      "A_V": {
+        "times": 124,
+        "decision_frames": 1,
+        "interventions": 1,
+        "before_low": 124,
+        "before_high": 0,
+        "after_low": 124,
+        "after_high": 0,
+        "better": 0,
+        "worse": 1,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 0,
+        "away_from_record": 1
+      },
+      "V_S": {
+        "times": 124,
+        "decision_frames": 1,
+        "interventions": 1,
+        "before_low": 124,
+        "before_high": 0,
+        "after_low": 124,
+        "after_high": 0,
+        "better": 1,
+        "worse": 0,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 1,
+        "away_from_record": 0
+      },
+      "A_M": {
+        "times": 124,
+        "decision_frames": 3,
+        "interventions": 3,
+        "before_low": 124,
+        "before_high": 0,
+        "after_low": 124,
+        "after_high": 0,
+        "better": 0,
+        "worse": 3,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 0,
+        "away_from_record": 3
+      },
+      "V_U": {
+        "times": 124,
+        "decision_frames": 1,
+        "interventions": 1,
+        "before_low": 124,
+        "before_high": 0,
+        "after_low": 124,
+        "after_high": 0,
+        "better": 1,
+        "worse": 0,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 1,
+        "away_from_record": 0
+      }
+    },
+    "bottom_left": {
+      "A_V": {
+        "times": 124,
+        "decision_frames": 72,
+        "interventions": 92,
+        "before_low": 9,
+        "before_high": 101,
+        "after_low": 17,
+        "after_high": 65,
+        "better": 59,
+        "worse": 13,
+        "gave_exact": 36,
+        "broke_exact": 8,
+        "toward_record": 79,
+        "away_from_record": 13
+      },
+      "V_S": {
+        "times": 124,
+        "decision_frames": 15,
+        "interventions": 16,
+        "before_low": 17,
+        "before_high": 65,
+        "after_low": 15,
+        "after_high": 70,
+        "better": 5,
+        "worse": 10,
+        "gave_exact": 2,
+        "broke_exact": 5,
+        "toward_record": 6,
+        "away_from_record": 10
+      },
+      "A_M": {
+        "times": 124,
+        "decision_frames": 120,
+        "interventions": 193,
+        "before_low": 9,
+        "before_high": 101,
+        "after_low": 35,
+        "after_high": 6,
+        "better": 90,
+        "worse": 19,
+        "gave_exact": 83,
+        "broke_exact": 14,
+        "toward_record": 161,
+        "away_from_record": 32
+      },
+      "V_U": {
+        "times": 124,
+        "decision_frames": 15,
+        "interventions": 16,
+        "before_low": 17,
+        "before_high": 65,
+        "after_low": 15,
+        "after_high": 70,
+        "better": 5,
+        "worse": 10,
+        "gave_exact": 2,
+        "broke_exact": 5,
+        "toward_record": 6,
+        "away_from_record": 10
+      }
+    },
+    "bottom_right": {
+      "A_V": {
+        "times": 124,
+        "decision_frames": 13,
+        "interventions": 13,
+        "before_low": 7,
+        "before_high": 58,
+        "after_low": 7,
+        "after_high": 56,
+        "better": 13,
+        "worse": 0,
+        "gave_exact": 2,
+        "broke_exact": 0,
+        "toward_record": 13,
+        "away_from_record": 0
+      },
+      "V_S": {
+        "times": 124,
+        "decision_frames": 0,
+        "interventions": 0,
+        "before_low": 7,
+        "before_high": 56,
+        "after_low": 7,
+        "after_high": 56,
+        "better": 0,
+        "worse": 0,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 0,
+        "away_from_record": 0
+      },
+      "A_M": {
+        "times": 124,
+        "decision_frames": 15,
+        "interventions": 15,
+        "before_low": 7,
+        "before_high": 58,
+        "after_low": 7,
+        "after_high": 56,
+        "better": 15,
+        "worse": 0,
+        "gave_exact": 2,
+        "broke_exact": 0,
+        "toward_record": 15,
+        "away_from_record": 0
+      },
+      "V_U": {
+        "times": 124,
+        "decision_frames": 0,
+        "interventions": 0,
+        "before_low": 7,
+        "before_high": 56,
+        "after_low": 7,
+        "after_high": 56,
+        "better": 0,
+        "worse": 0,
+        "gave_exact": 0,
+        "broke_exact": 0,
+        "toward_record": 0,
+        "away_from_record": 0
+      }
+    }
+  },
+  "box_field": {
+    "top_left": {
+      "all": {
+        "intersections_checked": 488,
+        "n": 118,
+        "in_S": 1,
+        "small_cue": 0,
+        "edge_cue": 1,
+        "neighbor_cue": 117
+      },
+      "gt60": {
+        "n": 89,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 0,
+        "neighbor_cue": 89
+      },
+      "50_to_60": {
+        "n": 28,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 0,
+        "neighbor_cue": 28
+      },
+      "below25": {
+        "n": 1,
+        "in_S": 1,
+        "small_cue": 0,
+        "edge_cue": 1,
+        "neighbor_cue": 0
+      }
+    },
+    "bottom_left": {
+      "all": {
+        "intersections_checked": 736,
+        "n": 56,
+        "in_S": 16,
+        "small_cue": 12,
+        "edge_cue": 34,
+        "neighbor_cue": 49
+      },
+      "below25": {
+        "n": 18,
+        "in_S": 16,
+        "small_cue": 12,
+        "edge_cue": 6,
+        "neighbor_cue": 11
+      },
+      "50_to_60": {
+        "n": 7,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 0,
+        "neighbor_cue": 7
+      },
+      "25_to_50": {
+        "n": 4,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 3,
+        "neighbor_cue": 4
+      },
+      "gt60": {
+        "n": 27,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 25,
+        "neighbor_cue": 27
+      }
+    },
+    "bottom_right": {
+      "all": {
+        "intersections_checked": 161,
+        "n": 15,
+        "in_S": 0,
+        "small_cue": 2,
+        "edge_cue": 4,
+        "neighbor_cue": 15
+      },
+      "below25": {
+        "n": 8,
+        "in_S": 0,
+        "small_cue": 1,
+        "edge_cue": 2,
+        "neighbor_cue": 8
+      },
+      "25_to_50": {
+        "n": 5,
+        "in_S": 0,
+        "small_cue": 1,
+        "edge_cue": 2,
+        "neighbor_cue": 5
+      },
+      "gt60": {
+        "n": 2,
+        "in_S": 0,
+        "small_cue": 0,
+        "edge_cue": 0,
+        "neighbor_cue": 2
+      }
+    }
+  }
+}

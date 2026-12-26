@@ -1,0 +1,19 @@
+{
+  "metrics_sha256": "29cd4f6e979ec02f18b0da55cb8cf87ea577a2e4d78506ab44f8c26a9c4c565a",
+  "checks": {
+    "images": 11540,
+    "replayed": 299,
+    "removed": 2808,
+    "added": 12743,
+    "checked_tables": 108,
+    "mask_image_arms": 364,
+    "checked_public_image_arms": 22086,
+    "tie_columns_different": 355,
+    "ties_affected_targets": 730,
+    "ties_affected_eligibility": 22,
+    "ideal_strip_partial": 4482,
+    "covered_mask_arms": 44,
+    "strips_visible_targets": 4492,
+    "edge_visible_targets": 214
+  }
+}

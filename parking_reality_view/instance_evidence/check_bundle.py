@@ -15,7 +15,7 @@ SRC=set(('.gitattributes protocol.md boundary.md capture.py records.py rules.py 
          'edge_input.py edges.py edge_score.py field_eval.py transfer_eval.py evaluate_ive.py opportunity.py '
          'verify_ive.py render_ive.py check_bundle.py').split())
 RELEASE=set(('.gitattributes README.md validation.md journal.md field.csv cover.csv public.csv edge.csv '
-             'metrics.json checks.json opportunity.json camera.png comparison.png overlap.png risk.png visibility.png '
+             'metrics.json checks.json opportunity.json camera.png comparison.png overlap.png risk.png visibility.png added.png '
              'IVE01.mp4 sha256sums.txt').split())
 
 
@@ -58,7 +58,7 @@ def contents():
         assert len(streams)==1 and (streams[0]['width'],streams[0]['height'])==(1600,900)
         q=streams[0]
         if path.suffix=='.mp4':
-            assert q['codec_name']=='h264' and int(q['nb_read_frames'])==480 and float(q['duration'])==40
+            assert q['codec_name']=='h264' and int(q['nb_read_frames'])==576 and float(q['duration'])==48
         else:
             assert q['codec_name']=='png' and int(q['nb_read_frames'])==1
     return ''.join(f'{digest(p)}  {p.relative_to(BASE).as_posix()}\n'for p in sorted(files))
@@ -102,7 +102,7 @@ def main():
     if sys.argv[1:]:
         p.write_bytes(text.encode('ascii'))
     assert p.read_bytes()==text.encode('ascii')
-    print('IVE01 verified',len(text.splitlines()),'hashes',rows,'CSV rows, 5 figures and 480 H.264 frames')
+    print('IVE01 verified',len(text.splitlines()),'hashes',rows,'CSV rows, 6 figures and 576 H.264 frames')
 
 
 if __name__=='__main__':
