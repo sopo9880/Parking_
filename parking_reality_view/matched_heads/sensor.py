@@ -30,7 +30,7 @@ def masks(raw, bounds, hw, check):
         patch = ops.process_mask_native(proto,coeff[l:r],boxes[l:r],hw)
         assert patch.dtype==torch.uint8 and tuple(patch.shape)==(r-l,*hw)
         for j in range(l,r):
-            x,y,u,v = roi(bounds[j],hw)
+            x,y,u,v = roi(bounds[j][:4],hw)
             tile = patch[j-l,y:v,x:u].contiguous().cpu().numpy()
             item = vm.pack(tile,(x,y)) if tile.size else [0,0,0,0,'']
             if check:
