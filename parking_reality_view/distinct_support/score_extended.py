@@ -110,6 +110,7 @@ def site(refs,seal,m,extra):
         full=m['field']['cases'][cam]['S']
         assert results[cam]['all']['n']==full['n']
         assert results[cam]['small']['n']==full['small']
+        results[cam]['grid']['n']+=0
         assert results[cam]['grid']['n']==full.get('independent_n',0)
         assert results[cam]['small']['before_H']==extra[cam]['S_small']['before_self']
     ms=np.asarray(times)
@@ -156,6 +157,7 @@ def external(kind,refs,main):
             for k in ['all']+groups:
                 update(stats[k],r)
     for name,summary in main[kind]['observed']['S'].items():
+        stats[name]['n']+=0
         assert stats[name]['n']==summary['n']
     return stats
 
