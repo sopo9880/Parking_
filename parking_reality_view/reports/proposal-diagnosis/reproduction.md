@@ -29,6 +29,7 @@ python -B -u "$P/collect.py"
 python -B -u "$P/evaluate_pd.py"
 python -B -u "$P/verify_pd.py"
 python -B -u "$P/contrasts.py"
+python -B -u "$P/mechanism.py"
 python -B "$P/charts.py"
 python -B "$P/release.py" --seal
 python -B "$P/release.py"
@@ -72,4 +73,10 @@ J와 K는 T의 자체 검출 중 소형·화면 경계·다른 상자와 인접�
 
 GPU 동기화를 포함해 두 모델 크기에서 각각 영상 변환부터 독립 분할의 복원·압축까지, 제안 기록, 조건부 재판독, CPU 판정을 분리한다. aux_T는 T의 검출과 조건부 재판독 및 판정 비용을 합한다. 원래 YOLO 추론과 캐시 파일 입출력, 공개 시험용 stock 비교, 주석 채점을 포함하는 종단 성능과 구별한다. GPU 절대 사용률이나 Jetson 실측을 의미하지 않는다.
 
-[측정 JSON](metrics.json) · [검산](checks.json) · [보조 진단](contrasts.json) · [연구 일지](journal.md)
+## 봉인 뒤의 추가 추적 검산
+
+주 비교가 끝난 뒤 좌상 52시점에서 고해상도 T의 원제안과 보정된 상자가 어떻게 이어졌는지 확인했다. [내부 경로 검산](../../proposal_diagnosis/mechanism.py)은 같은 모델을 같은 조건으로 실행해 RPN과 분류·상자 회귀 출력 사이의 제안 인덱스를 읽는다. 원제안 및 신뢰도 배열, 점수 통과 후 NMS 직전 상자, 최종 상자·점수·클래스, 원래 마스크와 조건부 마스크가 봉인과 모두 같은 입력만 통계를 만든다. 시간은 비교 대상에서 제외한다. 이 출력은 최초 채점기에 전달되지 않는다.
+
+작은 참조와의 최초 겹침은 0.50, 이후 과거 대·소 위치 대응은 TWW01의 0.35, T 자체 최종 상자 근접은 0.50으로 구분했다. 같은 크기 사각형을 화면 내 균일 17×9 위치에 놓은 빈도는 위치 특이성 참고치다. 주차 가능한 지점이나 음성 주석이 아니다. 세 카메라의 초과 집계 분석은 상자 또는 마스크 IoU가 0.60을 넘는 쌍을 이은 연결 성분별로 한 건만 남긴다고 가정한 최대 제거 가능 건수다. 해당 비교는 수량 변경에 사용하지 않는다.
+
+[측정 JSON](metrics.json) · [검산](checks.json) · [보조 진단](contrasts.json) · [경로 검산](mechanism.json) · [연구 일지](journal.md)

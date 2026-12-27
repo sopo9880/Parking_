@@ -1,0 +1,16 @@
+{
+  "metrics": "b8ac5bdcbf67f8813128ecff632c5b818bee6bfb37607f0854ec0196aa35dbc2",
+  "checks": {
+    "images": 3559,
+    "decoded_views": 7118,
+    "replayed": 147,
+    "covered_mask_tables": 18,
+    "stock_trials": 76,
+    "stock_vehicles": 2388,
+    "stock_pixel_differences": 0,
+    "box_tables": 21890,
+    "coco_mask_tables": 274,
+    "proposal_stage_totals": 24,
+    "count_tables": 66
+  }
+}

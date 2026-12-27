@@ -66,3 +66,4 @@
 - [IEO01 · 검출과 마스크, 화면별 이동 관측의 통합](integrated-observer/README.md)
 - [MHP01 · 세 화면의 입력 경로와 검출 출력 방식 분리 비교](matched-heads/README.md)
 - [IVE01 · 좌하 차체 마스크 중복 구분과 좌상 소형·부분 노출 차량 검증](instance-evidence/README.md)
+- [PDG01 · 독립 차체 분할과 소형 차량의 검출 단계별 누락 검증](proposal-diagnosis/README.md)

@@ -12,10 +12,10 @@ PK=Path(__file__).resolve().parent
 ROOT=PK.parents[1]
 PUB=PK.parent/'reports/proposal-diagnosis'
 PROGRAM=set(('.gitattributes protocol.md extra_plan.md supply.py propose.py compare.py collect.py panel_eval.py '
-             'stages.py evaluate_pd.py test_counts.py test_policy.py verify_pd.py contrasts.py charts.py release.py').split())
+             'stages.py evaluate_pd.py test_counts.py test_policy.py verify_pd.py contrasts.py mechanism.py charts.py release.py').split())
 REPORT=set(('.gitattributes README.md reproduction.md journal.md metrics.json checks.json contrasts.json public.csv '
             'partial.csv field.csv stages.csv panels.png conflicts.png funnel.png transfer.png additions.png '
-            'decision.png PDG01.mp4').split())
+            'decision.png mechanism.json PDG01.mp4').split())
 HASHES=PUB/'sha256sums.txt'
 
 
@@ -67,7 +67,7 @@ def manifest():
 def assertions():
     raw=(PUB/'metrics.json').read_bytes()
     m=json.loads(raw)
-    for n in ('checks','contrasts'):
+    for n in ('checks','contrasts','mechanism'):
         assert json.loads((PUB/(n+'.json')).read_bytes())['metrics']==hashlib.sha256(raw).hexdigest()
     for file,pin in m['plan']['files'].items():
         assert digest(PK/file)==pin
@@ -77,6 +77,13 @@ def assertions():
     assert m['public']['public']['cover']['pool']['A']['partial']==4492
     assert m['field']['disagreements']['top_left']['B_high']['n']==117
     assert m['field']['disagreements']['bottom_left']['old_overlaps']['n']==78
+    diag=json.loads((PUB/'mechanism.json').read_bytes())
+    tr=diag['conditional_trace']
+    assert tr['trials']==52 and tr['bit_identical']+tr.get('excluded_nonidentical',0)==52
+    for cam,rows in diag['detected_overlap'].items():
+        for arm,t in rows.items():
+            assert t['total']-t['reference_total']==m['field']['site'][arm]['camera'][cam]['signed']
+            assert t['total']==sum(t['class_'+k] for k in ('2','3','5','7'))
     assert all(m[k] is None for k in ('vehicle_id_truth','site_position_recall','site_duplicate_precision',
                                       'facility_unique_count','jetson_benchmark'))
     for v in m['decisions'].values():
@@ -94,7 +101,9 @@ def assertions():
             keys.add(k)
             if name=='field':
                 b=m['field']['site'][a]
-                ref=b[r['panel']] if r['panel'] in b else b['camera'][r['panel']]
+                # tables() exports the JSON segment "rest94" under the CSV alias "last94".
+                panel={'last94':'rest94'}.get(r['panel'],r['panel'])
+                ref=b[panel] if panel in ('all','first30','rest94') else b['camera'][panel]
             elif name=='stages':
                 ref=m['public'][r['group']]['stages'][r['subset']][a]
             else:
